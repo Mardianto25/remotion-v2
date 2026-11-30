@@ -216,99 +216,73 @@ No text, captions, logos, or watermarks.
 async function fetchVerticalNatureImage(imagePrompt, keyword, index, targetDir = imagesDir, folderName = '', visualStyle = 'cinematic-3d') {
   const timestamp = Date.now();
   const randomId = Math.floor(Math.random() * 10000);
+  const filename = 'scene-' + String(index + 1).padStart(3, '0') + '-' + timestamp + '-' + randomId;
+  const fluxFilename = filename + '.png';
+  const pixabayFilename = filename + '.jpg';
+  let fluxError = null;
 
-  const filename =
-    `scene-${String(index + 1).padStart(3, '0')}-${timestamp}-${randomId}`;
-
-  const fluxFilename = `${filename}.png`;
-  const pixabayFilename = `${filename}.jpg`;
-
-
-  // ----------------------------------------------------------
-  // 1. FLUX - PRIORITAS UTAMA
-  // ----------------------------------------------------------
-
-  if (
-    process.env.CF_ACCOUNT_ID &&
-    process.env.CF_API_TOKEN
-  ) {
+  // 1. FLUX dengan prompt scene lengkap.
+  if (process.env.CF_ACCOUNT_ID && process.env.CF_API_TOKEN) {
     try {
-      console.log(`[FLUX] Membuat gambar scene ${index + 1}`);
-      console.log(`[FLUX Prompt]: ${imagePrompt}`);
-
-      const imagePath = await generateFluxImage(
-        imagePrompt,
-        fluxFilename,
-        targetDir,
-        visualStyle
-      );
-
-      console.log(`[FLUX] Berhasil: ${imagePath}`);
-
-      return folderName ? `images/${folderName}/${path.basename(imagePath)}` : imagePath;
-
+      console.log('[FLUX] Membuat gambar scene ' + (index + 1));
+      console.log('[FLUX Prompt]: ' + imagePrompt);
+      const imagePath = await generateFluxImage(imagePrompt, fluxFilename, targetDir, visualStyle);
+      console.log('[FLUX] Berhasil: ' + imagePath);
+      return folderName ? 'images/' + folderName + '/' + path.basename(imagePath) : imagePath;
     } catch (error) {
+      fluxError = error;
       console.error('[FLUX Error]:', error.message);
     }
+
+    // 2. Retry FLUX dengan prompt yang disederhanakan.
+    try {
+      const retryPrompt = [
+        'Create one clear, literal visual for this scene:',
+        keyword || imagePrompt,
+        'Prioritize the main subject and action. Use a simple composition, one focal point, coherent environment, vertical 9:16 framing.',
+        'Do not add unrelated people, objects, text, logos, or watermarks.'
+      ].join(' ');
+      console.warn('[FLUX] Retry scene ' + (index + 1) + ' dengan prompt sederhana.');
+      const retryImagePath = await generateFluxImage(retryPrompt, fluxFilename, targetDir, visualStyle);
+      console.log('[FLUX] Retry berhasil: ' + retryImagePath);
+      return folderName ? 'images/' + folderName + '/' + path.basename(retryImagePath) : retryImagePath;
+    } catch (error) {
+      fluxError = error;
+      console.error('[FLUX Retry Error]:', error.message);
+    }
   } else {
+    fluxError = new Error('Cloudflare credentials belum dikonfigurasi.');
     console.log('[FLUX] Credentials tidak tersedia.');
   }
 
-  // ----------------------------------------------------------
-  // 2. PIXABAY - FALLBACK
-  // Foto stok hanya untuk style fotografi. Untuk 3D/anime,
-  // hentikan proses daripada mencampur style yang tidak konsisten.
-  // ----------------------------------------------------------
-
+  // 3. Pixabay hanya untuk style fotografi agar tidak mencampur foto stok
+  // dengan visual cinematic-3d/anime.
   if (visualStyle === 'cinematic-3d' || visualStyle === 'anime') {
-    throw new Error(`FLUX gagal membuat gambar bergaya ${visualStyle} pada scene ${index + 1}; fallback foto stok dinonaktifkan agar style video tetap konsisten.`);
+    throw new Error(
+      'Gambar scene ' + (index + 1) + ' gagal dibuat oleh FLUX setelah retry. Pixabay dinonaktifkan untuk style ' + visualStyle + ' agar konsistensi visual terjaga. Detail: ' + (fluxError?.message || 'unknown error')
+    );
   }
 
   const apiKey = process.env.PIXABAY_API_KEY;
-
   if (apiKey) {
     try {
-      console.log(`[Pixabay] Mencari gambar: ${keyword}`);
-
-      const query = encodeURIComponent(keyword);
-
-      const url =
-        `https://pixabay.com/api/?key=${apiKey}` +
-        `&q=${query}` +
-        '&image_type=photo' +
-        '&orientation=vertical' +
-        '&safesearch=true' +
-        '&per_page=20';
-
+      console.log('[Pixabay] Mencari gambar scene ' + (index + 1) + ': ' + keyword);
+      const query = encodeURIComponent(keyword || imagePrompt);
+      const url = 'https://pixabay.com/api/?key=' + apiKey +
+        '&q=' + query + '&image_type=photo&orientation=vertical&safesearch=true&per_page=20';
       const response = await fetch(url);
-
-      if (!response.ok) {
-        throw new Error(`Pixabay HTTP ${response.status}`);
-      }
+      if (!response.ok) throw new Error('Pixabay HTTP ' + response.status);
 
       const data = await response.json();
       const hits = data.hits || [];
-
       if (hits.length > 0) {
-        // Pixabay mengurutkan hasil berdasarkan relevansi; jangan memilih acak.
         const selected = hits[0];
-
-        const imageUrl =
-          selected.largeImageURL || selected.webformatURL;
-
-        const imagePath = await downloadImage(
-          imageUrl,
-          pixabayFilename,
-          targetDir
-        );
-
-        console.log(`[Pixabay] Berhasil: ${imagePath}`);
-
-        return folderName ? `images/${folderName}/${path.basename(imagePath)}` : imagePath;
+        const imageUrl = selected.largeImageURL || selected.webformatURL;
+        const imagePath = await downloadImage(imageUrl, pixabayFilename, targetDir);
+        console.log('[Pixabay] Berhasil: ' + imagePath);
+        return folderName ? 'images/' + folderName + '/' + path.basename(imagePath) : imagePath;
       }
-
       console.log('[Pixabay] Tidak menemukan gambar.');
-
     } catch (error) {
       console.warn('[Pixabay Warning]:', error.message);
     }
@@ -316,8 +290,9 @@ async function fetchVerticalNatureImage(imagePrompt, keyword, index, targetDir =
     console.log('[Pixabay] API key tidak tersedia.');
   }
 
-  // Jangan gunakan gambar stok generik yang berpotensi tidak sesuai narasi.
-  throw new Error(`Tidak ada gambar relevan untuk scene ${index + 1}. FLUX dan Pixabay gagal; render dihentikan agar tidak menghasilkan visual yang salah.`);
+  throw new Error(
+    'Gambar scene ' + (index + 1) + ' tidak tersedia. FLUX gagal setelah retry dan Pixabay tidak menemukan gambar yang cocok. Detail FLUX: ' + (fluxError?.message || 'unknown error')
+  );
 }
 
 // ============================================================
