@@ -1,167 +1,64 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Auto-Shorts Studio (Termux)</title>
-  <style>
-    body { font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; padding: 20px; max-width: 500px; margin: 0 auto; }
-    .card { background: #1e293b; padding: 20px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
-    h2 { margin-top: 0; color: #38bdf8; }
-    .tab { display: flex; gap: 10px; margin-bottom: 15px; }
-    .tab button { flex: 1; padding: 8px; background: #334155; color: #94a3b8; border: none; border-radius: 6px; cursor: pointer; font-weight: bold; }
-    .tab button.active { background: #0284c7; color: white; }
-    .form-section { display: none; }
-    .form-section.active { display: block; }
-    input[type="file"], input[type="url"] { width: 100%; margin: 15px 0; padding: 10px; background: #334155; border-radius: 8px; border: 1px solid #475569; color: #fff; box-sizing: border-box; }
-    label { display: flex; align-items: center; gap: 8px; margin-bottom: 15px; font-size: 14px; color: #cbd5e1; }
-    button.submit-btn { width: 100%; padding: 12px; background: #0284c7; color: white; border: none; border-radius: 8px; font-weight: bold; font-size: 16px; cursor: pointer; }
-    button.submit-btn:disabled { background: #475569; }
-    pre { background: #090d16; padding: 12px; border-radius: 8px; overflow-x: auto; font-size: 12px; color: #a7f3d0; white-space: pre-wrap; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Remotion AI Studio</title>
+<style>
+:root{color-scheme:dark;--bg:#0a1020;--panel:#111b2e;--panel2:#18253d;--line:#263653;--text:#edf3ff;--muted:#93a3bf;--accent:#91a5ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 Inter,ui-sans-serif,system-ui,Segoe UI,sans-serif}
+.app{min-height:100vh;display:grid;grid-template-columns:248px minmax(0,1fr)}
+.sidebar{background:#0d1628;border-right:1px solid var(--line);padding:22px 14px;display:flex;flex-direction:column;gap:24px}
+.brand{display:flex;align-items:center;gap:11px;padding:0 9px}.logo{width:39px;height:39px;border-radius:12px;background:linear-gradient(135deg,#91a5ff,#665dd4);display:grid;place-items:center;font-size:19px}.brand strong{display:block;font-size:15px}.brand small{color:var(--muted);font-size:11px}
+.group-label{padding:0 11px;color:#6f819f;font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+nav{display:grid;gap:6px}.nav-btn{display:flex;align-items:center;gap:12px;width:100%;border:1px solid transparent;border-radius:11px;padding:11px 12px;background:transparent;color:#aab8d0;text-align:left;font:600 13px inherit;cursor:pointer}.nav-btn:hover{background:#15233a;color:#fff}.nav-btn.active{background:#1c2c49;border-color:#34496e;color:#fff}.nav-icon{width:19px;text-align:center;font-size:16px}
+.sidebar-foot{margin-top:auto;padding:13px;border:1px solid var(--line);border-radius:12px;background:#111d31}.status{color:#65d8aa;font-size:11px;font-weight:700}.sidebar-foot p{margin:5px 0 0;color:var(--muted);font-size:11px}
+.main{min-width:0;display:flex;flex-direction:column;min-height:100vh}.topbar{height:65px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 25px;background:#0d1628}.crumb{font-size:13px;font-weight:700}.top-right{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:12px}.dot{width:7px;height:7px;border-radius:50%;background:#4bd49c}
+.content{flex:1;min-height:0}.view{display:none;width:100%;height:calc(100vh - 65px);border:0;background:var(--bg)}.view.active{display:block}
+#overview{height:calc(100vh - 65px);overflow:auto;padding:32px;max-width:1200px;margin:0 auto}
+.hero{padding:27px;border:1px solid var(--line);border-radius:18px;background:radial-gradient(circle at 85% 10%,#2b3a68,transparent 40%),linear-gradient(135deg,#172640,#101a2d)}.eyebrow{color:var(--accent);font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}.hero h1{font-size:27px;margin:7px 0}.hero p{color:#aab8d0;max-width:620px;margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:18px}.card{border:1px solid var(--line);background:var(--panel);border-radius:15px;padding:19px}.card .icon{font-size:23px}.card h2{font-size:15px;margin:12px 0 5px}.card p{color:var(--muted);font-size:12px;min-height:38px;margin:0 0 15px}.card button{border:1px solid #3a4d72;background:#202f4c;color:#e8eeff;border-radius:9px;padding:9px 12px;font-weight:700;cursor:pointer}.card button:hover{background:#2b4169}
+.info{margin-top:16px;padding:16px 18px;background:#101a2b;border:1px solid var(--line);border-radius:13px;color:var(--muted);font-size:12px}
+@media(max-width:760px){.app{grid-template-columns:1fr}.sidebar{padding:12px;gap:12px;border-right:0;border-bottom:1px solid var(--line)}.brand{padding:0 4px}.group-label,.sidebar-foot{display:none}nav{display:flex;overflow-x:auto}.nav-btn{white-space:nowrap;width:auto;padding:9px 11px}.main{min-height:calc(100vh - 125px)}.topbar{height:52px;padding:0 15px}.view{height:calc(100vh - 177px)}#overview{height:calc(100vh - 177px);padding:17px}.cards{grid-template-columns:1fr}.hero{padding:20px}.hero h1{font-size:22px}}
+</style>
 </head>
 <body>
-  <div class="card">
-    <h2>🎬 Auto-Shorts Studio</h2>
-    <p style="font-size: 14px; color: #94a3b8;">Ubah berkas audio atau tautan Instagram Reels menjadi video Shorts otomatis.</p>
-    
-    <!-- Tab Navigasi Pilihan Input -->
-    <div class="tab">
-      <button id="tabFileBtn" class="active" onclick="switchTab('file')">Unggah File Audio</button>
-      <button id="tabIgBtn" onclick="switchTab('ig')">Link Instagram</button>
-      <button id="tabStoryBtn" onclick="switchTab('story')">Cerita Episode</button>
-    </div>
-
-    <!-- Form 1: Upload File Audio -->
-    <form id="uploadForm" class="form-section active">
-      <input type="file" id="audioFile" accept="audio/*" required />
-      <label>
-        <input type="checkbox" id="autoPushFile" checked />
-        Otomatis Git Push (Trigger GitHub Actions)
-      </label>
-      <button type="submit" class="submit-btn" id="submitFileBtn">Proses File Audio</button>
-    </form>
-
-    <!-- Form 2: Input Link Instagram -->
-    <form id="igForm" class="form-section">
-      <input type="url" id="igUrl" placeholder="https://www.instagram.com/reel/..." required />
-      <label for="visualStyle" style="display:block; margin: 8px 0 6px;">Gaya visual gambar</label>
-      <select id="visualStyle" style="width:100%; margin:0 0 15px; padding:12px; background:#334155; color:#fff; border:1px solid #475569; border-radius:8px;">
-        <option value="cinematic-3d" selected>3D Cinematic — seperti film animasi 3D</option>
-        <option value="photorealistic">Photorealistic — seperti film nyata</option>
-        <option value="anime">Anime — ilustrasi anime sinematik</option>
-        <option value="documentary">Documentary — dokumenter realistis</option>
-      </select>
-      <label>
-        <input type="checkbox" id="autoPushIg" checked />
-        Otomatis Git Push (Trigger GitHub Actions)
-      </label>
-      <button type="submit" class="submit-btn" id="submitIgBtn">Ambil Audio & Buat Video</button>
-    </form>
-
-    <!-- Form 3: Serial cerita berepisode melalui GitHub Actions -->
-    <section id="storySection" class="form-section">
-      <p style="font-size:14px; color:#cbd5e1; line-height:1.6;">
-        Buat serial cerita original. Saat membuat season, Gemini menyiapkan seluruh naskah dan scene untuk 8 episode sekaligus. Produksi tiap episode dijalankan melalui workflow terpisah agar hasil yang sudah selesai tidak perlu dibuat ulang.
-      </p>
-      <ul style="font-size:13px; color:#94a3b8; line-height:1.8; padding-left:20px;">
-        <li>Generate Season Plan: tema, 8 naskah final, dan seluruh scene disiapkan sekaligus.</li>
-        <li>Generate Episode Script: hanya mengambil naskah dari season plan, tanpa AI tambahan.</li>
-        <li>Generate Images: melewati gambar yang sudah tersimpan dan melanjutkan scene yang belum selesai.</li>
-        <li>Generate Audio, Render Video, Generate Thumbnail, dan Upload YouTube dijalankan terpisah.</li>
-      </ul>
-      <div style="display:grid; gap:8px;">
-        <a href="https://github.com/Mardianto25/remotion-v2/actions/workflows/generate-season-plan.yml" target="_blank" rel="noopener noreferrer">01 — Season Plan: Tema, 8 Naskah & Scene</a>
-        <a href="https://github.com/Mardianto25/remotion-v2/actions/workflows/generate-episode-script.yml" target="_blank" rel="noopener noreferrer">02 — Episode Script: Tanpa AI</a>
-        <a href="https://github.com/Mardianto25/remotion-v2/actions/workflows/generate-episode-images.yml" target="_blank" rel="noopener noreferrer">03 — Episode Images: Generate & Resume</a>
-        <a href="https://github.com/Mardianto25/remotion-v2/actions/workflows/generate-episode-audio.yml" target="_blank" rel="noopener noreferrer">04 — Episode Audio: Narasi & Subtitle</a>
-        <a href="https://github.com/Mardianto25/remotion-v2/actions/workflows/render-episode-video.yml" target="_blank" rel="noopener noreferrer">05 — Render Episode Video</a>
-        <a href="https://github.com/Mardianto25/remotion-v2/actions/workflows/generate-episode-thumbnail.yml" target="_blank" rel="noopener noreferrer">06 — Thumbnail & SEO</a>
-        <a href="https://github.com/Mardianto25/remotion-v2/actions/workflows/upload-episode-youtube.yml" target="_blank" rel="noopener noreferrer">07 — Upload YouTube (PRIVATE)</a>
-      </div>
-      <p style="font-size:12px; color:#64748b; margin-top:12px;">
-        Produksi serial dijalankan di GitHub Actions agar proses generate gambar dan render tidak membebani perangkat Android.
-      </p>
-    </section>
-
-    <div id="output" style="margin-top: 20px; display: none;">
-      <h4>Status Pemrosesan:</h4>
-      <pre id="resultLog"></pre>
-    </div>
+<div class="app">
+<aside class="sidebar">
+ <div class="brand"><div class="logo">▶</div><div><strong>Remotion AI Studio</strong><small>Short-form Content Platform</small></div></div>
+ <div class="group-label">Workspace</div>
+ <nav aria-label="Main navigation">
+  <button class="nav-btn active" data-view="overview"><span class="nav-icon">⌂</span>Overview</button>
+  <button class="nav-btn" data-view="shorts"><span class="nav-icon">🎬</span>Auto Shorts</button>
+  <button class="nav-btn" data-view="youtube"><span class="nav-icon">▶</span>YouTube Agent</button>
+ </nav>
+ <div class="sidebar-foot"><div class="status">● SYSTEM READY</div><p>Single Node.js process · Single port · Local workspace</p></div>
+</aside>
+<main class="main">
+ <header class="topbar"><div class="crumb" id="pageTitle">Overview</div><div class="top-right"><span class="dot"></span> Server <span id="serverPort">localhost:3000</span></div></header>
+ <section class="content">
+  <div id="overview" class="view active">
+   <div class="hero"><div class="eyebrow">Creator workspace</div><h1>Welcome to Remotion AI Studio</h1><p>Kelola proses produksi Shorts dari satu tempat — mulai dari audio dan Instagram Reels hingga packaging YouTube dan evaluasi performa.</p></div>
+   <div class="cards">
+    <article class="card"><div class="icon">🎬</div><h2>Auto Shorts</h2><p>Upload audio, proses link Instagram, pilih gaya visual, dan jalankan pipeline produksi video.</p><button onclick="showView('shorts')">Buka Auto Shorts →</button></article>
+    <article class="card"><div class="icon">▶️</div><h2>YouTube Agent</h2><p>Buat kandidat judul, deskripsi SEO, tags, thumbnail, serta evaluasi performa konten.</p><button onclick="showView('youtube')">Buka YouTube Agent →</button></article>
+    <article class="card"><div class="icon">📊</div><h2>Analytics & Evaluation</h2><p>Masukkan metrik YouTube Studio dan jalankan analisis untuk menentukan perbaikan konten berikutnya.</p><button onclick="showView('youtube')">Buka Analytics →</button></article>
+   </div>
+   <div class="info">Catatan: semua modul berjalan pada Express server yang sama. Audio original tidak diubah oleh YouTube Agent dan proses upload/publish tetap memerlukan persetujuan manual.</div>
   </div>
-
-  <script>
-    function switchTab(type) {
-      document.getElementById('uploadForm').classList.toggle('active', type === 'file');
-      document.getElementById('igForm').classList.toggle('active', type === 'ig');
-      document.getElementById('storySection').classList.toggle('active', type === 'story');
-      document.getElementById('tabFileBtn').classList.toggle('active', type === 'file');
-      document.getElementById('tabIgBtn').classList.toggle('active', type === 'ig');
-      document.getElementById('tabStoryBtn').classList.toggle('active', type === 'story');
-    }
-
-    const output = document.getElementById('output');
-    const resultLog = document.getElementById('resultLog');
-
-    // Handler Form File Audio Manual
-    document.getElementById('uploadForm').addEventListener('submit', async (e) => {
-      e.preventDefault();
-      const fileInput = document.getElementById('audioFile');
-      if (!fileInput.files[0]) return;
-
-      const btn = document.getElementById('submitFileBtn');
-      btn.disabled = true;
-      btn.textContent = 'Memproses Audio...';
-      output.style.display = 'block';
-      resultLog.textContent = 'Mengunggah file audio dan menganalisis lewat Gemini AI...';
-
-      const formData = new FormData();
-      formData.append('audio', fileInput.files[0]);
-      formData.append('autoPush', document.getElementById('autoPushFile').checked);
-
-      try {
-        const res = await fetch('/api/upload-audio', { method: 'POST', body: formData });
-        const data = await res.json();
-        resultLog.textContent = JSON.stringify(data, null, 2);
-      } catch (err) {
-        resultLog.textContent = 'Gagal: ' + err.message;
-      } finally {
-        btn.disabled = false;
-        btn.textContent = 'Proses File Audio';
-      }
-    });
-
-    // Handler Form Link Instagram (Mengirim parameter ke /api/process-ig-url)
-    document.getElementById('igForm').addEventListener('submit', async (e) => {
-      e.preventDefault();
-      const igUrl = document.getElementById('igUrl').value.trim();
-      if (!igUrl) return;
-
-      const btn = document.getElementById('submitIgBtn');
-      btn.disabled = true;
-      btn.textContent = 'Mengunduh Audio Instagram...';
-      output.style.display = 'block';
-      resultLog.textContent = 'Menarik audio dari link Instagram via yt-dlp dan memproses pipeline AI...';
-
-      try {
-        const res = await fetch('/api/process-ig-url', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            igUrl: igUrl,
-            visualStyle: document.getElementById('visualStyle').value,
-            autoPush: document.getElementById('autoPushIg').checked
-          })
-        });
-        const data = await res.json();
-        resultLog.textContent = JSON.stringify(data, null, 2);
-      } catch (err) {
-        resultLog.textContent = 'Gagal: ' + err.message;
-      } finally {
-        btn.disabled = false;
-        btn.textContent = 'Ambil Audio & Buat Video';
-      }
-    });
-  </script>
+  <iframe id="shorts" class="view" title="Auto Shorts" src="/auto-shorts.html"></iframe>
+  <iframe id="youtube" class="view" title="YouTube Agent" src="/youtube-agent-dashboard.html"></iframe>
+ </section>
+</main>
+</div>
+<script>
+const titles={overview:'Overview',shorts:'Auto Shorts',youtube:'YouTube Agent'};
+function showView(name){
+ document.querySelectorAll('.view').forEach(el=>el.classList.toggle('active',el.id===name));
+ document.querySelectorAll('.nav-btn').forEach(el=>el.classList.toggle('active',el.dataset.view===name));
+ document.getElementById('pageTitle').textContent=titles[name]||'Overview';
+}
+document.querySelectorAll('.nav-btn').forEach(btn=>btn.addEventListener('click',()=>showView(btn.dataset.view)));
+</script>
 </body>
 </html>

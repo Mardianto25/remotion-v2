@@ -1,16 +1,27 @@
-# YouTube Agent Dashboard
+# Remotion AI Studio Dashboard
 
-Run the local dashboard with:
+The dashboard is integrated into the existing Auto-Shorts Express application.
+
+Run the whole application with:
 
 ```bash
-npm run youtube:dashboard
+npm start
+# or
+node server.js
 ```
 
-Open http://127.0.0.1:3010/youtube-agent-dashboard.html.
+Open http://localhost:3000.
 
-The dashboard is a separate local Express process. It does not modify the Instagram processing server. It reads generated package files from `out/youtube-agent`, displays the thumbnail from `public/youtube-thumbnail.jpg`, saves manually supplied YouTube Studio metrics to `out/youtube-agent/performance.json`, and invokes the existing evaluation script.
+The sidebar provides:
+- Overview
+- Auto Shorts (existing audio upload, Instagram URL, and story workflow UI)
+- YouTube Agent (metadata, SEO, thumbnail preview, and post-publish evaluation)
 
-Security:
-- Binds to 127.0.0.1 by default; do not expose it to the public internet without authentication and HTTPS.
-- Does not upload or publish videos, thumbnails, titles, or descriptions.
-- Analytics must be provided by the channel owner; it does not claim to fetch private YouTube Studio metrics automatically.
+Architecture:
+- One Node.js process.
+- One Express application.
+- One HTTP listener on `PORT` (default 3000).
+- The YouTube Agent API routes are registered on the existing Express app.
+- The existing Instagram pipeline and original audio behavior are preserved.
+
+The dashboard does not publish automatically. YouTube Studio performance data must be supplied by the channel owner. Do not expose this local application publicly without adding authentication and HTTPS.
