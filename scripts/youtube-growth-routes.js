@@ -1,6 +1,7 @@
 import {
   completeYouTubeOAuth,
   createYouTubeOAuthUrl,
+  getYouTubeOAuthConfigStatus,
   getGrowthStatus,
   importVidiqSnapshot,
   runGrowthAnalysis,
@@ -20,13 +21,25 @@ export function registerYouTubeGrowthRoutes(app) {
     }
   });
 
+  app.get('/api/youtube/oauth/config', (req, res) => {
+    res.json(getYouTubeOAuthConfigStatus());
+  });
+
   app.get('/api/youtube/oauth/callback', async (req, res) => {
     try {
-      if (req.query.error) throw new Error(String(req.query.error));
-      await completeYouTubeOAuth(String(req.query.code || ''), String(req.query.state || ''));
+      if (req.query.error) {
+        const reason = String(req.query.error);
+        throw new Error(reason === 'access_denied'
+          ? 'Akses ditolak di halaman Google. Periksa OAuth consent screen dan daftar Test users di Google Cloud Console.'
+          : 'Google OAuth mengembalikan error: ' + reason);
+      }
+      if (!req.query.code || !req.query.state) {
+        throw new Error('Google tidak mengirim authorization code atau state. Ulangi koneksi YouTube.');
+      }
+      await completeYouTubeOAuth(String(req.query.code), String(req.query.state));
       res.redirect('/youtube-agent-dashboard.html?youtube=connected');
     } catch (error) {
-      res.status(400).send('Koneksi YouTube gagal: ' + error.message);
+      res.status(400).type('html').send(`<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Koneksi YouTube gagal</title><body style="font:16px system-ui;background:#0b1020;color:#edf2ff;padding:28px"><h2>Koneksi YouTube gagal</h2><p>${String(error.message).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}</p><p>Periksa OAuth Client tipe Web application, Authorized redirect URI yang persis sama dengan YOUTUBE_REDIRECT_URI, dan Test users pada OAuth consent screen.</p><a style="color:#a6b3ff" href="/youtube-agent-dashboard.html">Kembali ke dashboard</a></body></html>`);
     }
   });
 
