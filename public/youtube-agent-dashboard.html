@@ -116,6 +116,44 @@ const $=id=>document.getElementById(id);
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function chips(items){return (items||[]).map(x=>'<span class="tag">'+esc(x)+'</span>').join('')||'<span class="muted">—</span>';}
 async function api(url,options={}){const r=await fetch(url,{headers:{'Content-Type':'application/json'},...options});const d=await r.json();if(!r.ok)throw new Error(d.error||'Request gagal');return d;}
+async function loadGrowthStatus(){
+ const el=$('growthStatus');
+ el.textContent='Memeriksa konfigurasi...';
+ try{
+  const d=await api('/api/growth/status');
+  const c=d.channel||{};
+  $('growthSubscribers').textContent=c.subscriberCount==null?'—':Number(c.subscriberCount).toLocaleString('id-ID');
+  $('growthViews').textContent=c.viewCount==null?'—':Number(c.viewCount).toLocaleString('id-ID');
+  $('growthVideos').textContent=c.videoCount==null?'—':Number(c.videoCount).toLocaleString('id-ID');
+  $('growthSync').textContent=d.lastSyncAt?new Date(d.lastSyncAt).toLocaleString('id-ID'):'Belum';
+  $('growthReport').textContent=d.report?JSON.stringify(d.report.analysis||d.report,null,2):'Belum ada laporan. Connect YouTube, sync analytics, lalu jalankan analisis Gemini.';
+  const checks=[
+   'OAuth: '+(d.youtubeOAuthConfigured?'terkonfigurasi':'belum dikonfigurasi'),
+   'YouTube: '+(d.youtubeConnected?'terhubung':'belum terhubung'),
+   'Gemini: '+(d.geminiConfigured?'terkonfigurasi':'GEMINI_API_KEY belum tersedia'),
+   'vidIQ: '+(d.vidiqSnapshotImported?'snapshot sudah diimpor':'belum ada snapshot')
+  ];
+  el.textContent=checks.join(' · ');
+ }catch(e){el.textContent='Gagal memeriksa status Growth Agent: '+e.message;}
+}
+async function syncGrowth(){
+ const b=$('growthSyncBtn');b.disabled=true;$('growthStatus').textContent='Menyinkronkan YouTube Analytics...';
+ try{const d=await api('/api/growth/sync',{method:'POST',body:'{}'});$('growthStatus').textContent='Analytics berhasil disinkronkan.';await loadGrowthStatus();}
+ catch(e){$('growthStatus').textContent='Sync gagal: '+e.message;}
+ finally{b.disabled=false;}
+}
+async function analyzeGrowth(){
+ const b=$('growthAnalyzeBtn');b.disabled=true;$('growthStatus').textContent='Gemini sedang menganalisis data...';
+ try{await api('/api/growth/analyze',{method:'POST',body:'{}'});$('growthStatus').textContent='Analisis Gemini selesai.';await loadGrowthStatus();}
+ catch(e){$('growthStatus').textContent='Analisis gagal: '+e.message;}
+ finally{b.disabled=false;}
+}
+async function importVidiq(){
+ const b=document.querySelector('button[onclick="importVidiq()"]');b.disabled=true;$('vidiqStatus').textContent='Mengimpor snapshot vidIQ...';
+ try{const snapshot=JSON.parse($('vidiqSnapshot').value);await api('/api/growth/vidiq-import',{method:'POST',body:JSON.stringify(snapshot)});$('vidiqStatus').textContent='Snapshot vidIQ berhasil diimpor.';await loadGrowthStatus();}
+ catch(e){$('vidiqStatus').textContent='Import gagal: '+e.message;}
+ finally{b.disabled=false;}
+}
 async function refresh(){
  try{
   const d=await api('/api/dashboard');
@@ -153,5 +191,6 @@ async function evaluateVideo(){
  catch(e){$('evalMessage').textContent='Gagal: '+e.message;}
 }
 refresh();
+loadGrowthStatus();
 </script>
 </body></html>
