@@ -34,10 +34,36 @@ function writePrivateJson(file, data) {
 }
 
 function oauthConfig() {
+  const redirectUri = process.env.YOUTUBE_REDIRECT_URI || 'http://localhost:3000/api/youtube/oauth/callback';
+  let redirectUrl;
+  try { redirectUrl = new URL(redirectUri); }
+  catch { throw new Error('YOUTUBE_REDIRECT_URI harus berupa URL yang valid.'); }
+  if (!['http:', 'https:'].includes(redirectUrl.protocol)) {
+    throw new Error('YOUTUBE_REDIRECT_URI harus menggunakan HTTP atau HTTPS.');
+  }
+  if (redirectUrl.pathname !== '/api/youtube/oauth/callback') {
+    throw new Error('Path YOUTUBE_REDIRECT_URI harus /api/youtube/oauth/callback.');
+  }
   return {
     clientId: process.env.YOUTUBE_CLIENT_ID,
     clientSecret: process.env.YOUTUBE_CLIENT_SECRET,
-    redirectUri: process.env.YOUTUBE_REDIRECT_URI || 'http://localhost:3000/api/youtube/oauth/callback'
+    redirectUri: redirectUrl.toString().replace(/\\/$/, '')
+  };
+}
+
+export function getYouTubeOAuthConfigStatus() {
+  let cfg;
+  try { cfg = oauthConfig(); }
+  catch (error) {
+    return { configured: false, error: error.message };
+  }
+  return {
+    configured: Boolean(cfg.clientId && cfg.clientSecret),
+    clientIdConfigured: Boolean(cfg.clientId),
+    clientSecretConfigured: Boolean(cfg.clientSecret),
+    redirectUri: cfg.redirectUri,
+    callbackPath: '/api/youtube/oauth/callback',
+    clientIdFormatValid: Boolean(cfg.clientId && cfg.clientId.endsWith('.apps.googleusercontent.com'))
   };
 }
 
@@ -64,7 +90,10 @@ export function getGrowthStatus() {
 export function createYouTubeOAuthUrl() {
   const cfg = oauthConfig();
   if (!cfg.clientId || !cfg.clientSecret) {
-    throw new Error('Konfigurasi YOUTUBE_CLIENT_ID dan YOUTUBE_CLIENT_SECRET belum tersedia.');
+    throw new Error('Konfigurasi YOUTUBE_CLIENT_ID dan YOUTUBE_CLIENT_SECRET belum tersedia di .env.');
+  }
+  if (!cfg.clientId.endsWith('.apps.googleusercontent.com')) {
+    throw new Error('YOUTUBE_CLIENT_ID bukan format OAuth Client ID Google. Gunakan Client ID tipe Web application.');
   }
   oauthState = crypto.randomBytes(24).toString('hex');
   oauthStateCreatedAt = Date.now();
@@ -78,6 +107,7 @@ export function createYouTubeOAuthUrl() {
     ].join(' '),
     access_type: 'offline',
     prompt: 'consent',
+    include_granted_scopes: 'true',
     state: oauthState
   });
   return 'https://accounts.google.com/o/oauth2/v2/auth?' + params.toString();
