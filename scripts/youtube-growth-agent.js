@@ -215,7 +215,8 @@ export async function syncYouTubeChannel() {
     startDate: fmt(start),
     endDate: fmt(end),
     metrics: 'views,engagedViews,estimatedMinutesWatched,subscribersGained,subscribersLost,likes,comments,shares',
-    filters: 'creatorContentType==SHORTS'
+    // The Analytics API expects the creatorContentType filter value in lowercase.
+    filters: 'creatorContentType==shorts'
   };
   const dailyUrl = new URL(base);
   dailyUrl.search = new URLSearchParams({ ...common, dimensions: 'day', sort: 'day' }).toString();
