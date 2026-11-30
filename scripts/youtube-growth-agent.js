@@ -45,8 +45,8 @@ function oauthConfig() {
     throw new Error('Path YOUTUBE_REDIRECT_URI harus /api/youtube/oauth/callback.');
   }
   return {
-    clientId: process.env.YOUTUBE_CLIENT_ID,
-    clientSecret: process.env.YOUTUBE_CLIENT_SECRET,
+    clientId: process.env.YOUTUBE_CLIENT_ID_NEW,
+    clientSecret: process.env.YOUTUBE_CLIENT_SECRET_NEW,
     redirectUri: redirectUrl.toString().replace(/\/$/, '')
   };
 }
@@ -90,10 +90,10 @@ export function getGrowthStatus() {
 export function createYouTubeOAuthUrl() {
   const cfg = oauthConfig();
   if (!cfg.clientId || !cfg.clientSecret) {
-    throw new Error('Konfigurasi YOUTUBE_CLIENT_ID dan YOUTUBE_CLIENT_SECRET belum tersedia di .env.');
+    throw new Error('Konfigurasi YOUTUBE_CLIENT_ID_NEW dan YOUTUBE_CLIENT_SECRET_NEW belum tersedia di .env.');
   }
   if (!cfg.clientId.endsWith('.apps.googleusercontent.com')) {
-    throw new Error('YOUTUBE_CLIENT_ID bukan format OAuth Client ID Google. Gunakan Client ID tipe Web application.');
+    throw new Error('YOUTUBE_CLIENT_ID_NEW bukan format OAuth Client ID Google. Gunakan Client ID tipe Web application.');
   }
   oauthState = crypto.randomBytes(24).toString('hex');
   oauthStateCreatedAt = Date.now();
