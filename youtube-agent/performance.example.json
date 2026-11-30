@@ -1,0 +1,30 @@
+{
+  "video": {
+    "videoId": "REPLACE_WITH_YOUTUBE_VIDEO_ID",
+    "publishedAt": "2026-01-01T00:00:00Z"
+  },
+  "period": {
+    "start": "2026-01-01",
+    "end": "2026-01-08"
+  },
+  "metrics": {
+    "views": null,
+    "shownInFeed": null,
+    "viewedVsSwipedAwayPercent": null,
+    "averageViewDurationSeconds": null,
+    "averagePercentageViewed": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "subscribersGained": null
+  },
+  "retention": {
+    "csvExportAvailable": false,
+    "notes": "Tambahkan ringkasan atau data retention dari YouTube Studio bila tersedia."
+  },
+  "context": {
+    "title": "",
+    "thumbnailDescription": "",
+    "notes": ""
+  }
+}
