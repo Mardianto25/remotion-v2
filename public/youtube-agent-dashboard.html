@@ -21,7 +21,7 @@ textarea,input{width:100%;background:#0c1424;border:1px solid var(--line);border
  <div class="brand"><div class="logo">▶</div><div><div class="eyebrow">Remotion · YouTube Intelligence</div><h1>YouTube Agent Dashboard</h1><div class="muted">Packaging, thumbnail, SEO & post-publish evaluation</div></div></div>
  <div class="pill">● Audio original · unchanged</div>
 </header>
-<section class="grid">\n
+<section class="grid">
  <div class="card span-12">
   <h2>Shorts Growth & Monetization · @3n04</h2>
   <p class="muted">Sinkronkan data privat YouTube Studio, gabungkan insight vidIQ, lalu minta Gemini menyusun diagnosis dan eksperimen pertumbuhan. Read-only; tidak ada upload otomatis.</p>
@@ -32,7 +32,8 @@ textarea,input{width:100%;background:#0c1424;border:1px solid var(--line);border
    <div class="statbox"><div class="stat" id="growthSync">Belum</div><div class="stat-label">Analytics sync</div></div>
   </div>
   <div class="actions" style="margin-top:15px">
-   <a href="/api/youtube/oauth/start" target="_top" style="text-decoration:none"><button class="secondary" type="button">Connect YouTube (OAuth)</button></a>
+   <a id="youtubeConnectLink" href="/api/youtube/oauth/start" target="_top" style="text-decoration:none"><button class="secondary" type="button">Connect YouTube (OAuth)</button></a>
+    <button class="secondary" id="youtubeDisconnectBtn" onclick="disconnectYouTube()" style="display:none">Logout YouTube</button>
    <button class="secondary" id="growthSyncBtn" onclick="syncGrowth()">Sync Shorts Analytics</button>
    <button id="growthAnalyzeBtn" onclick="analyzeGrowth()">Analyze with Gemini</button>
   </div>
@@ -122,6 +123,8 @@ async function loadGrowthStatus(){
  try{
   const d=await api('/api/growth/status');
   const c=d.channel||{};
+  $('youtubeConnectLink').style.display=d.youtubeConnected?'none':'inline-block';
+  $('youtubeDisconnectBtn').style.display=d.youtubeConnected?'inline-block':'none';
   $('growthSubscribers').textContent=c.subscriberCount==null?'—':Number(c.subscriberCount).toLocaleString('id-ID');
   $('growthViews').textContent=c.viewCount==null?'—':Number(c.viewCount).toLocaleString('id-ID');
   $('growthVideos').textContent=c.videoCount==null?'—':Number(c.videoCount).toLocaleString('id-ID');
