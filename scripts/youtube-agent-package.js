@@ -12,7 +12,7 @@ const OUTPUT_DIR = path.join(ROOT, 'out', 'youtube-agent');
 const TRANSCRIPT_PATH = path.join(PUBLIC_DIR, 'transcript.txt');
 const SUBTITLES_PATH = path.join(PUBLIC_DIR, 'subtitles.json');
 const THUMBNAIL_PATH = path.join(PUBLIC_DIR, 'youtube-thumbnail.jpg');
-const MODEL = process.env.YOUTUBE_AGENT_GEMINI_MODEL || process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const MODEL = process.env.YOUTUBE_AGENT_GEMINI_MODEL || 'gemini-3.8-flash';
 
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
