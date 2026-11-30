@@ -136,6 +136,14 @@ async function loadGrowthStatus(){
   el.textContent=checks.join(' · ');
  }catch(e){el.textContent='Gagal memeriksa status Growth Agent: '+e.message;}
 }
+async function disconnectYouTube(){
+ const b=$('youtubeDisconnectBtn');
+ if(!confirm('Logout dari YouTube? Token OAuth lokal akan dihapus. Data Analytics dan laporan yang sudah tersimpan tidak dihapus.'))return;
+ b.disabled=true;$('growthStatus').textContent='Memutus koneksi YouTube...';
+ try{await api('/api/youtube/oauth/disconnect',{method:'POST',body:'{}'});await loadGrowthStatus();$('growthStatus').textContent='YouTube berhasil logout. Hubungkan kembali jika diperlukan.';}
+ catch(e){$('growthStatus').textContent='Logout gagal: '+e.message;}
+ finally{b.disabled=false;}
+}
 async function syncGrowth(){
  const b=$('growthSyncBtn');b.disabled=true;$('growthStatus').textContent='Menyinkronkan YouTube Analytics...';
  try{const d=await api('/api/growth/sync',{method:'POST',body:'{}'});$('growthStatus').textContent='Analytics berhasil disinkronkan.';await loadGrowthStatus();}
