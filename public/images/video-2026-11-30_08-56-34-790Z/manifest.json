@@ -1,0 +1,71 @@
+{
+  "videoFolder": "video-2026-11-30_08-56-34-790Z",
+  "generatedAt": "2026-11-30T08:57:36.584Z",
+  "audioFile": "audio.mp3",
+  "sceneCount": 9,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 2.8,
+      "text": "Laki-laki ini nggak banyak ngomong,",
+      "keyword": "silent man, back view",
+      "image": "images/video-2026-11-30_08-56-34-790Z/scene-001-1796028994793-7128.png"
+    },
+    {
+      "start": 2.8,
+      "end": 5.1,
+      "text": "jadi dia enggak perlu memaksa ngomong.",
+      "keyword": "quiet man, thoughtful pose",
+      "image": "images/video-2026-11-30_08-56-34-790Z/scene-002-1796028997616-5159.png"
+    },
+    {
+      "start": 5.1,
+      "end": 8,
+      "text": "Memang laki-laki ini dari kecil selalu kena salah.",
+      "keyword": "childhood, mistake concept",
+      "image": "images/video-2026-11-30_08-56-34-790Z/scene-003-1796029017089-5495.png"
+    },
+    {
+      "start": 8,
+      "end": 11.8,
+      "text": "Waktu kecil disalahkan ibu,",
+      "keyword": "mother scolding child, silhouette",
+      "image": "images/video-2026-11-30_08-56-34-790Z/scene-004-1796029020187-7812.png"
+    },
+    {
+      "start": 11.8,
+      "end": 14.7,
+      "text": "di sekolah disalahkan guru,",
+      "keyword": "school classroom, blackboard",
+      "image": "images/video-2026-11-30_08-56-34-790Z/scene-005-1796029022465-4424.png"
+    },
+    {
+      "start": 14.7,
+      "end": 17.8,
+      "text": "di kantor disalahkan atasan.",
+      "keyword": "office desk, gloomy atmosphere",
+      "image": "images/video-2026-11-30_08-56-34-790Z/scene-006-1796029035827-9435.png"
+    },
+    {
+      "start": 17.8,
+      "end": 21.1,
+      "text": "Sudah menikah disalahkan istri.",
+      "keyword": "empty living room, marriage tension",
+      "image": "images/video-2026-11-30_08-56-34-790Z/scene-007-1796029037992-6105.png"
+    },
+    {
+      "start": 21.1,
+      "end": 25.7,
+      "text": "Laki-laki itu lebih banyak diam, makanya banyak orang katakan laki-laki itu enggak bicara.",
+      "keyword": "silent man, looking down",
+      "image": "images/video-2026-11-30_08-56-34-790Z/scene-008-1796029051674-166.png"
+    },
+    {
+      "start": 25.7,
+      "end": 27.702812,
+      "text": "Langsung mati aja.",
+      "keyword": "darkness, finality",
+      "image": "images/video-2026-11-30_08-56-34-790Z/scene-009-1796029054156-2696.png"
+    }
+  ]
+}

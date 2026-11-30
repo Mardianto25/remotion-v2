@@ -1,42 +1,74 @@
 [
   {
     "start": 0,
-    "end": 2.1,
-    "text": "Entah seindah apa di ujung sana,",
-    "keyword": "distant scenic horizon",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 frame. A breathtaking view of a winding scenic mountain path leading toward a luminous misty horizon bathed in ethereal golden dawn sunlight. Rich natural textures of wet gravel, dew on roadside wild grasses, atmospheric depth, soft lens flare, serene and mysterious mood, no people, cinematic lighting.",
-    "image": "images/video-2026-11-30_01-59-09-106Z/scene-001-1796003949114-9630.png"
+    "end": 2.8,
+    "text": "Laki-laki ini nggak banyak ngomong,",
+    "keyword": "silent man, back view",
+    "imagePrompt": "Photorealistic live-action cinema still, a man seen from the back sitting quietly alone in a dimly lit room, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, 9:16 vertical.",
+    "image": "images/video-2026-11-30_08-56-34-790Z/scene-001-1796028994793-7128.png"
   },
   {
-    "start": 2.1,
-    "end": 4.2,
-    "text": "yang jelas aku masih di perjalanan.",
-    "keyword": "traveler walking on road",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 frame. A solitary traveler seen strictly from behind walking down an empty asphalt road that stretches endlessly into misty morning hills. Wearing a modest dark hooded jacket and rugged backpack, natural proportions, cinematic shallow depth of field, cool morning tones with subtle roadside mist, authentic road texture, no visible face.",
-    "image": "images/video-2026-11-30_01-59-09-106Z/scene-002-1796003952818-8653.png"
+    "start": 2.8,
+    "end": 5.1,
+    "text": "jadi dia enggak perlu memaksa ngomong.",
+    "keyword": "quiet man, thoughtful pose",
+    "imagePrompt": "Photorealistic live-action cinema still, close-up of a man's hands resting in silence, thoughtful atmosphere, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, 9:16 vertical.",
+    "image": "images/video-2026-11-30_08-56-34-790Z/scene-002-1796028997616-5159.png"
   },
   {
-    "start": 4.3,
-    "end": 6.6,
-    "text": "Maa wadda'aka rabbuka wa maa qalaa,",
-    "keyword": "open Holy Quran sunlight",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 frame. An open Holy Quran resting on an intricately carved wooden rehal (bookstand) inside a quiet, sunlit traditional room. Warm rays of morning light stream through an ornate Islamic arched window, catching floating dust motes and illuminating the elegant Arabic calligraphy on aged paper, tranquil spiritual atmosphere, no people.",
-    "image": "images/video-2026-11-30_01-59-09-106Z/scene-003-1796003955059-7695.png"
+    "start": 5.1,
+    "end": 8,
+    "text": "Memang laki-laki ini dari kecil selalu kena salah.",
+    "keyword": "childhood, mistake concept",
+    "imagePrompt": "Photorealistic live-action cinema still, an old vintage wooden desk with a scratched surface and chalk marks, symbolizing childhood errors, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, 9:16 vertical.",
+    "image": "images/video-2026-11-30_08-56-34-790Z/scene-003-1796029017089-5495.png"
   },
   {
-    "start": 6.8,
-    "end": 10.4,
-    "text": "Maaf ya Allah, ibadahku belum sehebat permintaanku.",
-    "keyword": "supplication prayer rug",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 frame. Close-up over-the-shoulder view of cupped hands raised in heartfelt prayer (dua) over a rich velvet Islamic prayer rug on polished wooden floorboards. Soft dim amber lamp lighting casting long dramatic shadows, humble atmosphere of deep contemplation and remorse, selective focus on hands and prayer beads nearby, no face visible.",
-    "image": "images/video-2026-11-30_01-59-09-106Z/scene-004-1796003957278-3191.png"
+    "start": 8,
+    "end": 11.8,
+    "text": "Waktu kecil disalahkan ibu,",
+    "keyword": "mother scolding child, silhouette",
+    "imagePrompt": "Photorealistic live-action cinema still, silhouette of a mother standing over a young boy indoors, strict atmosphere, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, 9:16 vertical.",
+    "image": "images/video-2026-11-30_08-56-34-790Z/scene-004-1796029020187-7812.png"
   },
   {
-    "start": 10.4,
-    "end": 23.3839,
-    "text": "Ilaahii lastu lil firdausi ahlaa...",
-    "keyword": "prostrating worshipper silhouette",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 frame. A silhouette of a solitary worshipper in prostration (sujood) on a prayer mat inside an expansive, dimly lit mosque hall during night vigil (tahajjud). Majestic tall arches and moonlight filtering softly through high lattice windows onto the marble floor, deep spiritual humility and awe, cinematic low-key lighting, highly atmospheric.",
-    "image": "images/video-2026-11-30_01-59-09-106Z/scene-005-1796003959376-2773.png"
+    "start": 11.8,
+    "end": 14.7,
+    "text": "di sekolah disalahkan guru,",
+    "keyword": "school classroom, blackboard",
+    "imagePrompt": "Photorealistic live-action cinema still, an empty traditional classroom with a green chalkboard and wooden desks, natural light streaming through a window, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, 9:16 vertical.",
+    "image": "images/video-2026-11-30_08-56-34-790Z/scene-005-1796029022465-4424.png"
+  },
+  {
+    "start": 14.7,
+    "end": 17.8,
+    "text": "di kantor disalahkan atasan.",
+    "keyword": "office desk, gloomy atmosphere",
+    "imagePrompt": "Photorealistic live-action cinema still, a corporate office desk with paperwork and a desk lamp lit in a dim room, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, 9:16 vertical.",
+    "image": "images/video-2026-11-30_08-56-34-790Z/scene-006-1796029035827-9435.png"
+  },
+  {
+    "start": 17.8,
+    "end": 21.1,
+    "text": "Sudah menikah disalahkan istri.",
+    "keyword": "empty living room, marriage tension",
+    "imagePrompt": "Photorealistic live-action cinema still, a dimly lit living room interior with two empty chairs facing opposite directions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, 9:16 vertical.",
+    "image": "images/video-2026-11-30_08-56-34-790Z/scene-007-1796029037992-6105.png"
+  },
+  {
+    "start": 21.1,
+    "end": 25.7,
+    "text": "Laki-laki itu lebih banyak diam, makanya banyak orang katakan laki-laki itu enggak bicara.",
+    "keyword": "silent man, looking down",
+    "imagePrompt": "Photorealistic live-action cinema still, a man sitting alone with head bowed down in a quiet room, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, 9:16 vertical.",
+    "image": "images/video-2026-11-30_08-56-34-790Z/scene-008-1796029051674-166.png"
+  },
+  {
+    "start": 25.7,
+    "end": 27.702812,
+    "text": "Langsung mati aja.",
+    "keyword": "darkness, finality",
+    "imagePrompt": "Photorealistic live-action cinema still, a dark empty hallway with a single beam of light at the end, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, 9:16 vertical.",
+    "image": "images/video-2026-11-30_08-56-34-790Z/scene-009-1796029054156-2696.png"
   }
 ]
