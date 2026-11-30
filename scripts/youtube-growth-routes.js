@@ -3,6 +3,7 @@ import {
   createYouTubeOAuthUrl,
   getYouTubeOAuthConfigStatus,
   getGrowthStatus,
+  disconnectYouTube,
   importVidiqSnapshot,
   runGrowthAnalysis,
   syncYouTubeChannel
@@ -11,6 +12,15 @@ import {
 export function registerYouTubeGrowthRoutes(app) {
   app.get('/api/growth/status', (req, res) => {
     res.json(getGrowthStatus());
+  });
+
+  app.post('/api/youtube/oauth/disconnect', (req, res) => {
+    try {
+      disconnectYouTube();
+      res.json({ success: true, status: getGrowthStatus() });
+    } catch (error) {
+      res.status(500).json({ success: false, error: error.message });
+    }
   });
 
   app.get('/api/youtube/oauth/start', (req, res) => {
