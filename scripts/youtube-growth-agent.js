@@ -196,9 +196,9 @@ export async function syncYouTubeChannel() {
       title: channel.snippet?.title || null,
       customUrl: channel.snippet?.customUrl || CHANNEL_HANDLE,
       publishedAt: channel.snippet?.publishedAt || null,
-      subscriberCount: Number(channel.statistics?.subscriberCount || 0),
-      viewCount: Number(channel.statistics?.viewCount || 0),
-      videoCount: Number(channel.statistics?.videoCount || 0)
+      subscriberCount: channel.statistics?.hiddenSubscriberCount ? null : (channel.statistics?.subscriberCount == null ? null : Number(channel.statistics.subscriberCount)),
+      viewCount: channel.statistics?.viewCount == null ? null : Number(channel.statistics.viewCount),
+      videoCount: channel.statistics?.videoCount == null ? null : Number(channel.statistics.videoCount)
     },
     period: { start: fmt(start), end: fmt(end), days: 28, contentType: 'SHORTS' },
     daily: { headers: daily.columnHeaders || [], rows: daily.rows || [] },
@@ -247,7 +247,7 @@ Berikan JSON valid dengan struktur:
  "experiments": [{"hypothesis":"...","change":"...","successMetric":"...","duration":"..."}],
  "limitations":["..."]
 }
-Do not infer YPP eligibility from subscriber count alone. Monetization requirements may change; explain that YouTube Studio Earn tab is authoritative.
+Compute subscriber progress percentages toward 500 and 1,000 only when subscriberCount is available; this is progress tracking, not YPP eligibility. Do not infer YPP eligibility from subscriber count alone. Monetization requirements may change; explain that YouTube Studio Earn tab is authoritative.
 Data:
 ${JSON.stringify(data)}
 `;
