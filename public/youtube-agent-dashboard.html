@@ -117,10 +117,11 @@ async function generatePackage(){
 }
 async function savePerformance(){
  try{const payload=JSON.parse($('performanceInput').value);await api('/api/performance',{method:'POST',body:JSON.stringify(payload)});$('evalMessage').textContent='Data performa tersimpan.';}
- catch(e){$('evalMessage').textContent='Gagal: '+e.message;}
+ catch(e){$('evalMessage').textContent='Gagal: '+e.message;return false;}
+ return true;
 }
 async function evaluateVideo(){
- try{await savePerformance();const r=await api('/api/evaluate',{method:'POST',body:'{}'});$('evalMessage').textContent='Evaluasi selesai.';await refresh();}
+ try{if(!(await savePerformance()))return;await api('/api/evaluate',{method:'POST',body:'{}'});$('evalMessage').textContent='Evaluasi selesai.';await refresh();}
  catch(e){$('evalMessage').textContent='Gagal: '+e.message;}
 }
 refresh();
