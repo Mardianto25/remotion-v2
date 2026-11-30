@@ -67,6 +67,15 @@ export function getYouTubeOAuthConfigStatus() {
   };
 }
 
+export function disconnectYouTube() {
+  try { fs.unlinkSync(TOKEN_PATH); } catch (error) {
+    if (error.code !== 'ENOENT') throw error;
+  }
+  oauthState = null;
+  oauthStateCreatedAt = 0;
+  return { disconnected: true };
+}
+
 export function getGrowthStatus() {
   const cfg = oauthConfig();
   const token = readJson(TOKEN_PATH);
