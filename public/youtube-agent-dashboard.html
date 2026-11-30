@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YouTube Agent Dashboard</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#131b2e;--panel2:#19243a;--line:#27344d;--text:#edf2ff;--muted:#94a3bd;--accent:#8b9cff;--good:#43d6a0;--warn:#f4c46b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% -10%,#25335a 0,transparent 35%),var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,Segoe UI,sans-serif}
+.wrap{max-width:1200px;margin:auto;padding:30px 22px 60px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:26px}.brand{display:flex;gap:13px;align-items:center}.logo{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,#8397ff,#5d62c9);display:grid;place-items:center;font-size:22px}.eyebrow{color:var(--accent);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.top h1{font-size:25px;margin:2px 0}.muted{color:var(--muted)}.pill{border:1px solid #315b52;color:var(--good);background:#12342e;padding:6px 11px;border-radius:30px;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.card{background:linear-gradient(160deg,#172239,#111a2b);border:1px solid var(--line);border-radius:17px;padding:19px;min-width:0}.span-12{grid-column:span 12}.span-8{grid-column:span 8}.span-7{grid-column:span 7}.span-6{grid-column:span 6}.span-5{grid-column:span 5}.span-4{grid-column:span 4}
+.card h2{font-size:16px;margin:0 0 13px}.card h3{font-size:14px;margin:16px 0 7px}.stat{font-size:27px;font-weight:750;letter-spacing:-.04em}.stat-label{font-size:12px;color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.statbox{padding:15px;background:#0f1829;border:1px solid var(--line);border-radius:13px}
+button{border:0;border-radius:10px;padding:10px 14px;font-weight:700;cursor:pointer;color:#0b1020;background:#a6b3ff}button.secondary{background:#273550;color:var(--text);border:1px solid #3b4b69}button:disabled{opacity:.5;cursor:wait}.actions{display:flex;gap:9px;flex-wrap:wrap}
+textarea,input{width:100%;background:#0c1424;border:1px solid var(--line);border-radius:10px;color:var(--text);padding:11px;font:13px/1.5 ui-monospace,monospace}textarea{min-height:210px;resize:vertical}.list{display:grid;gap:9px}.item{background:#0f1829;border:1px solid var(--line);border-radius:11px;padding:11px 13px}.item strong{display:block;margin-bottom:4px}.tag{display:inline-block;background:#28375a;color:#cbd5ff;border-radius:7px;padding:4px 8px;margin:3px;font-size:12px}.thumb{width:100%;max-height:520px;object-fit:contain;background:#080d17;border-radius:12px;border:1px solid var(--line)}.empty{padding:24px;text-align:center;border:1px dashed #3a4964;border-radius:12px;color:var(--muted)}.status{margin-top:12px;color:var(--muted);font-size:13px;white-space:pre-wrap}.markdown{white-space:pre-wrap;background:#0e1728;padding:14px;border-radius:11px;color:#dbe4f5;font-size:13px;max-height:520px;overflow:auto}.footer{margin-top:20px;color:var(--muted);font-size:12px}
+@media(max-width:800px){.span-8,.span-7,.span-6,.span-5,.span-4{grid-column:span 12}.stats{grid-template-columns:repeat(2,1fr)}.top{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+ <div class="brand"><div class="logo">▶</div><div><div class="eyebrow">Remotion · YouTube Intelligence</div><h1>YouTube Agent Dashboard</h1><div class="muted">Packaging, thumbnail, SEO & post-publish evaluation</div></div></div>
+ <div class="pill">● Audio original · unchanged</div>
+</header>
+<section class="grid">
+ <div class="card span-12">
+  <div class="stats">
+   <div class="statbox"><div class="stat" id="sourceStatus">—</div><div class="stat-label">Transcript source</div></div>
+   <div class="statbox"><div class="stat" id="packageStatus">—</div><div class="stat-label">Metadata package</div></div>
+   <div class="statbox"><div class="stat" id="thumbStatus">—</div><div class="stat-label">Thumbnail image</div></div>
+   <div class="statbox"><div class="stat" id="evalStatus">—</div><div class="stat-label">Evaluation report</div></div>
+  </div>
+  <div class="actions" style="margin-top:16px"><button id="generateBtn" onclick="generatePackage()">Generate YouTube Package</button><button class="secondary" onclick="refresh()">Refresh Dashboard</button></div>
+  <div class="status" id="globalStatus">Menunggu data produksi Instagram.</div>
+ </div>
+ <div class="card span-7">
+  <h2>Judul & SEO</h2><div id="titles" class="list"><div class="empty">Belum ada metadata. Generate package terlebih dahulu.</div></div>
+  <h3>Deskripsi</h3><div id="description" class="item muted">Belum tersedia.</div>
+  <h3>Target search queries</h3><div id="queries"></div>
+  <h3>Tags</h3><div id="tags"></div>
+ </div>
+ <div class="card span-5">
+  <h2>Thumbnail</h2><div id="thumbnail"><div class="empty">Thumbnail belum dibuat.</div></div>
+  <h3>Thumbnail headline</h3><div id="headline" class="item muted">—</div>
+  <h3>Visual brief</h3><div id="brief" class="item muted">—</div>
+ </div>
+ <div class="card span-6">
+  <h2>Post-publish evaluation</h2>
+  <p class="muted">Masukkan metrik dari YouTube Studio. Kolom yang tidak tersedia boleh dibiarkan null.</p>
+  <textarea id="performanceInput" spellcheck="false">{
+  "video": { "videoId": "", "publishedAt": "" },
+  "period": { "start": "", "end": "" },
+  "metrics": {
+    "views": null,
+    "shownInFeed": null,
+    "viewedVsSwipedAwayPercent": null,
+    "averageViewDurationSeconds": null,
+    "averagePercentageViewed": null,
+    "likes": null,
+    "comments": null,
+    "shares": null,
+    "subscribersGained": null
+  },
+  "retention": {
+    "csvExportAvailable": false,
+    "notes": "Tambahkan ringkasan audience retention dari YouTube Studio jika tersedia."
+  },
+  "context": { "title": "", "thumbnailDescription": "", "notes": "" }
+}</textarea>
+  <div class="actions" style="margin-top:11px"><button class="secondary" onclick="savePerformance()">Save performance data</button><button onclick="evaluateVideo()">Run evaluation</button></div>
+  <div class="status" id="evalMessage"></div>
+ </div>
+ <div class="card span-6">
+  <h2>Evaluation report</h2><div id="evaluation" class="markdown">Belum ada evaluasi. Simpan data performa lalu jalankan evaluasi.</div>
+ </div>
+ <div class="card span-12">
+  <h2>Workflow & guardrails</h2>
+  <div class="grid">
+   <div class="span-4 item"><strong>01 · Instagram source</strong><span class="muted">Audio original menjadi sumber kebenaran. Tidak ada TTS atau voice cloning.</span></div>
+   <div class="span-4 item"><strong>02 · Packaging</strong><span class="muted">Judul, deskripsi, tags, search queries dan thumbnail dibuat sebagai draft untuk direview.</span></div>
+   <div class="span-4 item"><strong>03 · Evaluation</strong><span class="muted">Analisis hanya memakai data yang diberikan. Retention membutuhkan export YouTube Studio.</span></div>
+  </div>
+ </div>
+</section>
+<div class="footer">Dashboard lokal · Tidak melakukan upload/publish otomatis · Metadata dan thumbnail wajib ditinjau sebelum dipakai.</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function chips(items){return (items||[]).map(x=>'<span class="tag">'+esc(x)+'</span>').join('')||'<span class="muted">—</span>';}
+async function api(url,options={}){const r=await fetch(url,{headers:{'Content-Type':'application/json'},...options});const d=await r.json();if(!r.ok)throw new Error(d.error||'Request gagal');return d;}
+async function refresh(){
+ try{
+  const d=await api('/api/dashboard');
+  $('sourceStatus').textContent=d.transcriptReady?'Ready':'Missing';
+  $('packageStatus').textContent=d.ready?'Ready':'Pending';
+  $('thumbStatus').textContent=d.thumbnailUrl?'Ready':'Pending';
+  $('evalStatus').textContent=d.evaluation?'Ready':'Pending';
+  if(d.metadata){
+   const m=d.metadata;
+   $('titles').innerHTML=(m.titleCandidates||[]).map((x,i)=>'<div class="item"><strong>'+esc(x.title)+'</strong><span class="muted">'+esc(x.reason||'')+'</span></div>').join('');
+   $('description').textContent=m.description||'—';
+   $('queries').innerHTML=chips(m.targetQueries);
+   $('tags').innerHTML=chips(m.tags);
+  }
+  if(d.thumbnailUrl)$('thumbnail').innerHTML='<img class="thumb" src="'+d.thumbnailUrl+'?v='+Date.now()+'" alt="Generated YouTube thumbnail">';
+  if(d.thumbnailBrief){$('headline').textContent=d.thumbnailBrief.headline||'—';$('brief').textContent=d.thumbnailBrief.visualPrompt||'—';}
+  if(d.performance)$('performanceInput').value=JSON.stringify(d.performance,null,2);
+  $('evaluation').textContent=d.evaluation||'Belum ada evaluasi. Simpan data performa lalu jalankan evaluasi.';
+  $('globalStatus').textContent=d.ready?'Package siap direview. Audio original tidak disentuh.':'Belum ada package. Pastikan pipeline Instagram sudah menghasilkan transcript.txt.';
+ }catch(e){$('globalStatus').textContent=e.message;}
+}
+async function generatePackage(){
+ const b=$('generateBtn');b.disabled=true;$('globalStatus').textContent='Sedang membuat metadata dan thumbnail...';
+ try{await api('/api/package',{method:'POST',body:'{}'});$('globalStatus').textContent='Package berhasil dibuat.';await refresh();}
+ catch(e){$('globalStatus').textContent=e.message;}
+ finally{b.disabled=false;}
+}
+async function savePerformance(){
+ try{const payload=JSON.parse($('performanceInput').value);await api('/api/performance',{method:'POST',body:JSON.stringify(payload)});$('evalMessage').textContent='Data performa tersimpan.';}
+ catch(e){$('evalMessage').textContent='Gagal: '+e.message;return false;}
+ return true;
+}
+async function evaluateVideo(){
+ try{if(!(await savePerformance()))return;await api('/api/evaluate',{method:'POST',body:'{}'});$('evalMessage').textContent='Evaluasi selesai.';await refresh();}
+ catch(e){$('evalMessage').textContent='Gagal: '+e.message;}
+}
+refresh();
+</script>
+</body></html>

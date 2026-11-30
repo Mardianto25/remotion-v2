@@ -11,7 +11,8 @@
     "generate:thumbnail": "node scripts/thumbnail.js",
     "export:capcut": "node scripts/export-capcut.js",
     "youtube:package": "node scripts/youtube-agent-package.js",
-    "youtube:evaluate": "node scripts/youtube-agent-evaluate.js"
+    "youtube:evaluate": "node scripts/youtube-agent-evaluate.js",
+    "youtube:dashboard": "node scripts/youtube-agent-dashboard-server.js"
   },
   "dependencies": {
     "@composio/core": "^0.29.0",
