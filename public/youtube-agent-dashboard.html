@@ -21,7 +21,35 @@ textarea,input{width:100%;background:#0c1424;border:1px solid var(--line);border
  <div class="brand"><div class="logo">▶</div><div><div class="eyebrow">Remotion · YouTube Intelligence</div><h1>YouTube Agent Dashboard</h1><div class="muted">Packaging, thumbnail, SEO & post-publish evaluation</div></div></div>
  <div class="pill">● Audio original · unchanged</div>
 </header>
-<section class="grid">
+<section class="grid">\n
+ <div class="card span-12">
+  <h2>Shorts Growth & Monetization · @3n04</h2>
+  <p class="muted">Sinkronkan data privat YouTube Studio, gabungkan insight vidIQ, lalu minta Gemini menyusun diagnosis dan eksperimen pertumbuhan. Read-only; tidak ada upload otomatis.</p>
+  <div class="stats">
+   <div class="statbox"><div class="stat" id="growthSubscribers">—</div><div class="stat-label">Subscribers</div></div>
+   <div class="statbox"><div class="stat" id="growthViews">—</div><div class="stat-label">Lifetime views</div></div>
+   <div class="statbox"><div class="stat" id="growthVideos">—</div><div class="stat-label">Public videos</div></div>
+   <div class="statbox"><div class="stat" id="growthSync">Belum</div><div class="stat-label">Analytics sync</div></div>
+  </div>
+  <div class="actions" style="margin-top:15px">
+   <a href="/api/youtube/oauth/start" style="text-decoration:none"><button class="secondary" type="button">Connect YouTube (OAuth)</button></a>
+   <button class="secondary" id="growthSyncBtn" onclick="syncGrowth()">Sync Shorts Analytics</button>
+   <button id="growthAnalyzeBtn" onclick="analyzeGrowth()">Analyze with Gemini</button>
+  </div>
+  <div class="status" id="growthStatus">Memeriksa konfigurasi…</div>
+ </div>
+ <div class="card span-6">
+  <h2>vidIQ Research Snapshot</h2>
+  <p class="muted">Tempel JSON hasil riset/audit vidIQ MCP agar Gemini menggabungkannya dengan analytics channel. Aplikasi lokal tidak mengakses koneksi MCP ChatGPT secara langsung.</p>
+  <textarea id="vidiqSnapshot" placeholder='Tempel JSON snapshot vidIQ di sini'></textarea>
+  <div class="actions" style="margin-top:10px"><button class="secondary" onclick="importVidiq()">Import vidIQ snapshot</button></div>
+  <div class="status" id="vidiqStatus"></div>
+ </div>
+ <div class="card span-6">
+  <h2>Growth & Monetization Report</h2>
+  <div id="growthReport" class="markdown">Belum ada laporan. Connect YouTube, sync analytics, lalu jalankan analisis Gemini.</div>
+ </div>
+
  <div class="card span-12">
   <div class="stats">
    <div class="statbox"><div class="stat" id="sourceStatus">—</div><div class="stat-label">Transcript source</div></div>
