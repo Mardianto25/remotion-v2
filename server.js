@@ -8,6 +8,7 @@ import { promisify } from 'util';
 import { GoogleGenAI } from '@google/genai';
 import dotenv from 'dotenv';
 import { registerYouTubeDashboardRoutes } from './scripts/youtube-agent-dashboard-routes.js';
+import { registerYouTubeGrowthRoutes } from './scripts/youtube-growth-routes.js';
 
 dotenv.config();
 
@@ -972,6 +973,7 @@ app.post('/api/process-ig-url', async (req, res) => {
 // Dashboard YouTube Agent berbagi Express app dan proses yang sama.
 // File HTML disajikan oleh express.static(publicDir) yang sudah aktif di atas.
 registerYouTubeDashboardRoutes(app);
+registerYouTubeGrowthRoutes(app);
 
 // ============================================================
 // START SERVER
