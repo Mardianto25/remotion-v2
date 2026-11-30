@@ -47,7 +47,7 @@ function oauthConfig() {
   return {
     clientId: process.env.YOUTUBE_CLIENT_ID,
     clientSecret: process.env.YOUTUBE_CLIENT_SECRET,
-    redirectUri: redirectUrl.toString().replace(/\\/$/, '')
+    redirectUri: redirectUrl.toString().replace(/\/$/, '')
   };
 }
 
