@@ -2,8 +2,8 @@ name: 00 - SHORT | Autonomous Scheduler
 
 on:
   schedule:
-    # GitHub cron uses UTC. The worker checks configured Asia/Jakarta slots.
-    - cron: "*/15 * * * *"
+    # Fixed daily slots: 10:00 and 19:00 WIB (Asia/Jakarta = UTC+7).
+    - cron: "0 3,12 * * *"
   workflow_dispatch:
     inputs:
       force_run:
@@ -52,13 +52,14 @@ jobs:
           }
           const slots = Array.isArray(cfg.publishTimesWib) ? cfg.publishTimesWib : [];
           const dueSlot = slots.find(slot => {
-            const m = /^(\d{2}):(\d{2})$/.exec(slot);
+            const m = /^(\\d{2}):(\\d{2})$/.exec(slot);
             if (!m) return false;
             const target = Number(m[1]) * 60 + Number(m[2]);
-            return minuteOfDay >= target && minuteOfDay < target + 15;
+            // GitHub scheduled workflows can start late; allow a 60-minute grace window.
+            return minuteOfDay >= target && minuteOfDay < target + 60;
           });
           if (!force && !dueSlot) {
-            console.log(`Belum masuk slot publikasi. Waktu WIB sekarang ${p.hour}:${p.minute}; slot: ${slots.join(', ')}`);
+            console.log(`Di luar slot publikasi. Waktu WIB sekarang ${p.hour}:${p.minute}; slot: ${slots.join(', ')}`);
             process.exit(0);
           }
 
@@ -87,22 +88,22 @@ jobs:
             const next = episodes.find(ep => !['uploaded','completed'].includes(String(ep.status || '').toLowerCase()));
             if (next) active.push({id, title:bible.seriesTitle || id, episode:Number(next.episodeNumber), updatedAt:state.updatedAt || ''});
           }
-          if (uploadedToday >= Number(cfg.dailyUploadLimit || 1)) {
+          if (uploadedToday >= Number(cfg.dailyUploadLimit || 2)) {
             console.log(`Batas upload harian tercapai: ${uploadedToday}/${cfg.dailyUploadLimit}.`);
             process.exit(0);
           }
           active.sort((a,b)=>String(a.updatedAt).localeCompare(String(b.updatedAt)));
           if (!active.length) {
             console.log('Tidak ada Story Project aktif yang belum selesai. Tahap berikutnya: AI topic researcher + auto Season Plan.');
-            fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, '## Scheduler\nTidak ada project aktif yang belum selesai. Auto topic research belum diaktifkan pada tahap ini.\n');
+            fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, '## Scheduler\\nTidak ada project aktif yang belum selesai. Auto topic research belum diaktifkan pada tahap ini.\\n');
             process.exit(0);
           }
           const chosen = active[0];
           const out = process.env.GITHUB_OUTPUT;
           for (const [k,v] of Object.entries({run:'true',series_id:chosen.id,episode_number:String(chosen.episode),visual_style:cfg.visualStyle||'cinematic-3d',cloudflare_account:cfg.cloudflareAccount||'v2',target_channel:cfg.targetChannel||'RC',upload_mode:cfg.uploadMode||'new_video'})) {
-            fs.appendFileSync(out, `${k}=${v}\n`);
+            fs.appendFileSync(out, `${k}=${v}\\n`);
           }
-          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `## Scheduler decision\n- Project: ${chosen.title} (${chosen.id})\n- Episode: ${chosen.episode}\n- Upload hari ini: ${uploadedToday}/${cfg.dailyUploadLimit}\n- Slot: ${dueSlot || 'manual force'}\n`);
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `## Scheduler decision\\n- Project: ${chosen.title} (${chosen.id})\\n- Episode: ${chosen.episode}\\n- Upload hari ini: ${uploadedToday}/${cfg.dailyUploadLimit}\\n- Slot: ${dueSlot || 'manual force'}\\n`);
           console.log(`Dipilih: ${chosen.id} episode ${chosen.episode}`);
           NODE
       - name: Run AI Production Agent for the selected episode
