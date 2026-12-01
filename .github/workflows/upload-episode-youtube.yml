@@ -156,6 +156,7 @@ jobs:
         env:
           SEASON_ID: ${{ inputs.series_id }}
           EPISODE_NUMBER: ${{ inputs.episode_number }}
+          TARGET_CHANNEL: ${{ inputs.target_channel }}
         run: |
           EP=$(printf "%02d" "$EPISODE_NUMBER")
           node --input-type=module -e '
