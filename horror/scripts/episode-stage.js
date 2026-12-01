@@ -4,7 +4,7 @@ import path from "node:path";
 import { spawn } from "node:child_process";
 import { DATA_DIR, ROOT, OUT_DIR, AUDIO_DIR, ASSETS_DIR } from "../src/config.js";
 import { getSceneImage } from "../src/visual/providers.js";
-import { generateNarration } from "../src/audio/edgeTts.js";
+import { generateNarration } from "../src/audio/narrationTts.js";
 import { generateMusicBed } from "../src/audio/musicBed.js";
 import { generateSoundAssets } from "../src/audio/soundAssets.js";
 import { generateSeo } from "../src/ai/seoGenerator.js";
@@ -88,14 +88,34 @@ function run(command, commandArgs) {
   });
 }
 function parseVtt(vtt) {
-  return vtt.replace(/\r/g, "").split(/\n\n+/).flatMap(block => {
+  const cues = vtt.replace(/\r/g, "").split(/\n\n+/).flatMap(block => {
     const lines = block.split("\n");
     const line = lines.find(x => x.includes("-->"));
     if (!line) return [];
     const [start, end] = line.split("-->").map(x => x.trim().split(" ")[0]);
     const seconds = value => { const p = value.replace(",", ".").split(":").map(Number); return p.length === 3 ? p[0]*3600+p[1]*60+p[2] : p[0]*60+p[1]; };
-    const text = lines.slice(lines.indexOf(line)+1).join(" ").replace(/<[^>]+>/g, "").trim();
+    const text = lines.slice(lines.indexOf(line)+1).join(" ").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
     return text ? [{ start: seconds(start), end: seconds(end), text }] : [];
+  });
+
+  // Edge TTS supplies phrase-level VTT cues. Split each cue into words and
+  // distribute its duration by word length so the renderer can highlight one word at a time.
+  // This is estimated word timing, not phoneme-level forced alignment.
+  return cues.flatMap(cue => {
+    const words = cue.text.match(/[^\s]+/g) || [];
+    if (!words.length) return [];
+    const weights = words.map(word => Math.max(1, word.replace(/[^\p{L}\p{N}]/gu, "").length));
+    const totalWeight = weights.reduce((sum, weight) => sum + weight, 0);
+    const duration = Math.max(0, cue.end - cue.start);
+    let elapsedWeight = 0;
+    return words.map((word, index) => {
+      const start = cue.start + duration * elapsedWeight / totalWeight;
+      elapsedWeight += weights[index];
+      const end = index === words.length - 1
+        ? cue.end
+        : cue.start + duration * elapsedWeight / totalWeight;
+      return { start, end, text: word, word, index, cueText: cue.text };
+    });
   });
 }
 async function durationOf(file) {
@@ -138,6 +158,7 @@ if (stage === "images") {
   const subtitlePath = path.join(audioDir, "narration.vtt");
   const forceRegenerateAudio = String(process.env.FORCE_REGENERATE_AUDIO || "no").toLowerCase() === "yes";
   let audioFilesReady = false;
+  let ttsResult = { provider: "cached" };
   try {
     const [audioStat, subtitleStat] = await Promise.all([fs.stat(audioPath), fs.stat(subtitlePath)]);
     audioFilesReady = audioStat.size > 1024 && subtitleStat.size > 0;
@@ -146,14 +167,14 @@ if (stage === "images") {
     console.log("[audio] Audio dan subtitle sudah ada; tidak dibuat ulang.");
   } else {
     if (forceRegenerateAudio) console.log("[audio] Regenerate dipaksa oleh input workflow.");
-    await generateNarration(story.narration, audioPath, subtitlePath);
+    ttsResult = await generateNarration(story.narration, audioPath, subtitlePath);
   }
   const duration = await durationOf(audioPath);
   if (duration < SHORTS_STANDARD.minDurationSeconds) throw new Error("Audio " + duration.toFixed(1) + " detik kurang dari standar minimum Shorts 60 detik. Perbaiki narasi atau generate ulang audio.");
   const captions = parseVtt(await fs.readFile(subtitlePath, "utf8"));
   if (!captions.length) throw new Error("Subtitle VTT kosong/tidak valid.");
-  await writeJson(path.join(episodeDir, "audio-manifest.json"), { durationSeconds: Number(duration.toFixed(3)), captions, audio: "audio/narration.mp3", subtitles: "audio/narration.vtt" });
-  await setEpisodeState("audio_ready", { durationSeconds: Number(duration.toFixed(1)), wordCount: narrationWordCount, sceneCount: story.scenes.length, productionStandard: "shorts-minimum-60s-v2" });
+  await writeJson(path.join(episodeDir, "audio-manifest.json"), { durationSeconds: Number(duration.toFixed(3)), captions, audio: "audio/narration.mp3", subtitles: "audio/narration.vtt", ttsProvider: ttsResult.provider, ttsModel: ttsResult.model || null, ttsVoice: ttsResult.voice || null, fallbackReason: ttsResult.fallbackReason || null, captionsTiming: ttsResult.captionsTiming || (ttsResult.provider === "edge" ? "edge-vtt" : "cached") });
+  await setEpisodeState("audio_ready", { durationSeconds: Number(duration.toFixed(1)), wordCount: narrationWordCount, sceneCount: story.scenes.length, ttsProvider: ttsResult.provider, productionStandard: "shorts-minimum-60s-v2" });
   console.log("[audio] Selesai: " + duration.toFixed(1) + " detik.");
 } else if (stage === "render") {
   await setEpisodeState("render_in_progress");
@@ -199,8 +220,47 @@ if (stage === "images") {
   await fs.copyFile(musicBedPath,path.join(AUDIO_DIR,"music-bed.wav"));
   const captions = audioManifest.captions;
   const suspenseMusic = /horror|horor|mystery|misteri|thriller|suspense/i.test(String(story.genre || story.category || ""));
-  const musicBed = { asset: "music-bed.wav", volume: suspenseMusic ? 0.36 : 0.5 };
-  const manifest = { title:story.title, description:story.description||"", disclaimer:story.disclaimer||"", durationInFrames:totalFrames, fps, scenes, captions, musicBed, soundEffects:[], soundBeds:[], soundAssets:[] };
+  const musicBed = { asset: "music-bed.wav", volume: suspenseMusic ? 0.20 : 0.30 };
+
+  // Build a small, story-aware SFX score using only locally generated assets.
+  // No Gemini/Cloudflare/Pexels calls are made by this step.
+  const soundAssets = await generateSoundAssets();
+  const soundEffects = [];
+  const addEffect = (asset, frame, volume = 0.22) => {
+    if (!soundAssets.includes(asset)) return;
+    const startFrame = Math.max(0, Math.min(totalFrames - 1, Math.round(frame)));
+    if (soundEffects.some(item => item.asset === asset && Math.abs(item.startFrame - startFrame) < fps * 2)) return;
+    soundEffects.push({ asset, startFrame, volume });
+  };
+  const firstScene = scenes[0];
+  const lastScene = scenes[scenes.length - 1];
+  // Cold open: a short sonic accent under the first hook, not over the narration.
+  addEffect("wind-hit.wav", 0, 0.16);
+  addEffect("impact.wav", Math.round(fps * 0.18), 0.22);
+
+  scenes.forEach((scene, index) => {
+    if (index === 0 || index === scenes.length - 1) return;
+    const text = [scene.heading, scene.narration, scene.mood].join(" ").toLowerCase();
+    const at = scene.startFrame + Math.round(scene.durationInFrames * 0.28);
+    if (/ketuk|pintu|tok tok|knock/.test(text)) addEffect("knock.wav", at, 0.22);
+    if (/langkah|berjalan|mengikuti|footstep/.test(text)) addEffect("footsteps.wav", at, 0.13);
+    if (/jantung|detak|takut|cemas|panik|heartbeat/.test(text)) addEffect("heartbeat.wav", at, 0.13);
+    if (/pintu tua|berderit|engsel|creak/.test(text)) addEffect("creak.wav", at, 0.16);
+    if (/bisik|berbisik|suara dari|memanggil dari|whisper/.test(text)) addEffect("whisper.wav", at, 0.12);
+    if (/terkejut|tersentak|menjerit|menjerit|gasp/.test(text)) addEffect("gasp.wav", at, 0.15);
+    if (/terungkap|ternyata|muncul|menampakkan diri|sosok|bayangan/.test(text)) addEffect("impact.wav", at, 0.19);
+  });
+  // A restrained tension bed supports suspense without masking dialogue.
+  const soundBeds = suspenseMusic
+    ? [{ asset: "drone.wav", startFrame: 0, durationInFrames: totalFrames, volume: 0.10 }]
+    : [];
+  // Cliffhanger gets a final stinger, followed by a short near-silent beat.
+  if (suspenseMusic && lastScene) {
+    addEffect("climax.wav", Math.max(lastScene.startFrame, totalFrames - Math.round(fps * 1.4)), 0.20);
+    addEffect("impact.wav", Math.max(lastScene.startFrame, totalFrames - Math.round(fps * 0.45)), 0.24);
+  }
+  soundEffects.sort((a, b) => a.startFrame - b.startFrame);
+  const manifest = { title:story.title, description:story.description||"", disclaimer:story.disclaimer||"", durationInFrames:totalFrames, fps, scenes, captions, musicBed, soundEffects, soundBeds, soundAssets };
   await fs.writeFile(path.join(ROOT,"remotion","generatedStory.js"),"export const generatedStory = "+JSON.stringify(manifest,null,2)+";\n");
   await run("npx",["remotion","render","remotion/index.jsx","HorrorVideo","out/indonesian-horror.mp4","--codec=h264","--crf=22"]);
   const video=path.join(OUT_DIR,"indonesian-horror.mp4");
@@ -216,8 +276,8 @@ if (stage === "images") {
   const currentEpisode = currentState.episodes.find(item => Number(item.episodeNumber) === episodeNumber) || {};
   const thumbnailStyle = String(process.env.HORROR_THUMBNAIL_STYLE || currentEpisode.thumbnailVisualStyle || currentEpisode.visualStyle || "cinematic-3d").toLowerCase();
   process.env.HORROR_THUMBNAIL_STYLE = thumbnailStyle;
-  const styleKey = thumbnailStyle === "2d" || thumbnailStyle === "2d-animation" ? "2d-animation" : "cinematic-3d";
-  const expectedThumbnailVersion = "episode-ctr-v12-season-master-" + styleKey + "-portrait";
+  const styleKey = thumbnailStyle === "2d" ? "2d-animation" : thumbnailStyle;
+  const expectedThumbnailVersion = "episode-ctr-v13-season-master-" + styleKey + "-portrait";
   console.log("[thumbnail] Menggunakan visual style thumbnail: " + styleKey);
   const verticalExisting = path.join(episodeDir,"shorts-cover.jpg");
   try {
@@ -246,7 +306,7 @@ if (stage === "images") {
     seo=await generateSeo(story,story.title,{ format: "shorts" });
     await writeJson(seoPath,seo);
   }
-  await generateThumbnail(story,seo,story.title,seoPath,{ masterImagePath: path.join(seasonDir,"season-thumbnail-master.jpg") });
+  await generateThumbnail(story,seo,story.title,seoPath,{ masterImagePath: path.join(seasonDir,"season-thumbnail-master-" + styleKey + ".jpg") });
   await fs.copyFile(path.join(OUT_DIR,"shorts-cover.jpg"),path.join(episodeDir,"shorts-cover.jpg"));
   // Legacy filename remains available as a copy of the same portrait Shorts cover.
   await fs.copyFile(path.join(OUT_DIR,"shorts-cover.jpg"),path.join(episodeDir,"youtube-thumbnail.jpg"));

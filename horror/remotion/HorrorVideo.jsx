@@ -5,14 +5,18 @@ import { generatedStory } from "./generatedStory.js";
 const Caption = () => {
   const frame = useCurrentFrame();
   const seconds = frame / (generatedStory.fps || 30);
-  const active = generatedStory.captions?.find(c => seconds >= c.start && seconds <= c.end);
+  const active = generatedStory.captions?.find(c => seconds >= c.start && seconds < c.end);
   if (!active) return null;
+  const pop = interpolate(frame - Math.round(active.start * (generatedStory.fps || 30)), [0, 5], [0.88, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return <div style={{
-    position: "absolute", top: "50%", left: 72, right: 72, transform: "translateY(-50%)", textAlign: "center",
-    color: "white", fontSize: 39, fontWeight: 900, lineHeight: 1.3,
-    textShadow: "0 3px 12px #000, 0 0 4px #000", background: "rgba(0,0,0,.28)",
-    padding: "12px 22px", borderRadius: 10
-  }}>{active.text}</div>;
+    position: "absolute", top: "54%", left: 48, right: 48,
+    transform: "translateY(-50%) scale(" + pop + ")", textAlign: "center",
+    color: "#FFD84D", fontSize: 54, fontWeight: 950, lineHeight: 1.15,
+    letterSpacing: 1, WebkitTextStroke: "1px rgba(20,12,5,.9)",
+    textShadow: "0 4px 14px #000, 0 0 5px #000",
+    background: "rgba(0,0,0,.38)", padding: "14px 20px",
+    borderRadius: 14, textTransform: "uppercase"
+  }}>{active.word || active.text}</div>;
 };
 
 const Scene = ({ scene }) => {

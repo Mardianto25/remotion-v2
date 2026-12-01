@@ -18,6 +18,8 @@ export const CHANNEL_NAME = process.env.YOUTUBE_CHANNEL_NAME || "Ruang Cerita In
 export const config = {
   geminiApiKey: process.env.GEMINI_API_KEY,
   geminiModel: process.env.GEMINI_MODEL || "gemini-3.5-flash",
+  geminiTtsModel: process.env.GEMINI_TTS_MODEL || "gemini-3.8-flash-lite-tts",
+  geminiTtsVoice: process.env.GEMINI_TTS_VOICE || "Fenrir",
   geminiFallbackModels: (process.env.GEMINI_FALLBACK_MODELS || "gemini-2.5-flash").split(",").map(model => model.trim()).filter(Boolean),
   cloudflareAccountId: process.env.CF_ACCOUNT_ID,
   cloudflareApiToken: process.env.CF_API_TOKEN,
