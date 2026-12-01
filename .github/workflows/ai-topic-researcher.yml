@@ -1,0 +1,48 @@
+name: 00B - SHORT | RC AI Topic Researcher
+
+on:
+  schedule:
+    # 08:00 Asia/Jakarta = 01:00 UTC
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rc-ai-topic-researcher
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: horror
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Collect trend signals and prepare five candidates
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODELS: gemini-3.8-flash,gemini-3.5-flash
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: node scripts/topicResearcher.js
+      - name: Persist candidate batch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/topic-research/candidates/
+          git diff --cached --quiet || (git commit -m "chore(topic-research): save RC candidate batch" && git push)
+      - name: Publish research summary
+        if: always()
+        run: |
+          echo "## RC AI Topic Researcher" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Jadwal: setiap hari pukul 08:00 WIB" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Target: 5 kandidat" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Approval wajib sebelum Season Plan dibuat" >> "$GITHUB_STEP_SUMMARY"
