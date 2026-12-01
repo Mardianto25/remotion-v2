@@ -51,7 +51,7 @@ async function load(){
   if(!batch)throw new Error("Belum ada kandidat yang menunggu approval. Jalankan AI Topic Researcher terlebih dahulu.");
   statusEl.textContent="Batch "+batch.researchDate+" · "+pendingCandidates.length+" kandidat menunggu approval.";
   list.innerHTML=pendingCandidates.map((c,i)=>`<label class="candidate"><input type="radio" name="candidate" value="${i}"><span><strong>${esc(c.title)}</strong><span class="meta">${esc(c.genre)} · Trend score ${esc(c.trendScore)} · ID ${esc(c.candidateId)}</span><span class="meta">${esc(c.rationale)}</span></span></label>`).join("");
-  list.querySelectorAll("input").forEach(el=>el.addEventListener("change",()=>{selected=batch.candidates[Number(el.value)];approve.disabled=false;}));
+  list.querySelectorAll("input").forEach(el=>el.addEventListener("change",()=>{selected=pendingCandidates[Number(el.value)];approve.disabled=false;}));
  }catch(e){statusEl.textContent=e.message;statusEl.style.color="#ffb7b7";}
 }
 approve.addEventListener("click",()=>{
