@@ -1,7 +1,7 @@
 name: 00C - SHORT | Approve RC Topic From Title UI
 on:
   issues:
-    types: [opened]
+    types: [opened, reopened]
 permissions:
   actions: write
   contents: write
