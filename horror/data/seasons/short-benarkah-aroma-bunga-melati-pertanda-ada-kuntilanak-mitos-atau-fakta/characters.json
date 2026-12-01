@@ -1,0 +1,20 @@
+[
+  {
+    "id": "char-01",
+    "name": "Dion",
+    "role": "Host & Edukator Sains",
+    "motivation": "Meluruskan mitos salah kaprah di masyarakat melalui pendekatan sains yang mudah dipahami.",
+    "personality": "Kritis, ramah, komunikatif, dan memiliki rasa ingin tahu tinggi.",
+    "secret": "Dahulu pernah percaya mitos ini sebelum mempelajari ilmu sains penciuman.",
+    "visualBible": "Pria Indonesia usia 28 tahun, rambut hitam pendek rapi, memakai kacamata frame hitam, mengenakan jaket kasual biru navy di atas kaos putih."
+  },
+  {
+    "id": "char-02",
+    "name": "Dr. Maya",
+    "role": "Pakar Botani & Kimia Bahan Alam",
+    "motivation": "Mengenalkan keajaiban biologi flora Nusantara kepada publik.",
+    "personality": "Cerdas, tenang, sistematis, dan tegas dalam menjelaskan data ilmiah.",
+    "secret": "Memiliki koleksi spesies melati langka dari seluruh Nusantara di laboratoriumnya.",
+    "visualBible": "Wanita Indonesia usia 32 tahun, rambut hitam diikat rapi ke belakang, mengenakan jas laboratorium putih di atas kemeja linen krem."
+  }
+]

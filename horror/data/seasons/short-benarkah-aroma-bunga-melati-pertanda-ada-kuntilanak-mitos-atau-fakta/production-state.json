@@ -1,0 +1,45 @@
+{
+  "seasonId": "short-benarkah-aroma-bunga-melati-pertanda-ada-kuntilanak-mitos-atau-fakta",
+  "genre": "education",
+  "format": "shorts",
+  "durationMinutes": null,
+  "episodeCount": 4,
+  "productionStandard": {
+    "minScenesPerEpisode": 6,
+    "maxScenesPerEpisode": 8,
+    "minWordsPerEpisode": 100,
+    "maxWordsPerEpisode": 1000,
+    "minDurationSeconds": 60,
+    "maxDurationSeconds": null,
+    "minSeasonScenes": 24,
+    "maxSeasonScenes": 32,
+    "minSeasonWords": 400,
+    "maxSeasonWords": 4000,
+    "minSeasonDurationSeconds": 240,
+    "maxSeasonDurationSeconds": null
+  },
+  "status": "planned",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "Misteri Wangi Malam Hari",
+      "status": "not_started"
+    },
+    {
+      "episodeNumber": 2,
+      "title": "Jejak Angin dan Ilusi Penciuman",
+      "status": "not_started"
+    },
+    {
+      "episodeNumber": 3,
+      "title": "Sejarah Kuno dan Sanitasi Masa Lalu",
+      "status": "not_started"
+    },
+    {
+      "episodeNumber": 4,
+      "title": "Jawaban Ilmiah Mitos Melati",
+      "status": "not_started"
+    }
+  ],
+  "updatedAt": "2026-12-01T23:51:31.222Z"
+}

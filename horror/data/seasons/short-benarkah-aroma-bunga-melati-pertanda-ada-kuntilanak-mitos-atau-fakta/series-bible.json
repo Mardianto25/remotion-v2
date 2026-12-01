@@ -1,0 +1,512 @@
+{
+  "seriesTitle": "Benarkah Aroma Bunga Melati Pertanda Ada Kuntilanak? Mitos atau Fakta?",
+  "genre": "education",
+  "logline": "Membongkar rahasia ilmiah dan sejarah di balik mitos aroma bunga melati yang sering dikaitkan dengan keberadaan hantu Kuntilanak.",
+  "premise": "Masyarakat Indonesia sering mengaitkan wangi bunga melati yang muncul mendadak di malam hari dengan sosok Kuntilanak. Serial edukasi ini mengupas penjelasan ilmiah dari sudut pandang botani, kimia aroma, persepsi penciuman manusia, hingga sejarah budaya di balik mitos tersebut.",
+  "audiencePromise": "Penonton akan memahami alasan biologis mengapa melati sangat harum di malam hari, fakta ilmiah perpindahan molekul bau, serta latar belakang sejarah yang mengubah aroma bunga cantik ini menjadi mitos menakutkan.",
+  "pointOfView": "Orang ketiga serba tahu dengan pendekatan jurnalisme edukatif interaktif.",
+  "tone": "Informatif, penuh rasa ingin tahu, logis, dan memikat.",
+  "mainMystery": "Mengapa aroma bunga melati begitu tajam di malam hari dan bagaimana mitos hubungannya dengan Kuntilanak bisa terbentuk?",
+  "finalReveal": "Aroma melati di malam hari adalah mekanisme biologi tanaman untuk menarik ngengat nokturnal, sedangkan hubungannya dengan Kuntilanak adalah hasil dari pengondisian budaya masa lalu dan reaksi kimia zat indol pada otak manusia.",
+  "seasonArc": "Episode 1 menjelaskan biologi dan kimia penguapan bunga melati. Episode 2 membongkar fenomena pergerakan udara dan ilusi penciuman. Episode 3 mengungkap sejarah penggunaan melati di pemakaman kuno. Episode 4 meyakinkan penonton melalui penjelasan neurosains amygdala dan pareidolia penciuman.",
+  "worldRules": [
+    "Seluruh penjelasan berpatokan pada sains, botani, sejarah, dan psikologi nyata.",
+    "Unsur mistis dibahas sebagai fenomena persepsi dan sejarah budaya, bukan keberadaan hantu nyata.",
+    "Eksperimen dan visualisasi mengutamakan fakta ilmiah laboratorium dan alam."
+  ],
+  "characters": [
+    {
+      "id": "char-01",
+      "name": "Dion",
+      "role": "Host & Edukator Sains",
+      "motivation": "Meluruskan mitos salah kaprah di masyarakat melalui pendekatan sains yang mudah dipahami.",
+      "personality": "Kritis, ramah, komunikatif, dan memiliki rasa ingin tahu tinggi.",
+      "secret": "Dahulu pernah percaya mitos ini sebelum mempelajari ilmu sains penciuman.",
+      "visualBible": "Pria Indonesia usia 28 tahun, rambut hitam pendek rapi, memakai kacamata frame hitam, mengenakan jaket kasual biru navy di atas kaos putih."
+    },
+    {
+      "id": "char-02",
+      "name": "Dr. Maya",
+      "role": "Pakar Botani & Kimia Bahan Alam",
+      "motivation": "Mengenalkan keajaiban biologi flora Nusantara kepada publik.",
+      "personality": "Cerdas, tenang, sistematis, dan tegas dalam menjelaskan data ilmiah.",
+      "secret": "Memiliki koleksi spesies melati langka dari seluruh Nusantara di laboratoriumnya.",
+      "visualBible": "Wanita Indonesia usia 32 tahun, rambut hitam diikat rapi ke belakang, mengenakan jas laboratorium putih di atas kemeja linen krem."
+    }
+  ],
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "Misteri Wangi Malam Hari",
+      "logline": "Membuka fakta biologis mengapa bunga melati melepaskan aroma sangat kuat khusus di malam hari.",
+      "openingHook": "Wangi melati di malam hari ternyata bukan tanda hadirnya Kuntilanak!",
+      "audienceQuestion": "Apakah kamu pernah tiba-tiba mencium wangi melati di malam hari tanpa ada pohonnya di dekatmu?",
+      "mainConflict": "Mitos masyarakat yang menganggap aroma melati mendadak sebagai penanda makhluk halus versus penjelasan biologi tanaman.",
+      "turningPoint": "Pengukuran kromatografi menunjukkan penguapan zat aroma melati melonjak drastis saat suhu malam turun.",
+      "episodePayoff": "Pemahaman bahwa penguapan melati di malam hari adalah strategi penyerbukan alami tanaman.",
+      "endingType": "cliffhanger",
+      "cliffhanger": "Dion dan Dr. Maya mendeteksi lonjakan molekul aroma melati yang sangat pekat di udara kosong di tengah kebun gelap tanpa ada satu pun pohon melati di sekitarnya.",
+      "nextEpisodeQuestion": "Bagaimana molekul wangi melati bisa pekat di tempat yang sama sekali tidak ada pohon melatinya?",
+      "continuityBridge": null,
+      "seasonTeaser": null,
+      "continuityQuestions": [
+        "Bagaimana molekul aroma berpindah tempat tanpa adanya sumber tanaman lokal?"
+      ],
+      "narration": "Wangi melati di malam hari ternyata bukan tanda hadirnya Kuntilanak! Banyak dari kita tumbuh dengan ketakutan saat mencium aroma manis melati tiba-tiba menyengat di kegelapan. Secara biologis, melati putih atau Jasminum sambac melepaskan senyawa volatil paling tinggi di malam hari. Mengapa? Karena penyerbuk utamanya adalah ngengat nokturnal yang aktif berburu di kegelapan! Bunga melati memproduksi benzyl acetate dan linalool yang mencapai puncak penguapan saat suhu udara malam menurun dan kelembapan meningkat. Inilah sebabnya wangi melati terasa mendadak menusuk hidung, meski bunganya berada belasan meter jauhnya dan tidak terlihat mata. Namun, bagaimana jika kamu mencium wangi melati tajam di kebun kosong tanpa ada satu pun pohon melati di sekitarmu? Menurut kamu, dari mana asal aroma misterius itu? Saat Dion memeriksa sumber aroma di tengah kebun gelap, sensor kimia milik Dr. Maya mendadak mendeteksi lonjakan konsentrasi gas yang sangat tidak wajar di udara kosong!",
+      "description": "Episode pembuka yang menguraikan alasan biologi di balik aroma harum bunga melati di malam hari.",
+      "hook": "Wangi melati di malam hari ternyata bukan tanda hadirnya Kuntilanak!",
+      "revelation": "Melati melepaskan aroma menyengat di malam hari untuk memikat ngengat nokturnal sebagai penyerbuk alami.",
+      "storySummary": "Dion membuka pembuktian mitos melati dan Kuntilanak. Bersama Dr. Maya, mereka menjelaskan senyawa volatil melati yang menguap di malam hari. Di akhir episode, sensor kimia mereka menemukan lonjakan aroma misterius di kebun kosong tanpa tanaman.",
+      "disclaimer": "Informasi berdasarkan penelitian ilmu botani dan kimia aroma.",
+      "continuityUpdate": {
+        "canonEvents": [
+          "Dion dan Dr. Maya mengukur kadar senyawa volatil melati di malam hari.",
+          "Sensor kimia menemukan lonjakan gas aroma melati di area tanpa tanaman."
+        ],
+        "characterStates": [
+          {
+            "characterId": "char-01",
+            "state": "Terkejut membaca angka sensor kimia di kebun gelap."
+          },
+          {
+            "characterId": "char-02",
+            "state": "Fokus menganalisis data kromatografi udara."
+          }
+        ],
+        "unresolvedThreads": [
+          "Sumber aroma melati pekat di udara kosong tanpa pohon melati."
+        ],
+        "resolvedThreads": []
+      },
+      "scenes": [
+        {
+          "id": 1,
+          "heading": "KEBUN BELAKANG - MALAM",
+          "narration": "Wangi melati di malam hari ternyata bukan tanda hadirnya Kuntilanak! Banyak dari kita tumbuh dengan ketakutan saat mencium aroma manis melati tiba-tiba menyengat di kegelapan.",
+          "visualPrompt": "A young Indonesian man Dion wearing glasses and a navy jacket stands in a dark garden at night holding a flashlight, surrounded by ambient dim lighting, vertical 9:16 format.",
+          "searchQuery": "man flashlight night garden outdoor",
+          "mood": "mysterious"
+        },
+        {
+          "id": 2,
+          "heading": "LABORATORIUM BOTANI - HARI",
+          "narration": "Secara biologis, melati putih atau Jasminum sambac melepaskan senyawa volatil paling tinggi di malam hari. Mengapa? Karena penyerbuk utamanya adalah ngengat nokturnal yang aktif berburu di kegelapan!",
+          "visualPrompt": "Close up of vibrant white Jasminum sambac flowers with water droplets, in a bright modern botany lab background, extreme detail, 9:16 vertical orientation.",
+          "searchQuery": "jasminum sambac white flower macro lab",
+          "mood": "educational"
+        },
+        {
+          "id": 3,
+          "heading": "LABORATORIUM BOTANI - HARI",
+          "narration": "Bunga melati memproduksi benzyl acetate dan linalool yang mencapai puncak penguapan saat suhu udara malam menurun dan kelembapan meningkat.",
+          "visualPrompt": "Dr. Maya, an Indonesian female scientist in a white lab coat, pointing at a digital screen displaying chemical molecular structures of benzyl acetate, 9:16 vertical format.",
+          "searchQuery": "female scientist showing chemical structure screen",
+          "mood": "scientific"
+        },
+        {
+          "id": 4,
+          "heading": "KEBUN LINGKUNGAN - MALAM",
+          "narration": "Inilah sebabnya wangi melati terasa mendadak menusuk hidung, meski bunganya berada belasan meter jauhnya dan tidak terlihat mata.",
+          "visualPrompt": "Cinematic wide portrait shot of a night breeze blowing through suburban trees under moonlight, faint misty air effect, 9:16 aspect ratio.",
+          "searchQuery": "night breeze fog trees moonlight portrait",
+          "mood": "atmospheric"
+        },
+        {
+          "id": 5,
+          "heading": "KEBUN KOSONG - MALAM",
+          "narration": "Namun, bagaimana jika kamu mencium wangi melati tajam di kebun kosong tanpa ada satu pun pohon melati di sekitarmu? Menurut kamu, dari mana asal aroma misterius itu?",
+          "visualPrompt": "Dion looking around in confusion in a completely empty grassy yard at night, no flowers visible, night atmosphere, 9:16 vertical frame.",
+          "searchQuery": "man confused night empty yard dark",
+          "mood": "curious"
+        },
+        {
+          "id": 6,
+          "heading": "KEBUN KOSONG - MALAM",
+          "narration": "Saat Dion memeriksa sumber aroma di tengah kebun gelap, sensor kimia milik Dr. Maya mendadak mendeteksi lonjakan konsentrasi gas yang sangat tidak wajar di udara kosong!",
+          "visualPrompt": "Close up of a hand-held electronic chemical sensor device glowing red with high concentration warning spikes in a dark outdoor garden, 9:16 portrait style.",
+          "searchQuery": "handheld gas detector sensor warning red light night",
+          "mood": "tense"
+        }
+      ]
+    },
+    {
+      "episodeNumber": 2,
+      "title": "Jejak Angin dan Ilusi Penciuman",
+      "logline": "Menjelaskan fenomena pergerakan molekul udara serta psikologi penciuman manusia yang memicu ilusi bau.",
+      "openingHook": "Molekul wangi melati bisa melompati jarak ratusan meter membawa ilusi!",
+      "audienceQuestion": "Apakah kamu tahu kalau angin malam bisa mengunci wangi bunga dan membawanya jauh seperti sungai udara?",
+      "mainConflict": "Ketidakpahaman tentang cara perpindahan gas aroma di udara malam memicu asumsi bahwa bau tersebut muncul secara gaib.",
+      "turningPoint": "Demonstrasi alur udara menggunakan simulasi asap memperlihatkan bagaimana inversi suhu mengalirkan gas aroma melati dari kejauhan.",
+      "episodePayoff": "Penonton memahami konsep fisika angin inversi suhu dan fenomena olfactory phantom pada otak.",
+      "endingType": "cliffhanger",
+      "cliffhanger": "Dr. Maya membuka dokumen arsip tua abad ke-19 yang menunjukkan foto pemakaman kuno dengan deretan pohon melati sengaja ditanam di sana untuk alasan medis rahasia.",
+      "nextEpisodeQuestion": "Rahasia medis apa yang membuat masyarakat zaman dahulu sengaja menanam melati di area pemakaman?",
+      "continuityBridge": {
+        "previousEpisodeEnding": "Sensor kimia mendeteksi lonjakan tinggi gas aroma melati di udara kosong kebun malam tanpa pohon melati.",
+        "openingContinuation": "Dr. Maya langsung menganalisis arah embusan angin dan menjelaskan mekanisme perjalanan molekul gas tersebut.",
+        "timeAndLocation": "Tengah malam, kebun kosong yang gelap.",
+        "characterStatesAtOpening": [
+          "Dion memegang senter dan terheran-heran.",
+          "Dr. Maya memegang alat pendeteksi gas portabel."
+        ],
+        "carriedElements": [
+          "Alat sensor gas portabel",
+          "Senter"
+        ],
+        "unresolvedQuestion": "Mengapa ada lonjakan konsentrasi molekul melati di udara kosong?"
+      },
+      "seasonTeaser": null,
+      "continuityQuestions": [
+        "Mengapa melati sangat identik dengan area pemakaman dan kematian di Indonesia?"
+      ],
+      "narration": "Molekul wangi melati bisa melompati jarak ratusan meter membawa ilusi! Lonjakan gas yang dideteksi Dr. Maya di kebun kosong tadi malam ternyata dibawa oleh pola angin inversi suhu. Saat malam dingin, udara hangat terperangkap di bawah udara dingin, mengunci molekul benzyl acetate dan membawanya mengalir seperti sungai tak kasat mata dari pohon melati yang jauh. Otak manusia juga mengalami fenomena Olfactory Phantom, di mana memori ketakutan memicu persepsi bau padahal konsentrasi molekulnya sangat tipis. Tapi sains tidak berhenti di situ. Mengapa masyarakat kita sangat lekat menghubungkan aroma melati khusus dengan kematian dan makhluk halus? Apakah kamu pernah melihat bunga melati ditabur di atas pemakaman kuno? Tulis pendapatmu di kolom komentar! Dr. Maya membuka arsip dokumen kolonial kuno dan menunjukkan foto pemakaman abad ke-19, mengungkapkan rahasia bahwa melati sengaja ditanam di makam bukan untuk hantu, melainkan rahasia medis masa lalu yang mengejutkan!",
+      "description": "Episode yang menguraikan dinamika fluida udara malam dan reaksi psikologi persepsi aroma.",
+      "hook": "Molekul wangi melati bisa melompati jarak ratusan meter membawa ilusi!",
+      "revelation": "Inversi suhu malam hari membawa molekul aroma dari jarak jauh, dan otak menciptakan persepsi wangi melalui Olfactory Phantom.",
+      "storySummary": "Dr. Maya menjelaskan bagaimana pola angin malam membawa molekul aroma melati dari area yang jauh. Setelah membedah fenomena ilusi penciuman, Dr. Maya memperlihatkan dokumen arsip pemakaman abad ke-19.",
+      "disclaimer": "Penjelasan fisika fluida udara berdasarkan prinsip meteorologi dasar.",
+      "continuityUpdate": {
+        "canonEvents": [
+          "Pola angin inversi suhu terbukti membawa molekul melati dari lokasi jauh.",
+          "Dr. Maya menemukan dokumen sejarah penanaman melati di pemakaman kuno."
+        ],
+        "characterStates": [
+          {
+            "characterId": "char-01",
+            "state": "Mulai memahami fenomena pergerakan molekul aroma."
+          },
+          {
+            "characterId": "char-02",
+            "state": "Menunjukkan dokumen sejarah pemakaman kuno kepada Dion."
+          }
+        ],
+        "unresolvedThreads": [
+          "Alasan medis di balik penanaman melati di pemakaman kuno."
+        ],
+        "resolvedThreads": [
+          "Sumber aroma melati pekat di udara kosong tanpa pohon melati."
+        ]
+      },
+      "scenes": [
+        {
+          "id": 1,
+          "heading": "KEBUN KOSONG - MALAM",
+          "narration": "Molekul wangi melati bisa melompati jarak ratusan meter membawa ilusi! Lonjakan gas yang dideteksi Dr. Maya di kebun kosong tadi malam ternyata dibawa oleh pola angin inversi suhu.",
+          "visualPrompt": "Dr. Maya holding a digital sensor device in the night garden while explaining to Dion, dark blue night background, portrait 9:16.",
+          "searchQuery": "scientists outdoor night device demonstration",
+          "mood": "explanatory"
+        },
+        {
+          "id": 2,
+          "heading": "LABORATORIUM BOTANI - SIMULASI",
+          "narration": "Saat malam dingin, udara hangat terperangkap di bawah udara dingin, mengunci molekul benzyl acetate dan membawanya mengalir seperti sungai tak kasat mata dari pohon melati yang jauh.",
+          "visualPrompt": "3D scientific graphics showing wind layers carrying glowing scent molecules across a landscape at night, portrait orientation 9:16.",
+          "searchQuery": "scientific air flow molecules graphic night landscape",
+          "mood": "scientific"
+        },
+        {
+          "id": 3,
+          "heading": "LABORATORIUM BOTANI - HARI",
+          "narration": "Otak manusia juga mengalami fenomena Olfactory Phantom, di mana memori ketakutan memicu persepsi bau padahal konsentrasi molekulnya sangat tipis.",
+          "visualPrompt": "Close up of a human brain illustration highlighting the olfactory bulb and memory center glowing softly, 9:16 vertical style.",
+          "searchQuery": "human brain olfactory sensory visual science",
+          "mood": "intriguing"
+        },
+        {
+          "id": 4,
+          "heading": "LABORATORIUM BOTANI - HARI",
+          "narration": "Tapi sains tidak berhenti di situ. Mengapa masyarakat kita sangat lekat menghubungkan aroma melati khusus dengan kematian dan makhluk halus?",
+          "visualPrompt": "Dion leaning over a wooden lab desk looking intensely at historical photos, vertical 9:16 format.",
+          "searchQuery": "man studying historical documents desk portrait",
+          "mood": "curious"
+        },
+        {
+          "id": 5,
+          "heading": "LABORATORIUM BOTANI - HARI",
+          "narration": "Apakah kamu pernah melihat bunga melati ditabur di atas pemakaman kuno? Tulis pendapatmu di kolom komentar!",
+          "visualPrompt": "Close up shot of fresh white jasmine petals placed on dark soil, soft natural light, 9:16 aspect ratio.",
+          "searchQuery": "jasmine petals on dark ground close up",
+          "mood": "reflective"
+        },
+        {
+          "id": 6,
+          "heading": "LABORATORIUM BOTANI - HARI",
+          "narration": "Dr. Maya membuka arsip dokumen kolonial kuno dan menunjukkan foto pemakaman abad ke-19, mengungkapkan rahasia bahwa melati sengaja ditanam di makam bukan untuk hantu, melainkan rahasia medis masa lalu yang mengejutkan!",
+          "visualPrompt": "Dr. Maya placing an aged black-and-white 19th-century photograph of a graveyard surrounded by jasmine shrubs onto the lab table, 9:16 vertical orientation.",
+          "searchQuery": "vintage 19th century photo old cemetery historic document",
+          "mood": "suspenseful"
+        }
+      ]
+    },
+    {
+      "episodeNumber": 3,
+      "title": "Sejarah Kuno dan Sanitasi Masa Lalu",
+      "logline": "Mengungkap fungsi medis dan sejarah penanaman bunga melati di area pemakaman kuno.",
+      "openingHook": "Tradisi menanam melati di pemakaman berawal dari metode sanitasi kuno!",
+      "audienceQuestion": "Menurutmu, apakah mitos sengaja diciptakan zaman dulu agar orang tidak berkeliaran di pemakaman saat malam?",
+      "mainConflict": "Pergeseran fungsi melati dari alat deodorisasi alami masa lalu menjadi lambang mistis yang menakutkan.",
+      "turningPoint": "Penemuan catatan medis kolonial yang membuktikan senyawa melati digunakan sebagai agen anti-bakteri pembawa bau segar.",
+      "episodePayoff": "Pemahaman bahwa hubungan melati dan makam adalah solusi sanitasi masa lalu sebelum ada teknologi modern.",
+      "endingType": "cliffhanger",
+      "cliffhanger": "Dion menemukan bahwa sampel minyak melati sintetis berkonsentrasi tinggi yang diuji di laboratorium mengandung senyawa indol berlebih yang dapat memicu alarm bahaya pada otak manusia secara instan.",
+      "nextEpisodeQuestion": "Mengapa senyawa kimia alami pada aroma melati bisa secara langsung memicu reaksi ketakutan di otak manusia?",
+      "continuityBridge": {
+        "previousEpisodeEnding": "Dr. Maya menunjukkan foto arsip pemakaman abad ke-19 yang mengungkap alasan medis penanaman melati di pemakaman.",
+        "openingContinuation": "Dion mengamati dokumen sejarah medis tersebut dan mendengarkan penjelasan Dr. Maya tentang fungsi sanitasi zaman dulu.",
+        "timeAndLocation": "Siang hari, ruang arsip laboratorium botani.",
+        "characterStatesAtOpening": [
+          "Dion memegang dokumen tua dengan cermat.",
+          "Dr. Maya menunjukkan catatan medis sejarah."
+        ],
+        "carriedElements": [
+          "Foto arsip pemakaman abad ke-19",
+          "Dokumen catatan medis tua"
+        ],
+        "unresolvedQuestion": "Apa rahasia medis masa lalu di balik penanaman melati di pemakaman?"
+      },
+      "seasonTeaser": null,
+      "continuityQuestions": [
+        "Bagaimana senyawa kimia dalam aroma melati mempengaruhi sistem saraf manusia?"
+      ],
+      "narration": "Tradisi menanam melati di pemakaman berawal dari metode sanitasi kuno! Sebelum teknologi embalming modern ada, masyarakat memanfaatkan zat anti-bakteri alami melati untuk menutupi bau pembusukan. Ekstrak melati mengandung senyawa indol dan metil antranilat yang secara alami menetralisir molekul bau busuk dari organik yang terurai. Karena sering dijumpai di area pemakaman, otak masyarakat secara bertahap membentuk pengondisian klasik: bau melati sama dengan kematian dan tempat angker. Ketakutan kultural ini kemudian dieksploitasi oleh cerita rakyat untuk menciptakan sosok Kuntilanak yang selalu diidentikkan dengan aroma melati. Menurutmu, apakah mitos sengaja dibuat zaman dulu agar orang tidak keluyuran malam? Tulis komentarmu! Tiba-tiba Dion menemukan sampel minyak melati sintetis modern yang diuji di lab, yang kadar zat indolnya terlalu tinggi justru memicu sinyal bahaya ekstrem di otak manusia!",
+      "description": "Episode sejarah yang mengulas alasan praktis di balik penanaman melati di makam dan awal mula terbentuknya mitos Kuntilanak.",
+      "hook": "Tradisi menanam melati di pemakaman berawal dari metode sanitasi kuno!",
+      "revelation": "Melati ditanam di pemakaman sebagai penghilang bau alami sebelum ada pengawetan modern, memicu asosiasi psikologis antara melati dan kematian.",
+      "storySummary": "Dion dan Dr. Maya mengupas sejarah sanitasi kuno. Pengondisian sosial membuat masyarakat mengasosiasikan aroma melati dengan makam dan Kuntilanak. Dion kemudian menemukan bahwa senyawa indol melati dosis tinggi merangsang respon takut di otak.",
+      "disclaimer": "Fakta sejarah berdasarkan literatur sanitasi dan antropologi budaya.",
+      "continuityUpdate": {
+        "canonEvents": [
+          "Terungkapnya fungsi sanitasi melati pada abad ke-19.",
+          "Dion menemukan efek zat indol dosis tinggi terhadap respon otak."
+        ],
+        "characterStates": [
+          {
+            "characterId": "char-01",
+            "state": "Kaget menemukan respon neurologis terhadap zat indol."
+          },
+          {
+            "characterId": "char-02",
+            "state": "Menyiapkan alat pemindai otak untuk eksperimen neurosains."
+          }
+        ],
+        "unresolvedThreads": [
+          "Mekanisme neurosains zat indol dan pareidolia penciuman."
+        ],
+        "resolvedThreads": [
+          "Alasan medis di balik penanaman melati di pemakaman kuno."
+        ]
+      },
+      "scenes": [
+        {
+          "id": 1,
+          "heading": "RUANG ARSIP - SIANG",
+          "narration": "Tradisi menanam melati di pemakaman berawal dari metode sanitasi kuno! Sebelum teknologi embalming modern ada, masyarakat memanfaatkan zat anti-bakteri alami melati untuk menutupi bau pembusukan.",
+          "visualPrompt": "Historic illustration style render showing people in traditional 19th century Indonesian attire planting jasmine flowers in a peaceful graveyard setting, vertical 9:16.",
+          "searchQuery": "historical illustration planting jasmine graveyard 19th century",
+          "mood": "historical"
+        },
+        {
+          "id": 2,
+          "heading": "LABORATORIUM BOTANI - SIANG",
+          "narration": "Ekstrak melati mengandung senyawa indol dan metil antranilat yang secara alami menetralisir molekul bau busuk dari organik yang terurai.",
+          "visualPrompt": "Close up of glass lab vials filled with clear essential oil labeled 'Indole Compound', inside a clean research laboratory, 9:16 portrait format.",
+          "searchQuery": "essential oil vial lab glass science",
+          "mood": "scientific"
+        },
+        {
+          "id": 3,
+          "heading": "RUANG ARSIP - SIANG",
+          "narration": "Karena sering dijumpai di area pemakaman, otak masyarakat secara bertahap membentuk pengondisian klasik: bau melati sama dengan kematian dan tempat angker.",
+          "visualPrompt": "Dion looking at a mind map diagram on a whiteboard connecting 'Jasmine Scent', 'Graveyard', and 'Fear Conditioning', 9:16 vertical style.",
+          "searchQuery": "man whiteboard diagram research psychology",
+          "mood": "analytical"
+        },
+        {
+          "id": 4,
+          "heading": "RUANG ARSIP - SIANG",
+          "narration": "Ketakutan kultural ini kemudian dieksploitasi oleh cerita rakyat untuk menciptakan sosok Kuntilanak yang selalu diidentikkan dengan aroma melati.",
+          "visualPrompt": "Artistic silhouette artwork representing Indonesian folklore storytelling around a village campfire at dusk, portrait 9:16 aspect ratio.",
+          "searchQuery": "folklore storytelling silhouette campfire dusk art",
+          "mood": "dramatic"
+        },
+        {
+          "id": 5,
+          "heading": "LABORATORIUM BOTANI - SIANG",
+          "narration": "Menurutmu, apakah mitos sengaja dibuat zaman dulu agar orang tidak keluyuran malam? Tulis komentarmu!",
+          "visualPrompt": "Dion looking directly at the camera with an engaging smile in a bright educational lab environment, 9:16 vertical frame.",
+          "searchQuery": "man host looking directly at camera lab light",
+          "mood": "engaging"
+        },
+        {
+          "id": 6,
+          "heading": "LABORATORIUM BOTANI - SIANG",
+          "narration": "Tiba-tiba Dion menemukan sampel minyak melati sintetis modern yang diuji di lab, yang kadar zat indolnya terlalu tinggi justru memicu sinyal bahaya ekstrem di otak manusia!",
+          "visualPrompt": "Close up of Dion's surprised expression looking at a computer brain-scan readout showing a glowing red amygdala response on screen, 9:16 portrait orientation.",
+          "searchQuery": "man surprised brain scan screen red alert science",
+          "mood": "suspenseful"
+        }
+      ]
+    },
+    {
+      "episodeNumber": 4,
+      "title": "Jawaban Ilmiah Mitos Melati",
+      "logline": "Menyelesaikan seluruh konflik mitos melalui penjelasan neurosains amygdala dan Olfactory Pareidolia.",
+      "openingHook": "Zat kimia dalam aroma melati bisa memicu kepanikan tanpa sebab!",
+      "audienceQuestion": "Bagaimana menurutmu setelah mengetahui fakta ilmiah ini, apakah kamu masih takut saat mencium wangi melati di malam hari? Bagikan pandanganmu di kolom komentar!",
+      "mainConflict": "Menghubungkan seluruh fakta biologi, kimia, sejarah, dan neurosains untuk membongkar mitos Kuntilanak secara utuh.",
+      "turningPoint": "Pemindaian EEG membuktikan bahwa senyawa indol dosis tinggi memicu amygdala, menciptakan sensasi waspada yang disalahartikan sebagai kehadiran hantu.",
+      "episodePayoff": "Pemahaman utuh bahwa aroma melati pertanda Kuntilanak murni adalah mitos yang tercipta dari biologi tanaman, pergerakan angin, sejarah sanitasi, dan reaksi otak.",
+      "endingType": "finale_resolution",
+      "cliffhanger": null,
+      "nextEpisodeQuestion": null,
+      "continuityBridge": {
+        "previousEpisodeEnding": "Dion menemukan bahwa sampel minyak melati sintetis dengan zat indol tinggi memicu sinyal bahaya pada amygdala otak.",
+        "openingContinuation": "Dr. Maya memasang sensor EEG pada Dion untuk mensimulasikan pemindaian respon saraf saat mencium sampel aroma melati pekat.",
+        "timeAndLocation": "Malam hari, ruang eksperimen laboratorium neurosains.",
+        "characterStatesAtOpening": [
+          "Dion terhubung dengan sensor pemindai otak EEG.",
+          "Dr. Maya mengamati grafik sinyal saraf di monitor."
+        ],
+        "carriedElements": [
+          "Sampel zat indol melati pekat",
+          "Layar grafik EEG"
+        ],
+        "unresolvedQuestion": "Bagaimana mekanisme reaksi amygdala memicu ilusi keberadaan Kuntilanak?"
+      },
+      "seasonTeaser": "Di season berikutnya, Ruang Cerita Indonesia akan mengupas misteri suara ketukan pintu di tengah malam: mitos atau fenomena akustik?",
+      "continuityQuestions": [],
+      "narration": "Zat kimia dalam aroma melati bisa memicu kepanikan tanpa sebab! Senyawa indol dalam konsentrasi pekat memiliki aroma yang berat dan memicu amygdala—pusat rasa takut di otak manusia. Kombinasi reaksi biologis amygdala, kegelapan malam, dan sugesti budaya menciptakan fenomena yang dinamakan Olfactory Pareidolia. Otak yang panik akan mencari penjelasan tercepat dari rasa takutnya, dan mitos Kuntilanak hadir sebagai jawaban instan yang ditanamkan sejak kecil. Jadi, aroma melati mendadak di malam hari bukanlah tanda hadirnya hantu, melainkan perpaduan sempurna antara biologi bunga, arah angin, dan reaksi kimia otak kita! Bunga melati adalah mahakarya keanekaragaman hayati Indonesia yang indah dan harum, bukan simbol ketakutan. Bagaimana menurutmu setelah mengetahui fakta ilmiah ini, apakah kamu masih takut saat mencium wangi melati di malam hari? Bagikan pandanganmu di kolom komentar!",
+      "description": "Episode penutup yang membedah neurosains di balik rasa takut dan memberikan kesimpulan ilmiah utuh bagi season ini.",
+      "hook": "Zat kimia dalam aroma melati bisa memicu kepanikan tanpa sebab!",
+      "revelation": "Mitos melati dan Kuntilanak adalah perpaduan fenomena ilmiah: penyerbukan nokturnal, angin inversi, sejarah sanitasi, dan reaksi amygdala otak.",
+      "storySummary": "Dr. Maya membedah fenomena Olfactory Pareidolia. Dion menyimpulkan bahwa wangi melati sama sekali bukan pertanda hantu, melainkan mahakarya keanekaragaman hayati Indonesia.",
+      "disclaimer": "Edukasi disajikan oleh Ruang Cerita Indonesia berdasarkan sains terverifikasi.",
+      "continuityUpdate": {
+        "canonEvents": [
+          "Eksperimen neurosains membuktikan fenomena Olfactory Pareidolia.",
+          "Mitos aroma melati dan Kuntilanak berhasil dibongkar secara ilmiah."
+        ],
+        "characterStates": [
+          {
+            "characterId": "char-01",
+            "state": "Puas dan lega menemukan kebenaran ilmiah utuh."
+          },
+          {
+            "characterId": "char-02",
+            "state": "Bangga dapat membagikan edukasi sains botani kepada penonton."
+          }
+        ],
+        "unresolvedThreads": [],
+        "resolvedThreads": [
+          "Mekanisme neurosains zat indol dan pareidolia penciuman.",
+          "Misteri utama hubungan aroma melati dan Kuntilanak."
+        ]
+      },
+      "scenes": [
+        {
+          "id": 1,
+          "heading": "LABORATORIUM NEUROSAINS - MALAM",
+          "narration": "Zat kimia dalam aroma melati bisa memicu kepanikan tanpa sebab! Senyawa indol dalam konsentrasi pekat memiliki aroma yang berat dan memicu amygdala—pusat rasa takut di otak manusia.",
+          "visualPrompt": "3D medical animation showing the amygdala region of the brain lighting up in orange-red when exposed to aroma molecules, portrait 9:16.",
+          "searchQuery": "brain scan animation amygdala activation medical",
+          "mood": "scientific"
+        },
+        {
+          "id": 2,
+          "heading": "LABORATORIUM NEUROSAINS - MALAM",
+          "narration": "Kombinasi reaksi biologis amygdala, kegelapan malam, dan sugesti budaya menciptakan fenomena yang dinamakan Olfactory Pareidolia.",
+          "visualPrompt": "Graphic text overlay 'Olfactory Pareidolia' floating in a sleek scientific laboratory background with ambient blue light, vertical 9:16 format.",
+          "searchQuery": "educational text overlay screen lab interior",
+          "mood": "educational"
+        },
+        {
+          "id": 3,
+          "heading": "LABORATORIUM NEUROSAINS - MALAM",
+          "narration": "Otak yang panik akan mencari penjelasan tercepat dari rasa takutnya, dan mitos Kuntilanak hadir sebagai jawaban instan yang ditanamkan sejak kecil.",
+          "visualPrompt": "Dion taking off the EEG headset and smiling in understanding as Dr. Maya shows the final conclusion chart on screen, 9:16 portrait style.",
+          "searchQuery": "man taking off headset smiling lab research",
+          "mood": "enlightening"
+        },
+        {
+          "id": 4,
+          "heading": "TAMAN BUNGA MELATI - SIANG",
+          "narration": "Jadi, aroma melati mendadak di malam hari bukanlah tanda hadirnya hantu, melainkan perpaduan sempurna antara biologi bunga, arah angin, dan reaksi kimia otak kita!",
+          "visualPrompt": "Beautiful sunlit garden of blooming white jasmine flowers Jasminum sambac, green leaves, crisp cinematic lighting, 9:16 vertical style.",
+          "searchQuery": "sunlit jasmine flower garden outdoor green",
+          "mood": "inspiring"
+        },
+        {
+          "id": 5,
+          "heading": "TAMAN BUNGA MELATI - SIANG",
+          "narration": "Bunga melati adalah mahakarya keanekaragaman hayati Indonesia yang indah dan harum, bukan simbol ketakutan.",
+          "visualPrompt": "Close up of Dion picking a clean white jasmine bloom delicately in a sunlit garden, feeling peaceful, portrait 9:16 aspect ratio.",
+          "searchQuery": "hand holding fresh white jasmine flower daylight",
+          "mood": "peaceful"
+        },
+        {
+          "id": 6,
+          "heading": "TAMAN BUNGA MELATI - SIANG",
+          "narration": "Bagaimana menurutmu setelah mengetahui fakta ilmiah ini, apakah kamu masih takut saat mencium wangi melati di malam hari? Bagikan pandanganmu di kolom komentar!",
+          "visualPrompt": "Dion and Dr. Maya standing together in the sunlit garden, looking at the camera warmly with logos of Ruang Cerita Indonesia, 9:16 vertical format.",
+          "searchQuery": "two presenters standing together outdoor sunlit garden",
+          "mood": "empowering"
+        }
+      ]
+    }
+  ],
+  "continuityAudit": {
+    "passed": true,
+    "transitions": [
+      {
+        "fromEpisode": 1,
+        "toEpisode": 2,
+        "score": 93,
+        "pass": true,
+        "criticalIssues": [],
+        "warnings": [
+          "Penggunaan kata 'tadi malam' pada narasi pembuka sedikit ambigu dengan heading scene yang berlatar malam hari, namun sebab-akibat fenomena gas pekat langsung dijelaskan dengan logis."
+        ],
+        "fix": ""
+      },
+      {
+        "fromEpisode": 2,
+        "toEpisode": 3,
+        "score": 96,
+        "pass": true,
+        "criticalIssues": [],
+        "warnings": [],
+        "fix": ""
+      },
+      {
+        "fromEpisode": 3,
+        "toEpisode": 4,
+        "score": 91,
+        "pass": true,
+        "criticalIssues": [],
+        "warnings": [],
+        "fix": ""
+      }
+    ],
+    "reviewedAt": "2026-12-01T23:51:31.220Z"
+  },
+  "productionStandard": {
+    "minScenesPerEpisode": 6,
+    "maxScenesPerEpisode": 8,
+    "minWordsPerEpisode": 100,
+    "maxWordsPerEpisode": 1000,
+    "minDurationSeconds": 60,
+    "maxDurationSeconds": null,
+    "minSeasonScenes": 24,
+    "maxSeasonScenes": 32,
+    "minSeasonWords": 400,
+    "maxSeasonWords": 4000,
+    "minSeasonDurationSeconds": 240,
+    "maxSeasonDurationSeconds": null
+  },
+  "seasonId": "short-benarkah-aroma-bunga-melati-pertanda-ada-kuntilanak-mitos-atau-fakta",
+  "createdAt": "2026-12-01T23:51:31.220Z",
+  "status": "planned",
+  "episodeCount": 4,
+  "format": "shorts",
+  "durationMinutes": null
+}

@@ -18,6 +18,7 @@ on:
         options:
           # SERIES_ID_OPTIONS_START
           - "no-plan-yet"
+          - "short-benarkah-aroma-bunga-melati-pertanda-ada-kuntilanak-mitos-atau-fakta"
           - "short-ia-memiliki-segalanya-kecuali-kebahagiaan"
           - "short-kebaikan-kecil-yang-mengubah-takdir"
           - "short-misteri-perkampungan-hilang-di-hutan-belantara"

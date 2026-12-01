@@ -1,0 +1,27 @@
+{
+  "seasonId": "short-benarkah-aroma-bunga-melati-pertanda-ada-kuntilanak-mitos-atau-fakta",
+  "updatedAt": "2026-12-01T23:51:31.221Z",
+  "lastGeneratedEpisode": 0,
+  "canonEvents": [],
+  "characterStates": [
+    {
+      "characterId": "char-01",
+      "name": "Dion",
+      "currentState": "Belum muncul dalam episode."
+    },
+    {
+      "characterId": "char-02",
+      "name": "Dr. Maya",
+      "currentState": "Belum muncul dalam episode."
+    }
+  ],
+  "unresolvedThreads": [
+    "Mengapa aroma bunga melati begitu tajam di malam hari dan bagaimana mitos hubungannya dengan Kuntilanak bisa terbentuk?"
+  ],
+  "resolvedThreads": [],
+  "rules": [
+    "Seluruh penjelasan berpatokan pada sains, botani, sejarah, dan psikologi nyata.",
+    "Unsur mistis dibahas sebagai fenomena persepsi dan sejarah budaya, bukan keberadaan hantu nyata.",
+    "Eksperimen dan visualisasi mengutamakan fakta ilmiah laboratorium dan alam."
+  ]
+}
