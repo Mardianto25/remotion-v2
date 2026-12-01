@@ -3,6 +3,14 @@ name: Generate and Upload Shorts - Ruang Cerita Indonesia
 on:
   workflow_dispatch:
     inputs:
+      target_channel:
+        description: Channel tujuan upload
+        required: true
+        default: RC
+        type: choice
+        options:
+          - "3N"
+          - "RC"
       source_run_id:
         description: "Run ID workflow video panjang yang ingin dijadikan Shorts"
         required: true
@@ -49,12 +57,13 @@ jobs:
       - name: Generate vertical Shorts and SEO metadata
         working-directory: horror
         run: npm run generate:shorts
-      - name: Upload Shorts to Ruang Cerita Indonesia
+      - name: Upload Shorts to selected channel
         working-directory: horror
         env:
-          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID_RC }}
-          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET_RC }}
-          YOUTUBE_REFRESH_TOKEN_V2: ${{ secrets.YOUTUBE_REFRESH_TOKEN_RC }}
+          YOUTUBE_CLIENT_ID: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_ID_3N || secrets.YOUTUBE_CLIENT_ID_RC }}
+          YOUTUBE_CLIENT_SECRET: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_SECRET_3N || secrets.YOUTUBE_CLIENT_SECRET_RC }}
+          YOUTUBE_REFRESH_TOKEN_V2: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_REFRESH_TOKEN_3N || secrets.YOUTUBE_REFRESH_TOKEN_RC }}
+          YOUTUBE_CHANNEL_NAME: ${{ inputs.target_channel == '3N' && '3n04' || 'Ruang Cerita Indonesia' }}
           YOUTUBE_SHORTS_PRIVACY_STATUS: ${{ inputs.privacy_status }}
         run: npm run upload:shorts
       - name: Preserve generated Shorts and upload state
