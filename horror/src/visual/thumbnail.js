@@ -143,7 +143,7 @@ export async function generateThumbnail(story, seo, topic, metadataPath = path.j
   const characterBible = Array.isArray(story.characters) ? story.characters.map(character => character.name + ": " + character.visualBible).join(" | ") : "";
   const is2dStyle = style.id === "2d-animation";
   const continuityInstruction = characterBible
-    ? "STRICT " + style.id.toUpperCase() + " CHARACTER CONTINUITY FOR THIS SHORTS SERIES: render every recurring character consistently in " + (is2dStyle ? "premium cinematic 2D illustrated animation with stable linework, face proportions, color palette, hairstyle and signature outfits" : "photorealistic cinematic 3D human character style with stable realistic facial anatomy, natural skin texture, lifelike hair and physically accurate fabric") + ". Keep the same face shape, eye shape, skin tone, apparent age, hairstyle, body proportions, signature clothing and color palette in every episode. Do not redesign or reinterpret them. Character reference canon: " + characterBible + ". Keep all recurring characters visually distinct and recognizable."
+    ? "STRICT " + style.id.toUpperCase() + " CHARACTER CONTINUITY FOR THIS SHORTS SERIES: render every recurring character consistently in " + (is2dStyle ? "premium cinematic 2D illustrated animation with stable linework, face proportions, color palette, hairstyle and signature outfits" : style.visual + " with stable facial identity, consistent proportions, hairstyle and signature outfits") + ". Keep the same face shape, eye shape, skin tone, apparent age, hairstyle, body proportions, signature clothing and color palette in every episode. Do not redesign or reinterpret them. Character reference canon: " + characterBible + ". Keep all recurring characters visually distinct and recognizable."
     : "Create a recurring cast in " + style.visual + " with stable facial identity, consistent proportions and signature wardrobe appropriate to the selected art direction.";
   const common = [
     style.visual,
@@ -193,7 +193,7 @@ export async function generateThumbnail(story, seo, topic, metadataPath = path.j
   await fs.mkdir(DATA_DIR, { recursive: true });
   await fs.writeFile(metadataPath, JSON.stringify({
     ...seo,
-    thumbnail: { version: "episode-ctr-v12-season-master-" + style.id + "-portrait", format: "9:16", youtube: "shorts-cover.jpg", shorts: "shorts-cover.jpg", compatibilityFile: "youtube-thumbnail.jpg", masterArtwork: "season-thumbnail-master.jpg", visualStyle: style.id, characterContinuity: "same-season-master-artwork", isFinalEpisode: story.isFinalEpisode === true, endingLabel: story.isFinalEpisode === true ? "TAMAT" : null }
+    thumbnail: { version: "episode-ctr-v13-season-master-" + style.id + "-portrait", format: "9:16", youtube: "shorts-cover.jpg", shorts: "shorts-cover.jpg", compatibilityFile: "youtube-thumbnail.jpg", masterArtwork: "season-thumbnail-master-" + style.id + ".jpg", visualStyle: style.id, characterContinuity: "same-season-master-artwork", isFinalEpisode: story.isFinalEpisode === true, endingLabel: story.isFinalEpisode === true ? "TAMAT" : null }
   }, null, 2));
   return { verticalPath, compatibilityPath };
 }
