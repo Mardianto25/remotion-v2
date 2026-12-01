@@ -1,0 +1,133 @@
+name: 00 - SHORT | Autonomous Scheduler
+
+on:
+  schedule:
+    # GitHub cron uses UTC. The worker checks configured Asia/Jakarta slots.
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      force_run:
+        description: Jalankan satu slot sekarang (tetap mematuhi batas upload harian)
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: autonomous-short-scheduler
+  cancel-in-progress: false
+
+jobs:
+  schedule:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select due slot and next unfinished episode
+        id: decision
+        env:
+          FORCE_RUN: ${{ inputs.force_run }}
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const path = require('node:path');
+          const cfgPath = 'horror/config/ai-production-agent.json';
+          const cfg = JSON.parse(fs.readFileSync(cfgPath, 'utf8'));
+          const now = new Date();
+          const parts = new Intl.DateTimeFormat('en-CA', {
+            timeZone: cfg.timezone || 'Asia/Jakarta',
+            year: 'numeric', month: '2-digit', day: '2-digit',
+            hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+          }).formatToParts(now);
+          const p = Object.fromEntries(parts.map(x => [x.type, x.value]));
+          const dateKey = `${p.year}-${p.month}-${p.day}`;
+          const minuteOfDay = Number(p.hour) * 60 + Number(p.minute);
+          const force = process.env.FORCE_RUN === 'true';
+          if (!cfg.enabled && !force) {
+            console.log('Scheduler nonaktif. Aktifkan melalui workflow Configure AI Scheduler.');
+            process.exit(0);
+          }
+          const slots = Array.isArray(cfg.publishTimesWib) ? cfg.publishTimesWib : [];
+          const dueSlot = slots.find(slot => {
+            const m = /^(\\d{2}):(\\d{2})$/.exec(slot);
+            if (!m) return false;
+            const target = Number(m[1]) * 60 + Number(m[2]);
+            return minuteOfDay >= target && minuteOfDay < target + 15;
+          });
+          if (!force && !dueSlot) {
+            console.log(`Belum masuk slot publikasi. Waktu WIB sekarang ${p.hour}:${p.minute}; slot: ${slots.join(', ')}`);
+            process.exit(0);
+          }
+
+          const root = 'horror/data/seasons';
+          const projects = fs.existsSync(root) ? fs.readdirSync(root, {withFileTypes:true}).filter(x=>x.isDirectory()).map(x=>x.name) : [];
+          const active = [];
+          let uploadedToday = 0;
+          for (const id of projects) {
+            const dir = path.join(root, id);
+            const stateFile = path.join(dir, 'production-state.json');
+            const bibleFile = path.join(dir, 'series-bible.json');
+            if (!fs.existsSync(stateFile) || !fs.existsSync(bibleFile)) continue;
+            const state = JSON.parse(fs.readFileSync(stateFile, 'utf8'));
+            const bible = JSON.parse(fs.readFileSync(bibleFile, 'utf8'));
+            const episodes = Array.isArray(state.episodes) ? state.episodes : [];
+            for (const ep of episodes) {
+              const epDir = path.join(dir, 'episodes', `episode-${String(ep.episodeNumber).padStart(2,'0')}`);
+              const uploadFile = path.join(epDir, `youtube-upload-${cfg.targetChannel || 'RC'}.json`);
+              if (fs.existsSync(uploadFile)) {
+                try {
+                  const upload = JSON.parse(fs.readFileSync(uploadFile,'utf8'));
+                  if (upload.uploadedAt && new Intl.DateTimeFormat('en-CA',{timeZone:cfg.timezone||'Asia/Jakarta',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(upload.uploadedAt)) === dateKey) uploadedToday++;
+                } catch {}
+              }
+            }
+            const next = episodes.find(ep => !['uploaded','completed'].includes(String(ep.status || '').toLowerCase()));
+            if (next) active.push({id, title:bible.seriesTitle || id, episode:Number(next.episodeNumber), updatedAt:state.updatedAt || ''});
+          }
+          if (uploadedToday >= Number(cfg.dailyUploadLimit || 1)) {
+            console.log(`Batas upload harian tercapai: ${uploadedToday}/${cfg.dailyUploadLimit}.`);
+            process.exit(0);
+          }
+          active.sort((a,b)=>String(a.updatedAt).localeCompare(String(b.updatedAt)));
+          if (!active.length) {
+            console.log('Tidak ada Story Project aktif yang belum selesai. Tahap berikutnya: AI topic researcher + auto Season Plan.');
+            fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, '## Scheduler\nTidak ada project aktif yang belum selesai. Auto topic research belum diaktifkan pada tahap ini.\n');
+            process.exit(0);
+          }
+          const chosen = active[0];
+          const out = process.env.GITHUB_OUTPUT;
+          for (const [k,v] of Object.entries({run:'true',series_id:chosen.id,episode_number:String(chosen.episode),visual_style:cfg.visualStyle||'cinematic-3d',cloudflare_account:cfg.cloudflareAccount||'v2',target_channel:cfg.targetChannel||'RC',upload_mode:cfg.uploadMode||'new_video'})) {
+            fs.appendFileSync(out, `${k}=${v}\n`);
+          }
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `## Scheduler decision\n- Project: ${chosen.title} (${chosen.id})\n- Episode: ${chosen.episode}\n- Upload hari ini: ${uploadedToday}/${cfg.dailyUploadLimit}\n- Slot: ${dueSlot || 'manual force'}\n`);
+          console.log(`Dipilih: ${chosen.id} episode ${chosen.episode}`);
+          NODE
+      - name: Run AI Production Agent for the selected episode
+        if: steps.decision.outputs.run == 'true'
+        uses: actions/github-script@v7
+        env:
+          SERIES_ID: ${{ steps.decision.outputs.series_id }}
+          EPISODE_NUMBER: ${{ steps.decision.outputs.episode_number }}
+          VISUAL_STYLE: ${{ steps.decision.outputs.visual_style }}
+          CLOUDFLARE_ACCOUNT: ${{ steps.decision.outputs.cloudflare_account }}
+          TARGET_CHANNEL: ${{ steps.decision.outputs.target_channel }}
+          UPLOAD_MODE: ${{ steps.decision.outputs.upload_mode }}
+        with:
+          script: |
+            const {owner,repo}=context.repo;
+            await github.rest.actions.createWorkflowDispatch({
+              owner,repo,workflow_id:'ai-production-agent.yml',ref:'main',
+              inputs:{
+                series_id:process.env.SERIES_ID,
+                episode_numbers:process.env.EPISODE_NUMBER,
+                visual_style:process.env.VISUAL_STYLE,
+                cloudflare_account:process.env.CLOUDFLARE_ACCOUNT,
+                target_channel:process.env.TARGET_CHANNEL,
+                upload_after_production:'true',
+                upload_mode:process.env.UPLOAD_MODE
+              }
+            });
+            core.info(`Dispatched AI Production Agent untuk ${process.env.SERIES_ID} episode ${process.env.EPISODE_NUMBER}`);
