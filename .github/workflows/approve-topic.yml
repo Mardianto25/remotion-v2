@@ -37,7 +37,6 @@ jobs:
         with:
           script: |
             const fs = require('fs');
-            const path = require('path');
             const candidateId = process.env.CANDIDATE_ID.trim();
             const match = /^RC-(\\d{8})-(\\d{2})$/.exec(candidateId);
             if (!match) throw new Error('Candidate ID tidak valid. Format: RC-YYYYMMDD-01.');
@@ -77,7 +76,7 @@ jobs:
             candidate.episodeCount = Number(process.env.EPISODE_COUNT);
             batch.status = 'approval_dispatched';
             batch.updatedAt = new Date().toISOString();
-            const content = Buffer.from(JSON.stringify(batch, null, 2) + '\\n').toString('base64');
+            const content = Buffer.from(JSON.stringify(batch, null, 2) + '\n').toString('base64');
             const existing = await github.rest.repos.getContent({ owner, repo, path: file, ref: 'main' });
             await github.rest.repos.createOrUpdateFileContents({
               owner, repo, path: file,
