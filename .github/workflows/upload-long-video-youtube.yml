@@ -45,20 +45,22 @@ jobs:
           YOUTUBE_CHANNEL_NAME: ${{ inputs.target_channel == '3N' && '3n04' || 'Ruang Cerita Indonesia' }}
           LONG_VIDEO_ID: ${{ inputs.output_id }}
           LONG_VIDEO_UPLOAD_MODE: ${{ inputs.upload_mode }}
+          TARGET_CHANNEL: ${{ inputs.target_channel }}
         run: node scripts/uploadLongVideo.js
       - name: Persist YouTube upload state
         if: always()
         env:
           OUTPUT_ID: ${{ inputs.output_id }}
+          TARGET_CHANNEL: ${{ inputs.target_channel }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git -C .. add -A "horror/data/long-video/$OUTPUT_ID/youtube-upload.json" || true
+          git -C .. add -A "horror/data/long-video/$OUTPUT_ID/youtube-upload-$TARGET_CHANNEL.json" || true
           git diff --cached --quiet || (git commit -m "chore(long-video): save YouTube upload state $OUTPUT_ID" && git push)
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: long-video-upload-${{ inputs.output_id }}-${{ github.run_id }}
-          path: horror/data/long-video/${{ inputs.output_id }}/youtube-upload.json
+          path: horror/data/long-video/${{ inputs.output_id }}/youtube-upload-${{ inputs.target_channel }}.json
           if-no-files-found: ignore
           retention-days: 30
