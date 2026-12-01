@@ -1,0 +1,115 @@
+{
+  "episodeNumber": 1,
+  "seriesTitle": "Benarkah Aroma Bunga Melati Pertanda Ada Kuntilanak? Mitos atau Fakta?",
+  "title": "Misteri Wangi Malam Hari",
+  "description": "Episode pembuka yang menguraikan alasan biologi di balik aroma harum bunga melati di malam hari.",
+  "genre": "education",
+  "category": "education",
+  "disclaimer": "Informasi berdasarkan penelitian ilmu botani dan kimia aroma.",
+  "hook": "Wangi melati di malam hari ternyata bukan tanda hadirnya Kuntilanak!",
+  "mainConflict": "Mitos masyarakat yang menganggap aroma melati mendadak sebagai penanda makhluk halus versus penjelasan biologi tanaman.",
+  "revelation": "Melati melepaskan aroma menyengat di malam hari untuk memikat ngengat nokturnal sebagai penyerbuk alami.",
+  "cliffhanger": "Dion dan Dr. Maya mendeteksi lonjakan molekul aroma melati yang sangat pekat di udara kosong di tengah kebun gelap tanpa ada satu pun pohon melati di sekitarnya.",
+  "endingType": "cliffhanger",
+  "nextEpisodeQuestion": "Bagaimana molekul wangi melati bisa pekat di tempat yang sama sekali tidak ada pohon melatinya?",
+  "continuityFromPrevious": null,
+  "episodePayoff": "Pemahaman bahwa penguapan melati di malam hari adalah strategi penyerbukan alami tanaman.",
+  "seasonTeaser": "",
+  "storySummary": "Dion membuka pembuktian mitos melati dan Kuntilanak. Bersama Dr. Maya, mereka menjelaskan senyawa volatil melati yang menguap di malam hari. Di akhir episode, sensor kimia mereka menemukan lonjakan aroma misterius di kebun kosong tanpa tanaman.",
+  "narration": "Wangi melati di malam hari ternyata bukan tanda hadirnya Kuntilanak! Banyak dari kita tumbuh dengan ketakutan saat mencium aroma manis melati tiba-tiba menyengat di kegelapan. Secara biologis, melati putih atau Jasminum sambac melepaskan senyawa volatil paling tinggi di malam hari. Mengapa? Karena penyerbuk utamanya adalah ngengat nokturnal yang aktif berburu di kegelapan! Bunga melati memproduksi benzyl acetate dan linalool yang mencapai puncak penguapan saat suhu udara malam menurun dan kelembapan meningkat. Inilah sebabnya wangi melati terasa mendadak menusuk hidung, meski bunganya berada belasan meter jauhnya dan tidak terlihat mata. Namun, bagaimana jika kamu mencium wangi melati tajam di kebun kosong tanpa ada satu pun pohon melati di sekitarmu? Menurut kamu, dari mana asal aroma misterius itu? Saat Dion memeriksa sumber aroma di tengah kebun gelap, sensor kimia milik Dr. Maya mendadak mendeteksi lonjakan konsentrasi gas yang sangat tidak wajar di udara kosong!",
+  "wordCount": 142,
+  "targetDurationSeconds": {
+    "min": 60,
+    "estimated": 66
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "heading": "KEBUN BELAKANG - MALAM",
+      "narration": "Wangi melati di malam hari ternyata bukan tanda hadirnya Kuntilanak! Banyak dari kita tumbuh dengan ketakutan saat mencium aroma manis melati tiba-tiba menyengat di kegelapan.",
+      "visualPrompt": "A young Indonesian man Dion wearing glasses and a navy jacket stands in a dark garden at night holding a flashlight, surrounded by ambient dim lighting, vertical 9:16 format.",
+      "searchQuery": "man flashlight night garden outdoor",
+      "mood": "mysterious"
+    },
+    {
+      "id": 2,
+      "heading": "LABORATORIUM BOTANI - HARI",
+      "narration": "Secara biologis, melati putih atau Jasminum sambac melepaskan senyawa volatil paling tinggi di malam hari. Mengapa? Karena penyerbuk utamanya adalah ngengat nokturnal yang aktif berburu di kegelapan!",
+      "visualPrompt": "Close up of vibrant white Jasminum sambac flowers with water droplets, in a bright modern botany lab background, extreme detail, 9:16 vertical orientation.",
+      "searchQuery": "jasminum sambac white flower macro lab",
+      "mood": "educational"
+    },
+    {
+      "id": 3,
+      "heading": "LABORATORIUM BOTANI - HARI",
+      "narration": "Bunga melati memproduksi benzyl acetate dan linalool yang mencapai puncak penguapan saat suhu udara malam menurun dan kelembapan meningkat.",
+      "visualPrompt": "Dr. Maya, an Indonesian female scientist in a white lab coat, pointing at a digital screen displaying chemical molecular structures of benzyl acetate, 9:16 vertical format.",
+      "searchQuery": "female scientist showing chemical structure screen",
+      "mood": "scientific"
+    },
+    {
+      "id": 4,
+      "heading": "KEBUN LINGKUNGAN - MALAM",
+      "narration": "Inilah sebabnya wangi melati terasa mendadak menusuk hidung, meski bunganya berada belasan meter jauhnya dan tidak terlihat mata.",
+      "visualPrompt": "Cinematic wide portrait shot of a night breeze blowing through suburban trees under moonlight, faint misty air effect, 9:16 aspect ratio.",
+      "searchQuery": "night breeze fog trees moonlight portrait",
+      "mood": "atmospheric"
+    },
+    {
+      "id": 5,
+      "heading": "KEBUN KOSONG - MALAM",
+      "narration": "Namun, bagaimana jika kamu mencium wangi melati tajam di kebun kosong tanpa ada satu pun pohon melati di sekitarmu? Menurut kamu, dari mana asal aroma misterius itu?",
+      "visualPrompt": "Dion looking around in confusion in a completely empty grassy yard at night, no flowers visible, night atmosphere, 9:16 vertical frame.",
+      "searchQuery": "man confused night empty yard dark",
+      "mood": "curious"
+    },
+    {
+      "id": 6,
+      "heading": "KEBUN KOSONG - MALAM",
+      "narration": "Saat Dion memeriksa sumber aroma di tengah kebun gelap, sensor kimia milik Dr. Maya mendadak mendeteksi lonjakan konsentrasi gas yang sangat tidak wajar di udara kosong!",
+      "visualPrompt": "Close up of a hand-held electronic chemical sensor device glowing red with high concentration warning spikes in a dark outdoor garden, 9:16 portrait style.",
+      "searchQuery": "handheld gas detector sensor warning red light night",
+      "mood": "tense"
+    }
+  ],
+  "characters": [
+    {
+      "id": "char-01",
+      "name": "Dion",
+      "role": "Host & Edukator Sains",
+      "motivation": "Meluruskan mitos salah kaprah di masyarakat melalui pendekatan sains yang mudah dipahami.",
+      "personality": "Kritis, ramah, komunikatif, dan memiliki rasa ingin tahu tinggi.",
+      "secret": "Dahulu pernah percaya mitos ini sebelum mempelajari ilmu sains penciuman.",
+      "visualBible": "Pria Indonesia usia 28 tahun, rambut hitam pendek rapi, memakai kacamata frame hitam, mengenakan jaket kasual biru navy di atas kaos putih."
+    },
+    {
+      "id": "char-02",
+      "name": "Dr. Maya",
+      "role": "Pakar Botani & Kimia Bahan Alam",
+      "motivation": "Mengenalkan keajaiban biologi flora Nusantara kepada publik.",
+      "personality": "Cerdas, tenang, sistematis, dan tegas dalam menjelaskan data ilmiah.",
+      "secret": "Memiliki koleksi spesies melati langka dari seluruh Nusantara di laboratoriumnya.",
+      "visualBible": "Wanita Indonesia usia 32 tahun, rambut hitam diikat rapi ke belakang, mengenakan jas laboratorium putih di atas kemeja linen krem."
+    }
+  ],
+  "continuityUpdate": {
+    "canonEvents": [
+      "Dion dan Dr. Maya mengukur kadar senyawa volatil melati di malam hari.",
+      "Sensor kimia menemukan lonjakan gas aroma melati di area tanpa tanaman."
+    ],
+    "characterStates": [
+      {
+        "characterId": "char-01",
+        "state": "Terkejut membaca angka sensor kimia di kebun gelap."
+      },
+      {
+        "characterId": "char-02",
+        "state": "Fokus menganalisis data kromatografi udara."
+      }
+    ],
+    "unresolvedThreads": [
+      "Sumber aroma melati pekat di udara kosong tanpa pohon melati."
+    ],
+    "resolvedThreads": []
+  }
+}

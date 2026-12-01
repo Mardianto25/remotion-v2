@@ -23,7 +23,8 @@
     {
       "episodeNumber": 1,
       "title": "Misteri Wangi Malam Hari",
-      "status": "not_started"
+      "status": "script_ready",
+      "sceneCount": 6
     },
     {
       "episodeNumber": 2,
@@ -41,5 +42,5 @@
       "status": "not_started"
     }
   ],
-  "updatedAt": "2026-12-01T23:51:31.222Z"
+  "updatedAt": "2026-12-01T23:52:53.448Z"
 }
