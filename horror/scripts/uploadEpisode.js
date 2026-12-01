@@ -78,8 +78,26 @@ if (state.videoId && uploadMode === "retry_thumbnail") {
 
 const hashtags = Array.isArray(metadata.hashtags) ? metadata.hashtags : [];
 const description = [metadata.description || "", "", ...hashtags, "#Shorts"].join("\n").slice(0, 4900);
-// Schedule publication exactly 24 hours after this upload workflow starts the YouTube insert.
-const scheduledPublishAt = new Date(Date.now() + 24 * 60 * 60 * 1000).toISOString();
+// Manual mode honors the requested WIB timestamp; scheduler retains the safe +24h default.
+const publicationMode = String(process.env.YOUTUBE_PUBLICATION_MODE || "scheduler").toLowerCase();
+if (!["manual", "scheduler"].includes(publicationMode)) {
+  throw new Error("YOUTUBE_PUBLICATION_MODE harus manual atau scheduler.");
+}
+let scheduledPublishAt;
+if (publicationMode === "manual") {
+  const requested = String(process.env.YOUTUBE_PUBLISH_AT || "").trim();
+  if (!requested || !/(Z|[+-]\\d{2}:\\d{2})$/.test(requested)) {
+    throw new Error("Mode manual wajib mengisi YOUTUBE_PUBLISH_AT dengan ISO 8601 dan timezone, contoh 2026-12-02T20:30:00+07:00.");
+  }
+  const publishDate = new Date(requested);
+  if (Number.isNaN(publishDate.getTime())) throw new Error("Format YOUTUBE_PUBLISH_AT tidak valid.");
+  if (publishDate.getTime() < Date.now() + 10 * 60 * 1000) {
+    throw new Error("Waktu tayang manual harus minimal 10 menit dari sekarang agar YouTube sempat memproses jadwal.");
+  }
+  scheduledPublishAt = publishDate.toISOString();
+} else {
+  scheduledPublishAt = new Date(Date.now() + 24 * 60 * 60 * 1000).toISOString();
+}
 console.log("[youtube] Video dijadwalkan tayang pada: " + scheduledPublishAt);
 const { data } = await youtube.videos.insert({
   part: ["snippet", "status"],
