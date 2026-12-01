@@ -1,8 +1,8 @@
 {
   "enabled": false,
   "timezone": "Asia/Jakarta",
-  "dailyUploadLimit": 1,
-  "publishTimesWib": ["19:00"],
+  "dailyUploadLimit": 2,
+  "publishTimesWib": ["10:00", "19:00"],
   "visualStyle": "cinematic-3d",
   "cloudflareAccount": "v2",
   "targetChannel": "RC",
