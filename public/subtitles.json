@@ -1,74 +1,138 @@
 [
   {
     "start": 0,
-    "end": 2.8,
-    "text": "Laki-laki ini nggak banyak ngomong,",
-    "keyword": "silent man, back view",
-    "imagePrompt": "Photorealistic live-action cinema still, a man seen from the back sitting quietly alone in a dimly lit room, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, 9:16 vertical.",
-    "image": "images/video-2026-11-30_08-56-34-790Z/scene-001-1796028994793-7128.png"
+    "end": 3.4,
+    "text": "Segala yang datang dari Allah, itu tidak mungkin buruk.",
+    "keyword": "divine light",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, a soft divine light breaking through dark clouds over a serene landscape, peaceful atmosphere, vertical 9:16",
+    "image": "images/video-2026-12-01_00-39-44-141Z/scene-001-1796085584151-7969.png"
   },
   {
-    "start": 2.8,
-    "end": 5.1,
-    "text": "jadi dia enggak perlu memaksa ngomong.",
-    "keyword": "quiet man, thoughtful pose",
-    "imagePrompt": "Photorealistic live-action cinema still, close-up of a man's hands resting in silence, thoughtful atmosphere, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, 9:16 vertical.",
-    "image": "images/video-2026-11-30_08-56-34-790Z/scene-002-1796028997616-5159.png"
+    "start": 4.1,
+    "end": 9.9,
+    "text": "Kadang-kadang ada keinginan kita yang kita ingin inginkan menurut Allah itu belum baik untuk kita.",
+    "keyword": "unfulfilled desire",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, an open empty diary on a wooden desk with a single pen, warm morning light, vertical 9:16",
+    "image": "images/video-2026-12-01_00-39-44-141Z/scene-002-1796085595816-6853.png"
   },
   {
-    "start": 5.1,
-    "end": 8,
-    "text": "Memang laki-laki ini dari kecil selalu kena salah.",
-    "keyword": "childhood, mistake concept",
-    "imagePrompt": "Photorealistic live-action cinema still, an old vintage wooden desk with a scratched surface and chalk marks, symbolizing childhood errors, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, 9:16 vertical.",
-    "image": "images/video-2026-11-30_08-56-34-790Z/scene-003-1796029017089-5495.png"
+    "start": 11,
+    "end": 18.9,
+    "text": "Nah, sifat manusia ketika diberikan oleh Allah keputusan yang terbaik, kadang-kadang ada sifat dalam hatinya yang gejolak belum bisa menerima.",
+    "keyword": "inner turmoil",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, a stormy ocean wave crashing against dark rocks under a cloudy sky, turbulent water, vertical 9:16",
+    "image": "images/video-2026-12-01_00-39-44-141Z/scene-003-1796085601072-2112.png"
   },
   {
-    "start": 8,
-    "end": 11.8,
-    "text": "Waktu kecil disalahkan ibu,",
-    "keyword": "mother scolding child, silhouette",
-    "imagePrompt": "Photorealistic live-action cinema still, silhouette of a mother standing over a young boy indoors, strict atmosphere, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, 9:16 vertical.",
-    "image": "images/video-2026-11-30_08-56-34-790Z/scene-004-1796029020187-7812.png"
+    "start": 20,
+    "end": 21.5,
+    "text": "Ada gejolak di hatinya.",
+    "keyword": "heart conflict",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, ripples disturbing the calm surface of a dark pond, solitary drop hitting the water, vertical 9:16",
+    "image": "images/video-2026-12-01_00-39-44-141Z/scene-004-1796085614769-7842.png"
   },
   {
-    "start": 11.8,
-    "end": 14.7,
-    "text": "di sekolah disalahkan guru,",
-    "keyword": "school classroom, blackboard",
-    "imagePrompt": "Photorealistic live-action cinema still, an empty traditional classroom with a green chalkboard and wooden desks, natural light streaming through a window, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, 9:16 vertical.",
-    "image": "images/video-2026-11-30_08-56-34-790Z/scene-005-1796029022465-4424.png"
+    "start": 22.1,
+    "end": 24.5,
+    "text": "Dalam keadaan demikian kata Quran kutiba alaikumul qital.",
+    "keyword": "holy quran",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, an ancient closed leather-bound book resting on a rustic wooden table, soft dramatic side lighting, vertical 9:16",
+    "image": "images/video-2026-12-01_00-39-44-141Z/scene-005-1796085618920-9413.png"
   },
   {
-    "start": 14.7,
-    "end": 17.8,
-    "text": "di kantor disalahkan atasan.",
-    "keyword": "office desk, gloomy atmosphere",
-    "imagePrompt": "Photorealistic live-action cinema still, a corporate office desk with paperwork and a desk lamp lit in a dim room, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, 9:16 vertical.",
-    "image": "images/video-2026-11-30_08-56-34-790Z/scene-006-1796029035827-9435.png"
+    "start": 25.2,
+    "end": 32.1,
+    "text": "Kalau anda merasakan sesuatu sedang ada gejolak di jiwa, sulit menerima ketetapan Allah, maka perangi perasaan-perasaan buruk itu. Walaupun itu sulit.",
+    "keyword": "struggle against adversity",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, a sturdy weathered wooden door standing firm against strong wind and dust, dramatic shadows, vertical 9:16",
+    "image": "images/video-2026-12-01_00-39-44-141Z/scene-006-1796085621698-3802.png"
   },
   {
-    "start": 17.8,
-    "end": 21.1,
-    "text": "Sudah menikah disalahkan istri.",
-    "keyword": "empty living room, marriage tension",
-    "imagePrompt": "Photorealistic live-action cinema still, a dimly lit living room interior with two empty chairs facing opposite directions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, 9:16 vertical.",
-    "image": "images/video-2026-11-30_08-56-34-790Z/scene-007-1796029037992-6105.png"
+    "start": 32.4,
+    "end": 34.3,
+    "text": "Walaupun itu sulit.",
+    "keyword": "difficult trial",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, a heavy iron chain resting on rough grey stone, cold atmosphere, vertical 9:16",
+    "image": "images/video-2026-12-01_00-39-44-141Z/scene-007-1796085624193-7578.png"
   },
   {
-    "start": 21.1,
-    "end": 25.7,
-    "text": "Laki-laki itu lebih banyak diam, makanya banyak orang katakan laki-laki itu enggak bicara.",
-    "keyword": "silent man, looking down",
-    "imagePrompt": "Photorealistic live-action cinema still, a man sitting alone with head bowed down in a quiet room, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, 9:16 vertical.",
-    "image": "images/video-2026-11-30_08-56-34-790Z/scene-008-1796029051674-166.png"
+    "start": 34.5,
+    "end": 35.7,
+    "text": "Jangan berprasangka buruk kepada Allah.",
+    "keyword": "trust in god",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, a single green sprout emerging through a crack in dry arid earth, hopeful symbol, vertical 9:16",
+    "image": "images/video-2026-12-01_00-39-44-141Z/scene-008-1796085626064-3645.png"
   },
   {
-    "start": 25.7,
-    "end": 27.702812,
-    "text": "Langsung mati aja.",
-    "keyword": "darkness, finality",
-    "imagePrompt": "Photorealistic live-action cinema still, a dark empty hallway with a single beam of light at the end, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, 9:16 vertical.",
-    "image": "images/video-2026-11-30_08-56-34-790Z/scene-009-1796029054156-2696.png"
+    "start": 36.2,
+    "end": 37.5,
+    "text": "Ayat yang indahnya, perhatikan kalimatnya.",
+    "keyword": "holy verses",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, intricate golden geometric patterns carved on an old wooden wall, soft ambient glow, vertical 9:16",
+    "image": "images/video-2026-12-01_00-39-44-141Z/scene-009-1796085628012-7398.png"
+  },
+  {
+    "start": 38.2,
+    "end": 43.4,
+    "text": "Boleh jadi anda tidak menyukai sesuatu padahal itu baik bagimu.",
+    "keyword": "hidden blessing",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, a dark forest path illuminated by a sudden beam of warm sunlight breaking through the canopy, vertical 9:16",
+    "image": "images/video-2026-12-01_00-39-44-141Z/scene-010-1796085629918-3485.png"
+  },
+  {
+    "start": 44.3,
+    "end": 49.8,
+    "text": "Boleh jadi anda tidak menyukai sesuatu di balik itu ada kebaikan-kebaikan besar yang Allah sedang rencanakan.",
+    "keyword": "divine plan",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, a vintage brass pocket watch lying open on a worn leather surface, soft warm light, vertical 9:16",
+    "image": "images/video-2026-12-01_00-39-44-141Z/scene-011-1796085631944-977.png"
+  },
+  {
+    "start": 51.3,
+    "end": 53.5,
+    "text": "Karena pikiran kita pendek, maunya sekarang saja.",
+    "keyword": "limited human perspective",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, an hourglass with sand slowly flowing down, wooden frame, soft shallow depth of field, vertical 9:16",
+    "image": "images/video-2026-12-01_00-39-44-141Z/scene-012-1796085633728-940.png"
+  },
+  {
+    "start": 54,
+    "end": 56.5,
+    "text": "Tapi subhanallah, Allah sangat panjang tidak ada batasnya.",
+    "keyword": "infinite eternity",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, a vast starry night sky viewed from a calm mountain ridge, deep blue cosmos, vertical 9:16",
+    "image": "images/video-2026-12-01_00-39-44-141Z/scene-013-1796085636504-6641.png"
+  },
+  {
+    "start": 56.8,
+    "end": 61.1,
+    "text": "Allah memberikan maslahat sampai kamu meninggal, ini maslahatnya, kamu berpikir sekarang saja.",
+    "keyword": "life journey",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, a winding rustic dirt path stretching toward a distant horizon under a soft twilight sky, vertical 9:16",
+    "image": "images/video-2026-12-01_00-39-44-141Z/scene-014-1796085639280-8248.png"
+  },
+  {
+    "start": 62.5,
+    "end": 64.4,
+    "text": "Sedangkan boleh jadi di balik yang kita sukai",
+    "keyword": "deceptive appearance",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, a red blooming flower with sharp hidden thorns on its stem, macro shot, natural lighting, vertical 9:16",
+    "image": "images/video-2026-12-01_00-39-44-141Z/scene-015-1796085642148-2911.png"
+  },
+  {
+    "start": 67.2,
+    "end": 71.2,
+    "text": "ada keburukan yang sedang menunggu kita di depan ini, kamu tidak tahu. Apa logikanya?",
+    "keyword": "impending danger",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, misty fog rolling over a dark quiet forest edge at dusk, mysterious atmosphere, vertical 9:16",
+    "image": "images/video-2026-12-01_00-39-44-141Z/scene-016-1796085643859-9714.png"
+  },
+  {
+    "start": 72.5,
+    "end": 85.449433,
+    "text": "Allah tahu masa depannya akan terjadi menimpa kita sedangkan kalian tidak bisa membaca masa depan.",
+    "keyword": "future unknown",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, an old antique compass resting on an aged parchment map, warm directional light, vertical 9:16",
+    "image": "images/video-2026-12-01_00-39-44-141Z/scene-017-1796085645928-4884.png"
   }
 ]
