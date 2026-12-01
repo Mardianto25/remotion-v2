@@ -48,7 +48,7 @@ jobs:
               throw new Error('Folder kandidat belum tersedia. Jalankan AI Topic Researcher terlebih dahulu.');
             }
             const batchFiles = fs.readdirSync(candidateDir)
-              .filter(name => /^\\d{8}\\.json$/.test(name))
+              .filter(name => /^\d{8}\\.json$/.test(name))
               .sort((a, b) => b.localeCompare(a));
             let selectedBatch;
             let selectedFile;
@@ -72,14 +72,14 @@ jobs:
             const candidate = selectedBatch.candidates[candidateIndex];
             if (!candidate) throw new Error(`Kandidat nomor ${candidateNumber} tidak ditemukan pada batch terbaru.`);
             const candidateId = candidate.candidateId;
-            const match = /^RC-(\\d{8})-(\\d{2})$/.exec(candidateId || '');
+            const match = /^RC-(\d{8})-(\d{2})$/.exec(candidateId || '');
             if (!match || match[1] !== selectedFile.split('/').pop().replace('.json', '')) {
               throw new Error('Candidate ID tidak sesuai dengan file batch riset.');
             }
             const batch = selectedBatch;
             const file = selectedFile;
             if (!['1','4','6','8','10','12'].includes(process.env.EPISODE_COUNT)) throw new Error('Jumlah episode tidak valid.');
-            const slug = candidate.title.normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0,80).replace(/-+$/g,'');
+            const slug = candidate.title.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0,80).replace(/-+$/g,'');
             if (!slug) throw new Error('Judul tidak dapat dijadikan Series ID.');
             const seriesId = 'short-' + slug;
             const { owner, repo } = context.repo;
