@@ -1,12 +1,12 @@
 {
-  "enabled": true,
+  "enabled": false,
   "timezone": "Asia/Jakarta",
   "dailyUploadLimit": 2,
   "publishTimesWib": [
     "10:00",
     "19:00"
   ],
-  "visualStyle": "photorealistic",
+  "visualStyle": "cinematic-3d",
   "cloudflareAccount": "v2",
   "targetChannel": "RC",
   "uploadMode": "new_video",
