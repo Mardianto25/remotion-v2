@@ -3,11 +3,11 @@ on:
   workflow_dispatch:
     inputs:
       episode_count:
-        description: Tentukan panjang alur cerita serial
+        description: Pilih jumlah episode (1 untuk cerita tunggal, 4-12 untuk serial)
         required: true
         default: "8"
         type: choice
-        options: ["4", "6", "8", "10", "12"]
+        options: ["1", "4", "6", "8", "10", "12"]
       series_title:
         description: Judul serial yang akan digunakan
         required: true
