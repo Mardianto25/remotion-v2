@@ -41,7 +41,7 @@ export async function planSeason(concept, options = {}) {
     "Setiap naskah episode adalah video " + (format === "long" ? "Long Video landscape 16:9 berdurasi sekitar " + durationMinutes + " menit, " + minWords + "-" + maxWords + " kata" : "YouTube Shorts portrait 9:16 dengan durasi minimal 60 detik. Gunakan jumlah kata yang wajar sesuai alur cerita; targetkan sekurangnya 100 kata sebagai perkiraan awal, tetapi jangan memanjangkan narasi secara artifisial. Durasi aktual mengikuti audio TTS, dan harus minimal 60 detik. Gunakan 6-8 scene.") + ". Gabungan scenes[].narration harus sama persis dengan narration utama. Tiap scene wajib memiliki id berurutan, heading, narration verbatim, visualPrompt berbahasa Inggris dengan karakter/lokasi konsisten, searchQuery, dan mood. Jangan mengorbankan jumlah kata atau scene demi memperpendek cerita.",
     "RETENTION DAN ENDING WAJIB: " + (episodeCount === 1 ? "Season satu episode harus menjadi cerita mandiri dengan konflik utama dan payoff yang tuntas; jangan membuat cliffhanger yang bergantung pada episode berikutnya." : "Episode 1 sampai " + (episodeCount - 1) + " TIDAK BOLEH berakhir hanya dengan tokoh termenung, berjalan pergi, suasana sedih, layar gelap, atau kalimat refleksi. Setiap episode non-finale wajib memiliki cliffhanger konkret: kejadian baru, ancaman, keputusan, pengungkapan rahasia, kedatangan seseorang, pesan/bukti tak terduga, atau konsekuensi yang langsung mengubah situasi. Kejadian tersebut harus muncul secara nyata di NARASI SCENE TERAKHIR dan divisualisasikan secara spesifik di visualPrompt scene terakhir. Jangan hanya menulis cliffhanger di metadata sementara scene terakhir tidak memperlihatkannya."),
     "Cliffhanger harus relevan dengan konflik dan genre, masuk akal berdasarkan kejadian sebelumnya, tidak terasa dipaksakan, serta membuka pertanyaan spesifik yang membuat penonton ingin menonton episode selanjutnya. Kalimat terakhir episode non-finale harus menjadi kejutan atau ancaman yang jelas, bukan CTA, bukan rangkuman moral, dan bukan sekadar 'bersambung'. Field cliffhanger harus menjelaskan kejadian yang benar-benar terjadi di scene terakhir dan nextEpisodeQuestion harus berisi pertanyaan yang timbul dari kejadian itu.",
-    "KONTINUITAS WAJIB ANTAR-EPISODE: episode N+1 harus dimulai tepat dari situasi yang ditinggalkan episode N. Jangan melompat waktu, lokasi, konflik, atau kondisi karakter tanpa transisi yang dijelaskan di narasi. Scene pertama episode berikutnya harus memperlihatkan respons langsung terhadap kejadian cliffhanger sebelumnya sebelum masuk ke aktivitas/konflik baru. Jika episode sebelumnya berakhir dengan pintu didobrak dan antagonis datang membawa surat, episode berikutnya harus membuka dengan konfrontasi yang sama di lokasi dan waktu yang sama; jangan langsung melompat ke negosiasi/aktivitas lain. Pertahankan siapa hadir, posisi tokoh, benda yang sedang dipegang, kondisi tempat, ancaman, dan pertanyaan yang belum terjawab. Jangan mengulang cliffhanger sebagai ringkasan; lanjutkan aksinya. Setiap episode mulai nomor 2 wajib mengisi continuityBridge: previousEpisodeEnding (ringkasan kejadian terakhir episode sebelumnya), openingContinuation (aksi langsung yang melanjutkan adegan terakhir), timeAndLocation (waktu/lokasi pembuka yang konsisten), characterStatesAtOpening (kondisi tokoh yang hadir), carriedElements (benda/fakta/ancaman yang harus terbawa), unresolvedQuestion (pertanyaan yang harus mulai dijawab). Scene pertama harus mencerminkan openingContinuation dan tidak boleh bertentangan dengan field tersebut.",
+    "KONTINUITAS WAJIB ANTAR-EPISODE: episode N+1 harus memiliki hubungan sebab-akibat yang jelas dengan akhir episode N. Utamakan membuka episode berikutnya dari aksi atau konsekuensi cliffhanger sebelumnya. Jangan mengabaikan ancaman, karakter, benda penting, kondisi fisik, atau pertanyaan yang belum terjawab. Perpindahan waktu atau lokasi DIPERBOLEHKAN hanya jika memang dibutuhkan cerita dan dijelaskan secara eksplisit melalui transisi yang masuk akal; jangan memaksakan waktu/lokasi identik jika merusak logika cerita. Scene pertama harus menunjukkan kelanjutan atau konsekuensi langsung yang dapat dipahami penonton, bukan sekadar mengulang ringkasan cliffhanger. Pertahankan konsistensi siapa hadir, kondisi karakter, benda/ancaman yang terbawa, dan fakta canon. Setiap episode mulai nomor 2 wajib mengisi continuityBridge: previousEpisodeEnding (kejadian terakhir episode sebelumnya), openingContinuation (aksi/konsekuensi yang menghubungkan akhir sebelumnya dengan pembuka sekarang), timeAndLocation (waktu/lokasi pembuka dan alasan perpindahan jika berubah), characterStatesAtOpening (kondisi tokoh yang hadir), carriedElements (benda/fakta/ancaman yang terbawa), unresolvedQuestion (pertanyaan dari cliffhanger sebelumnya yang mulai ditangani). Scene pertama harus mencerminkan bridge ini dan tidak boleh bertentangan dengannya.",
     "Variasikan tipe cliffhanger sepanjang season dan jangan mengulang tipe yang sama berturut-turut. Bangun eskalasi; setiap ending harus meningkatkan taruhan atau mengubah pemahaman penonton. Episode terakhir (episode " + episodeCount + ") WAJIB menyelesaikan konflik utama dan membayar janji cerita season secara emosional/logis. Jangan menggantung konflik utama pada finale. Finale boleh memiliki teaser season berikutnya, tetapi harus opsional dan tidak mengurangi rasa tuntas.",
 
     "Series bible harus mencatat: logline, premis, janji cerita kepada penonton, sudut pandang, tone, konflik utama, payoff akhir, aturan dunia bila relevan, batas kemampuan tokoh, dan arc season.",
@@ -186,11 +186,16 @@ export async function planSeason(concept, options = {}) {
       };
     });
     const auditPrompt = [
-      "Anda adalah continuity supervisor. Audit transisi setiap pasangan episode berikut secara ketat.",
-      "PASS hanya jika opening episode berikutnya benar-benar melanjutkan kejadian terakhir episode sebelumnya secara kausal dan visual. Waktu, lokasi, karakter yang hadir, posisi, benda yang dibawa, ancaman dan kondisi fisik harus konsisten atau perubahan harus dijelaskan dengan transisi yang terlihat.",
-      "FAIL jika episode baru melompat ke aktivitas/lokasi/waktu baru sebelum cliffhanger sebelumnya ditangani, mengabaikan karakter/objek penting, atau hanya mengulang ringkasan tanpa melanjutkan aksi.",
-      "Nilai setiap transisi. JSON valid saja: {\"transitions\":[{\"fromEpisode\":1,\"toEpisode\":2,\"score\":0,\"pass\":false,\"issues\":[\"...\"],\"fix\":\"...\"}]}",
-      "Transisi yang tidak jelas atau ada kontradiksi wajib pass=false. Jangan memberi PASS hanya karena karakter dan tema sama.",
+      "Anda adalah continuity supervisor profesional. Audit SATU PER SATU semua transisi episode berdasarkan data yang diberikan.",
+      "Tujuan audit adalah mendeteksi putusnya sebab-akibat cerita, bukan menuntut semua episode berlangsung pada menit/lokasi yang sama.",
+      "PASS jika pembuka episode berikutnya secara masuk akal meneruskan aksi atau konsekuensi akhir episode sebelumnya, dan tidak bertentangan dengan fakta canon.",
+      "FAIL hanya untuk masalah MATERIAL: cliffhanger/ancaman penting diabaikan; karakter atau benda penting hilang tanpa penjelasan; kondisi tokoh/lokasi bertentangan; episode melompat ke konflik baru sebelum konsekuensi sebelumnya ditangani; atau continuityBridge menjanjikan kejadian yang tidak tampak di openingScene.",
+      "Perpindahan waktu/lokasi BOLEH dan bukan otomatis kesalahan jika bridge atau narasi menjelaskan transisi dan hubungan sebab-akibat tetap jelas. Jangan menuntut lokasi/waktu identik secara kaku.",
+      "Bedakan kesalahan material dan catatan minor. Masukkan hanya kesalahan yang benar-benar memutus kontinuitas ke criticalIssues. Catatan minor/opsional masuk warnings dan TIDAK menggagalkan transisi. Jangan mengarang masalah demi mengisi daftar.",
+      "Skor 0-100: 85-100 sangat konsisten; 70-84 ada kelemahan minor tetapi masih dapat diikuti; di bawah 70 terdapat putus kontinuitas material. PASS harus true jika score minimal 80 dan criticalIssues kosong.",
+      "Keluarkan SATU objek JSON valid tanpa markdown dengan jumlah transitions tepat sama dengan input. Setiap item wajib memiliki fromEpisode, toEpisode, score (angka), pass (boolean), criticalIssues (array string), warnings (array string), dan fix (string; kosong jika tidak ada perbaikan). Jika tidak ada masalah, gunakan array kosong, bukan string kosong.",
+      "Jika FAIL, criticalIssues wajib berisi alasan spesifik yang merujuk pada detail previousEnding, bridge, atau openingScene. Jangan memberi PASS hanya karena karakter dan tema sama.",
+      "JSON schema contoh: {\"transitions\":[{\"fromEpisode\":1,\"toEpisode\":2,\"score\":92,\"pass\":true,\"criticalIssues\":[],\"warnings\":[],\"fix\":\"\"}]}",
       "TRANSITIONS:\n" + JSON.stringify(continuityInput, null, 2)
     ].join("\n");
     const auditResponse = await generateGeminiContent(
@@ -200,17 +205,29 @@ export async function planSeason(concept, options = {}) {
         validateResponse: candidate => {
           const result = parseJson(candidate.text);
           if (!Array.isArray(result.transitions) || result.transitions.length !== episodeCount - 1) {
-            throw new Error("Continuity audit tidak memeriksa semua transisi episode.");
+            throw new Error("Continuity audit tidak memeriksa semua transisi episode: diharapkan " +
+              (episodeCount - 1) + ", diterima " +
+              (Array.isArray(result.transitions) ? result.transitions.length : "format transitions tidak valid") + ".");
           }
+          const messages = value => Array.isArray(value)
+            ? value.map(entry => typeof entry === "string" ? entry : JSON.stringify(entry)).filter(Boolean)
+            : (typeof value === "string" && value.trim() ? [value.trim()] : []);
           const invalid = result.transitions.filter(item =>
-            item.pass !== true || Number(item.score) < 85 || (item.issues || []).length
+            item.pass !== true || !Number.isFinite(Number(item.score)) || Number(item.score) < 80 ||
+            messages(item.criticalIssues).length > 0
           );
           if (invalid.length) {
-            const detail = invalid.map(item =>
-              "Episode " + item.fromEpisode + " -> " + item.toEpisode +
-              ": " + (Array.isArray(item.issues) ? item.issues.join("; ") : "tidak lolos audit") +
-              (item.fix ? " | Saran: " + item.fix : "")
-            ).join(" || ");
+            const detail = invalid.map(item => {
+              const critical = messages(item.criticalIssues);
+              const reasons = critical.length ? critical : messages(item.issues);
+              const warnings = messages(item.warnings);
+              return "Episode " + (item.fromEpisode ?? "?") + " -> " + (item.toEpisode ?? "?") +
+                " (skor " + (Number.isFinite(Number(item.score)) ? item.score : "tidak valid") +
+                ", pass=" + String(item.pass) + "): " +
+                (reasons.length ? reasons.join("; ") : (item.summary || item.reason || "Auditor menandai FAIL tanpa alasan spesifik.")) +
+                (warnings.length ? " | Catatan: " + warnings.join("; ") : "") +
+                (item.fix ? " | Saran: " + item.fix : "");
+            }).join(" || ");
             throw new Error("Continuity audit gagal pada " + invalid.length + " transisi. " + detail);
           }
         }
@@ -220,9 +237,23 @@ export async function planSeason(concept, options = {}) {
     if (!Array.isArray(audit.transitions) || audit.transitions.length !== episodeCount - 1) {
       throw new Error("Continuity audit tidak memeriksa semua transisi episode. Season plan tidak disimpan.");
     }
-    const failed = audit.transitions.filter(item => item.pass !== true || Number(item.score) < 85 || (item.issues || []).length);
+    const failed = audit.transitions.filter(item => item.pass !== true || !Number.isFinite(Number(item.score)) ||
+      Number(item.score) < 80 || (Array.isArray(item.criticalIssues) && item.criticalIssues.length > 0));
     if (failed.length) {
-      const detail = failed.map(item => "Episode " + item.fromEpisode + " -> " + item.toEpisode + ": " + (item.issues || []).join("; ") + (item.fix ? " | Perbaikan: " + item.fix : "")).join(" || ");
+      const describe = value => Array.isArray(value)
+        ? value.map(entry => typeof entry === "string" ? entry : JSON.stringify(entry)).filter(Boolean)
+        : (typeof value === "string" && value.trim() ? [value.trim()] : []);
+      const detail = failed.map(item => {
+        const critical = describe(item.criticalIssues);
+        const reasons = critical.length ? critical : describe(item.issues);
+        const warnings = describe(item.warnings);
+        return "Episode " + (item.fromEpisode ?? "?") + " -> " + (item.toEpisode ?? "?") +
+          " (skor " + (Number.isFinite(Number(item.score)) ? item.score : "tidak valid") +
+          ", pass=" + String(item.pass) + "): " +
+          (reasons.length ? reasons.join("; ") : (item.summary || item.reason || "Gagal tanpa alasan spesifik dari auditor.")) +
+          (warnings.length ? " | Catatan: " + warnings.join("; ") : "") +
+          (item.fix ? " | Perbaikan: " + item.fix : "");
+      }).join(" || ");
       throw new Error("Continuity audit gagal. Season plan tidak disimpan agar cerita tidak terputus. " + detail);
     }
     plan.continuityAudit = { passed: true, transitions: audit.transitions, reviewedAt: new Date().toISOString() };
