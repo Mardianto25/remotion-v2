@@ -1,7 +1,7 @@
 name: 00C - SHORT | Approve RC Topic From Title UI
 on:
   issues:
-    types: [opened]
+    types: [opened, reopened]
 permissions:
   actions: write
   contents: write
@@ -23,7 +23,7 @@ jobs:
           script: |
             const fs = require('fs');
             const issue = context.payload.issue;
-            const marker = /<!-- rc-topic-approval batch=(\\d{8}) candidate=(RC-\\d{8}-\\d{2}) episodes=(1|4|6|8|10|12) -->/.exec(issue.body || '');
+            const marker = /<!-- rc-topic-approval batch=(\d{8}) candidate=(RC-\d{8}-\d{2}) episodes=(1|4|6|8|10|12) -->/.exec(issue.body || '');
             if (!marker) throw new Error('Metadata approval tidak valid.');
             const [, batchDate, candidateId, episodeCount] = marker;
             if (!candidateId.startsWith('RC-' + batchDate + '-')) throw new Error('Candidate ID tidak sesuai dengan tanggal batch.');
@@ -33,9 +33,9 @@ jobs:
             if (batch.channel !== 'RC' || batch.approvalRequired !== true || batch.status !== 'pending_approval') throw new Error('Batch RC tidak lagi menunggu approval.');
             const candidate = (batch.candidates || []).find(c => c.candidateId === candidateId);
             if (!candidate || candidate.status !== 'pending_approval') throw new Error('Kandidat tidak ditemukan atau sudah diproses.');
-            const submittedTitle = issue.title.replace(/^\\[RC-TOPIC-APPROVAL\\]\\s*/, '').trim();
+            const submittedTitle = issue.title.replace(/^\[RC-TOPIC-APPROVAL\]\s*/, '').trim();
             if (submittedTitle !== candidate.title) throw new Error('Judul pada permintaan tidak cocok dengan data kandidat.');
-            const slug = candidate.title.normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0,80).replace(/-+$/g,'');
+            const slug = candidate.title.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0,80).replace(/-+$/g,'');
             if (!slug) throw new Error('Judul tidak dapat dijadikan Series ID.');
             const seriesId = 'short-' + slug;
             const { owner, repo } = context.repo;
