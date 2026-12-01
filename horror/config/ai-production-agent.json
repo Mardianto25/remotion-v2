@@ -6,7 +6,7 @@
     "10:00",
     "19:00"
   ],
-  "visualStyle": "cinematic-3d",
+  "visualStyle": "photorealistic",
   "cloudflareAccount": "v2",
   "targetChannel": "RC",
   "uploadMode": "new_video",
