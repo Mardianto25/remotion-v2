@@ -127,6 +127,7 @@ jobs:
         env:
           SEASON_ID: ${{ inputs.series_id }}
           EPISODE_NUMBER: ${{ inputs.episode_number }}
+          TARGET_CHANNEL: ${{ inputs.target_channel }}
         run: |
           EP=$(printf "%02d" "$EPISODE_NUMBER")
           DIR="data/seasons/$SEASON_ID/episodes/episode-$EP"
@@ -146,9 +147,10 @@ jobs:
           SEASON_ID: ${{ inputs.series_id }}
           EPISODE_NUMBER: ${{ inputs.episode_number }}
           EPISODE_UPLOAD_MODE: ${{ inputs.upload_mode }}
+          TARGET_CHANNEL: ${{ inputs.target_channel }}
         run: |
           EP=$(printf "%02d" "$EPISODE_NUMBER")
-          export EPISODE_UPLOAD_STATE="data/seasons/$SEASON_ID/episodes/episode-$EP/youtube-upload.json"
+          export EPISODE_UPLOAD_STATE="data/seasons/$SEASON_ID/episodes/episode-$EP/youtube-upload-$TARGET_CHANNEL.json"
           node scripts/uploadEpisode.js
       - name: Update episode production state
         env:
@@ -160,12 +162,12 @@ jobs:
             import fs from "node:fs/promises";
             const dir = "data/seasons/" + process.env.SEASON_ID;
             const state = JSON.parse(await fs.readFile(dir + "/production-state.json", "utf8"));
-            const upload = JSON.parse(await fs.readFile(dir + "/episodes/episode-" + String(process.env.EPISODE_NUMBER).padStart(2,"0") + "/youtube-upload.json", "utf8"));
+            const upload = JSON.parse(await fs.readFile(dir + "/episodes/episode-" + String(process.env.EPISODE_NUMBER).padStart(2,"0") + "/youtube-upload-" + process.env.TARGET_CHANNEL + ".json", "utf8"));
             state.episodes = state.episodes.map(e => e.episodeNumber === Number(process.env.EPISODE_NUMBER) ? {...e, status:"uploaded", youtubeVideoId:upload.videoId, youtubeUrl:upload.url, youtubePrivacyStatus:upload.privacyStatus} : e);
             state.updatedAt = new Date().toISOString();
             await fs.writeFile(dir + "/production-state.json", JSON.stringify(state,null,2) + "\n");
           '
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "data/seasons/$SEASON_ID/episodes/episode-$EP/youtube-upload.json" "data/seasons/$SEASON_ID/production-state.json"
+          git add "data/seasons/$SEASON_ID/episodes/episode-$EP/youtube-upload-$TARGET_CHANNEL.json" "data/seasons/$SEASON_ID/production-state.json"
           git diff --cached --quiet || (git commit -m "chore(youtube): record $SEASON_ID episode $EP upload" && git push)
