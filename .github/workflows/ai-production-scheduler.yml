@@ -138,7 +138,9 @@ jobs:
                 cloudflare_account:process.env.CLOUDFLARE_ACCOUNT,
                 target_channel:process.env.TARGET_CHANNEL,
                 upload_after_production:'true',
-                upload_mode:process.env.UPLOAD_MODE
+                upload_mode:process.env.UPLOAD_MODE,
+                publication_mode:'scheduler',
+                publish_at:''
               }
             });
             core.info(`Dispatched AI Production Agent untuk ${process.env.SERIES_ID} episode ${process.env.EPISODE_NUMBER}`);
