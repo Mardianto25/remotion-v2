@@ -52,7 +52,7 @@ jobs:
           }
           const slots = Array.isArray(cfg.publishTimesWib) ? cfg.publishTimesWib : [];
           const dueSlot = slots.find(slot => {
-            const m = /^(\\d{2}):(\\d{2})$/.exec(slot);
+            const m = /^(\d{2}):(\d{2})$/.exec(slot);
             if (!m) return false;
             const target = Number(m[1]) * 60 + Number(m[2]);
             // GitHub scheduled workflows can start late; allow a 60-minute grace window.
@@ -95,15 +95,15 @@ jobs:
           active.sort((a,b)=>String(a.updatedAt).localeCompare(String(b.updatedAt)));
           if (!active.length) {
             console.log('Tidak ada Story Project aktif yang belum selesai. Tahap berikutnya: AI topic researcher + auto Season Plan.');
-            fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, '## Scheduler\\nTidak ada project aktif yang belum selesai. Auto topic research belum diaktifkan pada tahap ini.\\n');
+            fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, '## Scheduler\nTidak ada project aktif yang belum selesai. Auto topic research belum diaktifkan pada tahap ini.\n');
             process.exit(0);
           }
           const chosen = active[0];
           const out = process.env.GITHUB_OUTPUT;
           for (const [k,v] of Object.entries({run:'true',series_id:chosen.id,episode_number:String(chosen.episode),visual_style:cfg.visualStyle||'cinematic-3d',cloudflare_account:cfg.cloudflareAccount||'v2',target_channel:cfg.targetChannel||'RC',upload_mode:cfg.uploadMode||'new_video'})) {
-            fs.appendFileSync(out, `${k}=${v}\\n`);
+            fs.appendFileSync(out, `${k}=${v}\n`);
           }
-          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `## Scheduler decision\\n- Project: ${chosen.title} (${chosen.id})\\n- Episode: ${chosen.episode}\\n- Upload hari ini: ${uploadedToday}/${cfg.dailyUploadLimit}\\n- Slot: ${dueSlot || 'manual force'}\\n`);
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `## Scheduler decision\n- Project: ${chosen.title} (${chosen.id})\n- Episode: ${chosen.episode}\n- Upload hari ini: ${uploadedToday}/${cfg.dailyUploadLimit}\n- Slot: ${dueSlot || 'manual force'}\n`);
           console.log(`Dipilih: ${chosen.id} episode ${chosen.episode}`);
           NODE
       - name: Run AI Production Agent for the selected episode
