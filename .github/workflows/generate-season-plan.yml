@@ -5,7 +5,7 @@ on:
       episode_count:
         description: Pilih jumlah episode (1 untuk cerita tunggal, 4-12 untuk serial)
         required: true
-        default: "8"
+        default: "4"
         type: choice
         options: ["1", "4", "6", "8", "10", "12"]
       series_title:
@@ -61,6 +61,15 @@ jobs:
           fs.appendFileSync(process.env.GITHUB_OUTPUT, 'season_id=short-' + slug + '\n');
           NODE
       - run: npm install
+      - name: Show resolved Season Plan inputs (preflight)
+        env:
+          EPISODE_COUNT: ${{ inputs.episode_count }}
+          SERIES_TITLE: ${{ inputs.series_title }}
+          GENRE: ${{ inputs.genre }}
+        run: |
+          echo "Season Plan preflight: episodes=$EPISODE_COUNT | genre=$GENRE | title=$SERIES_TITLE"
+          test -n "$EPISODE_COUNT"
+          test -n "$SERIES_TITLE"
       - name: Generate complete season bible, scripts and scenes
         env:
           SEASON_ID: ${{ steps.resolve-series.outputs.season_id }}
