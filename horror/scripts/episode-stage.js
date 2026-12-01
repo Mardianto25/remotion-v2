@@ -219,8 +219,47 @@ if (stage === "images") {
   await fs.copyFile(musicBedPath,path.join(AUDIO_DIR,"music-bed.wav"));
   const captions = audioManifest.captions;
   const suspenseMusic = /horror|horor|mystery|misteri|thriller|suspense/i.test(String(story.genre || story.category || ""));
-  const musicBed = { asset: "music-bed.wav", volume: suspenseMusic ? 0.36 : 0.5 };
-  const manifest = { title:story.title, description:story.description||"", disclaimer:story.disclaimer||"", durationInFrames:totalFrames, fps, scenes, captions, musicBed, soundEffects:[], soundBeds:[], soundAssets:[] };
+  const musicBed = { asset: "music-bed.wav", volume: suspenseMusic ? 0.20 : 0.30 };
+
+  // Build a small, story-aware SFX score using only locally generated assets.
+  // No Gemini/Cloudflare/Pexels calls are made by this step.
+  const soundAssets = await generateSoundAssets();
+  const soundEffects = [];
+  const addEffect = (asset, frame, volume = 0.22) => {
+    if (!soundAssets.includes(asset)) return;
+    const startFrame = Math.max(0, Math.min(totalFrames - 1, Math.round(frame)));
+    if (soundEffects.some(item => item.asset === asset && Math.abs(item.startFrame - startFrame) < fps * 2)) return;
+    soundEffects.push({ asset, startFrame, volume });
+  };
+  const firstScene = scenes[0];
+  const lastScene = scenes[scenes.length - 1];
+  // Cold open: a short sonic accent under the first hook, not over the narration.
+  addEffect("wind-hit.wav", 0, 0.16);
+  addEffect("impact.wav", Math.round(fps * 0.18), 0.22);
+
+  scenes.forEach((scene, index) => {
+    if (index === 0 || index === scenes.length - 1) return;
+    const text = [scene.heading, scene.narration, scene.mood].join(" ").toLowerCase();
+    const at = scene.startFrame + Math.round(scene.durationInFrames * 0.28);
+    if (/ketuk|pintu|tok tok|knock/.test(text)) addEffect("knock.wav", at, 0.22);
+    if (/langkah|berjalan|mengikuti|footstep/.test(text)) addEffect("footsteps.wav", at, 0.13);
+    if (/jantung|detak|takut|cemas|panik|heartbeat/.test(text)) addEffect("heartbeat.wav", at, 0.13);
+    if (/pintu tua|berderit|engsel|creak/.test(text)) addEffect("creak.wav", at, 0.16);
+    if (/bisik|berbisik|suara dari|memanggil dari|whisper/.test(text)) addEffect("whisper.wav", at, 0.12);
+    if (/terkejut|tersentak|menjerit|menjerit|gasp/.test(text)) addEffect("gasp.wav", at, 0.15);
+    if (/terungkap|ternyata|muncul|menampakkan diri|sosok|bayangan/.test(text)) addEffect("impact.wav", at, 0.19);
+  });
+  // A restrained tension bed supports suspense without masking dialogue.
+  const soundBeds = suspenseMusic
+    ? [{ asset: "drone.wav", startFrame: 0, durationInFrames: totalFrames, volume: 0.10 }]
+    : [];
+  // Cliffhanger gets a final stinger, followed by a short near-silent beat.
+  if (suspenseMusic && lastScene) {
+    addEffect("climax.wav", Math.max(lastScene.startFrame, totalFrames - Math.round(fps * 1.4)), 0.20);
+    addEffect("impact.wav", Math.max(lastScene.startFrame, totalFrames - Math.round(fps * 0.45)), 0.24);
+  }
+  soundEffects.sort((a, b) => a.startFrame - b.startFrame);
+  const manifest = { title:story.title, description:story.description||"", disclaimer:story.disclaimer||"", durationInFrames:totalFrames, fps, scenes, captions, musicBed, soundEffects, soundBeds, soundAssets };
   await fs.writeFile(path.join(ROOT,"remotion","generatedStory.js"),"export const generatedStory = "+JSON.stringify(manifest,null,2)+";\n");
   await run("npx",["remotion","render","remotion/index.jsx","HorrorVideo","out/indonesian-horror.mp4","--codec=h264","--crf=22"]);
   const video=path.join(OUT_DIR,"indonesian-horror.mp4");
