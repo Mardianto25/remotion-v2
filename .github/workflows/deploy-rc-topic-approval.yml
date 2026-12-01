@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "docs/rc-topic-approval/**"
+      - "docs/**"
       - ".github/workflows/deploy-rc-topic-approval.yml"
   workflow_dispatch:
 permissions:
