@@ -5,7 +5,7 @@ import { createReadStream } from "node:fs";
 import { google } from "googleapis";
 import { DATA_DIR, OUT_DIR } from "../src/config.js";
 
-for (const key of ["YOUTUBE_CLIENT_ID_3N", "YOUTUBE_CLIENT_SECRET_3N", "YOUTUBE_REFRESH_TOKEN_3N"]) {
+for (const key of ["YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET", "YOUTUBE_REFRESH_TOKEN_V2"]) {
   if (!process.env[key]) throw new Error("GitHub Secret belum diatur: " + key);
 }
 const videoPath = path.join(OUT_DIR, "indonesian-horror.mp4");
@@ -17,15 +17,15 @@ const metadata = JSON.parse(await fs.readFile(metadataPath, "utf8"));
 const uploadMode = String(process.env.EPISODE_UPLOAD_MODE || "retry_thumbnail").toLowerCase();
 if (!["retry_thumbnail", "new_video"].includes(uploadMode)) throw new Error("EPISODE_UPLOAD_MODE harus retry_thumbnail atau new_video.");
 
-const oauth = new google.auth.OAuth2(process.env.YOUTUBE_CLIENT_ID_3N, process.env.YOUTUBE_CLIENT_SECRET_3N);
-oauth.setCredentials({ refresh_token: process.env.YOUTUBE_REFRESH_TOKEN_3N });
+const oauth = new google.auth.OAuth2(process.env.YOUTUBE_CLIENT_ID, process.env.YOUTUBE_CLIENT_SECRET);
+oauth.setCredentials({ refresh_token: process.env.YOUTUBE_REFRESH_TOKEN_V2 });
 const youtube = google.youtube({ version: "v3", auth: oauth });
 const { data: channelData } = await youtube.channels.list({ part: ["snippet"], mine: true });
 const channel = channelData.items?.[0];
 if (!channel) throw new Error("Token OAuth tidak memiliki akses ke channel YouTube.");
 const channelTitle = channel.snippet?.title || "";
-const expectedChannelName = process.env.YOUTUBE_CHANNEL_NAME_3N || "3n";
-if (channelTitle.trim().toLocaleLowerCase("id-ID") !== expectedChannelName.trim().toLocaleLowerCase("id-ID")) {
+const expectedChannelName = process.env.YOUTUBE_CHANNEL_NAME || "Ruang Cerita Indonesia";
+if (!channelTitle.trim().toLocaleLowerCase("id-ID").includes(expectedChannelName.trim().toLocaleLowerCase("id-ID"))) {
   throw new Error(`Channel tujuan tidak cocok. Diharapkan "${expectedChannelName}", token mengarah ke "${channelTitle}". Upload dibatalkan.`);
 }
 let state = { channelId: channel.id, channelTitle };

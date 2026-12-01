@@ -19,7 +19,9 @@ if(!channelTitle.toLocaleLowerCase("id-ID").includes(CHANNEL_NAME.toLocaleLowerC
   throw new Error(`Channel tujuan tidak cocok. Diharapkan "${CHANNEL_NAME}", token mengarah ke "${channelTitle}". Upload dibatalkan.`);
 }
 const metadataPath=path.join(DATA_DIR,"shorts-metadata.json");
-const statePath=path.join(DATA_DIR,"shorts-upload-state.json");
+const targetChannel=String(process.env.TARGET_CHANNEL||"RC").toUpperCase();
+if(!["3N","RC"].includes(targetChannel)) throw new Error("TARGET_CHANNEL harus 3N atau RC.");
+const statePath=process.env.YOUTUBE_UPLOAD_STATE?path.resolve(process.env.YOUTUBE_UPLOAD_STATE):path.join(DATA_DIR,"shorts-upload-state-"+targetChannel+".json");
 const shorts=JSON.parse(await fs.readFile(metadataPath,"utf8"));
 let state={channelId:channel.id,channelTitle,uploaded:{}};
 try { state={...state,...JSON.parse(await fs.readFile(statePath,"utf8"))}; } catch(e) { if(e.code!=="ENOENT") throw e; }
