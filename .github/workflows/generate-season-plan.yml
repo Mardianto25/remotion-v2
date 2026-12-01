@@ -13,20 +13,9 @@ on:
         required: true
         type: string
       concept:
-        description: Pilih konsep cerita serial
+        description: Konsep cerita serial (dapat diisi manual atau dari hasil AI Topic Researcher)
         required: true
-        type: choice
-        options:
-          - Misteri sebuah desa yang menyimpan rahasia turun-temurun
-          - Rumah tua dengan rahasia kelam keluarga
-          - Perjalanan seseorang memperbaiki diri dan mencari ampunan
-          - Kisah perjuangan keluarga menghadapi masalah ekonomi
-          - Persahabatan dan pengkhianatan yang mengubah hidup
-          - Legenda dan sejarah lokal yang penuh teka-teki
-          - Petualangan mencari benda atau tempat yang hilang
-          - Dunia fantasi dengan aturan dan kekuatan unik
-          - Kisah inspiratif tentang perjuangan meraih cita-cita
-          - Edukasi kehidupan melalui cerita dengan konflik nyata
+        type: string
       force_regenerate:
         description: Ganti season plan lama yang belum memiliki episode produksi
         required: true
@@ -74,6 +63,12 @@ jobs:
       - run: npm install
       - name: Generate complete season bible, scripts and scenes
         env:
+          SEASON_ID: ${{ steps.resolve-series.outputs.season_id }}
+          EPISODE_COUNT: ${{ inputs.episode_count }}
+          SERIES_TITLE: ${{ inputs.series_title }}
+          CONCEPT: ${{ inputs.concept }}
+          GENRE: ${{ inputs.genre }}
+          FORCE_REGENERATE: ${{ inputs.force_regenerate }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL || 'openai/gpt-4o-mini' }}
@@ -85,8 +80,8 @@ jobs:
           GEMINI_FALLBACK_MODELS: gemini-3.5-flash,gemini-2.5-flash
         run: |
           FORCE=""
-          if [ "${{ inputs.force_regenerate }}" = "true" ]; then FORCE="--force"; fi
-          node scripts/series.js plan --season "${{ steps.resolve-series.outputs.season_id }}" --episodes "${{ inputs.episode_count }}" --genre "${{ inputs.genre }}" --title "${{ inputs.series_title }}" --concept "${{ inputs.concept }}" $FORCE
+          if [ "$FORCE_REGENERATE" = "true" ]; then FORCE="--force"; fi
+          node scripts/series.js plan --season "$SEASON_ID" --episodes "$EPISODE_COUNT" --genre "$GENRE" --title "$SERIES_TITLE" --concept "$CONCEPT" $FORCE
       - name: Refresh plan and episode dropdowns
         run: node scripts/sync-workflow-options.js
       - name: Persist season plan
