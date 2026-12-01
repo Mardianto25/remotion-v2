@@ -196,8 +196,8 @@ export async function planSeason(concept, options = {}) {
       "Keluarkan SATU objek JSON valid tanpa markdown dengan jumlah transitions tepat sama dengan input. Setiap item wajib memiliki fromEpisode, toEpisode, score (angka), pass (boolean), criticalIssues (array string), warnings (array string), dan fix (string; kosong jika tidak ada perbaikan). Jika tidak ada masalah, gunakan array kosong, bukan string kosong.",
       "Jika FAIL, criticalIssues wajib berisi alasan spesifik yang merujuk pada detail previousEnding, bridge, atau openingScene. Jangan memberi PASS hanya karena karakter dan tema sama.",
       "JSON schema contoh: {\"transitions\":[{\"fromEpisode\":1,\"toEpisode\":2,\"score\":92,\"pass\":true,\"criticalIssues\":[],\"warnings\":[],\"fix\":\"\"}]}",
-      "TRANSITIONS:\\n" + JSON.stringify(continuityInput, null, 2)
-    ].join("\\n");
+      "TRANSITIONS:\n" + JSON.stringify(continuityInput, null, 2)
+    ].join("\n");
     const auditResponse = await generateGeminiContent(
       ai,
       { contents: auditPrompt, config: { responseMimeType: "application/json" } },
