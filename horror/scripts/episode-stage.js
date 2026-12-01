@@ -246,7 +246,7 @@ if (stage === "images") {
     seo=await generateSeo(story,story.title,{ format: "shorts" });
     await writeJson(seoPath,seo);
   }
-  await generateThumbnail(story,seo,story.title,seoPath,{ masterImagePath: path.join(seasonDir,"season-thumbnail-master.jpg") });
+  await generateThumbnail(story,seo,story.title,seoPath,{ masterImagePath: path.join(seasonDir,"season-thumbnail-master-" + styleKey + ".jpg") });
   await fs.copyFile(path.join(OUT_DIR,"shorts-cover.jpg"),path.join(episodeDir,"shorts-cover.jpg"));
   // Legacy filename remains available as a copy of the same portrait Shorts cover.
   await fs.copyFile(path.join(OUT_DIR,"shorts-cover.jpg"),path.join(episodeDir,"youtube-thumbnail.jpg"));
