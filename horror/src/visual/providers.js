@@ -3,8 +3,14 @@ import path from "node:path";
 import { config, ASSETS_DIR } from "../config.js";
 
 const VISUAL_STYLES = {
-  "cinematic-3d": "high-end cinematic 3D CGI, realistic physically based materials, detailed environment, expressive character design, dramatic film lighting, realistic depth and scale",
-  "2d-animation": "premium cinematic 2D animation, semi-realistic illustrated characters, detailed linework, hand-painted environment, textured painterly shading, dramatic composition"
+  "cinematic-3d": "premium cinematic 3D CGI, lifelike Indonesian characters, realistic anatomy and skin texture, physically based materials, detailed environments, dramatic volumetric lighting, Unreal Engine film quality",
+  "photorealistic": "photorealistic live-action film still, natural human anatomy, authentic skin and fabric texture, real-world lens behavior, documentary-level environmental detail, cinematic color grading",
+  "dark-fantasy": "dark fantasy concept art, semi-realistic characters, ancient mythic atmosphere, intricate environments, atmospheric fog, dramatic chiaroscuro, painterly realism",
+  "stylized-3d": "high-end stylized 3D feature animation for mature audiences, detailed realistic materials, restrained proportions, expressive but believable faces, cinematic lighting, not childish",
+  "anime-dark": "mature dark supernatural anime film aesthetic, sophisticated character design, detailed painted backgrounds, dramatic shadows, restrained expressions, cinematic composition",
+  "graphic-novel": "mature cinematic graphic novel illustration, realistic anatomy, textured ink linework, controlled halftone accents, dramatic noir shadows, premium comic-book rendering",
+  "vintage-horror": "vintage Indonesian supernatural horror film poster aesthetic, aged film grain, muted sepia and deep crimson palette, realistic painted figures, eerie analog atmosphere",
+  "traditional-folklore": "premium Indonesian folklore visual art, refined wayang and batik-inspired motifs integrated into realistic cinematic environments, intricate traditional patterns, solemn mystical atmosphere"
 };
 function buildCharacterContinuityPrompt(prompt, characters = []) {
   const source = String(prompt || "");
@@ -73,7 +79,7 @@ export async function cloudflareImage(prompt, destination, aspectRatio = "9:16")
     })
   });
   await saveCloudflareImage(response, destination);
-  return { provider: "cloudflare-workers-ai", model: config.cloudflareModel, visualStyle: ["2d", "2d-animation"].includes((process.env.HORROR_VISUAL_STYLE || "cinematic-3d").toLowerCase()) ? "2d-animation" : "cinematic-3d", genre: process.env.STORY_GENRE || "mystery", sourceUrl: null, fileName: path.basename(destination) };
+  return { provider: "cloudflare-workers-ai", model: config.cloudflareModel, visualStyle: (process.env.HORROR_VISUAL_STYLE || "cinematic-3d").toLowerCase() === "2d" ? "2d-animation" : (process.env.HORROR_VISUAL_STYLE || "cinematic-3d").toLowerCase(), genre: process.env.STORY_GENRE || "mystery", sourceUrl: null, fileName: path.basename(destination) };
 }
 
 export async function pixabayImage(query, destination, aspectRatio = "9:16") {
