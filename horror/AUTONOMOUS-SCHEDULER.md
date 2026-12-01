@@ -9,7 +9,7 @@ Configuration lives in `horror/config/ai-production-agent.json` and is updated t
 - The daily cap is checked against per-episode upload-state JSON timestamps for the configured YouTube channel.
 - Upload remains governed by the existing YouTube workflow: it creates a PRIVATE video scheduled 24 hours after upload.
 - The scheduler is disabled by default. Enable it explicitly in the Configure workflow after secrets and channel credentials have been verified.
-- If you change publication times in the config, also update the cron expressions in `.github/workflows/ai-production-scheduler.yml`; the two schedules must match.
+- The schedule is fixed at 10:00 and 19:00 WIB; update the cron and config workflow together if you want different hours.
 
 ## Current phase limitation
 
