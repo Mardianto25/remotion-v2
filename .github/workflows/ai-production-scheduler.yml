@@ -118,6 +118,16 @@ jobs:
         with:
           script: |
             const {owner,repo}=context.repo;
+            const active = await github.rest.actions.listWorkflowRuns({
+              owner, repo, workflow_id:'ai-production-agent.yml', per_page:50
+            });
+            const running = active.data.workflow_runs.find(run =>
+              ['queued','in_progress','waiting','requested'].includes(run.status)
+            );
+            if (running) {
+              core.info(`AI Production Agent masih berjalan/antre (#${running.run_number}); slot ini dilewati agar tidak membuat produksi duplikat.`);
+              return;
+            }
             await github.rest.actions.createWorkflowDispatch({
               owner,repo,workflow_id:'ai-production-agent.yml',ref:'main',
               inputs:{
