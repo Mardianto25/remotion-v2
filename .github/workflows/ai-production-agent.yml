@@ -49,6 +49,16 @@ on:
         default: new_video
         type: choice
         options: [new_video, retry_thumbnail]
+      publication_mode:
+        description: Manual uses the date/time below; scheduler uses its automatic timing
+        required: true
+        default: manual
+        type: choice
+        options: [manual, scheduler]
+      publish_at:
+        description: Manual publish time in WIB, ISO format e.g. 2026-12-02T20:30:00+07:00 (leave blank for scheduler)
+        required: false
+        type: string
 
 permissions:
   actions: write
@@ -100,6 +110,8 @@ jobs:
           TARGET_CHANNEL: ${{ inputs.target_channel }}
           UPLOAD_AFTER_PRODUCTION: ${{ inputs.upload_after_production }}
           UPLOAD_MODE: ${{ inputs.upload_mode }}
+          PUBLICATION_MODE: ${{ inputs.publication_mode }}
+          PUBLISH_AT: ${{ inputs.publish_at }}
         with:
           script: |
             const { owner, repo } = context.repo;
@@ -174,7 +186,9 @@ jobs:
                 await dispatchAndWait('upload-episode-youtube.yml', {
                   ...common,
                   target_channel: process.env.TARGET_CHANNEL,
-                  upload_mode: process.env.UPLOAD_MODE
+                  upload_mode: process.env.UPLOAD_MODE,
+                  publication_mode: process.env.PUBLICATION_MODE,
+                  publish_at: process.env.PUBLISH_AT
                 }, `07 Upload YouTube — E${episode}`);
               } else {
                 core.info(`Upload E${episode} dilewati; video dan thumbnail siap untuk approval.`);
