@@ -206,7 +206,12 @@ export async function planSeason(concept, options = {}) {
             item.pass !== true || Number(item.score) < 85 || (item.issues || []).length
           );
           if (invalid.length) {
-            throw new Error("Continuity audit gagal pada " + invalid.length + " transisi.");
+            const detail = invalid.map(item =>
+              "Episode " + item.fromEpisode + " -> " + item.toEpisode +
+              ": " + (Array.isArray(item.issues) ? item.issues.join("; ") : "tidak lolos audit") +
+              (item.fix ? " | Saran: " + item.fix : "")
+            ).join(" || ");
+            throw new Error("Continuity audit gagal pada " + invalid.length + " transisi. " + detail);
           }
         }
       }
