@@ -23,15 +23,16 @@
     {
       "episodeNumber": 1,
       "title": "Rahasia Dibawah Gelombang",
-      "status": "rendered",
+      "status": "thumbnail_ready",
       "sceneCount": 6,
       "visualStyle": "2d-animation",
       "imageCount": 6,
       "durationSeconds": 71.3,
       "wordCount": 154,
       "productionStandard": "shorts-minimum-60s-v2",
-      "videoPath": "episodes/episode-01/indonesian-horror.mp4"
+      "videoPath": "episodes/episode-01/indonesian-horror.mp4",
+      "thumbnailVisualStyle": "2d-animation"
     }
   ],
-  "updatedAt": "2026-12-01T06:54:23.285Z"
+  "updatedAt": "2026-12-01T06:56:20.337Z"
 }
