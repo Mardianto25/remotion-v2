@@ -11,14 +11,6 @@ on:
         options:
           - "3N"
           - "RC"
-      target_channel:
-        description: Channel tujuan upload
-        required: true
-        default: RC
-        type: choice
-        options:
-          - "3N"
-          - "RC"
       source_run_id:
         description: "Run ID workflow video panjang yang ingin dijadikan Shorts"
         required: true
