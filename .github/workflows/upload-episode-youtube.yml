@@ -2,6 +2,14 @@ name: 07 - SHORT | Upload YouTube
 on:
   workflow_dispatch:
     inputs:
+      target_channel:
+        description: Channel tujuan upload
+        required: true
+        default: RC
+        type: choice
+        options:
+          - "3N"
+          - "RC"
       series_id:
         description: Pilih Series ID yang sudah dibuat oleh workflow 01 - Season Plan
         required: true
@@ -129,12 +137,12 @@ jobs:
           file out/shorts-cover.jpg
           node --input-type=module -e 'import sharp from "sharp"; const m = await sharp("out/shorts-cover.jpg").metadata(); console.log("Thumbnail dimensions:", m.width + "x" + m.height); if (m.width !== 1080 || m.height !== 1920) process.exit(1);'
           cp "$DIR/youtube-metadata.json" data/youtube-metadata.json
-      - name: Upload and schedule publication (+24 hours) to the 3N channel
+      - name: Upload and schedule publication to selected channel
         env:
-          YOUTUBE_CLIENT_ID_3N: ${{ secrets.YOUTUBE_CLIENT_ID_3N }}
-          YOUTUBE_CLIENT_SECRET_3N: ${{ secrets.YOUTUBE_CLIENT_SECRET_3N }}
-          YOUTUBE_REFRESH_TOKEN_3N: ${{ secrets.YOUTUBE_REFRESH_TOKEN_3N }}
-          YOUTUBE_CHANNEL_NAME: Ruang Cerita Indonesia
+          YOUTUBE_CLIENT_ID: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_ID_3N || secrets.YOUTUBE_CLIENT_ID_RC }}
+          YOUTUBE_CLIENT_SECRET: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_SECRET_3N || secrets.YOUTUBE_CLIENT_SECRET_RC }}
+          YOUTUBE_REFRESH_TOKEN_V2: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_REFRESH_TOKEN_3N || secrets.YOUTUBE_REFRESH_TOKEN_RC }}
+          YOUTUBE_CHANNEL_NAME: ${{ inputs.target_channel == '3N' && '3n04' || 'Ruang Cerita Indonesia' }}
           SEASON_ID: ${{ inputs.series_id }}
           EPISODE_NUMBER: ${{ inputs.episode_number }}
           EPISODE_UPLOAD_MODE: ${{ inputs.upload_mode }}
