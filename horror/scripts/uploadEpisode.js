@@ -86,7 +86,7 @@ if (!["manual", "scheduler"].includes(publicationMode)) {
 let scheduledPublishAt;
 if (publicationMode === "manual") {
   const requested = String(process.env.YOUTUBE_PUBLISH_AT || "").trim();
-  if (!requested || !/(Z|[+-]\\d{2}:\\d{2})$/.test(requested)) {
+  if (!requested || !/(Z|[+-]\d{2}:\d{2})$/.test(requested)) {
     throw new Error("Mode manual wajib mengisi YOUTUBE_PUBLISH_AT dengan ISO 8601 dan timezone, contoh 2026-12-02T20:30:00+07:00.");
   }
   const publishDate = new Date(requested);
