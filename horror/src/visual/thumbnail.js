@@ -201,11 +201,8 @@ export async function generateThumbnail(story, seo, topic, metadataPath = path.j
 
 export async function generateLongThumbnail(story, seo, topic, outputDir) {
   await fs.mkdir(outputDir, { recursive: true });
-  const selected = String(process.env.HORROR_VISUAL_STYLE || "cinematic-3d").toLowerCase();
-  const is2d = selected === "2d" || selected === "2d-animation";
-  const style = is2d
-    ? "premium cinematic 2D animation, semi-realistic illustrated characters, detailed linework, hand-painted environment, textured painterly shading"
-    : "high-end cinematic 3D CGI, realistic physically based materials, detailed environment, expressive character design, dramatic film lighting";
+  const longStyle = selectedStyle();
+  const style = longStyle.visual;
   const subject = String(seo.thumbnailPrompt || story.scenes?.[0]?.visualPrompt || story.title || topic);
   const characters = Array.isArray(story.characters) ? story.characters.map(c => c.name + ": " + c.visualBible).join(" | ") : "";
   const prompt = [
