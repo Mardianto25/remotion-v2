@@ -36,6 +36,16 @@ on:
         options:
           - retry_thumbnail
           - new_video
+      publication_mode:
+        description: Mode penjadwalan publikasi
+        required: true
+        default: scheduler
+        type: choice
+        options: [manual, scheduler]
+      publish_at:
+        description: Waktu tayang WIB ISO 8601, contoh 2026-12-02T20:30:00+07:00 (khusus manual)
+        required: false
+        type: string
 permissions:
   contents: write
   actions: read
@@ -149,6 +159,8 @@ jobs:
           SEASON_ID: ${{ inputs.series_id }}
           EPISODE_NUMBER: ${{ inputs.episode_number }}
           EPISODE_UPLOAD_MODE: ${{ inputs.upload_mode }}
+          YOUTUBE_PUBLICATION_MODE: ${{ inputs.publication_mode }}
+          YOUTUBE_PUBLISH_AT: ${{ inputs.publish_at }}
           TARGET_CHANNEL: ${{ inputs.target_channel }}
         run: |
           EP=$(printf "%02d" "$EPISODE_NUMBER")
