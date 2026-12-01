@@ -1,0 +1,189 @@
+name: 00 - SHORT | AI Production Agent
+
+on:
+  workflow_dispatch:
+    inputs:
+      series_id:
+        description: Existing Story Project ID created by workflow 01
+        required: true
+        type: string
+      episode_numbers:
+        description: Episode numbers to produce, comma-separated (example 1,3,4)
+        required: true
+        type: string
+      visual_style:
+        description: Visual style for episode images and thumbnail
+        required: true
+        default: cinematic-3d
+        type: choice
+        options:
+          - cinematic-3d
+          - photorealistic
+          - dark-fantasy
+          - stylized-3d
+          - anime-dark
+          - graphic-novel
+          - vintage-horror
+          - traditional-folklore
+          - 2d-animation
+      cloudflare_account:
+        description: Cloudflare profile used by image and thumbnail workflows
+        required: true
+        default: v2
+        type: choice
+        options: [v2, v3, v4]
+      target_channel:
+        description: YouTube channel (only used when upload is enabled)
+        required: true
+        default: RC
+        type: choice
+        options: [RC, "3N"]
+      upload_after_production:
+        description: Run workflow 07 after production (upload workflow retains its PRIVATE default)
+        required: true
+        default: false
+        type: boolean
+      upload_mode:
+        description: Upload a new video or retry thumbnail on an existing video
+        required: true
+        default: new_video
+        type: choice
+        options: [new_video, retry_thumbnail]
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: ai-production-agent-${{ inputs.series_id }}
+  cancel-in-progress: false
+
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Validate Story Project and requested episodes
+        id: validate
+        env:
+          SERIES_ID: ${{ inputs.series_id }}
+          EPISODE_NUMBERS: ${{ inputs.episode_numbers }}
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const path = require('node:path');
+          const id = process.env.SERIES_ID || '';
+          if (!/^[a-zA-Z0-9_-]{1,100}$/.test(id)) throw new Error('Series ID tidak valid.');
+          const file = path.join('horror/data/seasons', id, 'series-bible.json');
+          if (!fs.existsSync(file)) throw new Error('Story Project tidak ditemukan. Jalankan workflow 01 terlebih dahulu.');
+          const bible = JSON.parse(fs.readFileSync(file, 'utf8'));
+          const available = new Set((bible.episodes || []).map(e => Number(e.episodeNumber)));
+          const requested = [...new Set((process.env.EPISODE_NUMBERS || '').split(',').map(x => Number(x.trim())))];
+          if (!requested.length || requested.some(n => !Number.isInteger(n) || n < 1 || !available.has(n))) {
+            throw new Error('Nomor episode tidak valid. Episode tersedia: ' + [...available].sort((a,b)=>a-b).join(', '));
+          }
+          requested.sort((a,b)=>a-b);
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, 'episodes=' + requested.join(',') + '\n');
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, '## AI Production Agent\n\n- **Story Project:** ' + (bible.seriesTitle || id) + '\n- **Series ID:** ' + id + '\n- **Episode:** ' + requested.join(', ') + '\n');
+          console.log('Episode yang akan diproduksi: ' + requested.join(', '));
+          NODE
+      - name: Run existing production workflows 02-06 (and optional 07)
+        uses: actions/github-script@v7
+        env:
+          SERIES_ID: ${{ inputs.series_id }}
+          EPISODES: ${{ steps.validate.outputs.episodes }}
+          VISUAL_STYLE: ${{ inputs.visual_style }}
+          CLOUDFLARE_ACCOUNT: ${{ inputs.cloudflare_account }}
+          TARGET_CHANNEL: ${{ inputs.target_channel }}
+          UPLOAD_AFTER_PRODUCTION: ${{ inputs.upload_after_production }}
+          UPLOAD_MODE: ${{ inputs.upload_mode }}
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const ref = context.ref.replace('refs/heads/', '') || 'main';
+            const seriesId = process.env.SERIES_ID;
+            const episodes = process.env.EPISODES.split(',').map(Number);
+            const waitMs = 10000;
+            const maxPolls = 180;
+
+            async function dispatchAndWait(workflow, inputs, label) {
+              core.info(`Starting ${label}`);
+              const startedAt = Date.now();
+              await github.rest.actions.createWorkflowDispatch({
+                owner, repo, workflow_id: workflow, ref, inputs
+              });
+
+              let run = null;
+              for (let attempt = 0; attempt < maxPolls; attempt++) {
+                await new Promise(resolve => setTimeout(resolve, waitMs));
+                const response = await github.rest.actions.listWorkflowRuns({
+                  owner, repo, workflow_id: workflow, per_page: 30
+                });
+                const candidates = response.data.workflow_runs
+                  .filter(item => item.event === 'workflow_dispatch'
+                    && item.head_branch === ref
+                    && new Date(item.created_at).getTime() >= startedAt - 15000)
+                  .sort((a, b) => new Date(b.created_at) - new Date(a.created_at));
+                if (candidates.length) {
+                  run = candidates[0];
+                  if (run.status === 'completed') {
+                    if (run.conclusion !== 'success') {
+                      throw new Error(`${label} failed: ${run.html_url} (conclusion: ${run.conclusion})`);
+                    }
+                    core.info(`Completed ${label}: ${run.html_url}`);
+                    return run;
+                  }
+                }
+              }
+              throw new Error(`Timeout menunggu ${label}. Run terakhir: ${run?.html_url || 'belum ditemukan'}`);
+            }
+
+            for (const episode of episodes) {
+              core.startGroup(`Produksi episode ${String(episode).padStart(2, '0')}`);
+              const common = { series_id: seriesId, episode_number: String(episode) };
+
+              await dispatchAndWait('generate-episode-script.yml', {
+                ...common, regenerate_script: 'no'
+              }, `02 Episode Script — E${episode}`);
+
+              await dispatchAndWait('generate-episode-images.yml', {
+                ...common,
+                visual_style: process.env.VISUAL_STYLE,
+                cloudflare_account: process.env.CLOUDFLARE_ACCOUNT,
+                regenerate_images: 'no'
+              }, `03 Episode Images — E${episode}`);
+
+              await dispatchAndWait('generate-episode-audio.yml', {
+                ...common, regenerate_audio: 'no'
+              }, `04 Episode Audio — E${episode}`);
+
+              await dispatchAndWait('render-episode-video.yml', common,
+                `05 Render Episode — E${episode}`);
+
+              await dispatchAndWait('generate-episode-thumbnail.yml', {
+                ...common,
+                regenerate_thumbnail: 'no',
+                thumbnail_style: process.env.VISUAL_STYLE,
+                cloudflare_account: process.env.CLOUDFLARE_ACCOUNT
+              }, `06 Thumbnail & SEO — E${episode}`);
+
+              if (process.env.UPLOAD_AFTER_PRODUCTION === 'true') {
+                await dispatchAndWait('upload-episode-youtube.yml', {
+                  ...common,
+                  target_channel: process.env.TARGET_CHANNEL,
+                  upload_mode: process.env.UPLOAD_MODE
+                }, `07 Upload YouTube — E${episode}`);
+              } else {
+                core.info(`Upload E${episode} dilewati; video dan thumbnail siap untuk approval.`);
+              }
+              core.endGroup();
+            }
+
+            core.summary
+              .addHeading('AI Production Agent selesai')
+              .addList([
+                `Story Project: ${seriesId}`,
+                `Episode selesai: ${episodes.join(', ')}`,
+                `Upload otomatis: ${process.env.UPLOAD_AFTER_PRODUCTION === 'true' ? 'diaktifkan (mengikuti upload_mode)' : 'tidak, menunggu approval'}`
+              ])
+              .write();
