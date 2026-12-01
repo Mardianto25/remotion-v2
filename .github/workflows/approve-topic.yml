@@ -1,0 +1,99 @@
+name: 00C - SHORT | Approve RC Topic
+
+on:
+  workflow_dispatch:
+    inputs:
+      candidate_id:
+        description: ID kandidat dari batch riset, contoh RC-20261202-01
+        required: true
+        type: string
+      episode_count:
+        description: Jumlah episode Season Plan
+        required: true
+        default: "8"
+        type: choice
+        options: ["1", "4", "6", "8", "10", "12"]
+
+permissions:
+  actions: write
+  contents: write
+
+concurrency:
+  group: rc-topic-approval
+  cancel-in-progress: false
+
+jobs:
+  approve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Validate candidate, dispatch existing Season Plan, and record approval
+        uses: actions/github-script@v7
+        env:
+          CANDIDATE_ID: ${{ inputs.candidate_id }}
+          EPISODE_COUNT: ${{ inputs.episode_count }}
+        with:
+          script: |
+            const fs = require('fs');
+            const path = require('path');
+            const candidateId = process.env.CANDIDATE_ID.trim();
+            const match = /^RC-(\\d{8})-(\\d{2})$/.exec(candidateId);
+            if (!match) throw new Error('Candidate ID tidak valid. Format: RC-YYYYMMDD-01.');
+            const file = `horror/data/topic-research/candidates/${match[1]}.json`;
+            if (!fs.existsSync(file)) throw new Error(`Batch ${match[1]} tidak ditemukan. Jalankan AI Topic Researcher terlebih dahulu.`);
+            const batch = JSON.parse(fs.readFileSync(file, 'utf8'));
+            if (batch.channel !== 'RC' || batch.approvalRequired !== true) throw new Error('Batch bukan batch RC yang memerlukan approval.');
+            const candidate = (batch.candidates || []).find(item => item.candidateId === candidateId);
+            if (!candidate) throw new Error('Kandidat tidak ditemukan pada batch tersebut.');
+            if (candidate.status !== 'pending_approval') throw new Error(`Kandidat tidak bisa disetujui. Status saat ini: ${candidate.status}`);
+            if (!['1','4','6','8','10','12'].includes(process.env.EPISODE_COUNT)) throw new Error('Jumlah episode tidak valid.');
+            const slug = candidate.title.normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0,80).replace(/-+$/g,'');
+            if (!slug) throw new Error('Judul tidak dapat dijadikan Series ID.');
+            const seriesId = 'short-' + slug;
+            const { owner, repo } = context.repo;
+            const biblePath = `horror/data/seasons/${seriesId}/series-bible.json`;
+            try {
+              await github.rest.repos.getContent({ owner, repo, path: biblePath, ref: 'main' });
+              throw new Error(`Story Project ${seriesId} sudah ada. Kandidat ditolak agar tidak menimpa project.`);
+            } catch (error) {
+              if (error.status !== 404) throw error;
+            }
+            await github.rest.actions.createWorkflowDispatch({
+              owner, repo, workflow_id: 'generate-season-plan.yml', ref: 'main',
+              inputs: {
+                episode_count: process.env.EPISODE_COUNT,
+                series_title: candidate.title,
+                concept: candidate.concept,
+                genre: candidate.genre === 'history' ? 'history' : candidate.genre,
+                force_regenerate: 'false'
+              }
+            });
+            candidate.status = 'approved_plan_dispatched';
+            candidate.approvedAt = new Date().toISOString();
+            candidate.approvedBy = context.actor;
+            candidate.seriesId = seriesId;
+            candidate.episodeCount = Number(process.env.EPISODE_COUNT);
+            batch.status = 'approval_dispatched';
+            batch.updatedAt = new Date().toISOString();
+            const content = Buffer.from(JSON.stringify(batch, null, 2) + '\\n').toString('base64');
+            const existing = await github.rest.repos.getContent({ owner, repo, path: file, ref: 'main' });
+            await github.rest.repos.createOrUpdateFileContents({
+              owner, repo, path: file,
+              message: `chore(topic-research): approve ${candidateId}`,
+              sha: existing.data.sha,
+              content,
+              branch: 'main'
+            });
+            await core.summary
+              .addHeading('RC Topic Approved')
+              .addList([
+                `Candidate: ${candidateId}`,
+                `Title: ${candidate.title}`,
+                `Series ID: ${seriesId}`,
+                `Episodes: ${process.env.EPISODE_COUNT}`,
+                'Existing workflow 01 has been dispatched.',
+                'No production or YouTube upload was triggered by this approval workflow.'
+              ]).write();
+            core.info(`Approved ${candidateId}; dispatched generate-season-plan.yml.`);
