@@ -1,98 +1,58 @@
 [
   {
     "start": 0,
-    "end": 2.2,
-    "text": "Semua yang kita alami itu kata Allah",
-    "keyword": "divine decree sacred record",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. An ancient, closed leather-bound book resting on a wooden table, illuminated by a single warm beam of light from above.",
-    "image": "images/video-2026-12-01_01-47-13-734Z/scene-001-1796089633748-5319.png"
+    "end": 2.9,
+    "text": "Tidak semua kebaikan akan dibalas dengan kebaikan.",
+    "keyword": "empty bench in park",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. An empty weathered wooden bench in a quiet park under overcast skies, soft diffused daylight, muted earthy tones.",
+    "image": "images/video-2026-12-01_23-56-49-671Z/scene-001-1796169409674-2308.png"
   },
   {
-    "start": 2.2,
-    "end": 5,
-    "text": "sudah tercatat sebelum itu terwujud.",
-    "keyword": "destiny written record",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. Close-up of delicate golden Arabic calligraphy inscribed on aged parchment paper in dim candlelight.",
-    "image": "images/video-2026-12-01_01-47-13-734Z/scene-002-1796089636438-7698.png"
+    "start": 3.3,
+    "end": 6.5,
+    "text": "Kadang kamu tulus tapi disalahpahami,",
+    "keyword": "crumpled paper note",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. A crumpled handwritten paper note lying on a rustic wooden table, illuminated by a single shaft of soft window light, shallow depth of field.",
+    "image": "images/video-2026-12-01_23-56-49-671Z/scene-002-1796169415850-806.png"
   },
   {
-    "start": 5,
-    "end": 10.1,
-    "text": "Sungguh bagi Allah mudah untuk mengatur itu semua.",
-    "keyword": "divine ease cosmic order",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. A vast, starry night sky with gentle nebulae shifting in calm, orderly celestial harmony.",
-    "image": "images/video-2026-12-01_01-47-13-734Z/scene-003-1796089638605-7469.png"
+    "start": 7,
+    "end": 10,
+    "text": "kadang kamu berbuat baik tapi justru dilupakan.",
+    "keyword": "fading footprints in sand",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. Fading footprints in damp coastal sand being gently washed away by a receding wave, soft morning light, realistic wet sand texture.",
+    "image": "images/video-2026-12-01_23-56-49-671Z/scene-003-1796169418266-1457.png"
   },
   {
-    "start": 10.1,
-    "end": 14.1,
-    "text": "Kenapa harus Anda yang mengalami? Kenapa bukan orang lain?",
-    "keyword": "solitary trial contemplation",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. A solitary wooden chair sitting in an empty, dust-moted room with soft sunlight streaming through a tall window.",
-    "image": "images/video-2026-12-01_01-47-13-734Z/scene-004-1796089641837-9361.png"
+    "start": 10.9,
+    "end": 12.3,
+    "text": "Tidak apa-apa, kawan,",
+    "keyword": "steaming mug of tea",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. A ceramic mug of steaming tea resting on a wooden windowsill with raindrops blurred on the glass outside, warm cozy indoor lighting.",
+    "image": "images/video-2026-12-01_23-56-49-671Z/scene-004-1796169420650-8964.png"
   },
   {
-    "start": 14.1,
-    "end": 18.3,
-    "text": "Kadang-kadang ada juga yang berkata begini, \"Ya Allah, kenapa harus saya?\"",
-    "keyword": "distressed question grief",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. Raindrops falling gently on a clear puddle on a stone courtyard, creating concentric ripples reflecting a grey sky.",
-    "image": "images/video-2026-12-01_01-47-13-734Z/scene-005-1796089644729-3978.png"
+    "start": 12.9,
+    "end": 17.8,
+    "text": "sebab nilai kebaikan tidak ditentukan oleh bagaimana manusia membalasnya.",
+    "keyword": "old weighing scale",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. An antique brass weighing scale sitting on a dark wooden desk, soft side lighting highlighting the metallic patina and dust motes in the air.",
+    "image": "images/video-2026-12-01_23-56-49-671Z/scene-005-1796169422553-92.png"
   },
   {
-    "start": 18.3,
-    "end": 23.3,
-    "text": "Kenapa bukan yang lain? Eh, kenapa harus memalingkan ujian Anda pada orang lain?",
-    "keyword": "avoiding hardship burden",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. A heavy stone path winding up a steep, mist-covered mountain slope under an overcast sky.",
-    "image": "images/video-2026-12-01_01-47-13-734Z/scene-006-1796089647931-4145.png"
+    "start": 18.7,
+    "end": 22.1,
+    "text": "Kalau Allah melihat, Allah mencatat,",
+    "keyword": "open vintage ledger",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. An open vintage leather-bound ledger with blank aged paper pages, illuminated by a warm desk lamp in a dim room, authentic texture.",
+    "image": "images/video-2026-12-01_23-56-49-671Z/scene-006-1796169424561-7396.png"
   },
   {
-    "start": 23.3,
-    "end": 29.3,
-    "text": "Itu kita yang terpilih. Alhamdulillah, Allah percaya dengan kita, diberikan ujian kepada kita.",
-    "keyword": "chosen trial gratitude",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. A pair of calloused hands holding a polished wooden prayer bead strand gently in soft indoor light.",
-    "image": "images/video-2026-12-01_01-47-13-734Z/scene-007-1796089650976-9204.png"
-  },
-  {
-    "start": 29.3,
-    "end": 37.7,
-    "text": "Maka jika yang dialami pertama adalah apa yang disebut orang dengan kegagalan, gagal nih, gagal A, gagal B,",
-    "keyword": "failure setback disappointment",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. A cracked clay vessel resting on a rustic wooden workbench in a dimly lit workshop.",
-    "image": "images/video-2026-12-01_01-47-13-734Z/scene-008-1796089653903-3022.png"
-  },
-  {
-    "start": 37.7,
-    "end": 52.2,
-    "text": "supaya dengan itu kita terhibur, tidak banyak kemudian bersedih hati, tidak banyak kemudian merasa gelisah, sedih dengan apa yang enggak bisa kita raih.",
-    "keyword": "consolation patience sorrow",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. A soft woven wool blanket draped over an antique wooden rocking chair by a quiet, warm hearth.",
-    "image": "images/video-2026-12-01_01-47-13-734Z/scene-009-1796089657123-1777.png"
-  },
-  {
-    "start": 52.2,
-    "end": 55.7,
-    "text": "Tidak banyak memvonis diri, jangan vonis diri kata Allah.",
-    "keyword": "self judgment warning",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. An ornate brass scale resting on an old wooden desk, perfectly balanced in quiet stillness.",
-    "image": "images/video-2026-12-01_01-47-13-734Z/scene-010-1796089660677-2933.png"
-  },
-  {
-    "start": 55.7,
-    "end": 57.7,
-    "text": "Saya menetapkan kok.",
-    "keyword": "divine decree certainty",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. An ancient heavy wooden door bolted firmly shut with wrought iron hinges and locks.",
-    "image": "images/video-2026-12-01_01-47-13-734Z/scene-011-1796089662695-8160.png"
-  },
-  {
-    "start": 57.7,
-    "end": 63.111837,
-    "text": "Ada hikmahnya, tugas kita itu menjalani, tenang dulu, cari hikmahnya apa ini.",
-    "keyword": "hidden wisdom reflection",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. A glowing brass oil lamp casting warm, dancing shadows on a dark stone wall in a quiet alcove.",
-    "image": "images/video-2026-12-01_01-47-13-734Z/scene-012-1796089666044-8252.png"
+    "start": 22.1,
+    "end": 28.048254,
+    "text": "maka tidak ada satupun kebaikanmu yang benar-benar sia-sia.",
+    "keyword": "glowing spark in dark",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. A tiny glowing ember or spark floating upward in a quiet dark room, casting a warm orange light on surrounding dust particles.",
+    "image": "images/video-2026-12-01_23-56-49-671Z/scene-007-1796169426421-9998.png"
   }
 ]
