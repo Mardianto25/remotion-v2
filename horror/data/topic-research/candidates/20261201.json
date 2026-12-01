@@ -5,7 +5,7 @@
   "researchedAt": "2026-12-01T09:02:02.110Z",
   "timezone": "Asia/Jakarta",
   "approvalRequired": true,
-  "status": "pending_approval",
+  "status": "approval_dispatched",
   "sources": {
     "googleTrends": [
       {
@@ -307,7 +307,11 @@
         "YT-21"
       ],
       "factualityNotes": "Berfokus pada dokumentasi geografis dan arsip sejarah relokasi pemukiman warga tanpa memvalidasi mitos gaib sebagai fakta ilmiah.",
-      "status": "pending_approval"
+      "status": "approved_plan_dispatched",
+      "approvedAt": "2026-12-01T09:42:59.237Z",
+      "approvedBy": "Mardianto25",
+      "seriesId": "short-misteri-perkampungan-hilang-di-hutan-belantara",
+      "episodeCount": 1
     },
     {
       "candidateId": "RC-20261201-02",
@@ -371,5 +375,6 @@
       "factualityNotes": "Mengacu pada sejarah sungai sebagai urat nadi peradaban Nusantara dan budaya maritim, menghindari klaim supernatural yang tidak dapat dibuktikan.",
       "status": "pending_approval"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-01T09:42:59.320Z"
 }
