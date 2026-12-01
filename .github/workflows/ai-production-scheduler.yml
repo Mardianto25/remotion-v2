@@ -52,7 +52,7 @@ jobs:
           }
           const slots = Array.isArray(cfg.publishTimesWib) ? cfg.publishTimesWib : [];
           const dueSlot = slots.find(slot => {
-            const m = /^(\\d{2}):(\\d{2})$/.exec(slot);
+            const m = /^(\d{2}):(\d{2})$/.exec(slot);
             if (!m) return false;
             const target = Number(m[1]) * 60 + Number(m[2]);
             return minuteOfDay >= target && minuteOfDay < target + 15;
