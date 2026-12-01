@@ -1,0 +1,78 @@
+name: Remotion AI Studio - Workflow Router
+on:
+  issues:
+    types: [opened]
+permissions:
+  actions: write
+  contents: read
+  issues: write
+jobs:
+  dispatch:
+    if: startsWith(github.event.issue.title, '[REMOTION-DASHBOARD]') && github.event.issue.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate request and dispatch existing workflow
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const issue = context.payload.issue;
+            const marker = issue.body?.match(/<!-- remotion-dashboard:([A-Za-z0-9+/=]+) -->/);
+            if (!marker) throw new Error('Metadata request dashboard tidak ditemukan.');
+            const payload = JSON.parse(Buffer.from(marker[1], 'base64').toString('utf8'));
+            if (payload.kind !== 'workflow-dispatch' || typeof payload.workflow !== 'string' || !payload.inputs || typeof payload.inputs !== 'object') {
+              throw new Error('Format request tidak valid.');
+            }
+            const allowed = {
+              'ai-topic-researcher.yml': [],
+              'render-and-upload.yml': [],
+              'export-capcut.yml': [],
+              'auto-dispatch-and-render.yml': [],
+              'generate-season-plan.yml': ['episode_count','series_title','concept','force_regenerate','genre'],
+              'generate-episode-script.yml': ['series_id','episode_number','regenerate_script'],
+              'generate-episode-audio.yml': ['series_id','episode_number','regenerate_audio'],
+              'generate-episode-images.yml': ['series_id','episode_number','visual_style','cloudflare_account','regenerate_images'],
+              'generate-episode-thumbnail.yml': ['series_id','episode_number','regenerate_thumbnail','thumbnail_style','cloudflare_account'],
+              'configure-ai-scheduler.yml': ['enabled','daily_upload_limit','visual_style','cloudflare_account','target_channel','upload_mode']
+            };
+            const workflow = payload.workflow;
+            if (!Object.prototype.hasOwnProperty.call(allowed, workflow)) throw new Error('Workflow tidak diizinkan: ' + workflow);
+            const expected = allowed[workflow];
+            const actual = Object.keys(payload.inputs).sort();
+            if (actual.join(',') !== [...expected].sort().join(',')) throw new Error('Daftar input tidak sesuai kontrak workflow.');
+            const inputs = {};
+            for (const key of expected) {
+              const value = String(payload.inputs[key] ?? '').trim();
+              if (value.length > 5000) throw new Error('Input terlalu panjang: ' + key);
+              inputs[key] = value;
+            }
+            if (workflow === 'generate-season-plan.yml') {
+              if (!inputs.series_title || !inputs.concept) throw new Error('Judul dan konsep wajib diisi.');
+              if (!['1','4','6','8','10','12'].includes(inputs.episode_count)) throw new Error('Jumlah episode tidak valid.');
+              if (!['true','false'].includes(inputs.force_regenerate)) throw new Error('Nilai force_regenerate tidak valid.');
+              if (!['mystery','horror','islamic','inspirational','drama','history','adventure','fantasy','education'].includes(inputs.genre)) throw new Error('Genre tidak valid.');
+            }
+            if (workflow === 'generate-episode-script.yml' || workflow === 'generate-episode-audio.yml' || workflow === 'generate-episode-images.yml' || workflow === 'generate-episode-thumbnail.yml') {
+              if (!/^[a-zA-Z0-9_-]+$/.test(inputs.series_id)) throw new Error('Series ID tidak valid.');
+              if (!/^(?:[1-9]|1[0-2])$/.test(inputs.episode_number)) throw new Error('Nomor episode harus 1–12.');
+            }
+            const result = await github.rest.actions.createWorkflowDispatch({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              workflow_id: workflow,
+              ref: 'main',
+              inputs
+            });
+            await github.rest.issues.createComment({
+              owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number,
+              body: '✅ Request valid dan workflow **' + workflow + '** sudah dikirim ke GitHub Actions. Pantau eksekusi di [Actions](https://github.com/' + context.repo.owner + '/' + context.repo.repo + '/actions/workflows/' + workflow + ').'
+            });
+            await github.rest.issues.update({owner: context.repo.owner, repo: context.repo.repo, issue_number: issue.number, state: 'closed'});
+      - name: Close invalid request with error details
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.issues.createComment({
+              owner: context.repo.owner, repo: context.repo.repo, issue_number: context.issue.number,
+              body: '❌ Request dashboard gagal divalidasi atau workflow tidak dapat dipicu. Periksa log run pada tab Actions.'
+            });
