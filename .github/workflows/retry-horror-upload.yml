@@ -11,6 +11,14 @@ on:
         options:
           - "3N"
           - "RC"
+      target_channel:
+        description: Channel tujuan upload
+        required: true
+        default: RC
+        type: choice
+        options:
+          - "3N"
+          - "RC"
       source_run_id:
         description: "Run ID workflow Generate Ruang Cerita Indonesia Video yang artifact-nya mau diupload ulang"
         required: true
@@ -57,7 +65,7 @@ jobs:
         continue-on-error: true
         uses: actions/download-artifact@v4
         with:
-          name: ruang-cerita-indonesia-upload-state
+          name: ruang-cerita-indonesia-upload-state-${{ inputs.target_channel }}
           path: horror/data
           github-token: ${{ secrets.GITHUB_TOKEN }}
           repository: ${{ github.repository }}
@@ -81,4 +89,5 @@ jobs:
           YOUTUBE_CHANNEL_NAME: ${{ inputs.target_channel == '3N' && '3n04' || 'Ruang Cerita Indonesia' }}
           YOUTUBE_PRIVACY_STATUS: ${{ inputs.privacy_status }}
           YOUTUBE_SCHEDULE_ENABLED: ${{ inputs.schedule_publish }}
+          YOUTUBE_UPLOAD_STATE: data/youtube-upload-${{ inputs.target_channel }}.json
         run: npm run upload:youtube
