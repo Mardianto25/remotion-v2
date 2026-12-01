@@ -31,7 +31,7 @@ on:
         required: true
         default: cinematic-3d
         type: choice
-        options: [cinematic-3d, 2d-animation]
+        options: [cinematic-3d, photorealistic, dark-fantasy, stylized-3d, anime-dark, graphic-novel, vintage-horror, traditional-folklore, 2d-animation]
       cloudflare_account:
         description: Pilih akun Cloudflare (pastikan secret profile sudah diatur)
         required: true
@@ -136,7 +136,7 @@ jobs:
 
           git -C .. config user.name "github-actions[bot]"
           git -C .. config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git -C .. add -A "horror/data/seasons/$SEASON_ID/season-thumbnail-master.jpg" "horror/data/seasons/$SEASON_ID/episodes/episode-$EP" "horror/data/seasons/$SEASON_ID/production-state.json" "public/episodes/$SEASON_ID/episode-$EP"
+          git -C .. add -A "horror/data/seasons/$SEASON_ID/season-thumbnail-master-${{ inputs.thumbnail_style }}.jpg" "horror/data/seasons/$SEASON_ID/episodes/episode-$EP" "horror/data/seasons/$SEASON_ID/production-state.json" "public/episodes/$SEASON_ID/episode-$EP"
 
           if ! git -C .. diff --cached --quiet; then
             git -C .. commit -m "chore(thumbnail): publish $SEASON_ID episode $EP covers"
