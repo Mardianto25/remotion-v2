@@ -25,7 +25,7 @@ if (command === "plan") {
   const genre = arg("--genre", "mystery");
   const concept = arg("--concept");
   const seriesTitle = arg("--title");
-  const episodeCount = Number(arg("--episodes", "4"));
+  const episodeCount = Number(arg("--episodes", "1"));
   const durationMinutes = Number(arg("--duration", "5"));
   if (![1, 4, 6, 8, 10, 12].includes(episodeCount)) throw new Error("--episodes harus 1, 4, 6, 8, 10, atau 12.");
   if (!concept) throw new Error('Konsep season wajib diisi. Contoh: npm run generate:season -- --season season-01 --concept "POV: Terjebak di sekolah saat kiamat zombie"');
