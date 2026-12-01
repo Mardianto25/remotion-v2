@@ -68,7 +68,7 @@ jobs:
           const times=[...new Set((process.env.TIMES||'').split(',').map(x=>x.trim()).filter(Boolean))].sort();
           if(![1,2,3].includes(limit)) throw new Error('Batas upload harus 1, 2, atau 3 per hari.');
           if(times.length<limit) throw new Error('Jumlah slot waktu harus minimal sama dengan batas upload harian.');
-          for(const t of times) if(!/^(?:[01]\\d|2[0-3]):[0-5]\\d$/.test(t)) throw new Error('Format jam tidak valid: '+t+' (gunakan HH:MM WIB).');
+          for(const t of times) if(!/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(t)) throw new Error('Format jam tidak valid: '+t+' (gunakan HH:MM WIB).');
           const config={
             enabled:process.env.ENABLED==='true',
             timezone:'Asia/Jakarta',
@@ -82,7 +82,7 @@ jobs:
             genre:'mystery'
           };
           fs.mkdirSync('horror/config',{recursive:true});
-          fs.writeFileSync('horror/config/ai-production-agent.json',JSON.stringify(config,null,2)+'\\n');
+          fs.writeFileSync('horror/config/ai-production-agent.json',JSON.stringify(config,null,2)+'\n');
           console.log(JSON.stringify(config,null,2));
           NODE
       - name: Commit configuration
