@@ -67,7 +67,7 @@ jobs:
             await github.rest.repos.createOrUpdateFileContents({
               owner, repo, path: file, message: `chore(topic-research): approve ${candidateId}`,
               sha: existing.data.sha,
-              content: Buffer.from(JSON.stringify(batch, null, 2) + '\\n').toString('base64'),
+              content: Buffer.from(JSON.stringify(batch, null, 2) + '\n').toString('base64'),
               branch: 'main'
             });
             await github.rest.issues.createComment({
