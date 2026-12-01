@@ -158,6 +158,7 @@ if (stage === "images") {
   const subtitlePath = path.join(audioDir, "narration.vtt");
   const forceRegenerateAudio = String(process.env.FORCE_REGENERATE_AUDIO || "no").toLowerCase() === "yes";
   let audioFilesReady = false;
+  let ttsResult = { provider: "cached" };
   try {
     const [audioStat, subtitleStat] = await Promise.all([fs.stat(audioPath), fs.stat(subtitlePath)]);
     audioFilesReady = audioStat.size > 1024 && subtitleStat.size > 0;
@@ -166,14 +167,14 @@ if (stage === "images") {
     console.log("[audio] Audio dan subtitle sudah ada; tidak dibuat ulang.");
   } else {
     if (forceRegenerateAudio) console.log("[audio] Regenerate dipaksa oleh input workflow.");
-    await generateNarration(story.narration, audioPath, subtitlePath);
+    ttsResult = await generateNarration(story.narration, audioPath, subtitlePath);
   }
   const duration = await durationOf(audioPath);
   if (duration < SHORTS_STANDARD.minDurationSeconds) throw new Error("Audio " + duration.toFixed(1) + " detik kurang dari standar minimum Shorts 60 detik. Perbaiki narasi atau generate ulang audio.");
   const captions = parseVtt(await fs.readFile(subtitlePath, "utf8"));
   if (!captions.length) throw new Error("Subtitle VTT kosong/tidak valid.");
-  await writeJson(path.join(episodeDir, "audio-manifest.json"), { durationSeconds: Number(duration.toFixed(3)), captions, audio: "audio/narration.mp3", subtitles: "audio/narration.vtt" });
-  await setEpisodeState("audio_ready", { durationSeconds: Number(duration.toFixed(1)), wordCount: narrationWordCount, sceneCount: story.scenes.length, productionStandard: "shorts-minimum-60s-v2" });
+  await writeJson(path.join(episodeDir, "audio-manifest.json"), { durationSeconds: Number(duration.toFixed(3)), captions, audio: "audio/narration.mp3", subtitles: "audio/narration.vtt", ttsProvider: ttsResult.provider, ttsModel: ttsResult.model || null, ttsVoice: ttsResult.voice || null, fallbackReason: ttsResult.fallbackReason || null, captionsTiming: ttsResult.captionsTiming || (ttsResult.provider === "edge" ? "edge-vtt" : "cached") });
+  await setEpisodeState("audio_ready", { durationSeconds: Number(duration.toFixed(1)), wordCount: narrationWordCount, sceneCount: story.scenes.length, ttsProvider: ttsResult.provider, productionStandard: "shorts-minimum-60s-v2" });
   console.log("[audio] Selesai: " + duration.toFixed(1) + " detik.");
 } else if (stage === "render") {
   await setEpisodeState("render_in_progress");
