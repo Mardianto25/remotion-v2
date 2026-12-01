@@ -23,7 +23,7 @@ const {data:channels}=await youtube.channels.list({part:["snippet"],mine:true});
 const channel=channels.items?.[0];if(!channel)throw new Error("OAuth tidak memiliki akses ke channel YouTube.");
 const expected=(process.env.YOUTUBE_CHANNEL_NAME||"Ruang Cerita Indonesia").trim().toLocaleLowerCase("id-ID");
 const actual=String(channel.snippet?.title||"").trim().toLocaleLowerCase("id-ID");
-if(actual!==expected)throw new Error('Channel tidak cocok. Expected "'+expected+'", actual "'+actual+'".');
+if(!actual.includes(expected))throw new Error('Channel tidak cocok. Expected "'+expected+'", actual "'+actual+'".');
 let state={channelId:channel.id,channelTitle:channel.snippet?.title};
 try{state={...state,...JSON.parse(await fs.readFile(statePath,"utf8"))};}catch(e){if(e.code!=="ENOENT")throw e;}
 if(state.channelId!==channel.id)throw new Error("State upload berasal dari channel berbeda.");
