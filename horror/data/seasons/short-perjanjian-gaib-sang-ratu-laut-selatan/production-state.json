@@ -23,8 +23,9 @@
     {
       "episodeNumber": 1,
       "title": "Rahasia Dibawah Gelombang",
-      "status": "not_started"
+      "status": "script_ready",
+      "sceneCount": 6
     }
   ],
-  "updatedAt": "2026-12-01T06:45:33.434Z"
+  "updatedAt": "2026-12-01T06:46:55.557Z"
 }

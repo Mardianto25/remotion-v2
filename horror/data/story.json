@@ -1,154 +1,114 @@
 {
-  "episodeNumber": 8,
-  "seriesTitle": "Ia Memiliki Segalanya, Kecuali Kebahagiaan",
-  "title": "Segalanya yang Berarti",
-  "description": "Episode 8 dari Ia Memiliki Segalanya, Kecuali Kebahagiaan.",
-  "genre": "inspirational",
-  "category": "inspirational",
-  "disclaimer": "Cerita fiksi inspiratif. Kemiripan dengan tokoh atau peristiwa nyata tidak disengaja.",
-  "hook": "Pak Seno berkata ia bangga melihat anaknya berhasil, tetapi kebanggaan itu tidak menghapus kerinduan. Ia tidak meminta Arga mengubah masa lalu, hanya berharap sisa waktu mereka tidak diisi alasan.",
-  "mainConflict": "Arga harus memilih antara ambisi pribadi dan tanggung jawab terhadap keluarga.",
-  "revelation": "Arga membantu Pak Seno membuka bengkel kecil kembali. Bukan untuk menebus rasa bersalah dengan hadiah, melainkan menghormati hal yang pernah dicintai ayahnya. Nara belajar mengenali perkakas.",
-  "cliffhanger": "Arga menyadari keberhasilan tidak berarti tanpa keluarga untuk berbagi.",
+  "episodeNumber": 1,
+  "seriesTitle": "Perjanjian Gaib Sang Ratu Laut Selatan",
+  "title": "Rahasia Dibawah Gelombang",
+  "description": "Episode tunggal yang mengungkap teka-teki legenda Perjanjian Gaib Sang Ratu Laut Selatan secara logis dan ilmiah.",
+  "genre": "mystery",
+  "category": "mystery",
+  "disclaimer": "Cerita ini adalah fiksi misteri rekaan. Seluruh nama tokoh, tempat, dan mekanisme teknologi adalah karya imajinatif.",
+  "hook": "Apakah kekayaan melimpah desa pesisir ini benar-benar hasil ilmu gaib atau rahasia yang tersembunyi?",
+  "mainConflict": "Naya harus menemukan mekanisme rahasia desa sebelum badai datang dan sebelum penjaga desa mengusirnya.",
+  "revelation": "Mitos gaib adalah kamuflase sejarah untuk melindungi sistem drainase dan dam laut buatan abad ke-18.",
+  "cliffhanger": "Naya dan Pak Danu sepakat menjaga warisan teknologi kuno desa Teluk Hitam tanpa perlu menutup-nutupi kebenaran dari sejarah.",
   "endingType": "finale_resolution",
   "nextEpisodeQuestion": "",
-  "continuityFromPrevious": {
-    "previousEpisodeEnding": "Dokumen asli kembali dan proses penjualan rumah dihentikan; Pak Seno ingin menyampaikan sesuatu.",
-    "openingContinuation": "Arga duduk bersama ayahnya setelah makan malam untuk mendengarkan.",
-    "timeAndLocation": "Malam hari di rumah Pak Seno.",
-    "characterStatesAtOpening": [
-      "Arga ingin memperbaiki hubungan.",
-      "Pak Seno lega tetapi masih rindu.",
-      "Lila dan Nara merasa lebih tenang."
-    ],
-    "carriedElements": [
-      "Dokumen pembayaran terverifikasi",
-      "Janji Arga untuk hadir"
-    ],
-    "unresolvedQuestion": "Bisakah ayah dan anak memulihkan kedekatan?"
-  },
-  "episodePayoff": "Pada suatu senja, Arga memandang rumah sederhana itu. Ia masih memiliki perusahaan, jabatan, dan harta. Kini ia juga memiliki kesempatan hadir. Ia akhirnya mengerti bahwa keberhasilan tidak berarti tanpa keluarga untuk berbagi.",
-  "seasonTeaser": "Keluarga mulai membangun kebiasaan baru untuk saling hadir.",
-  "storySummary": "Pak Seno berkata ia bangga melihat anaknya berhasil, tetapi kebanggaan itu tidak menghapus kerinduan. Ia tidak meminta Arga mengubah masa lalu, hanya berharap sisa waktu mereka tidak diisi alasan. Arga meminta maaf tanpa menyalahkan pekerjaan atau keadaan. Ia mengaku menjauh karena malu dan takut dianggap gagal. Pak Seno memeluknya. Luka lama belum hilang, tetapi keduanya berhenti berpura-pura. Lila dan Nara bergabung dalam pelukan. Nara menyerahkan album keluarga yang kini berisi foto terbaru. Di halaman terakhir ia menulis bahwa rumah adalah tempat orang-orang saling menunggu dan pulang. Beberapa minggu kemudian, Arga mendelegasikan sebagian pekerjaan dan menetapkan waktu untuk keluarga. Ia tidak meninggalkan tanggung jawab, tetapi mulai memahami bahwa kesibukan tidak boleh menghabiskan seluruh hidup. Arga membantu Pak Seno membuka bengkel kecil kembali. Bukan untuk menebus rasa bersalah dengan hadiah, melainkan menghormati hal yang pernah dicintai ayahnya. Nara belajar mengenali perkakas. Pada suatu senja, Arga memandang rumah sederhana itu. Ia masih memiliki perusahaan, jabatan, dan harta. Kini ia juga memiliki kesempatan hadir. Ia akhirnya mengerti bahwa keberhasilan tidak berarti tanpa keluarga untuk berbagi.",
-  "narration": "Pak Seno berkata ia bangga melihat anaknya berhasil, tetapi kebanggaan itu tidak menghapus kerinduan. Ia tidak meminta Arga mengubah masa lalu, hanya berharap sisa waktu mereka tidak diisi alasan. Arga meminta maaf tanpa menyalahkan pekerjaan atau keadaan. Ia mengaku menjauh karena malu dan takut dianggap gagal. Pak Seno memeluknya. Luka lama belum hilang, tetapi keduanya berhenti berpura-pura. Lila dan Nara bergabung dalam pelukan. Nara menyerahkan album keluarga yang kini berisi foto terbaru. Di halaman terakhir ia menulis bahwa rumah adalah tempat orang-orang saling menunggu dan pulang. Beberapa minggu kemudian, Arga mendelegasikan sebagian pekerjaan dan menetapkan waktu untuk keluarga. Ia tidak meninggalkan tanggung jawab, tetapi mulai memahami bahwa kesibukan tidak boleh menghabiskan seluruh hidup. Arga membantu Pak Seno membuka bengkel kecil kembali. Bukan untuk menebus rasa bersalah dengan hadiah, melainkan menghormati hal yang pernah dicintai ayahnya. Nara belajar mengenali perkakas. Pada suatu senja, Arga memandang rumah sederhana itu. Ia masih memiliki perusahaan, jabatan, dan harta. Kini ia juga memiliki kesempatan hadir. Ia akhirnya mengerti bahwa keberhasilan tidak berarti tanpa keluarga untuk berbagi.",
-  "wordCount": 171,
+  "continuityFromPrevious": null,
+  "episodePayoff": "Terungkapnya bahwa 'Perjanjian Gaib' adalah bendungan laut bawah tanah kuno buatan leluhur, bukan ritual tumbal mistis.",
+  "seasonTeaser": "Di kedalaman gua air baku, terdapat simpul peta kedua yang mengarah ke rahasia kerajaan pesisir tetangga.",
+  "storySummary": "Naya menyelidiki mitos desa pesisir dan menemukan bahwa Perjanjian Gaib yang ditakuti sebenarnya adalah karya rekayasa maritim genius masa lalu.",
+  "narration": "Di balik ombak ganas Teluk Hitam, warga Desa Samudra selalu makmur meski tak pernah melaut di musim badai. Legenda menyebut, kekayaan mereka berasal dari Perjanjian Gaib Sang Ratu Laut Selatan. Naya, seorang peneliti muda, datang mencari jawaban. Tetua desa, Pak Danu, memperingatkannya agar tidak merusak janji leluhur yang telah menjaga tempat ini selama ratusan tahun. Malam itu, Naya menyelusup ke menara suar tua. Di balik lukisan kuno Sang Ratu, ia menemukan tuas besi besar dan mekanisme roda gigi karatan yang tersembunyi. Di dalam cetak biru tembaga abad ke-18, terkuak kebenarannya: Perjanjian Gaib bukanlah sihir, melainkan sistem saluran air bawah laut dan dam alami penahan abrasi buatan leluhur. Pak Danu muncul di kegelapan. Naya menegaskan bahwa mitos mistis sengaja diciptakan untuk melindungi teknologi tata kelola air maritim ini dari rampasan penjajah. Pak Danu tersenyum lega. Rahasia raksasa desa kini terungkap bukan sebagai tumbal gaib, melainkan warisan jenius sains nusantara yang menjaga kedamaian Teluk Hitam selamanya.",
+  "wordCount": 154,
   "targetDurationSeconds": {
     "min": 60,
-    "estimated": 79
+    "estimated": 72
   },
   "scenes": [
     {
       "id": 1,
-      "heading": "Pembuka",
-      "narration": "Pak Seno berkata ia bangga melihat anaknya berhasil, tetapi kebanggaan itu tidak menghapus kerinduan. Ia tidak meminta Arga mengubah masa lalu, hanya berharap sisa waktu mereka tidak diisi alasan.",
-      "visualPrompt": "Portrait 9:16 cinematic scene, Indonesian businessman alone in a luxurious modern home at night, realistic family drama.",
-      "searchQuery": "Indonesian family drama cinematic",
-      "mood": "reflective"
+      "heading": "EXT. DESA TELUK HITAM - TEPI TEBING - DAY",
+      "narration": "Di balik ombak ganas Teluk Hitam, warga Desa Samudra selalu makmur meski tak pernah melaut di musim badai. Legenda menyebut, kekayaan mereka berasal dari Perjanjian Gaib Sang Ratu Laut Selatan.",
+      "visualPrompt": "9:16 portrait capture, high cliff overlooking a stormy dark blue ocean in an Indonesian coastal village, mist rising from crashing waves, dramatic mystery mood, cinematic lighting.",
+      "searchQuery": "misty coastal cliff stormy ocean village indonesia",
+      "mood": "Mysterious"
     },
     {
       "id": 2,
-      "heading": "Percakapan keluarga",
-      "narration": "Arga meminta maaf tanpa menyalahkan pekerjaan atau keadaan. Ia mengaku menjauh karena malu dan takut dianggap gagal. Pak Seno memeluknya. Luka lama belum hilang, tetapi keduanya berhenti berpura-pura.",
-      "visualPrompt": "Portrait 9:16 cinematic medium shot, Indonesian family at dinner table, emotional distance, natural warm lighting.",
-      "searchQuery": "successful businessman lonely home",
-      "mood": "melancholic"
+      "heading": "EXT. KUIL PESISIR KUNO - DAY",
+      "narration": "Naya, seorang peneliti muda, datang mencari jawaban. Tetua desa, Pak Danu, memperingatkannya agar tidak merusak janji leluhur yang telah menjaga tempat ini selama ratusan tahun.",
+      "visualPrompt": "9:16 portrait photograph, Naya, a 28-year-old female researcher in beige linen jacket holding a leather journal, talking to Pak Danu, an elderly silver-haired Indonesian man in blue tenun shirt, near ancient stone coastal altar.",
+      "searchQuery": "researcher talking to village elder at coastal stone shrine",
+      "mood": "Tense"
     },
     {
       "id": 3,
-      "heading": "Konflik",
-      "narration": "Lila dan Nara bergabung dalam pelukan. Nara menyerahkan album keluarga yang kini berisi foto terbaru. Di halaman terakhir ia menulis bahwa rumah adalah tempat orang-orang saling menunggu dan pulang.",
-      "visualPrompt": "Portrait 9:16 cinematic close-up, father and daughter in a quiet emotional conversation, contemporary Indonesian home.",
-      "searchQuery": "elderly father son emotional reunion",
-      "mood": "tense"
+      "heading": "INT. MENARA SUAR TUA - NIGHT",
+      "narration": "Malam itu, Naya menyelusup ke menara suar tua. Di balik lukisan kuno Sang Ratu, ia menemukan tuas besi besar dan mekanisme roda gigi karatan yang tersembunyi.",
+      "visualPrompt": "9:16 portrait scene inside a dusty stone lighthouse at night, Naya holding a flashlight illuminating a large rusty iron gear mechanism behind a sliding antique wall painting of a sea queen.",
+      "searchQuery": "investigator discovering hidden mechanical gears inside dark lighthouse",
+      "mood": "Suspenseful"
     },
     {
       "id": 4,
-      "heading": "Pilihan",
-      "narration": "Beberapa minggu kemudian, Arga mendelegasikan sebagian pekerjaan dan menetapkan waktu untuk keluarga. Ia tidak meninggalkan tanggung jawab, tetapi mulai memahami bahwa kesibukan tidak boleh menghabiskan seluruh hidup.",
-      "visualPrompt": "Portrait 9:16 cinematic scene, elderly Indonesian father in a modest home, old photographs and personal objects.",
-      "searchQuery": "Indonesian family drama cinematic",
-      "mood": "emotional"
+      "heading": "INT. RUANG RAHASIA MENARA - NIGHT",
+      "narration": "Di dalam cetak biru tembaga abad ke-18, terkuak kebenarannya: Perjanjian Gaib bukanlah sihir, melainkan sistem saluran air bawah laut dan dam alami penahan abrasi buatan leluhur.",
+      "visualPrompt": "9:16 portrait close-up of Naya's hands holding an antique etched copper blueprint sheet showing complex 18th-century maritime engineering and underground sea tunnels.",
+      "searchQuery": "hand holding ancient copper architectural blueprint under flashlight",
+      "mood": "Analytical"
     },
     {
       "id": 5,
-      "heading": "Perubahan",
-      "narration": "Arga membantu Pak Seno membuka bengkel kecil kembali. Bukan untuk menebus rasa bersalah dengan hadiah, melainkan menghormati hal yang pernah dicintai ayahnya. Nara belajar mengenali perkakas.",
-      "visualPrompt": "Portrait 9:16 cinematic close-up, handwritten family letter and old documents on a wooden table, emotional atmosphere.",
-      "searchQuery": "successful businessman lonely home",
-      "mood": "hopeful"
+      "heading": "INT. RUANG RAHASIA MENARA - NIGHT",
+      "narration": "Pak Danu muncul di kegelapan. Naya menegaskan bahwa mitos mistis sengaja diciptakan untuk melindungi teknologi tata kelola air maritim ini dari rampasan penjajah.",
+      "visualPrompt": "9:16 portrait shot inside dusty secret room, Pak Danu standing in doorway illuminated by lantern light while Naya shows him the blueprint with a determined look.",
+      "searchQuery": "confrontation in secret chamber with lantern illumination",
+      "mood": "Revealing"
     },
     {
       "id": 6,
-      "heading": "Akhir episode",
-      "narration": "Pada suatu senja, Arga memandang rumah sederhana itu. Ia masih memiliki perusahaan, jabatan, dan harta. Kini ia juga memiliki kesempatan hadir. Ia akhirnya mengerti bahwa keberhasilan tidak berarti tanpa keluarga untuk berbagi.",
-      "visualPrompt": "Portrait 9:16 cinematic dramatic scene, consistent characters, specific cliffhanger action visible, realistic Indonesian setting.",
-      "searchQuery": "elderly father son emotional reunion",
-      "mood": "suspenseful"
+      "heading": "EXT. TEBING TELUK HITAM - SUNRISE",
+      "narration": "Pak Danu tersenyum lega. Rahasia raksasa desa kini terungkap bukan sebagai tumbal gaib, melainkan warisan jenius sains nusantara yang menjaga kedamaian Teluk Hitam selamanya.",
+      "visualPrompt": "9:16 portrait photo, sunrise over the tranquil sea at Teluk Hitam cliff, Naya and Pak Danu standing side-by-side looking at the ocean with warm golden lighting, resolution and peace.",
+      "searchQuery": "peaceful sunrise over ocean cliff two people standing together",
+      "mood": "Uplifting"
     }
   ],
   "characters": [
     {
       "id": "char-01",
-      "name": "Arga Pratama",
-      "role": "Pengusaha sukses, 42 tahun; tokoh utama",
-      "motivation": "Membangun perusahaan dan membuktikan keberhasilannya",
-      "personality": "Ambisius, tertutup, perfeksionis",
-      "secret": "Ayahnya pernah menjual bengkel untuk menyelamatkan usaha pertamanya",
-      "visualBible": "Indonesian man, 42, short neatly combed black hair with slight gray temples, angular face, charcoal suit, white shirt, silver watch."
+      "name": "Naya Saraswati",
+      "role": "Peneliti Sejarah & Penulis",
+      "motivation": "Mengungkap fakta sejarah di balik mitos lokal untuk menyelamatkan desa dari eksploitasi.",
+      "personality": "Kritis, berani, observatif, tidak mudah percaya mistis tanpa bukti.",
+      "secret": "Memiliki catatan riset kakeknya yang pernah hilang saat meneliti lokasi yang sama.",
+      "visualBible": "Wanita Indonesia 28 tahun, rambut cokelat tua sebahul dipotong ikatan kuda, memakai jaket linen krem, celana kargo zaitun, memegang buku catatan kulit tua."
     },
     {
       "id": "char-02",
-      "name": "Pak Seno",
-      "role": "Ayah Arga, pensiunan mekanik berusia 70 tahun",
-      "motivation": "Melihat keluarganya kembali dekat",
-      "personality": "Sabar, sederhana, hangat",
-      "secret": "Menyimpan surat dan bukti pengorbanan untuk usaha Arga",
-      "visualBible": "Indonesian elderly man, 70, gentle lined face, short silver hair, faded olive shirt, brown trousers, worn sandals."
-    },
-    {
-      "id": "char-03",
-      "name": "Lila",
-      "role": "Istri Arga, 39 tahun",
-      "motivation": "Menjaga keluarga dan mendekatkan Nara dengan kakeknya",
-      "personality": "Empatik, tenang, tegas",
-      "secret": "Diam-diam tetap menghubungi Pak Seno",
-      "visualBible": "Indonesian woman, 39, shoulder-length dark hair, beige blouse or muted blue dress, minimal jewelry, expressive eyes."
-    },
-    {
-      "id": "char-04",
-      "name": "Nara",
-      "role": "Putri Arga, 10 tahun",
-      "motivation": "Membuat ayah dan kakeknya kembali akrab",
-      "personality": "Peka, jujur, ingin tahu",
-      "secret": "Menyusun album foto keluarga",
-      "visualBible": "Indonesian girl, 10, straight dark hair in low ponytail, yellow cardigan, denim skirt, small sketchbook."
+      "name": "Pak Danu",
+      "role": "Tetua Adat Desa Teluk Hitam",
+      "motivation": "Melindungi rahasia leluhur agar keseimbangan alam dan keamanan desa tetap terjaga.",
+      "personality": "Biijaksana, tenang, penuh rahasia, protektif.",
+      "secret": "Mengetahui cara kerja kunci mekanis utama di kuil bawah laut.",
+      "visualBible": "Pria tua 62 tahun, rambut perak bergelombang, mengenakan kemeja tenun tradisional biru tua, memakai kalung kompas perak kuno."
     }
   ],
   "continuityUpdate": {
     "canonEvents": [
-      "Episode 8: Pada suatu senja, Arga memandang rumah sederhana itu. Ia masih memiliki perusahaan, jabatan, dan harta. Kini ia juga memiliki kesempatan hadir. Ia akhirnya mengerti bahwa keberhasilan tidak berarti tanpa keluarga untuk berbagi."
+      "Misteri Perjanjian Gaib terbukti sebagai sistem rekayasa air abad ke-18."
     ],
     "characterStates": [
       {
         "characterId": "char-01",
-        "state": "Mulai memulihkan hubungan keluarga."
+        "state": "Berhasil memecahkan misteri dan bersahabat dengan warga desa."
       },
       {
         "characterId": "char-02",
-        "state": "Mulai memulihkan hubungan keluarga."
-      },
-      {
-        "characterId": "char-03",
-        "state": "Mulai memulihkan hubungan keluarga."
-      },
-      {
-        "characterId": "char-04",
-        "state": "Mulai memulihkan hubungan keluarga."
+        "state": "Lega karena rahasia leluhur dipahami sebagai kebanggaan sains, bukan kesesatan."
       }
     ],
     "unresolvedThreads": [],
     "resolvedThreads": [
-      "Ancaman penjualan rumah dihentikan dan keluarga mulai berdamai."
+      "Misteri rahasia turun-temurun Perjanjian Gaib Sang Ratu Laut Selatan."
     ]
   }
 }
