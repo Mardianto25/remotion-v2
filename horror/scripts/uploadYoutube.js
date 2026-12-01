@@ -49,7 +49,7 @@ const thumbnailPath = path.join(OUT_DIR, "youtube-thumbnail.jpg");
 await fs.access(videoPath);
 await fs.access(thumbnailPath);
 
-const statePath = path.join(DATA_DIR, "youtube-upload-state.json");
+const statePath = process.env.YOUTUBE_UPLOAD_STATE ? path.resolve(process.env.YOUTUBE_UPLOAD_STATE) : path.join(DATA_DIR, "youtube-upload-state.json");
 let savedState = null;
 try {
   savedState = JSON.parse(await fs.readFile(statePath, "utf8"));
