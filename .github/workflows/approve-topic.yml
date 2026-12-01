@@ -12,7 +12,7 @@ on:
       episode_count:
         description: Jumlah episode Season Plan
         required: true
-        default: "8"
+        default: "4"
         type: choice
         options: ["1", "4", "6", "8", "10", "12"]
 
