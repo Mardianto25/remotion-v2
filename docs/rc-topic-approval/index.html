@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RC · Approval Kandidat</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#141c30;--line:#2b3852;--muted:#9aabc5;--accent:#8b9cff;--good:#83dfbd}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#1a2850 0,#0b1020 55%);color:#eef3ff;font:16px/1.55 system-ui,sans-serif}
+main{max-width:850px;margin:48px auto;padding:0 18px}.eyebrow{color:#aebcff;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.12;margin:8px 0 12px}.muted{color:var(--muted)}
+.panel{background:#141c30eF;border:1px solid var(--line);border-radius:18px;padding:22px;margin:22px 0;box-shadow:0 18px 55px #0004}
+.candidate{display:flex;gap:14px;padding:16px;border:1px solid var(--line);border-radius:13px;margin:10px 0;cursor:pointer;background:#10182a}
+.candidate:has(input:checked){border-color:var(--accent);background:#202b4a}
+input[type=radio]{accent-color:var(--accent);margin-top:5px;transform:scale(1.2)}
+.candidate strong{display:block;font-size:17px}.meta{font-size:13px;color:var(--muted);margin-top:4px}
+label.field{display:block;margin:18px 0 7px;font-weight:600}select,button{width:100%;border-radius:11px;padding:13px 15px;font:inherit}
+select{background:#0c1426;color:#fff;border:1px solid var(--line)}
+button{margin-top:18px;border:0;background:var(--accent);color:#0b1020;font-weight:750;cursor:pointer}
+button:disabled{opacity:.4;cursor:not-allowed}.status{padding:12px 14px;border-radius:10px;background:#10182a;color:var(--muted)}
+a{color:#b9c5ff}.small{font-size:13px}
+</style>
+</head>
+<body><main>
+<div class="eyebrow">Ruang Cerita Indonesia · Editorial</div>
+<h1>Approval Kandidat Cerita</h1>
+<p class="muted">Pilih judul dari hasil AI Topic Researcher. Setelah konfirmasi, GitHub akan menjalankan workflow Season Plan.</p>
+<section class="panel">
+<div id="status" class="status">Memuat lima kandidat terbaru…</div>
+<div id="candidates"></div>
+<label class="field" for="episodes">Jumlah episode Season Plan</label>
+<select id="episodes"><option>8</option><option>1</option><option>4</option><option>6</option><option>10</option><option>12</option></select>
+<button id="approve" disabled>Setujui kandidat terpilih</button>
+<p class="small muted">Tombol akan membuka GitHub untuk mengirim permintaan approval. Pastikan login ke akun repository.</p>
+</section>
+<p class="small muted">Sumber: file kandidat RC di branch main. Kandidat yang sudah diproses tidak ditampilkan.</p>
+</main>
+<script>
+const owner="Mardianto25", repo="remotion-v2";
+const statusEl=document.getElementById("status"), list=document.getElementById("candidates"), approve=document.getElementById("approve");
+let batch=null, selected=null;
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+async function load(){
+ try{
+  const res=await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/horror/data/topic-research/candidates?ref=main`,{headers:{Accept:"application/vnd.github+json"}});
+  if(!res.ok)throw new Error(res.status===404?"Folder kandidat belum tersedia atau repository tidak publik.":"GitHub API HTTP "+res.status);
+  const files=(await res.json()).filter(f=>/^\d{8}\.json$/.test(f.name)).sort((a,b)=>b.name.localeCompare(a.name));
+  for(const f of files){
+   const data=await fetch(f.download_url).then(r=>r.json());
+   if(data.channel==="RC"&&data.approvalRequired===true&&data.status==="pending_approval"&&Array.isArray(data.candidates)&&data.candidates.length===5&&data.candidates.every(c=>c.status==="pending_approval")){batch=data;break;}
+  }
+  if(!batch)throw new Error("Belum ada batch terbaru dengan lima kandidat yang menunggu approval. Jalankan AI Topic Researcher terlebih dahulu.");
+  statusEl.textContent="Batch "+batch.researchDate+" · "+batch.candidates.length+" kandidat menunggu approval.";
+  list.innerHTML=batch.candidates.map((c,i)=>`<label class="candidate"><input type="radio" name="candidate" value="${i}"><span><strong>${esc(c.title)}</strong><span class="meta">${esc(c.genre)} · Trend score ${esc(c.trendScore)} · ID ${esc(c.candidateId)}</span><span class="meta">${esc(c.rationale)}</span></span></label>`).join("");
+  list.querySelectorAll("input").forEach(el=>el.addEventListener("change",()=>{selected=batch.candidates[Number(el.value)];approve.disabled=false;}));
+ }catch(e){statusEl.textContent=e.message;statusEl.style.color="#ffb7b7";}
+}
+approve.addEventListener("click",()=>{
+ if(!selected||!batch)return;
+ const episodes=document.getElementById("episodes").value;
+ const marker=`<!-- rc-topic-approval batch=${batch.researchDate} candidate=${selected.candidateId} episodes=${episodes} -->`;
+ const body=[ "Saya menyetujui kandidat berikut untuk dibuatkan Season Plan.", "", "**Judul:** "+selected.title, "**Genre:** "+selected.genre, "**Jumlah episode:** "+episodes, "**Konsep:** "+selected.concept, "", marker ].join("\n");
+ const title="[RC-TOPIC-APPROVAL] "+selected.title;
+ const url="https://github.com/"+owner+"/"+repo+"/issues/new?title="+encodeURIComponent(title)+"&body="+encodeURIComponent(body);
+ window.location.href=url;
+});
+load();
+</script></body></html>

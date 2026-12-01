@@ -1,0 +1,79 @@
+name: 00C - SHORT | Approve RC Topic From Title UI
+on:
+  issues:
+    types: [opened]
+permissions:
+  actions: write
+  contents: write
+  issues: write
+concurrency:
+  group: rc-topic-approval
+  cancel-in-progress: false
+jobs:
+  approve:
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, '[RC-TOPIC-APPROVAL]')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Validate approval request, dispatch Season Plan, and record approval
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const issue = context.payload.issue;
+            const marker = /<!-- rc-topic-approval batch=(\\d{8}) candidate=(RC-\\d{8}-\\d{2}) episodes=(1|4|6|8|10|12) -->/.exec(issue.body || '');
+            if (!marker) throw new Error('Metadata approval tidak valid.');
+            const [, batchDate, candidateId, episodeCount] = marker;
+            if (!candidateId.startsWith('RC-' + batchDate + '-')) throw new Error('Candidate ID tidak sesuai dengan tanggal batch.');
+            const file = `horror/data/topic-research/candidates/${batchDate}.json`;
+            if (!fs.existsSync(file)) throw new Error('Batch kandidat tidak ditemukan: ' + batchDate);
+            const batch = JSON.parse(fs.readFileSync(file, 'utf8'));
+            if (batch.channel !== 'RC' || batch.approvalRequired !== true || batch.status !== 'pending_approval') throw new Error('Batch RC tidak lagi menunggu approval.');
+            const candidate = (batch.candidates || []).find(c => c.candidateId === candidateId);
+            if (!candidate || candidate.status !== 'pending_approval') throw new Error('Kandidat tidak ditemukan atau sudah diproses.');
+            const submittedTitle = issue.title.replace(/^\\[RC-TOPIC-APPROVAL\\]\\s*/, '').trim();
+            if (submittedTitle !== candidate.title) throw new Error('Judul pada permintaan tidak cocok dengan data kandidat.');
+            const slug = candidate.title.normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0,80).replace(/-+$/g,'');
+            if (!slug) throw new Error('Judul tidak dapat dijadikan Series ID.');
+            const seriesId = 'short-' + slug;
+            const { owner, repo } = context.repo;
+            const biblePath = `horror/data/seasons/${seriesId}/series-bible.json`;
+            try {
+              await github.rest.repos.getContent({ owner, repo, path: biblePath, ref: 'main' });
+              throw new Error(`Story Project ${seriesId} sudah ada. Approval dibatalkan agar tidak menimpa project.`);
+            } catch (error) {
+              if (error.status !== 404) throw error;
+            }
+            await github.rest.actions.createWorkflowDispatch({
+              owner, repo, workflow_id: 'generate-season-plan.yml', ref: 'main',
+              inputs: {
+                episode_count: episodeCount,
+                series_title: candidate.title,
+                concept: candidate.concept,
+                genre: candidate.genre,
+                force_regenerate: 'false'
+              }
+            });
+            candidate.status = 'approved_plan_dispatched';
+            candidate.approvedAt = new Date().toISOString();
+            candidate.approvedBy = context.actor;
+            candidate.seriesId = seriesId;
+            candidate.episodeCount = Number(episodeCount);
+            batch.status = 'approval_dispatched';
+            batch.updatedAt = new Date().toISOString();
+            const existing = await github.rest.repos.getContent({ owner, repo, path: file, ref: 'main' });
+            await github.rest.repos.createOrUpdateFileContents({
+              owner, repo, path: file, message: `chore(topic-research): approve ${candidateId}`,
+              sha: existing.data.sha,
+              content: Buffer.from(JSON.stringify(batch, null, 2) + '\n').toString('base64'),
+              branch: 'main'
+            });
+            await github.rest.issues.createComment({
+              owner, repo, issue_number: issue.number,
+              body: 'Approval berhasil. Season Plan telah dipicu untuk **' + candidate.title + '** (' + episodeCount + ' episode). Produksi dan upload YouTube tidak dijalankan oleh approval ini.'
+            });
+            await github.rest.issues.update({ owner, repo, issue_number: issue.number, state: 'closed', state_reason: 'completed' });
+            await core.summary.addHeading('RC Topic Approved')
+              .addList([`Candidate: ${candidateId}`, `Title: ${candidate.title}`, `Episodes: ${episodeCount}`, `Series ID: ${seriesId}`]).write();
