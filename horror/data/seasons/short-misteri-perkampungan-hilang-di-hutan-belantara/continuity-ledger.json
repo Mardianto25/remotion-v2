@@ -1,0 +1,27 @@
+{
+  "seasonId": "short-misteri-perkampungan-hilang-di-hutan-belantara",
+  "updatedAt": "2026-12-01T09:57:41.187Z",
+  "lastGeneratedEpisode": 0,
+  "canonEvents": [],
+  "characterStates": [
+    {
+      "characterId": "char-01",
+      "name": "Ardi",
+      "currentState": "Belum muncul dalam episode."
+    },
+    {
+      "characterId": "char-02",
+      "name": "Pak Bahri",
+      "currentState": "Belum muncul dalam episode."
+    }
+  ],
+  "unresolvedThreads": [
+    "Mengapa seluruh populasi Kampung Lawang Sirna menghilang tanpa meninggalkan jejak kuburan, barang berharga, maupun catatan perpindahan sejak tahun 1932?"
+  ],
+  "resolvedThreads": [],
+  "rules": [
+    "Seluruh fenomena memiliki penjelasan alamiah dan sosiokologis yang masuk akal",
+    "Hutan tropis lebat memiliki anomali topografi nyata akibat patahan sesar purba",
+    "Hukum adat kebuyutan berfungsi sebagai kode etik perlindungan ekologis masyarakat tradisional"
+  ]
+}

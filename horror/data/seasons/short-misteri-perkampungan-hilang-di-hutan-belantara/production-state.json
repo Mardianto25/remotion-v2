@@ -1,0 +1,30 @@
+{
+  "seasonId": "short-misteri-perkampungan-hilang-di-hutan-belantara",
+  "genre": "mystery",
+  "format": "shorts",
+  "durationMinutes": null,
+  "episodeCount": 1,
+  "productionStandard": {
+    "minScenesPerEpisode": 6,
+    "maxScenesPerEpisode": 8,
+    "minWordsPerEpisode": 100,
+    "maxWordsPerEpisode": 1000,
+    "minDurationSeconds": 60,
+    "maxDurationSeconds": null,
+    "minSeasonScenes": 6,
+    "maxSeasonScenes": 8,
+    "minSeasonWords": 100,
+    "maxSeasonWords": 1000,
+    "minSeasonDurationSeconds": 60,
+    "maxSeasonDurationSeconds": null
+  },
+  "status": "planned",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "Jejak yang Dihapus Waktu",
+      "status": "not_started"
+    }
+  ],
+  "updatedAt": "2026-12-01T09:57:41.187Z"
+}

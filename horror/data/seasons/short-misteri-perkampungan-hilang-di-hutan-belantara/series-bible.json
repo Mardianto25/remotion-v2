@@ -1,0 +1,176 @@
+{
+  "seriesTitle": "Misteri Perkampungan Hilang di Hutan Belantara",
+  "genre": "mystery",
+  "logline": "Seorang peneliti arsip dan pemandu adat menembus hutan rimba terisolasi untuk membongkar teka-teki hilangnya sebuah perkampungan tua yang terhapus dari peta kolonial sejak tahun 1932.",
+  "premise": "Ardi melakukan ekspedisi ke pedalaman hutan perbukitan untuk membuktikan apakah Kampung Lawang Sirna benar-benar lenyap akibat kutukan kebuyutan atau ada peristiwa rasional yang sengaja disembunyikan oleh para leluhur.",
+  "audiencePromise": "Penonton disajikan investigasi misteri sejarah realistis yang memadukan bukti geologis, arsip kolonial, dan tradisi lisan tanpa elemen takhayul murahan, dengan pengungkapan akhir yang memuaskan dan berdasar logika sejarah.",
+  "pointOfView": "First-person documentarian (Ardi)",
+  "tone": "Tegang, atmosferik, penuh rasa ingin tahu, dan kontemplatif",
+  "mainMystery": "Mengapa seluruh populasi Kampung Lawang Sirna menghilang tanpa meninggalkan jejak kuburan, barang berharga, maupun catatan perpindahan sejak tahun 1932?",
+  "finalReveal": "Kampung tersebut tidak ditelan kutukan mistis, melainkan mengalami pengeringan akuifer akibat gempa amblesan tanah, yang kemudian dimanfaatkan para tetua adat untuk menyebarkan mitos angker agar warga bisa berpindah secara rahasia dan menyelamatkan sumber air dari eksploitasi paksa kolonial.",
+  "seasonArc": "Dari penelusuran mitos perkampungan gaib menuju pembuktian artefak dan patahan geologis, hingga terungkapnya strategi perlindungan adat para leluhur.",
+  "worldRules": [
+    "Seluruh fenomena memiliki penjelasan alamiah dan sosiokologis yang masuk akal",
+    "Hutan tropis lebat memiliki anomali topografi nyata akibat patahan sesar purba",
+    "Hukum adat kebuyutan berfungsi sebagai kode etik perlindungan ekologis masyarakat tradisional"
+  ],
+  "characters": [
+    {
+      "id": "char-01",
+      "name": "Ardi",
+      "role": "Peneliti sejarah dan arsip independen",
+      "motivation": "Mengungkap kebenaran objektif di balik hilangnya permukiman nusantara yang hilang dari catatan sejarah resmi.",
+      "personality": "Observatif, analitis, tenang, namun gigih saat menghadapi misteri logis.",
+      "secret": "Menemukan buku catatan kakek buyutnya yang pernah menjadi juru ukur peta kolonial yang bungkam tentang lembah tersebut.",
+      "visualBible": "32-year-old Indonesian male researcher, short neat black hair, rectangular wire-rim glasses, athletic lean build, wearing an olive-green tactical field vest over a charcoal gray t-shirt, carrying a brown leather field notebook and a vintage brass compass."
+    },
+    {
+      "id": "char-02",
+      "name": "Pak Bahri",
+      "role": "Tetua adat dan pemandu rimba lokal",
+      "motivation": "Menjaga amanat leluhur sekaligus memastikan rahasia lembah tidak disalahgunakan oleh pihak luar.",
+      "personality": "Pendiam, waspada, memiliki kepekaan tajam terhadap tanda-tanda alam rimba.",
+      "secret": "Menyimpan kunci berupa lempengan tembaga peninggalan kepala desa terakhir Lawang Sirna.",
+      "visualBible": "64-year-old Indonesian indigenous village elder, weathered sun-tanned face with prominent laugh lines, short graying hair tied with a traditional patterned batik udeng headband, wearing a dark green utilitarian canvas jacket, holding a hand-carved teak walking stick."
+    }
+  ],
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "Jejak yang Dihapus Waktu",
+      "logline": "Ardi dan Pak Bahri menemukan sisa peradaban batu di tengah hutan belantara dan membongkar alasan sebenarnya di balik lenyapnya warga secara massal.",
+      "openingHook": "Peta kolonial ini mencatat desa yang tiba-tiba lenyap.",
+      "audienceQuestion": "Menurut kalian, apakah taktik menyebarkan mitos kutukan adalah cara paling bijak yang bisa diambil para leluhur untuk melindungi warga desa?",
+      "mainConflict": "Ardi mencari bukti ilmiah hilangnya desa sementara Pak Bahri terikat sumpah adat untuk tidak sembarangan mengungkap rahasia kebuyutan sebelum integritas Ardi teruji.",
+      "turningPoint": "Ditemukannya susunan sumur purba yang retak akibat amblasnya tanah bersama lempengan tembaga berukir di dalam rongga pohon ulin keramat.",
+      "episodePayoff": "Terungkap bahwa hilangnya desa adalah evakuasi taktis terencana demi menghindari perbudakan perkebunan kolonial setelah bencana mata air kering, bukan kutukan mistis.",
+      "endingType": "finale_resolution",
+      "cliffhanger": "Misteri terpecahkan sepenuhnya dengan dokumentasi lempeng sejarah dan rekonsiliasi kebenaran, menyisakan penghormatan mendalam terhadap kecerdasan leluhur.",
+      "nextEpisodeQuestion": "",
+      "continuityBridge": {
+        "previousEpisodeEnding": "Awal mula ekspedisi mandiri musim ini.",
+        "openingContinuation": "Ardi membuka peta topografi usang tahun 1930 di hadapan rimbunnya hutan belantara bersama Pak Bahri.",
+        "timeAndLocation": "Pagi berkabut di batas terluar hutan lindung perbukitan terpencil.",
+        "characterStatesAtOpening": [
+          "Ardi membawa tas punggung dan peta",
+          "Pak Bahri memegang tongkat kayu bersiap menembus semak"
+        ],
+        "carriedElements": [
+          "Peta topografi 1930",
+          "Buku catatan kulit Ardi",
+          "Tongkat jalan Pak Bahri"
+        ],
+        "unresolvedQuestion": "Di mana letak koordinat pasti Kampung Lawang Sirna yang hilang?"
+      },
+      "seasonTeaser": "Ardi menyimpan catatan koordinat lembah lain di kepulauan timur yang menyimpan anomali serupa.",
+      "continuityQuestions": [
+        "Apakah dokumen kolonial sengaja disembunyikan pihak pemerintah lama?"
+      ],
+      "narration": "Peta kolonial ini mencatat desa yang tiba-tiba lenyap. Tahun 1932, Kampung Lawang Sirna terhapus dari seluruh arsip resmi tanpa jejak pertempuran. Saya bersama Pak Bahri menembus kanopi hutan lebat, menemukan susunan batu fondasi kuno yang terkubur lumut tebal di lembah tersembunyi. Warga lereng percaya kampung ini ditelan bumi akibat melanggar sumpah kebuyutan, karena tak ada satu pun kerangka manusia yang pernah ditemukan. Namun di balik semak liar, rekahan tanah raksasa dan sumur-sumur purba yang mengering mengungkap bukti pergeseran jalur air bawah tanah secara masif. Di dalam rongga pohon ulin tua, kami menemukan lempengan tembaga berukir: para tetua sengaja merobohkan pemukiman dan mengungsi serentak demi menghindari kerja paksa kolonial. Mitos kutukan sengaja dihembuskan warga agar wilayah mata air suci mereka tak pernah dijarah pihak luar hingga hari ini. Menurut kalian, apakah mitos sengaja diciptakan para leluhur sebagai taktik pertahanan terbaik zaman itu? Tulis pendapat kalian di kolom komentar.",
+      "description": "Penelusuran tuntas mengenai misteri hilangnya Kampung Lawang Sirna di dalam hutan belantara yang terhapus dari peta tahun 1932.",
+      "hook": "Peta kolonial ini mencatat desa yang tiba-tiba lenyap.",
+      "revelation": "Mitos desa lenyap ditelan kutukan bumi ternyata strategi evakuasi terencana leluhur saat sumber air amblas demi menghindari kolonialisme.",
+      "storySummary": "Ardi menembus hutan bersama Pak Bahri untuk mencari Kampung Lawang Sirna. Menemukan fondasi batu tanpa kuburan massal, investigasi geologis menemukan patahan tanah dan prasasti tembaga yang membuktikan evakuasi massal terorganisir di bawah kedok mitos kebuyutan.",
+      "disclaimer": "Cerita ini adalah fiksi misteri investigatif yang terinspirasi dari pola sejarah pemukiman adat nusantara.",
+      "continuityUpdate": {
+        "canonEvents": [
+          "Lawang Sirna terbukti dievakuasi secara sadar pada tahun 1932",
+          "Mitos kutukan terbukti sebagai kamuflase pelindung adat"
+        ],
+        "characterStates": [
+          {
+            "characterId": "char-01",
+            "state": "Memperoleh jawaban lengkap dan menghormati sumpah pelestarian hutan"
+          },
+          {
+            "characterId": "char-02",
+            "state": "Lega rahasia kakek buyutnya tersampaikan dengan terhormat tanpa merusak alam"
+          }
+        ],
+        "unresolvedThreads": [],
+        "resolvedThreads": [
+          "Penyebab hilangnya Kampung Lawang Sirna",
+          "Alasan ketiadaan jasad manusia di lokasi bekas pemukiman"
+        ]
+      },
+      "scenes": [
+        {
+          "id": 1,
+          "heading": "Batas Hutan Berkabut - Pagi Hari",
+          "narration": "Peta kolonial ini mencatat desa yang tiba-tiba lenyap. Tahun 1932, Kampung Lawang Sirna terhapus dari seluruh arsip resmi tanpa jejak pertempuran.",
+          "visualPrompt": "Portrait 9:16 shot. Close-up on a weathered, yellowed 1930s colonial topographical map held by Ardi, an Indonesian researcher with rectangular glasses and olive field vest. In the misty morning background, dense tropical Indonesian jungle looms with ancient tall trees and damp atmosphere. Cinematic documentary lighting, photorealistic.",
+          "searchQuery": "researcher holding vintage map edge of dense tropical jungle",
+          "mood": "Mysterious, intriguing"
+        },
+        {
+          "id": 2,
+          "heading": "Lembah Tersembunyi - Siang Hari",
+          "narration": "Saya bersama Pak Bahri menembus kanopi hutan lebat, menemukan susunan batu fondasi kuno yang terkubur lumut tebal di lembah tersembunyi.",
+          "visualPrompt": "Portrait 9:16 shot. Low angle tracking shot. Ardi walking behind Pak Bahri, a 64-year-old Indonesian village guide with a batik udeng and dark green jacket carrying a carved wooden stick. They navigate through thick hanging vines and uncover ancient rectangular stone foundations covered in vibrant green moss on the jungle floor. Soft beams of sunlight pierce through the thick canopy.",
+          "searchQuery": "explorers discovering moss covered ancient stone foundations in jungle",
+          "mood": "Adventurous, silent wonder"
+        },
+        {
+          "id": 3,
+          "heading": "Pusat Pemukiman Terbengkalai - Siang Hari",
+          "narration": "Warga lereng percaya kampung ini ditelan bumi akibat melanggar sumpah kebuyutan, karena tak ada satu pun kerangka manusia yang pernah ditemukan.",
+          "visualPrompt": "Portrait 9:16 shot. Medium shot of Ardi crouching beside a preserved stone fireplace structure overgrown with wild ferns. No bones or weapons, only neatly arranged river stones. Pak Bahri stands quietly in the background observing the respectful silence of the abandoned hollow village. Melancholic and enigmatic atmosphere.",
+          "searchQuery": "abandoned stone ruins in rainforest clean hearth overgrown ferns",
+          "mood": "Contemplative, solemn"
+        },
+        {
+          "id": 4,
+          "heading": "Sisi Patahan Geologi - Siang Menjelang Sore",
+          "narration": "Namun di balik semak liar, rekahan tanah raksasa dan sumur-sumur purba yang mengering mengungkap bukti pergeseran jalur air bawah tanah secara masif.",
+          "visualPrompt": "Portrait 9:16 shot. Wide angle looking into a deep geological fissure and a dry, cracked ancient stone well surrounded by tangled tree roots. Ardi points his flashlight beam down into the dry subterranean crevice, inspecting cracked bedrock that indicates a sudden historic subsidence event. Realistic investigative tone.",
+          "searchQuery": "geological fissure and dry stone well in dense rainforest",
+          "mood": "Analytical, revealing"
+        },
+        {
+          "id": 5,
+          "heading": "Pohon Ulin Keramat - Sore Hari",
+          "narration": "Di dalam rongga pohon ulin tua, kami menemukan lempengan tembaga berukir: para tetua sengaja merobohkan pemukiman dan mengungsi serentak demi menghindari kerja paksa kolonial.",
+          "visualPrompt": "Portrait 9:16 shot. Close-up of Pak Bahri's weathered hands gently pulling a corroded inscribed copper plate from a natural hollow inside a colossal ancient ironwood tree. Ardi shines a flashlight over the intricate traditional script engraved on the metal. Golden dust motes float in the beam.",
+          "searchQuery": "discovering inscribed antique copper plate in hollow ancient tree",
+          "mood": "Tense turning point, awe"
+        },
+        {
+          "id": 6,
+          "heading": "Puncak Punggung Bukit - Senja",
+          "narration": "Mitos kutukan sengaja dihembuskan warga agar wilayah mata air suci mereka tak pernah dijarah pihak luar hingga hari ini.",
+          "visualPrompt": "Portrait 9:16 shot. Ardi and Pak Bahri standing side by side at a high jungle clearing overlooking the vast untouched green valley as the golden sunset breaks through clouds. Pak Bahri has a faint, reverent smile, holding his wooden cane while Ardi carefully writes final notes in his leather journal. Triumphant and respectful resolution.",
+          "searchQuery": "two explorers standing on jungle ridge overlooking sunset valley",
+          "mood": "Enlightened, peaceful"
+        },
+        {
+          "id": 7,
+          "heading": "Tepian Sungai Hutan - Menjelang Malam",
+          "narration": "Menurut kalian, apakah mitos sengaja diciptakan para leluhur sebagai taktik pertahanan terbaik zaman itu? Tulis pendapat kalian di kolom komentar.",
+          "visualPrompt": "Portrait 9:16 shot. Medium close-up of Ardi looking directly at the camera beside a tranquil jungle river stream at dusk, holding his closed field notebook, with the deep misty green forest resting quietly in the blurred background. Atmospheric cinematic documentary ending.",
+          "searchQuery": "documentary researcher addressing camera at dusk in tropical nature",
+          "mood": "Engaging, thought-provoking"
+        }
+      ]
+    }
+  ],
+  "productionStandard": {
+    "minScenesPerEpisode": 6,
+    "maxScenesPerEpisode": 8,
+    "minWordsPerEpisode": 100,
+    "maxWordsPerEpisode": 1000,
+    "minDurationSeconds": 60,
+    "maxDurationSeconds": null,
+    "minSeasonScenes": 6,
+    "maxSeasonScenes": 8,
+    "minSeasonWords": 100,
+    "maxSeasonWords": 1000,
+    "minSeasonDurationSeconds": 60,
+    "maxSeasonDurationSeconds": null
+  },
+  "seasonId": "short-misteri-perkampungan-hilang-di-hutan-belantara",
+  "createdAt": "2026-12-01T09:57:41.185Z",
+  "status": "planned",
+  "episodeCount": 1,
+  "format": "shorts",
+  "durationMinutes": null
+}

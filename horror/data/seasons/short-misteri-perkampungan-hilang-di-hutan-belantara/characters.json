@@ -1,0 +1,20 @@
+[
+  {
+    "id": "char-01",
+    "name": "Ardi",
+    "role": "Peneliti sejarah dan arsip independen",
+    "motivation": "Mengungkap kebenaran objektif di balik hilangnya permukiman nusantara yang hilang dari catatan sejarah resmi.",
+    "personality": "Observatif, analitis, tenang, namun gigih saat menghadapi misteri logis.",
+    "secret": "Menemukan buku catatan kakek buyutnya yang pernah menjadi juru ukur peta kolonial yang bungkam tentang lembah tersebut.",
+    "visualBible": "32-year-old Indonesian male researcher, short neat black hair, rectangular wire-rim glasses, athletic lean build, wearing an olive-green tactical field vest over a charcoal gray t-shirt, carrying a brown leather field notebook and a vintage brass compass."
+  },
+  {
+    "id": "char-02",
+    "name": "Pak Bahri",
+    "role": "Tetua adat dan pemandu rimba lokal",
+    "motivation": "Menjaga amanat leluhur sekaligus memastikan rahasia lembah tidak disalahgunakan oleh pihak luar.",
+    "personality": "Pendiam, waspada, memiliki kepekaan tajam terhadap tanda-tanda alam rimba.",
+    "secret": "Menyimpan kunci berupa lempengan tembaga peninggalan kepala desa terakhir Lawang Sirna.",
+    "visualBible": "64-year-old Indonesian indigenous village elder, weathered sun-tanned face with prominent laugh lines, short graying hair tied with a traditional patterned batik udeng headband, wearing a dark green utilitarian canvas jacket, holding a hand-carved teak walking stick."
+  }
+]
