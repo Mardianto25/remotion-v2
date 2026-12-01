@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "channel": "RC",
+  "timezone": "Asia/Jakarta",
+  "dailyAt": "08:00",
+  "candidateCount": 5,
+  "regionCode": "ID",
+  "language": "id",
+  "trendWindowDays": 7,
+  "youtubeSearchWindowDays": 30,
+  "minimumTrendSources": 3,
+  "genres": ["horror", "mystery", "history"],
+  "approvalRequired": true
+}
