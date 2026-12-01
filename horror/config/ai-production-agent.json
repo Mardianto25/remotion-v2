@@ -1,0 +1,12 @@
+{
+  "enabled": false,
+  "timezone": "Asia/Jakarta",
+  "dailyUploadLimit": 2,
+  "publishTimesWib": ["10:00", "19:00"],
+  "visualStyle": "cinematic-3d",
+  "cloudflareAccount": "v2",
+  "targetChannel": "RC",
+  "uploadMode": "new_video",
+  "episodeCount": "8",
+  "genre": "mystery"
+}

@@ -1,0 +1,84 @@
+name: 00A - SHORT | Configure AI Scheduler
+
+on:
+  workflow_dispatch:
+    inputs:
+      enabled:
+        description: Aktifkan scheduler otomatis
+        required: true
+        default: false
+        type: boolean
+      daily_upload_limit:
+        description: Maksimal video yang di-upload per hari
+        required: true
+        default: "2"
+        type: choice
+        options: ["1","2","3"]
+      visual_style:
+        description: Visual style
+        required: true
+        default: cinematic-3d
+        type: choice
+        options: [cinematic-3d, photorealistic, dark-fantasy, stylized-3d, anime-dark, graphic-novel, vintage-horror, traditional-folklore, 2d-animation]
+      cloudflare_account:
+        description: Cloudflare profile
+        required: true
+        default: v2
+        type: choice
+        options: [v2, v3, v4]
+      target_channel:
+        description: Channel YouTube
+        required: true
+        default: RC
+        type: choice
+        options: [RC, "3N"]
+      upload_mode:
+        description: Mode upload
+        required: true
+        default: new_video
+        type: choice
+        options: [new_video, retry_thumbnail]
+
+permissions:
+  contents: write
+
+jobs:
+  configure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate and save scheduler configuration
+        env:
+          ENABLED: ${{ inputs.enabled }}
+          DAILY_LIMIT: ${{ inputs.daily_upload_limit }}
+          VISUAL_STYLE: ${{ inputs.visual_style }}
+          CF_ACCOUNT: ${{ inputs.cloudflare_account }}
+          CHANNEL: ${{ inputs.target_channel }}
+          UPLOAD_MODE: ${{ inputs.upload_mode }}
+        run: |
+          node <<'NODE'
+          const fs=require('node:fs');
+          const limit=Number(process.env.DAILY_LIMIT);
+          if(![1,2,3].includes(limit)) throw new Error('Batas upload harus 1, 2, atau 3 per hari.');
+          const config={
+            enabled:process.env.ENABLED==='true',
+            timezone:'Asia/Jakarta',
+            dailyUploadLimit:limit,
+            publishTimesWib:['10:00','19:00'],
+            visualStyle:process.env.VISUAL_STYLE,
+            cloudflareAccount:process.env.CF_ACCOUNT,
+            targetChannel:process.env.CHANNEL,
+            uploadMode:process.env.UPLOAD_MODE,
+            episodeCount:'8',
+            genre:'mystery'
+          };
+          fs.mkdirSync('horror/config',{recursive:true});
+          fs.writeFileSync('horror/config/ai-production-agent.json',JSON.stringify(config,null,2)+'\n');
+          console.log(JSON.stringify(config,null,2));
+          NODE
+      - name: Commit configuration
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add horror/config/ai-production-agent.json
+          git diff --cached --quiet || (git commit -m "chore(ai-agent): update scheduler configuration" && git push)
