@@ -216,8 +216,8 @@ if (stage === "images") {
   const currentEpisode = currentState.episodes.find(item => Number(item.episodeNumber) === episodeNumber) || {};
   const thumbnailStyle = String(process.env.HORROR_THUMBNAIL_STYLE || currentEpisode.thumbnailVisualStyle || currentEpisode.visualStyle || "cinematic-3d").toLowerCase();
   process.env.HORROR_THUMBNAIL_STYLE = thumbnailStyle;
-  const styleKey = thumbnailStyle === "2d" || thumbnailStyle === "2d-animation" ? "2d-animation" : "cinematic-3d";
-  const expectedThumbnailVersion = "episode-ctr-v12-season-master-" + styleKey + "-portrait";
+  const styleKey = thumbnailStyle === "2d" ? "2d-animation" : thumbnailStyle;
+  const expectedThumbnailVersion = "episode-ctr-v13-season-master-" + styleKey + "-portrait";
   console.log("[thumbnail] Menggunakan visual style thumbnail: " + styleKey);
   const verticalExisting = path.join(episodeDir,"shorts-cover.jpg");
   try {
