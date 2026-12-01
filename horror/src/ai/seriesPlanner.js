@@ -64,13 +64,10 @@ export async function planSeason(concept, options = {}) {
               minScenes + "-" + maxScenes + " scene."
             );
           }
-          const wordCount = String(episode.narration).trim().split(/\s+/).filter(Boolean).length;
           if (String(episode.openingHook || "").trim().length < 12 || String(episode.audienceQuestion || "").trim().length < 12) {
-            throw new Error("Episode " + (index + 1) + " wajib memiliki openingHook 3 detik dan audienceQuestion untuk komentar.");
+            throw new Error("Episode " + (index + 1) + " wajib memiliki openingHook 3 detik dan audienceQuestion untuk komentar penonton.");
           }
-          if (format === "shorts" && (wordCount < minWords || wordCount > maxWords)) {
-            throw new Error("Episode " + (index + 1) + " memiliki " + wordCount + " kata; narasi Shorts minimal 100 kata sebagai batas validasi awal.");
-          }
+          // Batas kata diperiksa setelah narration utama disinkronkan dari scene.
           const combined = episode.scenes.map(scene => String(scene.narration || "").trim())
             .filter(Boolean).join(" ").replace(/\s+/g, " ").trim();
           if (!combined) {
