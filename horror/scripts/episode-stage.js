@@ -4,7 +4,7 @@ import path from "node:path";
 import { spawn } from "node:child_process";
 import { DATA_DIR, ROOT, OUT_DIR, AUDIO_DIR, ASSETS_DIR } from "../src/config.js";
 import { getSceneImage } from "../src/visual/providers.js";
-import { generateNarration } from "../src/audio/edgeTts.js";
+import { generateNarration } from "../src/audio/narrationTts.js";
 import { generateMusicBed } from "../src/audio/musicBed.js";
 import { generateSoundAssets } from "../src/audio/soundAssets.js";
 import { generateSeo } from "../src/ai/seoGenerator.js";
