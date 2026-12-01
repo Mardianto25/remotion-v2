@@ -11,6 +11,14 @@ on:
         options:
           - "3N"
           - "RC"
+      target_channel:
+        description: Channel tujuan upload
+        required: true
+        default: RC
+        type: choice
+        options:
+          - "3N"
+          - "RC"
       topic_mode:
         description: "Pilih otomatis berdasarkan tren kemarin atau masukkan topik sendiri"
         required: true
@@ -140,17 +148,20 @@ jobs:
       - name: Validate channel and upload existing long video
         working-directory: horror
         env:
-          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID_RC }}
-          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET_RC }}
-          YOUTUBE_REFRESH_TOKEN_V2: ${{ secrets.YOUTUBE_REFRESH_TOKEN_RC }}
+          YOUTUBE_CLIENT_ID: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_ID_3N || secrets.YOUTUBE_CLIENT_ID_RC }}
+          YOUTUBE_CLIENT_SECRET: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_SECRET_3N || secrets.YOUTUBE_CLIENT_SECRET_RC }}
+          YOUTUBE_REFRESH_TOKEN_V2: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_REFRESH_TOKEN_3N || secrets.YOUTUBE_REFRESH_TOKEN_RC }}
+          YOUTUBE_CHANNEL_NAME: ${{ inputs.target_channel == '3N' && '3n04' || 'Ruang Cerita Indonesia' }}
           YOUTUBE_PRIVACY_STATUS: ${{ inputs.privacy_status }}
           YOUTUBE_SCHEDULE_ENABLED: ${{ inputs.schedule_publish }}
+          TARGET_CHANNEL: ${{ inputs.target_channel }}
+          YOUTUBE_UPLOAD_STATE: data/youtube-upload-${{ inputs.target_channel }}.json
         run: npm run upload:youtube
       - name: Preserve upload state for retry
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: ruang-cerita-indonesia-upload-state
-          path: horror/data/youtube-upload-state.json
+          name: ruang-cerita-indonesia-upload-state-${{ inputs.target_channel }}
+          path: horror/data/youtube-upload-${{ inputs.target_channel }}.json
           if-no-files-found: ignore
           retention-days: 7
