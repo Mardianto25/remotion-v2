@@ -158,6 +158,13 @@ async function loadPreviousTitles() {
   return [...new Set(titles.filter(Boolean))];
 }
 
+if (await fs.stat(candidateFile).then(() => true).catch(() => false)) {
+  const existingBatch = JSON.parse(await fs.readFile(candidateFile, "utf8"));
+  if (existingBatch.status === "pending_approval") {
+    throw new Error("Batch " + dateKey + " masih menunggu approval. Tidak akan ditimpa oleh riset ulang.");
+  }
+}
+
 console.log("[topic] Riset RC harian untuk " + dateKey + "...");
 const [trends, youtube, previousTitles] = await Promise.all([
   getTrends(),
