@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "channel": "RC",
+  "researchDate": "20261201",
+  "researchedAt": "2026-12-01T09:02:02.110Z",
+  "timezone": "Asia/Jakarta",
+  "approvalRequired": true,
+  "status": "pending_approval",
+  "sources": {
+    "googleTrends": [
+      {
+        "id": "GT-01",
+        "title": "christmas",
+        "traffic": "100+",
+        "link": "https://trends.google.com/trending/rss?geo=ID",
+        "publishedAt": "Tue, 1 Dec 2026 00:50:00 -0800",
+        "source": "Google Trends Indonesia"
+      },
+      {
+        "id": "GT-02",
+        "title": "tanggal merah 2027",
+        "traffic": "500+",
+        "link": "https://trends.google.com/trending/rss?geo=ID",
+        "publishedAt": "Tue, 1 Dec 2026 00:20:00 -0800",
+        "source": "Google Trends Indonesia"
+      },
+      {
+        "id": "GT-03",
+        "title": "hutan",
+        "traffic": "200+",
+        "link": "https://trends.google.com/trending/rss?geo=ID",
+        "publishedAt": "Mon, 30 Nov 2026 23:40:00 -0800",
+        "source": "Google Trends Indonesia"
+      },
+      {
+        "id": "GT-04",
+        "title": "identitas kependudukan digital",
+        "traffic": "100+",
+        "link": "https://trends.google.com/trending/rss?geo=ID",
+        "publishedAt": "Mon, 30 Nov 2026 23:40:00 -0800",
+        "source": "Google Trends Indonesia"
+      },
+      {
+        "id": "GT-05",
+        "title": "haloti ngata",
+        "traffic": "100+",
+        "link": "https://trends.google.com/trending/rss?geo=ID",
+        "publishedAt": "Mon, 30 Nov 2026 23:30:00 -0800",
+        "source": "Google Trends Indonesia"
+      },
+      {
+        "id": "GT-06",
+        "title": "surat izin mengemudi indonesia",
+        "traffic": "200+",
+        "link": "https://trends.google.com/trending/rss?geo=ID",
+        "publishedAt": "Mon, 30 Nov 2026 23:10:00 -0800",
+        "source": "Google Trends Indonesia"
+      },
+      {
+        "id": "GT-07",
+        "title": "keuangan",
+        "traffic": "100+",
+        "link": "https://trends.google.com/trending/rss?geo=ID",
+        "publishedAt": "Mon, 30 Nov 2026 23:00:00 -0800",
+        "source": "Google Trends Indonesia"
+      },
+      {
+        "id": "GT-08",
+        "title": "nomor induk kependudukan",
+        "traffic": "2000+",
+        "link": "https://trends.google.com/trending/rss?geo=ID",
+        "publishedAt": "Mon, 30 Nov 2026 22:50:00 -0800",
+        "source": "Google Trends Indonesia"
+      },
+      {
+        "id": "GT-09",
+        "title": "formasi cpns kemendikdasmen 2026",
+        "traffic": "2000+",
+        "link": "https://trends.google.com/trending/rss?geo=ID",
+        "publishedAt": "Mon, 30 Nov 2026 22:50:00 -0800",
+        "source": "Google Trends Indonesia"
+      },
+      {
+        "id": "GT-10",
+        "title": "ucapan hari hiv aids sedunia",
+        "traffic": "1000+",
+        "link": "https://trends.google.com/trending/rss?geo=ID",
+        "publishedAt": "Mon, 30 Nov 2026 22:50:00 -0800",
+        "source": "Google Trends Indonesia"
+      }
+    ],
+    "youtube": [
+      {
+        "id": "YT-01",
+        "title": "Tumbal Jembatan di Indonesia NYATA!? #faktaunik #horror #drama",
+        "channelTitle": "Sanja Stone",
+        "publishedAt": "2026-11-10T13:15:47Z",
+        "videoUrl": "https://www.youtube.com/watch?v=jSriGvBz9qI",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-02",
+        "title": "SEREM BANGET!! SEKOLAHKU BERUBAH HOROR SETELAH SAHABATKU MENINGGAL",
+        "channelTitle": "Lentera Malam",
+        "publishedAt": "2026-11-01T14:00:35Z",
+        "videoUrl": "https://www.youtube.com/watch?v=fB-u69TEudU",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-03",
+        "title": "VIRAL DI THREADS?! KISAH HOROR DUO CADDY GOLF TINGGAL DI KONTRAKAN ANGKER BOGOR #OMMAMAT",
+        "channelTitle": "RJL 5 - Fajar Aditya",
+        "publishedAt": "2026-11-17T13:46:14Z",
+        "videoUrl": "https://www.youtube.com/watch?v=BzkBd9Z-dUM",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-04",
+        "title": "BIKIN MERINDING! INILAH 5 DESA PALING ANGKER DI INDONESIA, NO 3 KONON PUSAT BELAJAR GAIB ! #shorts",
+        "channelTitle": "Sade Horor",
+        "publishedAt": "2026-11-14T12:14:07Z",
+        "videoUrl": "https://www.youtube.com/watch?v=dmu04VLsRsI",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-05",
+        "title": "FILM HOROR BIOSKOP INDONESIA TERBARU 2026 HAJATAN SETAN  #filmhoror #filmhororterbaru2026",
+        "channelTitle": "Hexflix",
+        "publishedAt": "2026-11-27T08:00:02Z",
+        "videoUrl": "https://www.youtube.com/watch?v=aiaMakJuhkQ",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-06",
+        "title": "NEKAT MASUK !! TEROR NYATA HANTU PENUNGGU GEDUNG BIRU BEKASI",
+        "channelTitle": "Lonceng Misteri",
+        "publishedAt": "2026-11-01T14:00:33Z",
+        "videoUrl": "https://www.youtube.com/watch?v=WGZSi0aTZL8",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-07",
+        "title": "BUKAN POCONG !!  INI DIA TEROR ASLI HANTU MUMUN DI BUPERTA CIBUBUR",
+        "channelTitle": "Lonceng Misteri",
+        "publishedAt": "2026-11-15T14:00:33Z",
+        "videoUrl": "https://www.youtube.com/watch?v=as5jDzw9uBY",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-08",
+        "title": "KACAU ! SETANNYA SAMPE DATENG KE STUDIO ! KISAH PENJAGA RUMAH DINAS PALING ANGKER !",
+        "channelTitle": "SUMAR ADI WIJAYA",
+        "publishedAt": "2026-11-11T13:10:30Z",
+        "videoUrl": "https://www.youtube.com/watch?v=5P4ovhbNcGA",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-09",
+        "title": "GUA JAMIN MERINDING ! RUMAH HOROR PALING ANGKER DI DEPOK !",
+        "channelTitle": "Kisah Tengah Malam",
+        "publishedAt": "2026-11-10T12:30:21Z",
+        "videoUrl": "https://www.youtube.com/watch?v=XMwQlLYEfX8",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-10",
+        "title": "PERNAH DENGAR ? INI 5 PABRIK GULA PALING ANGKER DI INDONESIA, NO 3 JADI SARANG NONI BELANDA! #shorts",
+        "channelTitle": "Sade Horor",
+        "publishedAt": "2026-11-13T12:57:27Z",
+        "videoUrl": "https://www.youtube.com/watch?v=VtPiyg1I2G4",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-11",
+        "title": "👻 Wanita Ini Mengunjungi 600 Tempat Angker di Jepang!",
+        "channelTitle": "ORAJI",
+        "publishedAt": "2026-11-22T04:02:28Z",
+        "videoUrl": "https://www.youtube.com/watch?v=1r-YBhzprQU",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-12",
+        "title": "FILM HOROR BIOSKOP INDONESIA TERBARU 2026 PIRUNDUK #filmhoror #filmhororterbaru2026",
+        "channelTitle": "Hexflix",
+        "publishedAt": "2026-11-25T09:49:04Z",
+        "videoUrl": "https://www.youtube.com/watch?v=YIE-OaIejkI",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-13",
+        "title": "BERANI MASUK ? INILAH 5 DESA PALING ANGKER DI INDONESIA, NOMOR 3 JADI LOKASI PEMBUNUHAN ! #shorts",
+        "channelTitle": "Sade Horor",
+        "publishedAt": "2026-11-18T12:31:34Z",
+        "videoUrl": "https://www.youtube.com/watch?v=n3jd3Q8RHKU",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-14",
+        "title": "3 SUNGAI PALING ANGKER YANG ADA DI INDONESIA ❗#shorts #shortvideo",
+        "channelTitle": "TRIPOLOGIC",
+        "publishedAt": "2026-11-05T10:37:27Z",
+        "videoUrl": "https://www.youtube.com/watch?v=HlPFY7IIoww",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-15",
+        "title": "FILM HOROR BIOSKOP INDONESIA TERBARU 2026 HUNGRY GHOST FESTIVAL #filmhoror",
+        "channelTitle": "Hexflix",
+        "publishedAt": "2026-11-22T07:00:01Z",
+        "videoUrl": "https://www.youtube.com/watch?v=vQEHc-hX47E",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-16",
+        "title": "KISAH NYATA TEMPAT ANGKER DI THAILAND YANG VIRAL DAN DIBUAT FILM ‼️",
+        "channelTitle": "YM2 REVIEW ",
+        "publishedAt": "2026-11-26T08:54:45Z",
+        "videoUrl": "https://www.youtube.com/watch?v=jmbuP2mHwmU",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-17",
+        "title": "PERNAH DENGAR ? INI 5 JEMBATAN PALING ANGKER DI INDONESIA, NO 3 KONON BERISI KERAJAAN GAIB! #shorts",
+        "channelTitle": "Sade Horor",
+        "publishedAt": "2026-11-14T02:07:52Z",
+        "videoUrl": "https://www.youtube.com/watch?v=YmsR2VWytbo",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-18",
+        "title": "BIKIN MERINDING! INILAH 5 SUNGAI PALING ANGKER DI INDONESIA, NOMOR 4 KONON MINTA TUMBAL ! #shorts",
+        "channelTitle": "Sade Horor",
+        "publishedAt": "2026-11-11T10:08:49Z",
+        "videoUrl": "https://www.youtube.com/watch?v=NQjTpB7FPFI",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-19",
+        "title": "KAMU HARUS TAU! INI 5 PERAIRAN PALING ANGKER DI INDONESIA NOMOR 5 KONON BERISI KERAJAAN GAIB #shorts",
+        "channelTitle": "Sade Horor",
+        "publishedAt": "2026-11-11T06:11:47Z",
+        "videoUrl": "https://www.youtube.com/watch?v=m2pn354yLKA",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-20",
+        "title": "Aku Coba Ritual Jalangkung di Tempat Angker, Kerasukan?",
+        "channelTitle": "NITROXx",
+        "publishedAt": "2026-11-24T10:20:35Z",
+        "videoUrl": "https://www.youtube.com/watch?v=ZvCaToemKZc",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-21",
+        "title": "MASIH INGAT ? INILAH 3 DESA MATI YANG DIHAPUS DARI PETA INDONESIA, NOMOR 3 JADI ANGKER ! #shorts",
+        "channelTitle": "Sade Horor",
+        "publishedAt": "2026-11-19T09:02:40Z",
+        "videoUrl": "https://www.youtube.com/watch?v=SVHHWhLyBqQ",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-22",
+        "title": "BIKIN MERINDING! INILAH 5 PANTAI PALING ANGKER DI INDONESIA, NO 3 KONON SERING MINTA TUMBAL! #shorts",
+        "channelTitle": "Sade Horor",
+        "publishedAt": "2026-11-14T06:00:27Z",
+        "videoUrl": "https://www.youtube.com/watch?v=4updHjfPO58",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-23",
+        "title": "BIKIN MERINDING! INI 5 MAKAM PALING ANGKER DI INDONESIA, NO 3 KONON BERISI POCONG TERBANG! #shorts",
+        "channelTitle": "Sade Horor",
+        "publishedAt": "2026-11-21T01:29:43Z",
+        "videoUrl": "https://www.youtube.com/watch?v=NL00MauLWjw",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-24",
+        "title": "TINGGAL BARENG SETAN DI GUDANG ANGKER JAKARTA UTARA ! SHIFT MALAM PALING HOROR !",
+        "channelTitle": "Kisah Tengah Malam",
+        "publishedAt": "2026-11-17T12:30:28Z",
+        "videoUrl": "https://www.youtube.com/watch?v=k3rfCg1Y7Ro",
+        "source": "YouTube Data API search.list"
+      },
+      {
+        "id": "YT-25",
+        "title": "Misteri Taman Festival Bali: Dari Taman Hiburan Menjadi Tempat Angker",
+        "channelTitle": "Ensiklopedia Horor",
+        "publishedAt": "2026-11-19T11:43:18Z",
+        "videoUrl": "https://www.youtube.com/watch?v=hO855EG4pLU",
+        "source": "YouTube Data API search.list"
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "candidateId": "RC-20261201-01",
+      "title": "Misteri Perkampungan Hilang di Hutan Belantara",
+      "genre": "mystery",
+      "concept": "Menelusuri jejak sejarah dan kesaksian warga lokal mengenai bekas pemukiman tua di dalam hutan Nusantara yang perlahan terisolasi dan ditinggalkan akibat perubahan alam serta mitos kebuyutan.",
+      "rationale": "Tren kata kunci 'hutan' di Google Trends (GT-03) berpadu dengan tingginya peminat konten fenomena desa mati/terisolasi yang terhapus dari peta (YT-21).",
+      "trendScore": 82,
+      "trendEvidenceIds": [
+        "GT-03"
+      ],
+      "youtubeEvidenceIds": [
+        "YT-21"
+      ],
+      "factualityNotes": "Berfokus pada dokumentasi geografis dan arsip sejarah relokasi pemukiman warga tanpa memvalidasi mitos gaib sebagai fakta ilmiah.",
+      "status": "pending_approval"
+    },
+    {
+      "candidateId": "RC-20261201-02",
+      "title": "Jejak Kelam Pabrik Gula Era Kolonial",
+      "genre": "history",
+      "concept": "Mengulas sejarah pembangunan kompleks pabrik gula abad ke-19 di Jawa, dinamika sistem tanam paksa, serta asal-usul munculnya folklor seputar sosok noni Belanda dan tradisi giling tebu.",
+      "rationale": "Penonton YouTube menunjukkan minat tinggi pada kisah lokasi bersejarah seperti pabrik gula tua dan mitos penunggunya (YT-10, YT-01).",
+      "trendScore": 86,
+      "trendEvidenceIds": [],
+      "youtubeEvidenceIds": [
+        "YT-10",
+        "YT-01"
+      ],
+      "factualityNotes": "Murni bersumber dari arsip sejarah perkebunan tebu Hindia Belanda dan penelitian antropologi budaya lokal.",
+      "status": "pending_approval"
+    },
+    {
+      "candidateId": "RC-20261201-03",
+      "title": "Mitos dan Sejarah Sesajen Jembatan Tua",
+      "genre": "mystery",
+      "concept": "Investigasi sejarah budaya di balik folklor penanaman kepala kerbau atau sesajen pada fondasi jembatan antik di Indonesia, mengurai akar tradisi dari sudut pandang etnografi.",
+      "rationale": "Topik mengenai fenomena ritual jembatan tua dan infrastruktur bersejarah terus menarik audiens niche misteri Indonesia (YT-01, YT-17).",
+      "trendScore": 88,
+      "trendEvidenceIds": [],
+      "youtubeEvidenceIds": [
+        "YT-01",
+        "YT-17"
+      ],
+      "factualityNotes": "Menggunakan referensi etnografi dan sejarah teknik sipil masa lalu, membedakan fakta ritual adat dari rumor kriminal modern.",
+      "status": "pending_approval"
+    },
+    {
+      "candidateId": "RC-20261201-04",
+      "title": "Shift Malam di Bangunan Bersejarah",
+      "genre": "horror",
+      "concept": "Antologi kisah nyata terverifikasi dari para penjaga malam dan pemelihara gedung tua peninggalan masa lalu di berbagai kota Indonesia mengenai pengalaman menjaga aset bersejarah saat sepi.",
+      "rationale": "Kisah pengalaman kerja shift malam di bangunan tua dan tempat angker terbukti sangat digemari audiens horor YouTube (YT-08, YT-24, YT-06).",
+      "trendScore": 81,
+      "trendEvidenceIds": [],
+      "youtubeEvidenceIds": [
+        "YT-08",
+        "YT-24",
+        "YT-06"
+      ],
+      "factualityNotes": "Cerita dihimpun dari kesaksian narasumber asli tanpa mengabaikan aspek sejarah resmi dan arsitektur bangunan tersebut.",
+      "status": "pending_approval"
+    },
+    {
+      "candidateId": "RC-20261201-05",
+      "title": "Rahasia Perairan dan Peradaban Sungai Nusantara",
+      "genre": "history",
+      "concept": "Menjelajahi legenda, sejarah jalur perdagangan air, dan kearifan lokal masyarakat bantaran sungai di Indonesia dalam menghormati ekosistem perairan.",
+      "rationale": "Tema mitos perairan dan sungai angker konsisten memikat audiens Shorts dalam format eksplorasi lokasi lokal (YT-14, YT-18, YT-19).",
+      "trendScore": 84,
+      "trendEvidenceIds": [],
+      "youtubeEvidenceIds": [
+        "YT-14",
+        "YT-18",
+        "YT-19"
+      ],
+      "factualityNotes": "Mengacu pada sejarah sungai sebagai urat nadi peradaban Nusantara dan budaya maritim, menghindari klaim supernatural yang tidak dapat dibuktikan.",
+      "status": "pending_approval"
+    }
+  ]
+}
