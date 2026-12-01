@@ -21,9 +21,19 @@ function escapeXml(value) {
 }
 function selectedStyle() {
   const value = String(process.env.HORROR_THUMBNAIL_STYLE || process.env.HORROR_VISUAL_STYLE || "cinematic-3d").toLowerCase();
-  return value === "2d-animation" || value === "2d"
-    ? { id: "2d-animation", visual: "premium cinematic 2D animation, semi-realistic illustrated characters, detailed linework, hand-painted environment, textured painterly shading, dramatic composition", avoid: "not photorealistic 3D, not anime, not childish cartoon" }
-    : { id: "cinematic-3d", visual: "photorealistic cinematic 3D CGI matching a serious live-action film frame, lifelike human anatomy and realistic facial proportions, natural skin texture with subtle pores, individually detailed hair, physically accurate clothing and materials, realistic environmental detail, dramatic film lighting, natural lens depth of field, grounded color grading", avoid: "absolutely no cartoon, no caricature, no stylized animation, no Pixar or Disney look, no oversized eyes or heads, no toy-like plastic skin, no anime, no illustration, no exaggerated facial proportions" };
+  const styles = {
+    "cinematic-3d": { visual: "premium cinematic 3D CGI, lifelike Indonesian human characters, realistic facial anatomy and skin texture, physically accurate clothing, detailed environments, dramatic volumetric film lighting, serious live-action horror film frame", avoid: "no cartoon, no anime, no caricature, no oversized eyes or heads, no toy-like plastic skin, no childish family animation" },
+    "photorealistic": { visual: "photorealistic live-action Indonesian mystery film still, natural skin pores, realistic facial anatomy, authentic wardrobe and locations, cinematic lens depth, subtle film grain, dramatic low-key lighting", avoid: "no illustration, no cartoon, no anime, no CGI toy appearance" },
+    "dark-fantasy": { visual: "dark fantasy cinematic concept art, semi-realistic human characters, ancient Indonesian myth atmosphere, intricate supernatural environment, painterly realism, volumetric mist, dramatic chiaroscuro", avoid: "no cute cartoon, no childish proportions, no bright family animation" },
+    "stylized-3d": { visual: "mature stylized 3D cinematic feature-film rendering, believable human proportions, detailed realistic materials, expressive restrained faces, atmospheric Indonesian setting, dramatic film lighting", avoid: "no childish cartoon, no oversized eyes, no toy-like plastic look" },
+    "anime-dark": { visual: "mature dark supernatural anime movie aesthetic, sophisticated realistic character proportions, detailed painted Indonesian backgrounds, restrained emotion, cinematic shadows and eerie atmosphere", avoid: "no cute anime, no chibi, no comedy, no childish palette" },
+    "graphic-novel": { visual: "mature cinematic graphic novel artwork, realistic human anatomy, detailed ink textures, controlled halftone shading, noir contrast, dramatic panel-like composition without borders", avoid: "no cute comic, no caricature, no childish illustration" },
+    "vintage-horror": { visual: "vintage Indonesian supernatural horror cinema poster artwork, realistic painted figures, aged analog film texture, muted sepia, deep crimson and charcoal palette, eerie dramatic composition", avoid: "no cute cartoon, no modern glossy 3D, no playful illustration" },
+    "traditional-folklore": { visual: "premium Indonesian folklore cinematic artwork, realistic human figures and authentic traditional clothing, subtle wayang silhouette and batik motifs, mystical historical setting, dramatic painterly lighting", avoid: "no caricature, no childish cartoon, no tourist clipart" },
+    "2d-animation": { visual: "premium cinematic 2D illustrated animation for mature audiences, semi-realistic human characters, detailed linework, hand-painted Indonesian environment, textured painterly shading, serious supernatural thriller mood", avoid: "no childish cartoon, no cute character design, no exaggerated eyes" }
+  };
+  const id = value === "2d" ? "2d-animation" : (styles[value] ? value : "cinematic-3d");
+  return { id, ...styles[id] };
 }
 async function generateBackground(prompt, label = "thumbnail") {
   if (!config.cloudflareAccountId || !config.cloudflareApiToken) throw new Error("CF_ACCOUNT_ID dan CF_API_TOKEN wajib tersedia untuk membuat thumbnail.");
@@ -134,7 +144,7 @@ export async function generateThumbnail(story, seo, topic, metadataPath = path.j
   const is2dStyle = style.id === "2d-animation";
   const continuityInstruction = characterBible
     ? "STRICT " + style.id.toUpperCase() + " CHARACTER CONTINUITY FOR THIS SHORTS SERIES: render every recurring character consistently in " + (is2dStyle ? "premium cinematic 2D illustrated animation with stable linework, face proportions, color palette, hairstyle and signature outfits" : "photorealistic cinematic 3D human character style with stable realistic facial anatomy, natural skin texture, lifelike hair and physically accurate fabric") + ". Keep the same face shape, eye shape, skin tone, apparent age, hairstyle, body proportions, signature clothing and color palette in every episode. Do not redesign or reinterpret them. Character reference canon: " + characterBible + ". Keep all recurring characters visually distinct and recognizable."
-    : "Create a recurring cast in " + style.visual + " with stable, realistic human anatomy and consistent facial identity.";
+    : "Create a recurring cast in " + style.visual + " with stable facial identity, consistent proportions and signature wardrobe appropriate to the selected art direction.";
   const common = [
     style.visual,
     continuityInstruction,
@@ -146,7 +156,7 @@ export async function generateThumbnail(story, seo, topic, metadataPath = path.j
   const verticalPrompt = [
     "Create a clean background photograph/render for a YouTube Shorts cover, portrait 9:16. This is image artwork only, not a finished poster or thumbnail design. Entire scene and all people must follow this selected visual style: " + style.visual + ". Do not generate any words, letters, numbers, title, theme, episode label, badge, logo, watermark, signage, or typography. Theme, title, and episode number are added later by code.",
     common,
-    "Compose exclusively for vertical mobile Shorts viewing (9:16). Match the serious photorealistic cinematic 3D visual language of the episode video, not a cartoon or animated family-film aesthetic. Show one clear emotional story moment with lifelike human characters; preserve realistic facial anatomy, skin texture, body proportions and signature outfits defined in the character bible. Keep faces unobstructed and readable on a phone. Leave safe space near the top for the EPS badge and the lower quarter for the theme title overlay."
+    "Compose exclusively for vertical mobile Shorts viewing (9:16). The artwork MUST match the selected style exactly and remain serious, suspenseful and genre-appropriate. For mystery or horror, show a believable Indonesian mystery-film moment: a suspicious figure, eerie location, hidden clue, ominous silhouette or frightened investigator. Avoid cute expressions, children’s-book illustration and playful colors. Preserve recurring character identity and signature outfits. Keep faces unobstructed and readable on a phone. Leave safe space near the top for the EPS badge and lower quarter for the title overlay."
   ].join(" ");
   // Shorts only: generate one portrait image. Do not spend a second API call on 16:9.
   // Satu master artwork dipakai oleh semua thumbnail dalam season ini.
@@ -216,7 +226,7 @@ export async function generateLongThumbnail(story, seo, topic, outputDir) {
   const metadataPath = path.join(outputDir, "youtube-metadata.json");
   await fs.writeFile(metadataPath, JSON.stringify({
     ...seo,
-    thumbnail: { version: "long-video-16x9-v1", format: "16:9", youtube: "youtube-thumbnail.jpg", visualStyle: is2d ? "2d-animation" : "cinematic-3d" }
+    thumbnail: { version: "long-video-16x9-v1", format: "16:9", youtube: "youtube-thumbnail.jpg", visualStyle: longStyle.id }
   }, null, 2));
   return { landscapePath: outputPath, metadataPath };
 }
