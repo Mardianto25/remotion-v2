@@ -72,10 +72,12 @@ export async function planSeason(concept, options = {}) {
             throw new Error("Episode " + (index + 1) + " memiliki " + wordCount + " kata; narasi Shorts minimal 100 kata sebagai batas validasi awal.");
           }
           const combined = episode.scenes.map(scene => String(scene.narration || "").trim())
-            .join(" ").replace(/\s+/g, " ").trim();
-          if (combined !== String(episode.narration).replace(/\s+/g, " ").trim()) {
-            throw new Error("Naskah episode " + (index + 1) + " tidak sama dengan gabungan narration scene.");
+            .filter(Boolean).join(" ").replace(/\s+/g, " ").trim();
+          if (!combined) {
+            throw new Error("Episode " + (index + 1) + " tidak memiliki narration scene yang dapat digunakan.");
           }
+          // Scene narration adalah sumber teks produksi untuk audio dan subtitle.
+          // Sinkronisasi narration utama dilakukan setelah respons lolos validasi struktur.
           if (episode.scenes.some(scene => !scene.heading || !scene.visualPrompt)) {
             throw new Error("Episode " + (index + 1) + " memiliki scene tanpa heading atau visualPrompt.");
           }
@@ -131,11 +133,18 @@ export async function planSeason(concept, options = {}) {
   if (!Array.isArray(plan.episodes) || plan.episodes.length !== episodeCount) throw new Error("Season Planner wajib menghasilkan tepat " + episodeCount + " episode.");
   plan.episodes = plan.episodes.map((episode, index) => ({ ...episode, episodeNumber: index + 1 }));
   for (const [index, episode] of plan.episodes.entries()) {
-    if (!String(episode.narration || "").trim() || !Array.isArray(episode.scenes) || episode.scenes.length < minScenes || episode.scenes.length > maxScenes) throw new Error("Episode " + (index + 1) + " belum memiliki naskah final dan " + minScenes + "-" + maxScenes + " scene.");
-    const wordCount = String(episode.narration).trim().split(/\s+/).filter(Boolean).length;
+    if (!Array.isArray(episode.scenes) || episode.scenes.length < minScenes || episode.scenes.length > maxScenes) throw new Error("Episode " + (index + 1) + " belum memiliki " + minScenes + "-" + maxScenes + " scene.");
+    const combinedNarration = episode.scenes.map(scene => String(scene.narration || "").trim())
+      .filter(Boolean).join(" ").replace(/\s+/g, " ").trim();
+    if (!combinedNarration) throw new Error("Episode " + (index + 1) + " tidak memiliki narration scene yang dapat digunakan.");
+    const originalNarration = String(episode.narration || "").replace(/\s+/g, " ").trim();
+    if (originalNarration !== combinedNarration) {
+      console.warn("[season] Episode " + (index + 1) + ": narration utama disinkronkan dari gabungan scene agar audio dan subtitle memakai teks yang sama.");
+    }
+    episode.narration = combinedNarration;
+    const wordCount = episode.narration.split(/\s+/).filter(Boolean).length;
     if (format === "shorts" && (wordCount < minWords || wordCount > maxWords)) throw new Error("Episode " + (index + 1) + " memiliki " + wordCount + " kata; narasi Shorts minimal 100 kata sebagai batas validasi awal.");
-    const combined = episode.scenes.map(scene => String(scene.narration || "").trim()).join(" ").replace(/\s+/g, " ").trim();
-    if (combined !== String(episode.narration).replace(/\s+/g, " ").trim()) throw new Error("Naskah episode " + (index + 1) + " tidak sama dengan gabungan narration scene.");
+    // episode.narration sudah disinkronkan dari gabungan scene di atas.
     if (episode.scenes.some(scene => !scene.heading || !scene.visualPrompt)) throw new Error("Setiap scene wajib memiliki heading dan visualPrompt.");
     if (index > 0) {
       const bridge = episode.continuityBridge || {};
