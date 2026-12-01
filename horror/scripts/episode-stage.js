@@ -88,14 +88,34 @@ function run(command, commandArgs) {
   });
 }
 function parseVtt(vtt) {
-  return vtt.replace(/\r/g, "").split(/\n\n+/).flatMap(block => {
+  const cues = vtt.replace(/\r/g, "").split(/\n\n+/).flatMap(block => {
     const lines = block.split("\n");
     const line = lines.find(x => x.includes("-->"));
     if (!line) return [];
     const [start, end] = line.split("-->").map(x => x.trim().split(" ")[0]);
     const seconds = value => { const p = value.replace(",", ".").split(":").map(Number); return p.length === 3 ? p[0]*3600+p[1]*60+p[2] : p[0]*60+p[1]; };
-    const text = lines.slice(lines.indexOf(line)+1).join(" ").replace(/<[^>]+>/g, "").trim();
+    const text = lines.slice(lines.indexOf(line)+1).join(" ").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
     return text ? [{ start: seconds(start), end: seconds(end), text }] : [];
+  });
+
+  // Edge TTS supplies phrase-level VTT cues. Split each cue into words and
+  // distribute its duration by word length so the renderer can highlight one word at a time.
+  // This is estimated word timing, not phoneme-level forced alignment.
+  return cues.flatMap(cue => {
+    const words = cue.text.match(/[^\s]+/g) || [];
+    if (!words.length) return [];
+    const weights = words.map(word => Math.max(1, word.replace(/[^\p{L}\p{N}]/gu, "").length));
+    const totalWeight = weights.reduce((sum, weight) => sum + weight, 0);
+    const duration = Math.max(0, cue.end - cue.start);
+    let elapsedWeight = 0;
+    return words.map((word, index) => {
+      const start = cue.start + duration * elapsedWeight / totalWeight;
+      elapsedWeight += weights[index];
+      const end = index === words.length - 1
+        ? cue.end
+        : cue.start + duration * elapsedWeight / totalWeight;
+      return { start, end, text: word, word, index, cueText: cue.text };
+    });
   });
 }
 async function durationOf(file) {
