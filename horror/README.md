@@ -7,7 +7,7 @@ Pipeline produksi YouTube Shorts storytelling multi-genre untuk channel **Ruang 
 2. Gemini menganalisis performa topik, lalu memilih tema untuk cerita orisinal.
 3. Gemini membuat naskah cerita panjang dan metadata SEO.
 4. Cloudflare Workers AI FLUX membuat visual; Pixabay fallback; Pexels opsional.
-5. Edge-TTS membuat narasi dan subtitle VTT.
+5. Gemini TTS membuat narasi utama; jika terkena quota/rate limit, otomatis fallback ke Edge-TTS. Gemini menghasilkan subtitle VTT estimasi, sedangkan Edge-TTS memakai subtitle VTT bawaan.
 6. FLUX membuat thumbnail landscape dan Sharp menambahkan judul serta branding **Ruang Cerita Indonesia**.
 7. Remotion merender video panjang landscape 16:9.
 8. Generator Shorts memilih hingga tiga rentang subtitle yang tidak saling tumpang tindih, memotong audio asli dengan FFmpeg, lalu mengambil scene visual yang waktunya beririsan dengan rentang tersebut.
@@ -20,7 +20,9 @@ Pembuatan Shorts tidak memanggil Gemini, FLUX, Pixabay, Pexels, atau Edge-TTS la
 
 ## GitHub Actions Secrets
 Atur di Settings > Secrets and variables > Actions:
-- `GEMINI_API_KEY`
+- `GEMINI_API_KEY` (dipakai untuk Gemini TTS dan generasi konten)
+- `GEMINI_TTS_MODEL` (opsional; default `gemini-3.8-flash-lite-tts`)
+- `GEMINI_TTS_VOICE` (opsional; default `Fenrir`)
 - `OPENROUTER_API_KEY` (fallback jika seluruh model Gemini gagal)
 - `CF_ACCOUNT_ID_V2`
 - `CF_API_TOKEN_V2`
@@ -60,7 +62,7 @@ Buka Actions > **Generate Ruang Cerita Indonesia Video** > Run workflow.
 1. Masuk folder `horror/`.
 2. Salin `.env.example` menjadi `.env` dan isi credential.
 3. Jalankan `npm install`.
-4. Instal Edge-TTS dan pastikan FFmpeg tersedia.
+4. Pastikan FFmpeg tersedia. Edge-TTS (Python package `edge-tts`) tetap dipasang sebagai fallback.
 5. Jalankan generate cerita: `npm run generate -- "Misteri Alas Purwo"` atau mode otomatis `npm run generate -- --auto`.
 6. Render video panjang: `npm run render`.
 7. Buat manifest dan audio potongan Shorts: `npm run generate:shorts`.
@@ -90,7 +92,7 @@ Di tab **Actions**, workflow sudah diberi nomor di depan namanya agar tampil ber
 1. [01 — Season Plan](https://github.com/Mardianto25/remotion-v2/actions/workflows/generate-season-plan.yml) — Gemini membuat series bible, karakter, aturan dunia, naskah final sesuai jumlah episode yang dipilih, dan 5-8 scene per episode.
 2. [02 — Episode Script](https://github.com/Mardianto25/remotion-v2/actions/workflows/generate-episode-script.yml) — menyalin naskah dan scene dari season plan ke folder episode. Tidak ada AI call.
 3. [03 — Episode Images](https://github.com/Mardianto25/remotion-v2/actions/workflows/generate-episode-images.yml) — membuat gambar scene yang belum tersedia. Gambar yang valid dilewati. Jika scene 4 gagal, jalankan workflow yang sama lagi: scene 1-3 dilewati, scene 4 dicoba ulang, lalu lanjut scene berikutnya.
-4. [04 — Episode Audio](https://github.com/Mardianto25/remotion-v2/actions/workflows/generate-episode-audio.yml) — Edge-TTS membuat narasi dan subtitle; file valid digunakan kembali.
+4. [04 — Episode Audio](https://github.com/Mardianto25/remotion-v2/actions/workflows/generate-episode-audio.yml) — Gemini TTS menjadi provider utama; jika quota/rate limit terdeteksi, otomatis beralih ke Edge-TTS. File audio valid digunakan kembali. Status provider dicatat di `audio-manifest.json`.
 5. [05 — Render Episode Video](https://github.com/Mardianto25/remotion-v2/actions/workflows/render-episode-video.yml) — Remotion memakai gambar dan audio tersimpan; hasil MP4 menjadi artifact.
 6. [06 — Thumbnail & SEO](https://github.com/Mardianto25/remotion-v2/actions/workflows/generate-episode-thumbnail.yml) — membuat SEO metadata dan thumbnail terpisah; pilih style 3D/2D dan profile akun Cloudflare; cache mengikuti style terpilih.
 7. [07 — Upload Episode YouTube](https://github.com/Mardianto25/remotion-v2/actions/workflows/upload-episode-youtube.yml) — mengunduh artifact video dan thumbnail dari run yang dipilih, lalu upload sebagai PRIVATE menggunakan credential channel 3N.
