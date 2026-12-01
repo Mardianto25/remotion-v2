@@ -3,10 +3,12 @@ name: 00C - SHORT | Approve RC Topic
 on:
   workflow_dispatch:
     inputs:
-      candidate_id:
-        description: ID kandidat dari batch riset, contoh RC-20261202-01
+      candidate_number:
+        description: Pilih salah satu dari lima kandidat pada batch riset terbaru yang masih menunggu approval
         required: true
-        type: string
+        default: "01"
+        type: choice
+        options: ["01", "02", "03", "04", "05"]
       episode_count:
         description: Jumlah episode Season Plan
         required: true
@@ -32,21 +34,50 @@ jobs:
       - name: Validate candidate, dispatch existing Season Plan, and record approval
         uses: actions/github-script@v7
         env:
-          CANDIDATE_ID: ${{ inputs.candidate_id }}
+          CANDIDATE_NUMBER: ${{ inputs.candidate_number }}
           EPISODE_COUNT: ${{ inputs.episode_count }}
         with:
           script: |
             const fs = require('fs');
-            const candidateId = process.env.CANDIDATE_ID.trim();
-            const match = /^RC-(\\d{8})-(\\d{2})$/.exec(candidateId);
-            if (!match) throw new Error('Candidate ID tidak valid. Format: RC-YYYYMMDD-01.');
-            const file = `horror/data/topic-research/candidates/${match[1]}.json`;
-            if (!fs.existsSync(file)) throw new Error(`Batch ${match[1]} tidak ditemukan. Jalankan AI Topic Researcher terlebih dahulu.`);
-            const batch = JSON.parse(fs.readFileSync(file, 'utf8'));
-            if (batch.channel !== 'RC' || batch.approvalRequired !== true) throw new Error('Batch bukan batch RC yang memerlukan approval.');
-            const candidate = (batch.candidates || []).find(item => item.candidateId === candidateId);
-            if (!candidate) throw new Error('Kandidat tidak ditemukan pada batch tersebut.');
-            if (candidate.status !== 'pending_approval') throw new Error(`Kandidat tidak bisa disetujui. Status saat ini: ${candidate.status}`);
+            const candidateNumber = process.env.CANDIDATE_NUMBER.trim();
+            if (!['01', '02', '03', '04', '05'].includes(candidateNumber)) {
+              throw new Error('Pilihan kandidat tidak valid. Pilih kandidat 01 sampai 05.');
+            }
+            const candidateDir = 'horror/data/topic-research/candidates';
+            if (!fs.existsSync(candidateDir)) {
+              throw new Error('Folder kandidat belum tersedia. Jalankan AI Topic Researcher terlebih dahulu.');
+            }
+            const batchFiles = fs.readdirSync(candidateDir)
+              .filter(name => /^\\d{8}\\.json$/.test(name))
+              .sort((a, b) => b.localeCompare(a));
+            let selectedBatch;
+            let selectedFile;
+            for (const name of batchFiles) {
+              const filePath = `${candidateDir}/${name}`;
+              const parsed = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+              if (parsed.channel === 'RC' && parsed.approvalRequired === true &&
+                  parsed.status === 'pending_approval' &&
+                  Array.isArray(parsed.candidates) &&
+                  parsed.candidates.length === 5 &&
+                  parsed.candidates.every(item => item.status === 'pending_approval')) {
+                selectedBatch = parsed;
+                selectedFile = filePath;
+                break;
+              }
+            }
+            if (!selectedBatch) {
+              throw new Error('Tidak ditemukan batch RC terbaru dengan tepat 5 kandidat yang masih menunggu approval. Jalankan AI Topic Researcher dan pastikan Gemini berhasil.');
+            }
+            const candidateIndex = Number(candidateNumber) - 1;
+            const candidate = selectedBatch.candidates[candidateIndex];
+            if (!candidate) throw new Error(`Kandidat nomor ${candidateNumber} tidak ditemukan pada batch terbaru.`);
+            const candidateId = candidate.candidateId;
+            const match = /^RC-(\\d{8})-(\\d{2})$/.exec(candidateId || '');
+            if (!match || match[1] !== selectedFile.split('/').pop().replace('.json', '')) {
+              throw new Error('Candidate ID tidak sesuai dengan file batch riset.');
+            }
+            const batch = selectedBatch;
+            const file = selectedFile;
             if (!['1','4','6','8','10','12'].includes(process.env.EPISODE_COUNT)) throw new Error('Jumlah episode tidak valid.');
             const slug = candidate.title.normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0,80).replace(/-+$/g,'');
             if (!slug) throw new Error('Judul tidak dapat dijadikan Series ID.');
@@ -88,7 +119,7 @@ jobs:
             await core.summary
               .addHeading('RC Topic Approved')
               .addList([
-                `Candidate: ${candidateId}`,
+                `Candidate: ${candidateNumber} (${candidateId})`,
                 `Title: ${candidate.title}`,
                 `Series ID: ${seriesId}`,
                 `Episodes: ${process.env.EPISODE_COUNT}`,
