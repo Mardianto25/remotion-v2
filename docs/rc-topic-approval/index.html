@@ -25,19 +25,19 @@ a{color:#b9c5ff}.small{font-size:13px}
 <h1>Approval Kandidat Cerita</h1>
 <p class="muted">Pilih judul dari hasil AI Topic Researcher. Setelah konfirmasi, GitHub akan menjalankan workflow Season Plan.</p>
 <section class="panel">
-<div id="status" class="status">Memuat lima kandidat terbaru…</div>
+<div id="status" class="status">Memuat kandidat yang menunggu approval…</div>
 <div id="candidates"></div>
 <label class="field" for="episodes">Jumlah episode Season Plan</label>
 <select id="episodes"><option>8</option><option>1</option><option>4</option><option>6</option><option>10</option><option>12</option></select>
 <button id="approve" disabled>Setujui kandidat terpilih</button>
 <p class="small muted">Tombol akan membuka GitHub untuk mengirim permintaan approval. Pastikan login ke akun repository.</p>
 </section>
-<p class="small muted">Sumber: file kandidat RC di branch main. Kandidat yang sudah diproses tidak ditampilkan.</p>
+<p class="small muted">Sumber: file kandidat RC di branch main. Kandidat yang sudah diproses tidak ditampilkan; kandidat pending tetap tersedia meskipun kandidat lain dalam batch sudah disetujui.</p>
 </main>
 <script>
 const owner="Mardianto25", repo="remotion-v2";
 const statusEl=document.getElementById("status"), list=document.getElementById("candidates"), approve=document.getElementById("approve");
-let batch=null, selected=null;
+let batch=null, pendingCandidates=[], selected=null;
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 async function load(){
  try{
@@ -46,11 +46,11 @@ async function load(){
   const files=(await res.json()).filter(f=>/^\d{8}\.json$/.test(f.name)).sort((a,b)=>b.name.localeCompare(a.name));
   for(const f of files){
    const data=await fetch(f.download_url).then(r=>r.json());
-   if(data.channel==="RC"&&data.approvalRequired===true&&data.status==="pending_approval"&&Array.isArray(data.candidates)&&data.candidates.length===5&&data.candidates.every(c=>c.status==="pending_approval")){batch=data;break;}
+   if(data.channel==="RC"&&data.approvalRequired===true&&["pending_approval","approval_dispatched"].includes(data.status)&&Array.isArray(data.candidates)){const pending=data.candidates.filter(c=>c.status==="pending_approval");if(pending.length){batch=data;pendingCandidates=pending;break;}}
   }
-  if(!batch)throw new Error("Belum ada batch terbaru dengan lima kandidat yang menunggu approval. Jalankan AI Topic Researcher terlebih dahulu.");
-  statusEl.textContent="Batch "+batch.researchDate+" · "+batch.candidates.length+" kandidat menunggu approval.";
-  list.innerHTML=batch.candidates.map((c,i)=>`<label class="candidate"><input type="radio" name="candidate" value="${i}"><span><strong>${esc(c.title)}</strong><span class="meta">${esc(c.genre)} · Trend score ${esc(c.trendScore)} · ID ${esc(c.candidateId)}</span><span class="meta">${esc(c.rationale)}</span></span></label>`).join("");
+  if(!batch)throw new Error("Belum ada kandidat yang menunggu approval. Jalankan AI Topic Researcher terlebih dahulu.");
+  statusEl.textContent="Batch "+batch.researchDate+" · "+pendingCandidates.length+" kandidat menunggu approval.";
+  list.innerHTML=pendingCandidates.map((c,i)=>`<label class="candidate"><input type="radio" name="candidate" value="${i}"><span><strong>${esc(c.title)}</strong><span class="meta">${esc(c.genre)} · Trend score ${esc(c.trendScore)} · ID ${esc(c.candidateId)}</span><span class="meta">${esc(c.rationale)}</span></span></label>`).join("");
   list.querySelectorAll("input").forEach(el=>el.addEventListener("change",()=>{selected=batch.candidates[Number(el.value)];approve.disabled=false;}));
  }catch(e){statusEl.textContent=e.message;statusEl.style.color="#ffb7b7";}
 }
