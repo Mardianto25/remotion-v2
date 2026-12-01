@@ -1,0 +1,20 @@
+[
+  {
+    "id": "char-01",
+    "name": "Naya Saraswati",
+    "role": "Peneliti Sejarah & Penulis",
+    "motivation": "Mengungkap fakta sejarah di balik mitos lokal untuk menyelamatkan desa dari eksploitasi.",
+    "personality": "Kritis, berani, observatif, tidak mudah percaya mistis tanpa bukti.",
+    "secret": "Memiliki catatan riset kakeknya yang pernah hilang saat meneliti lokasi yang sama.",
+    "visualBible": "Wanita Indonesia 28 tahun, rambut cokelat tua sebahul dipotong ikatan kuda, memakai jaket linen krem, celana kargo zaitun, memegang buku catatan kulit tua."
+  },
+  {
+    "id": "char-02",
+    "name": "Pak Danu",
+    "role": "Tetua Adat Desa Teluk Hitam",
+    "motivation": "Melindungi rahasia leluhur agar keseimbangan alam dan keamanan desa tetap terjaga.",
+    "personality": "Biijaksana, tenang, penuh rahasia, protektif.",
+    "secret": "Mengetahui cara kerja kunci mekanis utama di kuil bawah laut.",
+    "visualBible": "Pria tua 62 tahun, rambut perak bergelombang, mengenakan kemeja tenun tradisional biru tua, memakai kalung kompas perak kuno."
+  }
+]

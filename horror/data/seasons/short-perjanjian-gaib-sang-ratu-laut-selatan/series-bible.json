@@ -1,0 +1,148 @@
+{
+  "seriesTitle": "Perjanjian Gaib Sang Ratu Laut Selatan",
+  "genre": "mystery",
+  "logline": "Seorang peneliti muda membongkar rahasia di balik legenda perjanjian mistis sebuah desa pesisir, menguaknya bukan sebagai sihir melainkan keajaiban rekayasa sejarah.",
+  "premise": "Desa Teluk Hitam selalu sejahtera secara misterius tiap musim badai berkat legenda Perjanjian Gaib Sang Ratu Laut Selatan. Naya berusaha menyelidiki kebenaran ilmiah dan sejarah di balik ritual tersebut sebelum investor luar menghancurkan lokasi suci desa.",
+  "audiencePromise": "Menyajikan teka-teki logika yang menegangkan, mengungkap bahwa mitos supranatural sering kali merupakan cara leluhur melindungi teknologi warisan yang berharga.",
+  "pointOfView": "Orang Ketiga Terbatas (Perspektif Naya)",
+  "tone": "Mencekam, Analitis, Penuh Teka-teki, Inspiratif",
+  "mainMystery": "Apa sebenarnya isi Perjanjian Gaib Sang Ratu Laut Selatan yang membuat desa pesisir ini selalu selamat dan makmur dari badai raksasa?",
+  "finalReveal": "Perjanjian Gaib tersebut adalah sistem bendungan laut bawah tanah abad ke-18 yang dirancang genius oleh matriarch desa untuk menahan abrasi dan mengalirkan emas aluvial, yang sengaja disamarkan sebagai mitos gaib agar tidak dirampas penjajah.",
+  "seasonArc": "Penyelidikan Naya dari meragukan mitos desa hingga menguraikan petunjuk mekanis di menara tua dan mengungkap kejeniusan teknologi masa lalu.",
+  "worldRules": [
+    "Semua fenomena 'gaib' di desa memiliki penjelasan teknis, sejarah, atau arsitektur yang rasional.",
+    "Warga desa memegang teguh rahasia melalui tradisi lisan dan simbolisme kuno."
+  ],
+  "characters": [
+    {
+      "id": "char-01",
+      "name": "Naya Saraswati",
+      "role": "Peneliti Sejarah & Penulis",
+      "motivation": "Mengungkap fakta sejarah di balik mitos lokal untuk menyelamatkan desa dari eksploitasi.",
+      "personality": "Kritis, berani, observatif, tidak mudah percaya mistis tanpa bukti.",
+      "secret": "Memiliki catatan riset kakeknya yang pernah hilang saat meneliti lokasi yang sama.",
+      "visualBible": "Wanita Indonesia 28 tahun, rambut cokelat tua sebahul dipotong ikatan kuda, memakai jaket linen krem, celana kargo zaitun, memegang buku catatan kulit tua."
+    },
+    {
+      "id": "char-02",
+      "name": "Pak Danu",
+      "role": "Tetua Adat Desa Teluk Hitam",
+      "motivation": "Melindungi rahasia leluhur agar keseimbangan alam dan keamanan desa tetap terjaga.",
+      "personality": "Biijaksana, tenang, penuh rahasia, protektif.",
+      "secret": "Mengetahui cara kerja kunci mekanis utama di kuil bawah laut.",
+      "visualBible": "Pria tua 62 tahun, rambut perak bergelombang, mengenakan kemeja tenun tradisional biru tua, memakai kalung kompas perak kuno."
+    }
+  ],
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "Rahasia Dibawah Gelombang",
+      "logline": "Penyelidikan Naya di menara tua Teluk Hitam mengungkap rahasia besar di balik Perjanjian Gaib Sang Ratu Laut Selatan.",
+      "openingHook": "Peta pasir kuno desa menunjukkan pola aliran laut yang mustahil secara alami.",
+      "mainConflict": "Naya harus menemukan mekanisme rahasia desa sebelum badai datang dan sebelum penjaga desa mengusirnya.",
+      "turningPoint": "Naya menemukan cetak biru tembaga abad ke-18 di balik mural Sang Ratu Laut Selatan.",
+      "episodePayoff": "Terungkapnya bahwa 'Perjanjian Gaib' adalah bendungan laut bawah tanah kuno buatan leluhur, bukan ritual tumbal mistis.",
+      "endingType": "finale_resolution",
+      "cliffhanger": "Naya dan Pak Danu sepakat menjaga warisan teknologi kuno desa Teluk Hitam tanpa perlu menutup-nutupi kebenaran dari sejarah.",
+      "nextEpisodeQuestion": "",
+      "continuityBridge": null,
+      "seasonTeaser": "Di kedalaman gua air baku, terdapat simpul peta kedua yang mengarah ke rahasia kerajaan pesisir tetangga.",
+      "continuityQuestions": [],
+      "narration": "Di balik ombak ganas Teluk Hitam, warga Desa Samudra selalu makmur meski tak pernah melaut di musim badai. Legenda menyebut, kekayaan mereka berasal dari Perjanjian Gaib Sang Ratu Laut Selatan. Naya, seorang peneliti muda, datang mencari jawaban. Tetua desa, Pak Danu, memperingatkannya agar tidak merusak janji leluhur yang telah menjaga tempat ini selama ratusan tahun. Malam itu, Naya menyelusup ke menara suar tua. Di balik lukisan kuno Sang Ratu, ia menemukan tuas besi besar dan mekanisme roda gigi karatan yang tersembunyi. Di dalam cetak biru tembaga abad ke-18, terkuak kebenarannya: Perjanjian Gaib bukanlah sihir, melainkan sistem saluran air bawah laut dan dam alami penahan abrasi buatan leluhur. Pak Danu muncul di kegelapan. Naya menegaskan bahwa mitos mistis sengaja diciptakan untuk melindungi teknologi tata kelola air maritim ini dari rampasan penjajah. Pak Danu tersenyum lega. Rahasia raksasa desa kini terungkap bukan sebagai tumbal gaib, melainkan warisan jenius sains nusantara yang menjaga kedamaian Teluk Hitam selamanya.",
+      "description": "Episode tunggal yang mengungkap teka-teki legenda Perjanjian Gaib Sang Ratu Laut Selatan secara logis dan ilmiah.",
+      "hook": "Apakah kekayaan melimpah desa pesisir ini benar-benar hasil ilmu gaib atau rahasia yang tersembunyi?",
+      "revelation": "Mitos gaib adalah kamuflase sejarah untuk melindungi sistem drainase dan dam laut buatan abad ke-18.",
+      "storySummary": "Naya menyelidiki mitos desa pesisir dan menemukan bahwa Perjanjian Gaib yang ditakuti sebenarnya adalah karya rekayasa maritim genius masa lalu.",
+      "disclaimer": "Cerita ini adalah fiksi misteri rekaan. Seluruh nama tokoh, tempat, dan mekanisme teknologi adalah karya imajinatif.",
+      "continuityUpdate": {
+        "canonEvents": [
+          "Misteri Perjanjian Gaib terbukti sebagai sistem rekayasa air abad ke-18."
+        ],
+        "characterStates": [
+          {
+            "characterId": "char-01",
+            "state": "Berhasil memecahkan misteri dan bersahabat dengan warga desa."
+          },
+          {
+            "characterId": "char-02",
+            "state": "Lega karena rahasia leluhur dipahami sebagai kebanggaan sains, bukan kesesatan."
+          }
+        ],
+        "unresolvedThreads": [],
+        "resolvedThreads": [
+          "Misteri rahasia turun-temurun Perjanjian Gaib Sang Ratu Laut Selatan."
+        ]
+      },
+      "scenes": [
+        {
+          "id": 1,
+          "heading": "EXT. DESA TELUK HITAM - TEPI TEBING - DAY",
+          "narration": "Di balik ombak ganas Teluk Hitam, warga Desa Samudra selalu makmur meski tak pernah melaut di musim badai. Legenda menyebut, kekayaan mereka berasal dari Perjanjian Gaib Sang Ratu Laut Selatan.",
+          "visualPrompt": "9:16 portrait capture, high cliff overlooking a stormy dark blue ocean in an Indonesian coastal village, mist rising from crashing waves, dramatic mystery mood, cinematic lighting.",
+          "searchQuery": "misty coastal cliff stormy ocean village indonesia",
+          "mood": "Mysterious"
+        },
+        {
+          "id": 2,
+          "heading": "EXT. KUIL PESISIR KUNO - DAY",
+          "narration": "Naya, seorang peneliti muda, datang mencari jawaban. Tetua desa, Pak Danu, memperingatkannya agar tidak merusak janji leluhur yang telah menjaga tempat ini selama ratusan tahun.",
+          "visualPrompt": "9:16 portrait photograph, Naya, a 28-year-old female researcher in beige linen jacket holding a leather journal, talking to Pak Danu, an elderly silver-haired Indonesian man in blue tenun shirt, near ancient stone coastal altar.",
+          "searchQuery": "researcher talking to village elder at coastal stone shrine",
+          "mood": "Tense"
+        },
+        {
+          "id": 3,
+          "heading": "INT. MENARA SUAR TUA - NIGHT",
+          "narration": "Malam itu, Naya menyelusup ke menara suar tua. Di balik lukisan kuno Sang Ratu, ia menemukan tuas besi besar dan mekanisme roda gigi karatan yang tersembunyi.",
+          "visualPrompt": "9:16 portrait scene inside a dusty stone lighthouse at night, Naya holding a flashlight illuminating a large rusty iron gear mechanism behind a sliding antique wall painting of a sea queen.",
+          "searchQuery": "investigator discovering hidden mechanical gears inside dark lighthouse",
+          "mood": "Suspenseful"
+        },
+        {
+          "id": 4,
+          "heading": "INT. RUANG RAHASIA MENARA - NIGHT",
+          "narration": "Di dalam cetak biru tembaga abad ke-18, terkuak kebenarannya: Perjanjian Gaib bukanlah sihir, melainkan sistem saluran air bawah laut dan dam alami penahan abrasi buatan leluhur.",
+          "visualPrompt": "9:16 portrait close-up of Naya's hands holding an antique etched copper blueprint sheet showing complex 18th-century maritime engineering and underground sea tunnels.",
+          "searchQuery": "hand holding ancient copper architectural blueprint under flashlight",
+          "mood": "Analytical"
+        },
+        {
+          "id": 5,
+          "heading": "INT. RUANG RAHASIA MENARA - NIGHT",
+          "narration": "Pak Danu muncul di kegelapan. Naya menegaskan bahwa mitos mistis sengaja diciptakan untuk melindungi teknologi tata kelola air maritim ini dari rampasan penjajah.",
+          "visualPrompt": "9:16 portrait shot inside dusty secret room, Pak Danu standing in doorway illuminated by lantern light while Naya shows him the blueprint with a determined look.",
+          "searchQuery": "confrontation in secret chamber with lantern illumination",
+          "mood": "Revealing"
+        },
+        {
+          "id": 6,
+          "heading": "EXT. TEBING TELUK HITAM - SUNRISE",
+          "narration": "Pak Danu tersenyum lega. Rahasia raksasa desa kini terungkap bukan sebagai tumbal gaib, melainkan warisan jenius sains nusantara yang menjaga kedamaian Teluk Hitam selamanya.",
+          "visualPrompt": "9:16 portrait photo, sunrise over the tranquil sea at Teluk Hitam cliff, Naya and Pak Danu standing side-by-side looking at the ocean with warm golden lighting, resolution and peace.",
+          "searchQuery": "peaceful sunrise over ocean cliff two people standing together",
+          "mood": "Uplifting"
+        }
+      ]
+    }
+  ],
+  "productionStandard": {
+    "minScenesPerEpisode": 6,
+    "maxScenesPerEpisode": 8,
+    "minWordsPerEpisode": 100,
+    "maxWordsPerEpisode": 1000,
+    "minDurationSeconds": 60,
+    "maxDurationSeconds": null,
+    "minSeasonScenes": 6,
+    "maxSeasonScenes": 8,
+    "minSeasonWords": 100,
+    "maxSeasonWords": 1000,
+    "minSeasonDurationSeconds": 60,
+    "maxSeasonDurationSeconds": null
+  },
+  "seasonId": "short-perjanjian-gaib-sang-ratu-laut-selatan",
+  "createdAt": "2026-12-01T06:45:33.433Z",
+  "status": "planned",
+  "episodeCount": 1,
+  "format": "shorts",
+  "durationMinutes": null
+}

@@ -1,0 +1,26 @@
+{
+  "seasonId": "short-perjanjian-gaib-sang-ratu-laut-selatan",
+  "updatedAt": "2026-12-01T06:45:33.434Z",
+  "lastGeneratedEpisode": 0,
+  "canonEvents": [],
+  "characterStates": [
+    {
+      "characterId": "char-01",
+      "name": "Naya Saraswati",
+      "currentState": "Belum muncul dalam episode."
+    },
+    {
+      "characterId": "char-02",
+      "name": "Pak Danu",
+      "currentState": "Belum muncul dalam episode."
+    }
+  ],
+  "unresolvedThreads": [
+    "Apa sebenarnya isi Perjanjian Gaib Sang Ratu Laut Selatan yang membuat desa pesisir ini selalu selamat dan makmur dari badai raksasa?"
+  ],
+  "resolvedThreads": [],
+  "rules": [
+    "Semua fenomena 'gaib' di desa memiliki penjelasan teknis, sejarah, atau arsitektur yang rasional.",
+    "Warga desa memegang teguh rahasia melalui tradisi lisan dan simbolisme kuno."
+  ]
+}

@@ -11,6 +11,8 @@ on:
           # SERIES_ID_OPTIONS_START
           - "no-plan-yet"
           - "short-ia-memiliki-segalanya-kecuali-kebahagiaan"
+          - "short-kebaikan-kecil-yang-mengubah-takdir"
+          - "short-perjanjian-gaib-sang-ratu-laut-selatan"
           # SERIES_ID_OPTIONS_END
       episode_number:
         description: Pilih nomor episode; judul akan otomatis mengikuti Series ID yang dipilih

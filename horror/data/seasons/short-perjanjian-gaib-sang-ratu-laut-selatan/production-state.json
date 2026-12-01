@@ -1,0 +1,30 @@
+{
+  "seasonId": "short-perjanjian-gaib-sang-ratu-laut-selatan",
+  "genre": "mystery",
+  "format": "shorts",
+  "durationMinutes": null,
+  "episodeCount": 1,
+  "productionStandard": {
+    "minScenesPerEpisode": 6,
+    "maxScenesPerEpisode": 8,
+    "minWordsPerEpisode": 100,
+    "maxWordsPerEpisode": 1000,
+    "minDurationSeconds": 60,
+    "maxDurationSeconds": null,
+    "minSeasonScenes": 6,
+    "maxSeasonScenes": 8,
+    "minSeasonWords": 100,
+    "maxSeasonWords": 1000,
+    "minSeasonDurationSeconds": 60,
+    "maxSeasonDurationSeconds": null
+  },
+  "status": "planned",
+  "episodes": [
+    {
+      "episodeNumber": 1,
+      "title": "Rahasia Dibawah Gelombang",
+      "status": "not_started"
+    }
+  ],
+  "updatedAt": "2026-12-01T06:45:33.434Z"
+}
