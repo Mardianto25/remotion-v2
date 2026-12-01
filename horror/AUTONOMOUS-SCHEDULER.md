@@ -2,12 +2,14 @@
 
 Configuration lives in `horror/config/ai-production-agent.json` and is updated through **Actions → 00A - SHORT | Configure AI Scheduler**.
 
-- Scheduler checks every 15 minutes (GitHub cron, UTC); configured publication slots are interpreted in Asia/Jakarta (WIB).
-- Choose a daily upload cap of 1, 2, or 3 and enter matching or additional slots such as `10:00,16:00,20:00`.
+- Scheduler runs directly twice per day: **10:00 WIB** and **19:00 WIB**.
+- GitHub cron uses UTC: `0 3,12 * * *` = 10:00 and 19:00 in Asia/Jakarta (UTC+7). There is no 15-minute polling.
+- Default daily upload cap is 2 videos. Each run checks the cap before dispatching production.
 - Each due slot selects the oldest active Story Project and its next episode not marked uploaded/completed, then dispatches the existing AI Production Agent (02–07).
-- The daily cap is checked against upload-state JSON timestamps for the configured YouTube channel.
+- The daily cap is checked against per-episode upload-state JSON timestamps for the configured YouTube channel.
 - Upload remains governed by the existing YouTube workflow: it creates a PRIVATE video scheduled 24 hours after upload.
 - The scheduler is disabled by default. Enable it explicitly in the Configure workflow after secrets and channel credentials have been verified.
+- If you change publication times in the config, also update the cron expressions in `.github/workflows/ai-production-scheduler.yml`; the two schedules must match.
 
 ## Current phase limitation
 
