@@ -24,7 +24,7 @@ try {
   const narration=await generateNarration({jobDir:source.jobDir,editorial});
   const {segments,selectedSeconds}=selectSermonSegments(analysis.segments,72);
   const finalAudio=path.join(source.jobDir,'audio','final-audio.mp3');
-  await buildAudioTimeline({jobDir:source.jobDir,sourceAudio:source.audioPath,...narration,segments,outputPath:finalAudio});
+  await buildAudioTimeline({jobDir:source.jobDir,sourceAudio:source.audioPath,hookAudio:narration.hook,commentaryAudio:narration.commentary,closingAudio:narration.closing,segments,outputPath:finalAudio});
   const finalDuration=await duration(finalAudio);
   if(finalDuration<115||finalDuration>125) throw new Error(`Durasi final ${finalDuration.toFixed(2)} detik di luar target 115-125 detik. Perlu revisi editorial/segment selection.`);
   await validateJob({jobDir:source.jobDir,analysis,editorial,audioDuration:source.audioDuration});
