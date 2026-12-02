@@ -23,7 +23,7 @@
     {
       "episodeNumber": 1,
       "title": "Misteri Wangi Malam Hari",
-      "status": "rendered",
+      "status": "thumbnail_ready",
       "sceneCount": 6,
       "visualStyle": "photorealistic",
       "imageCount": 6,
@@ -31,7 +31,8 @@
       "wordCount": 142,
       "ttsProvider": "gemini",
       "productionStandard": "shorts-minimum-60s-v2",
-      "videoPath": "episodes/episode-01/indonesian-horror.mp4"
+      "videoPath": "episodes/episode-01/indonesian-horror.mp4",
+      "thumbnailVisualStyle": "photorealistic"
     },
     {
       "episodeNumber": 2,
@@ -49,5 +50,5 @@
       "status": "not_started"
     }
   ],
-  "updatedAt": "2026-12-02T01:36:02.292Z"
+  "updatedAt": "2026-12-02T01:38:09.642Z"
 }
