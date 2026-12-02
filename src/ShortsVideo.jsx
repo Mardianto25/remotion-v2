@@ -161,9 +161,9 @@ export const ShortsVideo = ({ subtitles = [] }) => {
       {hasActiveSubtitle && (
         <AbsoluteFill
           style={{
-            justifyContent: 'flex-end',
+            justifyContent: 'center',
             alignItems: 'center',
-            padding: '0 72px 270px',
+            padding: '0 72px',
             textAlign: 'center',
             pointerEvents: 'none'
           }}
