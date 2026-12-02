@@ -32,6 +32,17 @@ const video=await fs.readFile(videoPath);
 const body=Buffer.concat([Buffer.from(delimiter+'Content-Type: application/json; charset=UTF-8\r\n\r\n'+JSON.stringify(metadata)+delimiter+'Content-Type: video/mp4\r\n\r\n'),video,Buffer.from(close)]);
 const upload=await fetch('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=multipart&part=snippet,status',{method:'POST',headers:{Authorization:'Bearer '+token.access_token,'Content-Type':`multipart/related; boundary="${boundary}"`,'Content-Length':String(body.length)},body});
 const result=await upload.json();if(!upload.ok) throw new Error('YouTube upload gagal: '+JSON.stringify(result));
+let processing='processing';
+for(let attempt=1;attempt<=30;attempt++){
+  const check=await fetch(`https://www.googleapis.com/youtube/v3/videos?part=processingDetails&id=${result.id}`,{headers:{Authorization:'Bearer '+token.access_token}});
+  const checkData=await check.json();
+  if(!check.ok) throw new Error('Gagal cek processing video: '+JSON.stringify(checkData));
+  processing=checkData.items?.[0]?.processingDetails?.processingStatus||'unknown';
+  if(processing==='succeeded') break;
+  if(processing==='failed'||processing==='terminated') throw new Error('YouTube processing gagal: '+processing);
+  await new Promise(resolve=>setTimeout(resolve,10000));
+}
+if(processing!=='succeeded') throw new Error('YouTube video belum selesai diproses; thumbnail belum diunggah.');
 const thumb=await fetch(`https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=${result.id}`,{method:'POST',headers:{Authorization:'Bearer '+token.access_token,'Content-Type':'image/jpeg'},body:await fs.readFile(thumbPath)});
 const thumbResult=await thumb.json();if(!thumb.ok) throw new Error('Upload thumbnail gagal: '+JSON.stringify(thumbResult));
 await updateJob(jobDir,{status:'uploaded',publishing:{...job.publishing,videoId:result.id,privacyStatus:'private',publishAt,watchUrl:`https://youtube.com/watch?v=${result.id}`}});
