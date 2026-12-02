@@ -32,7 +32,7 @@ export async function generateNarration({jobDir,editorial}){
     const part=response.candidates?.[0]?.content?.parts?.find(p=>p.inlineData?.data);
     if(!part) throw new Error(`Gemini TTS tidak menghasilkan audio untuk ${role}.`);
     const outputPath=path.join(dir,`${role}.mp3`);
-    await toMp3(part.inlineData.data,outputPath);
+    await toMp3(part.inlineData.data,outputPath,part.inlineData.mimeType);
     outputs[role]=outputPath;
   }
   return outputs;
