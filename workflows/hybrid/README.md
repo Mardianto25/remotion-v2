@@ -1,37 +1,44 @@
 # Hybrid Audio Production
 
-This directory contains the isolated hybrid workflow. The legacy `executePipeline()`,
-`ShortsVideo`, and existing render workflow remain unchanged.
+Isolated end-to-end workflow. Legacy `executePipeline()`, `ShortsVideo`, and the existing render/upload workflow are unchanged.
 
-## Test case
+## Configuration
 
-- Job: `ig-DgKNjJUzCIC`
-- Source: Instagram Reel shortcode `DgKNjJUzCIC`
-- Original sermon audio: main audio layer
-- Gemini TTS: hook, commentary, closing
-- Visual style: cinematic 3D, 9:16
-- Target runtime: 115–125 seconds
-- Publishing: automatic upload after successful validation and render; no manual approval gate.
+The job must already have a `production.json` with explicit `source.permissionStatus: "user_confirmed"`. The workflow refuses unknown jobs and mismatched Instagram shortcodes. Only run it for audio the channel owner has permission to reuse, including monetization.
+
+Required GitHub secrets:
+- `GEMINI_API_KEY`
+- `CF_ACCOUNT_ID`
+- `CF_API_TOKEN`
+- `YOUTUBE_CLIENT_ID_3N`
+- `YOUTUBE_CLIENT_SECRET_3N`
+- `YOUTUBE_REFRESH_TOKEN_3N`
+
+Optional repository variables:
+- `GEMINI_MODEL`
+- `GEMINI_MODELS`
+- `GEMINI_TTS_MODEL`
+- `GEMINI_TTS_VOICE`
+
+## Pipeline
+
+1. Download source audio into a job-scoped directory with yt-dlp.
+2. Analyze the original sermon with Gemini; preserve transcript and source timestamps.
+3. Write separate original hook, commentary, and closing copy.
+4. Generate the three TTS narration clips.
+5. Mix hook + selected original sermon segments + commentary + closing.
+6. Generate a cinematic 3D storyboard and Cloudflare FLUX scene images.
+7. Create subtitles and job-scoped Remotion composition.
+8. Render a vertical 1080x1920 MP4.
+9. Generate a thumbnail from a generated scene and title overlay.
+10. Upload the MP4 and thumbnail automatically.
 
 ## Publishing behavior
 
-Automatic upload means the workflow does not pause for a human approval step.
-The current repository uploader schedules uploads as private using its existing WIB
-publishing slots. This test case therefore keeps `private_scheduled` until the
-publishing behavior is deliberately changed. Do not silently switch a channel to
-immediate public publishing.
+No manual approval step is used after the workflow starts. The uploader retains the existing channel policy: `private` with the next WIB slot in `publishAt`; it does not immediately publish publicly.
 
-## Required pipeline stages
+## Run
 
-1. Ingest the source into a unique job workspace (never overwrite `public/audio.mp3`).
-2. Analyze the audio and produce verbatim transcript plus timestamped candidate segments.
-3. Generate original hook, commentary, and closing; keep them separate from quoted sermon audio.
-4. Fact-check religious references; unresolved references must be flagged.
-5. Build the final audio timeline from measured FFprobe durations.
-6. Generate scene assets and subtitles.
-7. Validate permission status, audio files, timeline, duration, assets, and subtitle bounds.
-8. Render a job-scoped MP4 and thumbnail.
-9. Automatically invoke YouTube upload after all validations pass.
+Use GitHub Actions → **Hybrid Audio Production** → Run workflow. Supply the Instagram URL and the matching pre-authorized job ID. The default test job is `ig-DgKNjJUzCIC`.
 
-The hybrid implementation must not call the legacy global-file pipeline until its
-job isolation and regression tests are complete.
+The current implementation has not been verified against the supplied Reel or live API credentials. The first workflow run is the integration test; Instagram extraction may require valid cookies if the Reel is login-gated. Religious-reference confidence is retained in the analysis and editorial text avoids inventing citations.
