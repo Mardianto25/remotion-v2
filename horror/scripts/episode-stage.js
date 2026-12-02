@@ -1,6 +1,7 @@
 import "dotenv/config";
 import fs from "node:fs/promises";
 import path from "node:path";
+import { createHash } from "node:crypto";
 import { spawn } from "node:child_process";
 import { DATA_DIR, ROOT, OUT_DIR, AUDIO_DIR, ASSETS_DIR } from "../src/config.js";
 import { getSceneImage } from "../src/visual/providers.js";
@@ -98,25 +99,13 @@ function parseVtt(vtt) {
     return text ? [{ start: seconds(start), end: seconds(end), text }] : [];
   });
 
-  // Edge TTS supplies phrase-level VTT cues. Split each cue into words and
-  // distribute its duration by word length so the renderer can highlight one word at a time.
-  // This is estimated word timing, not phoneme-level forced alignment.
-  return cues.flatMap(cue => {
-    const words = cue.text.match(/[^\s]+/g) || [];
-    if (!words.length) return [];
-    const weights = words.map(word => Math.max(1, word.replace(/[^\p{L}\p{N}]/gu, "").length));
-    const totalWeight = weights.reduce((sum, weight) => sum + weight, 0);
-    const duration = Math.max(0, cue.end - cue.start);
-    let elapsedWeight = 0;
-    return words.map((word, index) => {
-      const start = cue.start + duration * elapsedWeight / totalWeight;
-      elapsedWeight += weights[index];
-      const end = index === words.length - 1
-        ? cue.end
-        : cue.start + duration * elapsedWeight / totalWeight;
-      return { start, end, text: word, word, index, cueText: cue.text };
-    });
-  });
+  // Keep the original phrase cue intact. Splitting estimated cue durations
+  // into individual words caused captions to flash ahead/behind the spoken audio.
+  return cues.filter(cue => cue.end > cue.start).map(cue => ({
+    start: Math.max(0, cue.start),
+    end: Math.max(cue.start + 0.08, cue.end),
+    text: cue.text
+  }));
 }
 async function durationOf(file) {
   return new Promise((resolve, reject) => {
@@ -159,9 +148,16 @@ if (stage === "images") {
   const forceRegenerateAudio = String(process.env.FORCE_REGENERATE_AUDIO || "no").toLowerCase() === "yes";
   let audioFilesReady = false;
   let ttsResult = { provider: "cached" };
+  const narrationHash = createHash("sha256").update(String(story.narration || "").replace(/\s+/g, " ").trim()).digest("hex");
   try {
-    const [audioStat, subtitleStat] = await Promise.all([fs.stat(audioPath), fs.stat(subtitlePath)]);
-    audioFilesReady = audioStat.size > 1024 && subtitleStat.size > 0;
+    const [audioStat, subtitleStat, manifest] = await Promise.all([
+      fs.stat(audioPath),
+      fs.stat(subtitlePath),
+      readJson(path.join(episodeDir, "audio-manifest.json"))
+    ]);
+    // Never reuse cached audio after the episode narration has changed.
+    audioFilesReady = audioStat.size > 1024 && subtitleStat.size > 0 && manifest.narrationHash === narrationHash;
+    if (!audioFilesReady) console.log("[audio] Cache tidak cocok dengan naskah episode; audio dan subtitle akan dibuat ulang.");
   } catch {}
   if (audioFilesReady && !forceRegenerateAudio) {
     console.log("[audio] Audio dan subtitle sudah ada; tidak dibuat ulang.");
@@ -173,7 +169,7 @@ if (stage === "images") {
   if (duration < SHORTS_STANDARD.minDurationSeconds) throw new Error("Audio " + duration.toFixed(1) + " detik kurang dari standar minimum Shorts 60 detik. Perbaiki narasi atau generate ulang audio.");
   const captions = parseVtt(await fs.readFile(subtitlePath, "utf8"));
   if (!captions.length) throw new Error("Subtitle VTT kosong/tidak valid.");
-  await writeJson(path.join(episodeDir, "audio-manifest.json"), { durationSeconds: Number(duration.toFixed(3)), captions, audio: "audio/narration.mp3", subtitles: "audio/narration.vtt", ttsProvider: ttsResult.provider, ttsModel: ttsResult.model || null, ttsVoice: ttsResult.voice || null, fallbackReason: ttsResult.fallbackReason || null, captionsTiming: ttsResult.captionsTiming || (ttsResult.provider === "edge" ? "edge-vtt" : "cached") });
+  await writeJson(path.join(episodeDir, "audio-manifest.json"), { durationSeconds: Number(duration.toFixed(3)), narrationHash, captions, audio: "audio/narration.mp3", subtitles: "audio/narration.vtt", ttsProvider: ttsResult.provider, ttsModel: ttsResult.model || null, ttsVoice: ttsResult.voice || null, fallbackReason: ttsResult.fallbackReason || null, captionsTiming: ttsResult.captionsTiming || (ttsResult.provider === "edge" ? "edge-vtt" : "cached") });
   await setEpisodeState("audio_ready", { durationSeconds: Number(duration.toFixed(1)), wordCount: narrationWordCount, sceneCount: story.scenes.length, ttsProvider: ttsResult.provider, productionStandard: "shorts-minimum-60s-v2" });
   console.log("[audio] Selesai: " + duration.toFixed(1) + " detik.");
 } else if (stage === "render") {
