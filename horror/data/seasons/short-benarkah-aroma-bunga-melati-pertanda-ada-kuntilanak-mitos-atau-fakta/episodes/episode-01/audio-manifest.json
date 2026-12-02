@@ -1,0 +1,1148 @@
+{
+  "durationSeconds": 67.22,
+  "captions": [
+    {
+      "start": 0,
+      "end": 0.4084285714285714,
+      "text": "Wangi",
+      "word": "Wangi",
+      "index": 0,
+      "cueText": "Wangi melati di malam hari ternyata bukan"
+    },
+    {
+      "start": 0.4084285714285714,
+      "end": 0.8985428571428571,
+      "text": "melati",
+      "word": "melati",
+      "index": 1,
+      "cueText": "Wangi melati di malam hari ternyata bukan"
+    },
+    {
+      "start": 0.8985428571428571,
+      "end": 1.0619142857142858,
+      "text": "di",
+      "word": "di",
+      "index": 2,
+      "cueText": "Wangi melati di malam hari ternyata bukan"
+    },
+    {
+      "start": 1.0619142857142858,
+      "end": 1.4703428571428572,
+      "text": "malam",
+      "word": "malam",
+      "index": 3,
+      "cueText": "Wangi melati di malam hari ternyata bukan"
+    },
+    {
+      "start": 1.4703428571428572,
+      "end": 1.7970857142857142,
+      "text": "hari",
+      "word": "hari",
+      "index": 4,
+      "cueText": "Wangi melati di malam hari ternyata bukan"
+    },
+    {
+      "start": 1.7970857142857142,
+      "end": 2.4505714285714286,
+      "text": "ternyata",
+      "word": "ternyata",
+      "index": 5,
+      "cueText": "Wangi melati di malam hari ternyata bukan"
+    },
+    {
+      "start": 2.4505714285714286,
+      "end": 2.859,
+      "text": "bukan",
+      "word": "bukan",
+      "index": 6,
+      "cueText": "Wangi melati di malam hari ternyata bukan"
+    },
+    {
+      "start": 2.859,
+      "end": 3.2673720930232557,
+      "text": "tanda",
+      "word": "tanda",
+      "index": 0,
+      "cueText": "tanda hadirnya Kuntilanak! Banyak dari kita tumbuh"
+    },
+    {
+      "start": 3.2673720930232557,
+      "end": 3.920767441860465,
+      "text": "hadirnya",
+      "word": "hadirnya",
+      "index": 1,
+      "cueText": "tanda hadirnya Kuntilanak! Banyak dari kita tumbuh"
+    },
+    {
+      "start": 3.920767441860465,
+      "end": 4.737511627906977,
+      "text": "Kuntilanak!",
+      "word": "Kuntilanak!",
+      "index": 2,
+      "cueText": "tanda hadirnya Kuntilanak! Banyak dari kita tumbuh"
+    },
+    {
+      "start": 4.737511627906977,
+      "end": 5.227558139534883,
+      "text": "Banyak",
+      "word": "Banyak",
+      "index": 3,
+      "cueText": "tanda hadirnya Kuntilanak! Banyak dari kita tumbuh"
+    },
+    {
+      "start": 5.227558139534883,
+      "end": 5.554255813953489,
+      "text": "dari",
+      "word": "dari",
+      "index": 4,
+      "cueText": "tanda hadirnya Kuntilanak! Banyak dari kita tumbuh"
+    },
+    {
+      "start": 5.554255813953489,
+      "end": 5.880953488372093,
+      "text": "kita",
+      "word": "kita",
+      "index": 5,
+      "cueText": "tanda hadirnya Kuntilanak! Banyak dari kita tumbuh"
+    },
+    {
+      "start": 5.880953488372093,
+      "end": 6.371,
+      "text": "tumbuh",
+      "word": "tumbuh",
+      "index": 6,
+      "cueText": "tanda hadirnya Kuntilanak! Banyak dari kita tumbuh"
+    },
+    {
+      "start": 6.371,
+      "end": 6.861000000000001,
+      "text": "dengan",
+      "word": "dengan",
+      "index": 0,
+      "cueText": "dengan ketakutan saat mencium aroma manis melati"
+    },
+    {
+      "start": 6.861000000000001,
+      "end": 7.596,
+      "text": "ketakutan",
+      "word": "ketakutan",
+      "index": 1,
+      "cueText": "dengan ketakutan saat mencium aroma manis melati"
+    },
+    {
+      "start": 7.596,
+      "end": 7.922666666666666,
+      "text": "saat",
+      "word": "saat",
+      "index": 2,
+      "cueText": "dengan ketakutan saat mencium aroma manis melati"
+    },
+    {
+      "start": 7.922666666666666,
+      "end": 8.494333333333334,
+      "text": "mencium",
+      "word": "mencium",
+      "index": 3,
+      "cueText": "dengan ketakutan saat mencium aroma manis melati"
+    },
+    {
+      "start": 8.494333333333334,
+      "end": 8.902666666666667,
+      "text": "aroma",
+      "word": "aroma",
+      "index": 4,
+      "cueText": "dengan ketakutan saat mencium aroma manis melati"
+    },
+    {
+      "start": 8.902666666666667,
+      "end": 9.311,
+      "text": "manis",
+      "word": "manis",
+      "index": 5,
+      "cueText": "dengan ketakutan saat mencium aroma manis melati"
+    },
+    {
+      "start": 9.311,
+      "end": 9.801,
+      "text": "melati",
+      "word": "melati",
+      "index": 6,
+      "cueText": "dengan ketakutan saat mencium aroma manis melati"
+    },
+    {
+      "start": 9.801,
+      "end": 10.4545,
+      "text": "tiba-tiba",
+      "word": "tiba-tiba",
+      "index": 0,
+      "cueText": "tiba-tiba menyengat di kegelapan. Secara biologis, melati"
+    },
+    {
+      "start": 10.4545,
+      "end": 11.1896875,
+      "text": "menyengat",
+      "word": "menyengat",
+      "index": 1,
+      "cueText": "tiba-tiba menyengat di kegelapan. Secara biologis, melati"
+    },
+    {
+      "start": 11.1896875,
+      "end": 11.3530625,
+      "text": "di",
+      "word": "di",
+      "index": 2,
+      "cueText": "tiba-tiba menyengat di kegelapan. Secara biologis, melati"
+    },
+    {
+      "start": 11.3530625,
+      "end": 12.08825,
+      "text": "kegelapan.",
+      "word": "kegelapan.",
+      "index": 3,
+      "cueText": "tiba-tiba menyengat di kegelapan. Secara biologis, melati"
+    },
+    {
+      "start": 12.08825,
+      "end": 12.578375,
+      "text": "Secara",
+      "word": "Secara",
+      "index": 4,
+      "cueText": "tiba-tiba menyengat di kegelapan. Secara biologis, melati"
+    },
+    {
+      "start": 12.578375,
+      "end": 13.231874999999999,
+      "text": "biologis,",
+      "word": "biologis,",
+      "index": 5,
+      "cueText": "tiba-tiba menyengat di kegelapan. Secara biologis, melati"
+    },
+    {
+      "start": 13.231874999999999,
+      "end": 13.722,
+      "text": "melati",
+      "word": "melati",
+      "index": 6,
+      "cueText": "tiba-tiba menyengat di kegelapan. Secara biologis, melati"
+    },
+    {
+      "start": 13.722,
+      "end": 14.13040425531915,
+      "text": "putih",
+      "word": "putih",
+      "index": 0,
+      "cueText": "putih atau Jasminum sambac melepaskan senyawa volatil"
+    },
+    {
+      "start": 14.13040425531915,
+      "end": 14.457127659574468,
+      "text": "atau",
+      "word": "atau",
+      "index": 1,
+      "cueText": "putih atau Jasminum sambac melepaskan senyawa volatil"
+    },
+    {
+      "start": 14.457127659574468,
+      "end": 15.110574468085106,
+      "text": "Jasminum",
+      "word": "Jasminum",
+      "index": 2,
+      "cueText": "putih atau Jasminum sambac melepaskan senyawa volatil"
+    },
+    {
+      "start": 15.110574468085106,
+      "end": 15.600659574468086,
+      "text": "sambac",
+      "word": "sambac",
+      "index": 3,
+      "cueText": "putih atau Jasminum sambac melepaskan senyawa volatil"
+    },
+    {
+      "start": 15.600659574468086,
+      "end": 16.417468085106382,
+      "text": "melepaskan",
+      "word": "melepaskan",
+      "index": 4,
+      "cueText": "putih atau Jasminum sambac melepaskan senyawa volatil"
+    },
+    {
+      "start": 16.417468085106382,
+      "end": 16.989234042553193,
+      "text": "senyawa",
+      "word": "senyawa",
+      "index": 5,
+      "cueText": "putih atau Jasminum sambac melepaskan senyawa volatil"
+    },
+    {
+      "start": 16.989234042553193,
+      "end": 17.561,
+      "text": "volatil",
+      "word": "volatil",
+      "index": 6,
+      "cueText": "putih atau Jasminum sambac melepaskan senyawa volatil"
+    },
+    {
+      "start": 17.561,
+      "end": 18.051000000000002,
+      "text": "paling",
+      "word": "paling",
+      "index": 0,
+      "cueText": "paling tinggi di malam hari. Mengapa? Karena"
+    },
+    {
+      "start": 18.051000000000002,
+      "end": 18.541,
+      "text": "tinggi",
+      "word": "tinggi",
+      "index": 1,
+      "cueText": "paling tinggi di malam hari. Mengapa? Karena"
+    },
+    {
+      "start": 18.541,
+      "end": 18.704333333333334,
+      "text": "di",
+      "word": "di",
+      "index": 2,
+      "cueText": "paling tinggi di malam hari. Mengapa? Karena"
+    },
+    {
+      "start": 18.704333333333334,
+      "end": 19.112666666666666,
+      "text": "malam",
+      "word": "malam",
+      "index": 3,
+      "cueText": "paling tinggi di malam hari. Mengapa? Karena"
+    },
+    {
+      "start": 19.112666666666666,
+      "end": 19.439333333333334,
+      "text": "hari.",
+      "word": "hari.",
+      "index": 4,
+      "cueText": "paling tinggi di malam hari. Mengapa? Karena"
+    },
+    {
+      "start": 19.439333333333334,
+      "end": 20.011000000000003,
+      "text": "Mengapa?",
+      "word": "Mengapa?",
+      "index": 5,
+      "cueText": "paling tinggi di malam hari. Mengapa? Karena"
+    },
+    {
+      "start": 20.011000000000003,
+      "end": 20.501,
+      "text": "Karena",
+      "word": "Karena",
+      "index": 6,
+      "cueText": "paling tinggi di malam hari. Mengapa? Karena"
+    },
+    {
+      "start": 20.501,
+      "end": 21.236,
+      "text": "penyerbuk",
+      "word": "penyerbuk",
+      "index": 0,
+      "cueText": "penyerbuk utamanya adalah ngengat nokturnal yang aktif"
+    },
+    {
+      "start": 21.236,
+      "end": 21.889333333333333,
+      "text": "utamanya",
+      "word": "utamanya",
+      "index": 1,
+      "cueText": "penyerbuk utamanya adalah ngengat nokturnal yang aktif"
+    },
+    {
+      "start": 21.889333333333333,
+      "end": 22.379333333333335,
+      "text": "adalah",
+      "word": "adalah",
+      "index": 2,
+      "cueText": "penyerbuk utamanya adalah ngengat nokturnal yang aktif"
+    },
+    {
+      "start": 22.379333333333335,
+      "end": 22.951,
+      "text": "ngengat",
+      "word": "ngengat",
+      "index": 3,
+      "cueText": "penyerbuk utamanya adalah ngengat nokturnal yang aktif"
+    },
+    {
+      "start": 22.951,
+      "end": 23.686,
+      "text": "nokturnal",
+      "word": "nokturnal",
+      "index": 4,
+      "cueText": "penyerbuk utamanya adalah ngengat nokturnal yang aktif"
+    },
+    {
+      "start": 23.686,
+      "end": 24.012666666666668,
+      "text": "yang",
+      "word": "yang",
+      "index": 5,
+      "cueText": "penyerbuk utamanya adalah ngengat nokturnal yang aktif"
+    },
+    {
+      "start": 24.012666666666668,
+      "end": 24.421,
+      "text": "aktif",
+      "word": "aktif",
+      "index": 6,
+      "cueText": "penyerbuk utamanya adalah ngengat nokturnal yang aktif"
+    },
+    {
+      "start": 24.421,
+      "end": 24.992717391304346,
+      "text": "berburu",
+      "word": "berburu",
+      "index": 0,
+      "cueText": "berburu di kegelapan! Bunga melati memproduksi benzyl"
+    },
+    {
+      "start": 24.992717391304346,
+      "end": 25.156065217391305,
+      "text": "di",
+      "word": "di",
+      "index": 1,
+      "cueText": "berburu di kegelapan! Bunga melati memproduksi benzyl"
+    },
+    {
+      "start": 25.156065217391305,
+      "end": 25.89113043478261,
+      "text": "kegelapan!",
+      "word": "kegelapan!",
+      "index": 2,
+      "cueText": "berburu di kegelapan! Bunga melati memproduksi benzyl"
+    },
+    {
+      "start": 25.89113043478261,
+      "end": 26.299500000000002,
+      "text": "Bunga",
+      "word": "Bunga",
+      "index": 3,
+      "cueText": "berburu di kegelapan! Bunga melati memproduksi benzyl"
+    },
+    {
+      "start": 26.299500000000002,
+      "end": 26.78954347826087,
+      "text": "melati",
+      "word": "melati",
+      "index": 4,
+      "cueText": "berburu di kegelapan! Bunga melati memproduksi benzyl"
+    },
+    {
+      "start": 26.78954347826087,
+      "end": 27.68795652173913,
+      "text": "memproduksi",
+      "word": "memproduksi",
+      "index": 5,
+      "cueText": "berburu di kegelapan! Bunga melati memproduksi benzyl"
+    },
+    {
+      "start": 27.68795652173913,
+      "end": 28.178,
+      "text": "benzyl",
+      "word": "benzyl",
+      "index": 6,
+      "cueText": "berburu di kegelapan! Bunga melati memproduksi benzyl"
+    },
+    {
+      "start": 28.178,
+      "end": 28.74982222222222,
+      "text": "acetate",
+      "word": "acetate",
+      "index": 0,
+      "cueText": "acetate dan linalool yang mencapai puncak penguapan"
+    },
+    {
+      "start": 28.74982222222222,
+      "end": 28.99488888888889,
+      "text": "dan",
+      "word": "dan",
+      "index": 1,
+      "cueText": "acetate dan linalool yang mencapai puncak penguapan"
+    },
+    {
+      "start": 28.99488888888889,
+      "end": 29.6484,
+      "text": "linalool",
+      "word": "linalool",
+      "index": 2,
+      "cueText": "acetate dan linalool yang mencapai puncak penguapan"
+    },
+    {
+      "start": 29.6484,
+      "end": 29.975155555555556,
+      "text": "yang",
+      "word": "yang",
+      "index": 3,
+      "cueText": "acetate dan linalool yang mencapai puncak penguapan"
+    },
+    {
+      "start": 29.975155555555556,
+      "end": 30.628666666666668,
+      "text": "mencapai",
+      "word": "mencapai",
+      "index": 4,
+      "cueText": "acetate dan linalool yang mencapai puncak penguapan"
+    },
+    {
+      "start": 30.628666666666668,
+      "end": 31.1188,
+      "text": "puncak",
+      "word": "puncak",
+      "index": 5,
+      "cueText": "acetate dan linalool yang mencapai puncak penguapan"
+    },
+    {
+      "start": 31.1188,
+      "end": 31.854,
+      "text": "penguapan",
+      "word": "penguapan",
+      "index": 6,
+      "cueText": "acetate dan linalool yang mencapai puncak penguapan"
+    },
+    {
+      "start": 31.854,
+      "end": 32.18073684210526,
+      "text": "saat",
+      "word": "saat",
+      "index": 0,
+      "cueText": "saat suhu udara malam menurun dan kelembapan"
+    },
+    {
+      "start": 32.18073684210526,
+      "end": 32.507473684210524,
+      "text": "suhu",
+      "word": "suhu",
+      "index": 1,
+      "cueText": "saat suhu udara malam menurun dan kelembapan"
+    },
+    {
+      "start": 32.507473684210524,
+      "end": 32.915894736842105,
+      "text": "udara",
+      "word": "udara",
+      "index": 2,
+      "cueText": "saat suhu udara malam menurun dan kelembapan"
+    },
+    {
+      "start": 32.915894736842105,
+      "end": 33.32431578947368,
+      "text": "malam",
+      "word": "malam",
+      "index": 3,
+      "cueText": "saat suhu udara malam menurun dan kelembapan"
+    },
+    {
+      "start": 33.32431578947368,
+      "end": 33.89610526315789,
+      "text": "menurun",
+      "word": "menurun",
+      "index": 4,
+      "cueText": "saat suhu udara malam menurun dan kelembapan"
+    },
+    {
+      "start": 33.89610526315789,
+      "end": 34.14115789473684,
+      "text": "dan",
+      "word": "dan",
+      "index": 5,
+      "cueText": "saat suhu udara malam menurun dan kelembapan"
+    },
+    {
+      "start": 34.14115789473684,
+      "end": 34.958,
+      "text": "kelembapan",
+      "word": "kelembapan",
+      "index": 6,
+      "cueText": "saat suhu udara malam menurun dan kelembapan"
+    },
+    {
+      "start": 34.958,
+      "end": 35.693,
+      "text": "meningkat.",
+      "word": "meningkat.",
+      "index": 0,
+      "cueText": "meningkat. Inilah sebabnya wangi melati terasa mendadak"
+    },
+    {
+      "start": 35.693,
+      "end": 36.183,
+      "text": "Inilah",
+      "word": "Inilah",
+      "index": 1,
+      "cueText": "meningkat. Inilah sebabnya wangi melati terasa mendadak"
+    },
+    {
+      "start": 36.183,
+      "end": 36.836333333333336,
+      "text": "sebabnya",
+      "word": "sebabnya",
+      "index": 2,
+      "cueText": "meningkat. Inilah sebabnya wangi melati terasa mendadak"
+    },
+    {
+      "start": 36.836333333333336,
+      "end": 37.24466666666667,
+      "text": "wangi",
+      "word": "wangi",
+      "index": 3,
+      "cueText": "meningkat. Inilah sebabnya wangi melati terasa mendadak"
+    },
+    {
+      "start": 37.24466666666667,
+      "end": 37.73466666666667,
+      "text": "melati",
+      "word": "melati",
+      "index": 4,
+      "cueText": "meningkat. Inilah sebabnya wangi melati terasa mendadak"
+    },
+    {
+      "start": 37.73466666666667,
+      "end": 38.224666666666664,
+      "text": "terasa",
+      "word": "terasa",
+      "index": 5,
+      "cueText": "meningkat. Inilah sebabnya wangi melati terasa mendadak"
+    },
+    {
+      "start": 38.224666666666664,
+      "end": 38.878,
+      "text": "mendadak",
+      "word": "mendadak",
+      "index": 6,
+      "cueText": "meningkat. Inilah sebabnya wangi melati terasa mendadak"
+    },
+    {
+      "start": 38.878,
+      "end": 39.44977272727273,
+      "text": "menusuk",
+      "word": "menusuk",
+      "index": 0,
+      "cueText": "menusuk hidung, meski bunganya berada belasan meter"
+    },
+    {
+      "start": 39.44977272727273,
+      "end": 39.93986363636364,
+      "text": "hidung,",
+      "word": "hidung,",
+      "index": 1,
+      "cueText": "menusuk hidung, meski bunganya berada belasan meter"
+    },
+    {
+      "start": 39.93986363636364,
+      "end": 40.34827272727273,
+      "text": "meski",
+      "word": "meski",
+      "index": 2,
+      "cueText": "menusuk hidung, meski bunganya berada belasan meter"
+    },
+    {
+      "start": 40.34827272727273,
+      "end": 41.00172727272727,
+      "text": "bunganya",
+      "word": "bunganya",
+      "index": 3,
+      "cueText": "menusuk hidung, meski bunganya berada belasan meter"
+    },
+    {
+      "start": 41.00172727272727,
+      "end": 41.49181818181818,
+      "text": "berada",
+      "word": "berada",
+      "index": 4,
+      "cueText": "menusuk hidung, meski bunganya berada belasan meter"
+    },
+    {
+      "start": 41.49181818181818,
+      "end": 42.06359090909091,
+      "text": "belasan",
+      "word": "belasan",
+      "index": 5,
+      "cueText": "menusuk hidung, meski bunganya berada belasan meter"
+    },
+    {
+      "start": 42.06359090909091,
+      "end": 42.472,
+      "text": "meter",
+      "word": "meter",
+      "index": 6,
+      "cueText": "menusuk hidung, meski bunganya berada belasan meter"
+    },
+    {
+      "start": 42.472,
+      "end": 43.04378048780488,
+      "text": "jauhnya",
+      "word": "jauhnya",
+      "index": 0,
+      "cueText": "jauhnya dan tidak terlihat mata. Namun, bagaimana"
+    },
+    {
+      "start": 43.04378048780488,
+      "end": 43.28882926829268,
+      "text": "dan",
+      "word": "dan",
+      "index": 1,
+      "cueText": "jauhnya dan tidak terlihat mata. Namun, bagaimana"
+    },
+    {
+      "start": 43.28882926829268,
+      "end": 43.69724390243903,
+      "text": "tidak",
+      "word": "tidak",
+      "index": 2,
+      "cueText": "jauhnya dan tidak terlihat mata. Namun, bagaimana"
+    },
+    {
+      "start": 43.69724390243903,
+      "end": 44.35070731707317,
+      "text": "terlihat",
+      "word": "terlihat",
+      "index": 3,
+      "cueText": "jauhnya dan tidak terlihat mata. Namun, bagaimana"
+    },
+    {
+      "start": 44.35070731707317,
+      "end": 44.677439024390246,
+      "text": "mata.",
+      "word": "mata.",
+      "index": 4,
+      "cueText": "jauhnya dan tidak terlihat mata. Namun, bagaimana"
+    },
+    {
+      "start": 44.677439024390246,
+      "end": 45.085853658536585,
+      "text": "Namun,",
+      "word": "Namun,",
+      "index": 5,
+      "cueText": "jauhnya dan tidak terlihat mata. Namun, bagaimana"
+    },
+    {
+      "start": 45.085853658536585,
+      "end": 45.821,
+      "text": "bagaimana",
+      "word": "bagaimana",
+      "index": 6,
+      "cueText": "jauhnya dan tidak terlihat mata. Namun, bagaimana"
+    },
+    {
+      "start": 45.821,
+      "end": 46.147666666666666,
+      "text": "jika",
+      "word": "jika",
+      "index": 0,
+      "cueText": "jika kamu mencium wangi melati tajam di"
+    },
+    {
+      "start": 46.147666666666666,
+      "end": 46.474333333333334,
+      "text": "kamu",
+      "word": "kamu",
+      "index": 1,
+      "cueText": "jika kamu mencium wangi melati tajam di"
+    },
+    {
+      "start": 46.474333333333334,
+      "end": 47.046,
+      "text": "mencium",
+      "word": "mencium",
+      "index": 2,
+      "cueText": "jika kamu mencium wangi melati tajam di"
+    },
+    {
+      "start": 47.046,
+      "end": 47.45433333333333,
+      "text": "wangi",
+      "word": "wangi",
+      "index": 3,
+      "cueText": "jika kamu mencium wangi melati tajam di"
+    },
+    {
+      "start": 47.45433333333333,
+      "end": 47.94433333333333,
+      "text": "melati",
+      "word": "melati",
+      "index": 4,
+      "cueText": "jika kamu mencium wangi melati tajam di"
+    },
+    {
+      "start": 47.94433333333333,
+      "end": 48.352666666666664,
+      "text": "tajam",
+      "word": "tajam",
+      "index": 5,
+      "cueText": "jika kamu mencium wangi melati tajam di"
+    },
+    {
+      "start": 48.352666666666664,
+      "end": 48.516,
+      "text": "di",
+      "word": "di",
+      "index": 6,
+      "cueText": "jika kamu mencium wangi melati tajam di"
+    },
+    {
+      "start": 48.516,
+      "end": 48.92438709677419,
+      "text": "kebun",
+      "word": "kebun",
+      "index": 0,
+      "cueText": "kebun kosong tanpa ada satu pun pohon"
+    },
+    {
+      "start": 48.92438709677419,
+      "end": 49.41445161290323,
+      "text": "kosong",
+      "word": "kosong",
+      "index": 1,
+      "cueText": "kebun kosong tanpa ada satu pun pohon"
+    },
+    {
+      "start": 49.41445161290323,
+      "end": 49.82283870967742,
+      "text": "tanpa",
+      "word": "tanpa",
+      "index": 2,
+      "cueText": "kebun kosong tanpa ada satu pun pohon"
+    },
+    {
+      "start": 49.82283870967742,
+      "end": 50.06787096774194,
+      "text": "ada",
+      "word": "ada",
+      "index": 3,
+      "cueText": "kebun kosong tanpa ada satu pun pohon"
+    },
+    {
+      "start": 50.06787096774194,
+      "end": 50.39458064516129,
+      "text": "satu",
+      "word": "satu",
+      "index": 4,
+      "cueText": "kebun kosong tanpa ada satu pun pohon"
+    },
+    {
+      "start": 50.39458064516129,
+      "end": 50.63961290322581,
+      "text": "pun",
+      "word": "pun",
+      "index": 5,
+      "cueText": "kebun kosong tanpa ada satu pun pohon"
+    },
+    {
+      "start": 50.63961290322581,
+      "end": 51.048,
+      "text": "pohon",
+      "word": "pohon",
+      "index": 6,
+      "cueText": "kebun kosong tanpa ada satu pun pohon"
+    },
+    {
+      "start": 51.048,
+      "end": 51.538000000000004,
+      "text": "melati",
+      "word": "melati",
+      "index": 0,
+      "cueText": "melati di sekitarmu? Menurut kamu, dari mana"
+    },
+    {
+      "start": 51.538000000000004,
+      "end": 51.70133333333334,
+      "text": "di",
+      "word": "di",
+      "index": 1,
+      "cueText": "melati di sekitarmu? Menurut kamu, dari mana"
+    },
+    {
+      "start": 51.70133333333334,
+      "end": 52.43633333333334,
+      "text": "sekitarmu?",
+      "word": "sekitarmu?",
+      "index": 2,
+      "cueText": "melati di sekitarmu? Menurut kamu, dari mana"
+    },
+    {
+      "start": 52.43633333333334,
+      "end": 53.008,
+      "text": "Menurut",
+      "word": "Menurut",
+      "index": 3,
+      "cueText": "melati di sekitarmu? Menurut kamu, dari mana"
+    },
+    {
+      "start": 53.008,
+      "end": 53.334666666666664,
+      "text": "kamu,",
+      "word": "kamu,",
+      "index": 4,
+      "cueText": "melati di sekitarmu? Menurut kamu, dari mana"
+    },
+    {
+      "start": 53.334666666666664,
+      "end": 53.66133333333333,
+      "text": "dari",
+      "word": "dari",
+      "index": 5,
+      "cueText": "melati di sekitarmu? Menurut kamu, dari mana"
+    },
+    {
+      "start": 53.66133333333333,
+      "end": 53.988,
+      "text": "mana",
+      "word": "mana",
+      "index": 6,
+      "cueText": "melati di sekitarmu? Menurut kamu, dari mana"
+    },
+    {
+      "start": 53.988,
+      "end": 54.31473684210526,
+      "text": "asal",
+      "word": "asal",
+      "index": 0,
+      "cueText": "asal aroma misterius itu? Saat Dion memeriksa"
+    },
+    {
+      "start": 54.31473684210526,
+      "end": 54.72315789473684,
+      "text": "aroma",
+      "word": "aroma",
+      "index": 1,
+      "cueText": "asal aroma misterius itu? Saat Dion memeriksa"
+    },
+    {
+      "start": 54.72315789473684,
+      "end": 55.45831578947368,
+      "text": "misterius",
+      "word": "misterius",
+      "index": 2,
+      "cueText": "asal aroma misterius itu? Saat Dion memeriksa"
+    },
+    {
+      "start": 55.45831578947368,
+      "end": 55.70336842105263,
+      "text": "itu?",
+      "word": "itu?",
+      "index": 3,
+      "cueText": "asal aroma misterius itu? Saat Dion memeriksa"
+    },
+    {
+      "start": 55.70336842105263,
+      "end": 56.03010526315789,
+      "text": "Saat",
+      "word": "Saat",
+      "index": 4,
+      "cueText": "asal aroma misterius itu? Saat Dion memeriksa"
+    },
+    {
+      "start": 56.03010526315789,
+      "end": 56.356842105263155,
+      "text": "Dion",
+      "word": "Dion",
+      "index": 5,
+      "cueText": "asal aroma misterius itu? Saat Dion memeriksa"
+    },
+    {
+      "start": 56.356842105263155,
+      "end": 57.092,
+      "text": "memeriksa",
+      "word": "memeriksa",
+      "index": 6,
+      "cueText": "asal aroma misterius itu? Saat Dion memeriksa"
+    },
+    {
+      "start": 57.092,
+      "end": 57.58211428571428,
+      "text": "sumber",
+      "word": "sumber",
+      "index": 0,
+      "cueText": "sumber aroma di tengah kebun gelap, sensor"
+    },
+    {
+      "start": 57.58211428571428,
+      "end": 57.990542857142856,
+      "text": "aroma",
+      "word": "aroma",
+      "index": 1,
+      "cueText": "sumber aroma di tengah kebun gelap, sensor"
+    },
+    {
+      "start": 57.990542857142856,
+      "end": 58.153914285714286,
+      "text": "di",
+      "word": "di",
+      "index": 2,
+      "cueText": "sumber aroma di tengah kebun gelap, sensor"
+    },
+    {
+      "start": 58.153914285714286,
+      "end": 58.64402857142857,
+      "text": "tengah",
+      "word": "tengah",
+      "index": 3,
+      "cueText": "sumber aroma di tengah kebun gelap, sensor"
+    },
+    {
+      "start": 58.64402857142857,
+      "end": 59.05245714285714,
+      "text": "kebun",
+      "word": "kebun",
+      "index": 4,
+      "cueText": "sumber aroma di tengah kebun gelap, sensor"
+    },
+    {
+      "start": 59.05245714285714,
+      "end": 59.460885714285716,
+      "text": "gelap,",
+      "word": "gelap,",
+      "index": 5,
+      "cueText": "sumber aroma di tengah kebun gelap, sensor"
+    },
+    {
+      "start": 59.460885714285716,
+      "end": 59.951,
+      "text": "sensor",
+      "word": "sensor",
+      "index": 6,
+      "cueText": "sumber aroma di tengah kebun gelap, sensor"
+    },
+    {
+      "start": 59.951,
+      "end": 60.35933333333333,
+      "text": "kimia",
+      "word": "kimia",
+      "index": 0,
+      "cueText": "kimia milik Dr. Maya mendadak mendeteksi lonjakan"
+    },
+    {
+      "start": 60.35933333333333,
+      "end": 60.76766666666667,
+      "text": "milik",
+      "word": "milik",
+      "index": 1,
+      "cueText": "kimia milik Dr. Maya mendadak mendeteksi lonjakan"
+    },
+    {
+      "start": 60.76766666666667,
+      "end": 60.931,
+      "text": "Dr.",
+      "word": "Dr.",
+      "index": 2,
+      "cueText": "kimia milik Dr. Maya mendadak mendeteksi lonjakan"
+    },
+    {
+      "start": 60.931,
+      "end": 61.257666666666665,
+      "text": "Maya",
+      "word": "Maya",
+      "index": 3,
+      "cueText": "kimia milik Dr. Maya mendadak mendeteksi lonjakan"
+    },
+    {
+      "start": 61.257666666666665,
+      "end": 61.911,
+      "text": "mendadak",
+      "word": "mendadak",
+      "index": 4,
+      "cueText": "kimia milik Dr. Maya mendadak mendeteksi lonjakan"
+    },
+    {
+      "start": 61.911,
+      "end": 62.727666666666664,
+      "text": "mendeteksi",
+      "word": "mendeteksi",
+      "index": 5,
+      "cueText": "kimia milik Dr. Maya mendadak mendeteksi lonjakan"
+    },
+    {
+      "start": 62.727666666666664,
+      "end": 63.381,
+      "text": "lonjakan",
+      "word": "lonjakan",
+      "index": 6,
+      "cueText": "kimia milik Dr. Maya mendadak mendeteksi lonjakan"
+    },
+    {
+      "start": 63.381,
+      "end": 64.27963888888888,
+      "text": "konsentrasi",
+      "word": "konsentrasi",
+      "index": 0,
+      "cueText": "konsentrasi gas yang sangat tidak wajar di"
+    },
+    {
+      "start": 64.27963888888888,
+      "end": 64.52472222222222,
+      "text": "gas",
+      "word": "gas",
+      "index": 1,
+      "cueText": "konsentrasi gas yang sangat tidak wajar di"
+    },
+    {
+      "start": 64.52472222222222,
+      "end": 64.8515,
+      "text": "yang",
+      "word": "yang",
+      "index": 2,
+      "cueText": "konsentrasi gas yang sangat tidak wajar di"
+    },
+    {
+      "start": 64.8515,
+      "end": 65.34166666666667,
+      "text": "sangat",
+      "word": "sangat",
+      "index": 3,
+      "cueText": "konsentrasi gas yang sangat tidak wajar di"
+    },
+    {
+      "start": 65.34166666666667,
+      "end": 65.7501388888889,
+      "text": "tidak",
+      "word": "tidak",
+      "index": 4,
+      "cueText": "konsentrasi gas yang sangat tidak wajar di"
+    },
+    {
+      "start": 65.7501388888889,
+      "end": 66.15861111111111,
+      "text": "wajar",
+      "word": "wajar",
+      "index": 5,
+      "cueText": "konsentrasi gas yang sangat tidak wajar di"
+    },
+    {
+      "start": 66.15861111111111,
+      "end": 66.322,
+      "text": "di",
+      "word": "di",
+      "index": 6,
+      "cueText": "konsentrasi gas yang sangat tidak wajar di"
+    },
+    {
+      "start": 66.322,
+      "end": 66.73018181818182,
+      "text": "udara",
+      "word": "udara",
+      "index": 0,
+      "cueText": "udara kosong!"
+    },
+    {
+      "start": 66.73018181818182,
+      "end": 67.22,
+      "text": "kosong!",
+      "word": "kosong!",
+      "index": 1,
+      "cueText": "udara kosong!"
+    }
+  ],
+  "audio": "audio/narration.mp3",
+  "subtitles": "audio/narration.vtt",
+  "ttsProvider": "gemini",
+  "ttsModel": "gemini-3.8-flash-lite-tts",
+  "ttsVoice": "Fenrir",
+  "fallbackReason": null,
+  "captionsTiming": "estimated"
+}
