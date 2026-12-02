@@ -1,58 +1,58 @@
 [
   {
     "start": 0,
-    "end": 2.9,
+    "end": 3.2,
     "text": "Tidak semua kebaikan akan dibalas dengan kebaikan.",
-    "keyword": "empty bench in park",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. An empty weathered wooden bench in a quiet park under overcast skies, soft diffused daylight, muted earthy tones.",
-    "image": "images/video-2026-12-01_23-56-49-671Z/scene-001-1796169409674-2308.png"
+    "keyword": "seedling in drought",
+    "imagePrompt": "Photorealistic live-action cinema still, close-up shot of a small fragile green sprout emerging from dry cracked soil, gentle raindrops beginning to moisten the earth under a dramatic overcast sky, authentic natural textures, shallow depth of field, 9:16 vertical frame.",
+    "image": "images/video-2026-12-02_00-06-31-247Z/scene-001-1796169991250-1630.png"
   },
   {
-    "start": 3.3,
-    "end": 6.5,
-    "text": "Kadang kamu tulus tapi disalahpahami,",
-    "keyword": "crumpled paper note",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. A crumpled handwritten paper note lying on a rustic wooden table, illuminated by a single shaft of soft window light, shallow depth of field.",
-    "image": "images/video-2026-12-01_23-56-49-671Z/scene-002-1796169415850-806.png"
+    "start": 3.2,
+    "end": 6.6,
+    "text": "Kadang kamu tulus, tapi disalahpahami.",
+    "keyword": "flickering candle",
+    "imagePrompt": "Photorealistic live-action cinema still, a single lit wax candle resting on a rustic wooden table against a dark weathered wall, the warm flame gently flickering in a subtle breeze, soft shadows, intimate moody cinematic lighting, 9:16 vertical frame.",
+    "image": "images/video-2026-12-02_00-06-31-247Z/scene-002-1796169993607-7439.png"
   },
   {
-    "start": 7,
-    "end": 10,
-    "text": "kadang kamu berbuat baik tapi justru dilupakan.",
-    "keyword": "fading footprints in sand",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. Fading footprints in damp coastal sand being gently washed away by a receding wave, soft morning light, realistic wet sand texture.",
-    "image": "images/video-2026-12-01_23-56-49-671Z/scene-003-1796169418266-1457.png"
+    "start": 6.6,
+    "end": 10.5,
+    "text": "Kadang kamu berbuat baik, tapi justru dilupakan.",
+    "keyword": "empty park bench",
+    "imagePrompt": "Photorealistic live-action cinema still, an empty weathered wooden bench covered in scattered golden autumn leaves along a quiet misty pathway, soft diffused morning fog, tranquil melancholic atmosphere, shallow depth of field, 9:16 vertical frame.",
+    "image": "images/video-2026-12-02_00-06-31-247Z/scene-003-1796169998365-2343.png"
   },
   {
-    "start": 10.9,
-    "end": 12.3,
-    "text": "Tidak apa-apa, kawan,",
-    "keyword": "steaming mug of tea",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. A ceramic mug of steaming tea resting on a wooden windowsill with raindrops blurred on the glass outside, warm cozy indoor lighting.",
-    "image": "images/video-2026-12-01_23-56-49-671Z/scene-004-1796169420650-8964.png"
+    "start": 10.5,
+    "end": 13.3,
+    "text": "Tidak apa-apa kawan.",
+    "keyword": "solitary walking figure",
+    "imagePrompt": "Photorealistic live-action cinema still, back view of a lone figure in a simple dark wool coat walking down a quiet scenic dirt path surrounded by tall trees, early morning golden mist, wide cinematic shot, peaceful contemplative atmosphere, 9:16 vertical frame.",
+    "image": "images/video-2026-12-02_00-06-31-247Z/scene-004-1796170001163-1077.png"
   },
   {
-    "start": 12.9,
-    "end": 17.8,
-    "text": "sebab nilai kebaikan tidak ditentukan oleh bagaimana manusia membalasnya.",
-    "keyword": "old weighing scale",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. An antique brass weighing scale sitting on a dark wooden desk, soft side lighting highlighting the metallic patina and dust motes in the air.",
-    "image": "images/video-2026-12-01_23-56-49-671Z/scene-005-1796169422553-92.png"
+    "start": 13.3,
+    "end": 18.5,
+    "text": "Sebab nilai kebaikan tidak ditentukan oleh bagaimana manusia membalasnya.",
+    "keyword": "dewdrop on leaf",
+    "imagePrompt": "Photorealistic live-action cinema still, extreme macro shot of a crystal clear water droplet clinging to the tip of a lush green leaf, catching the warm golden glow of dawn light, exquisite natural reflections, cinematic lens blur, 9:16 vertical frame.",
+    "image": "images/video-2026-12-02_00-06-31-247Z/scene-005-1796170007150-3120.png"
   },
   {
-    "start": 18.7,
-    "end": 22.1,
+    "start": 18.5,
+    "end": 21.8,
     "text": "Kalau Allah melihat, Allah mencatat,",
-    "keyword": "open vintage ledger",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. An open vintage leather-bound ledger with blank aged paper pages, illuminated by a warm desk lamp in a dim room, authentic texture.",
-    "image": "images/video-2026-12-01_23-56-49-671Z/scene-006-1796169424561-7396.png"
+    "keyword": "sunbeams in mosque",
+    "imagePrompt": "Photorealistic live-action cinema still, dramatic volumetric sunbeams streaming down from high arched stone windows into a serene empty mosque hallway, luminous dust motes floating in warm light falling on polished stone floor, no people, majestic atmosphere, 9:16 vertical frame.",
+    "image": "images/video-2026-12-02_00-06-31-247Z/scene-006-1796170014490-7139.png"
   },
   {
-    "start": 22.1,
+    "start": 21.8,
     "end": 28.048254,
-    "text": "maka tidak ada satupun kebaikanmu yang benar-benar sia-sia.",
-    "keyword": "glowing spark in dark",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. A tiny glowing ember or spark floating upward in a quiet dark room, casting a warm orange light on surrounding dust particles.",
-    "image": "images/video-2026-12-01_23-56-49-671Z/scene-007-1796169426421-9998.png"
+    "text": "maka tidak ada satu pun kebaikanmu yang benar-benar sia-sia.",
+    "keyword": "golden wheat sunrise",
+    "imagePrompt": "Photorealistic live-action cinema still, vast open field of golden wheat swaying softly in the gentle morning wind, warm radiant sunrise breaking over the distant horizon, physically plausible golden-hour lighting, breathtaking cinematic depth, 9:16 vertical frame.",
+    "image": "images/video-2026-12-02_00-06-31-247Z/scene-007-1796170017259-4812.png"
   }
 ]
