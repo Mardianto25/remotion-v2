@@ -54,7 +54,7 @@ jobs:
       - name: Run end-to-end hybrid production
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_V2: ${{ secrets.GEMINI_API_KEY_V2 }}
           GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GEMINI_TTS_MODEL: ${{ vars.GEMINI_TTS_MODEL }}
