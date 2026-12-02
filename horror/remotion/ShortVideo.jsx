@@ -8,11 +8,14 @@ const Caption = ({ captions }) => {
   const active = captions?.find(c => seconds >= c.start && seconds <= c.end);
   if (!active) return null;
   return <div style={{
-    position: "absolute", left: 54, right: 54, bottom: 300,
-    textAlign: "center", color: "#fff", fontSize: 58, fontWeight: 900,
-    lineHeight: 1.16, letterSpacing: 0.2,
-    textShadow: "0 4px 14px #000, 0 0 5px #000",
-    background: "rgba(0,0,0,.58)", padding: "20px 24px", borderRadius: 18
+    position: "absolute", top: "50%", left: 72, right: 72,
+    transform: "translateY(-50%)",
+    textAlign: "center", color: "#fff", fontSize: 54, fontWeight: 700,
+    fontFamily: "Arial, Helvetica, sans-serif",
+    lineHeight: 1.22, letterSpacing: 0.1,
+    textShadow: "0 2px 5px rgba(0,0,0,.95), 0 0 12px rgba(0,0,0,.55)",
+    background: "transparent", padding: 0, borderRadius: 0,
+    overflowWrap: "break-word", wordBreak: "normal"
   }}>{active.text}</div>;
 };
 
