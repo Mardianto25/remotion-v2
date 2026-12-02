@@ -22,16 +22,43 @@ try {
   const analysis=await analyze({jobDir:source.jobDir,audioPath:source.audioPath,audioDuration:source.audioDuration});
   const editorial=await createEditorial({jobDir:source.jobDir,analysis});
   const narration=await generateNarration({jobDir:source.jobDir,editorial});
-  const {segments,selectedSeconds}=selectSermonSegments(analysis.segments,72);
+
+  // Target 120 seconds overall; calculate the sermon allowance from the actual TTS files.
+  const ttsDurations = {
+    hook: await duration(narration.hook),
+    commentary: await duration(narration.commentary),
+    closing: await duration(narration.closing)
+  };
+  const totalTtsSeconds = Object.values(ttsDurations).reduce((sum,value)=>sum+value,0);
+  const targetSermonSeconds = 120 - totalTtsSeconds;
+  if (targetSermonSeconds <= 0) {
+    throw new Error(`Total TTS ${totalTtsSeconds.toFixed(2)} detik sudah melebihi target total 120 detik.`);
+  }
+  console.log(`[Hybrid] TTS ${totalTtsSeconds.toFixed(2)}s; memilih segmen ceramah hingga ${targetSermonSeconds.toFixed(2)}s.`);
+  const {segments,selectedSeconds}=selectSermonSegments(analysis.segments,targetSermonSeconds);
   const finalAudio=path.join(source.jobDir,'audio','final-audio.mp3');
-  await buildAudioTimeline({jobDir:source.jobDir,sourceAudio:source.audioPath,hookAudio:narration.hook,commentaryAudio:narration.commentary,closingAudio:narration.closing,segments,outputPath:finalAudio});
+  await buildAudioTimeline({
+    jobDir:source.jobDir,
+    sourceAudio:source.audioPath,
+    hookAudio:narration.hook,
+    commentaryAudio:narration.commentary,
+    closingAudio:narration.closing,
+    segments,
+    outputPath:finalAudio
+  });
   const finalDuration=await duration(finalAudio);
-  if(finalDuration<115||finalDuration>125) throw new Error(`Durasi final ${finalDuration.toFixed(2)} detik di luar target 115-125 detik. Perlu revisi editorial/segment selection.`);
+  if(finalDuration<115||finalDuration>125) {
+    throw new Error(`Durasi final ${finalDuration.toFixed(2)} detik di luar target 115-125 detik. TTS=${totalTtsSeconds.toFixed(2)}s, segmen ceramah terpilih=${selectedSeconds.toFixed(2)}s, target ceramah=${targetSermonSeconds.toFixed(2)}s. Periksa cakupan timestamp segmen Gemini atau durasi editorial.`);
+  }
   await validateJob({jobDir:source.jobDir,analysis,editorial,audioDuration:source.audioDuration});
   await writeJson(path.join(source.jobDir,'audio','timeline.json'),{
     jobId,sourceSegments:segments.map(({start,end,text})=>({start,end,text})),
-    selectedSourceSeconds:selectedSeconds,finalAudio:'audio/final-audio.mp3',
-    finalDurationSeconds:finalDuration,ttsFiles:Object.fromEntries(Object.entries(narration).map(([k,v])=>[k,path.relative(source.jobDir,v)]))
+    selectedSourceSeconds:selectedSeconds,
+    targetSermonSeconds,
+    ttsDurations,
+    finalAudio:'audio/final-audio.mp3',
+    finalDurationSeconds:finalDuration,
+    ttsFiles:Object.fromEntries(Object.entries(narration).map(([k,v])=>[k,path.relative(source.jobDir,v)]))
   });
   await updateJob(source.jobDir,{status:'audio_ready',audio:{file:'audio/final-audio.mp3',durationSeconds:finalDuration}});
   console.log('[Hybrid] Audio production completed:',finalAudio);
