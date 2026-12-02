@@ -36,6 +36,8 @@ jobs:
           sudo apt-get install -y ffmpeg
           python3 -m pip install --user --upgrade yt-dlp
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Sync dependency lockfile
+        run: npm install --package-lock-only --ignore-scripts --no-audit --no-fund
       - name: Install dependencies
         run: npm ci
       - name: Static checks
