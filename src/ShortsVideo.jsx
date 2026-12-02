@@ -149,37 +149,45 @@ export const ShortsVideo = ({ subtitles = [] }) => {
         </AbsoluteFill>
       )}
 
-      {/* GRADIENT */}
+      {/* GRADIENT BAWAH: menjaga keterbacaan tanpa membuat kotak hitam */}
       <AbsoluteFill
         style={{
           background:
-            'linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(0,0,0,0.55))'
+            'linear-gradient(to bottom, transparent 55%, rgba(0,0,0,0.42) 100%)'
         }}
       />
 
-      {/* SUBTITLE */}
+      {/* SUBTITLE: teks tajam, tanpa panel/background, pemenggalan natural */}
       {hasActiveSubtitle && (
         <AbsoluteFill
           style={{
-            justifyContent: 'center',
+            justifyContent: 'flex-end',
             alignItems: 'center',
-            padding: '0 100px',
-            textAlign: 'center'
+            padding: '0 72px 270px',
+            textAlign: 'center',
+            pointerEvents: 'none'
           }}
         >
           <div
             style={{
               color: '#fff',
-              fontSize: 24,
-              fontWeight: 400,
-              fontFamily: 'system-ui, sans-serif',
-              lineHeight: 1.4,
+              fontSize: 42,
+              fontWeight: 600,
+              fontFamily: 'Arial, Helvetica, sans-serif',
+              lineHeight: 1.24,
+              letterSpacing: '0.1px',
               opacity: textSpring,
               transform: `translateY(${textTranslateY}px)`,
-              textShadow:
-                '1px 2px 6px rgba(0,0,0,0.9)',
-              padding: '0 15px',
-              maxWidth: '90%'
+              textShadow: '0 2px 4px rgba(0,0,0,0.95), 0 0 12px rgba(0,0,0,0.55)',
+              maxWidth: '900px',
+              width: '100%',
+              background: 'transparent',
+              border: 'none',
+              borderRadius: 0,
+              padding: 0,
+              overflowWrap: 'break-word',
+              wordBreak: 'normal',
+              textWrap: 'balance'
             }}
           >
             {activeSegment.text}
