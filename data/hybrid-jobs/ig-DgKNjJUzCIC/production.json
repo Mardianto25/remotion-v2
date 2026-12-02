@@ -1,0 +1,27 @@
+{
+  "jobId": "ig-DgKNjJUzCIC",
+  "mode": "hybrid",
+  "status": "created",
+  "source": {
+    "type": "instagram",
+    "url": "https://www.instagram.com/reel/DgKNjJUzCIC/",
+    "shortcode": "DgKNjJUzCIC",
+    "permissionStatus": "user_confirmed",
+    "permissionEvidence": null
+  },
+  "audioPolicy": {
+    "originalAudioRole": "main",
+    "ttsRoles": ["hook", "commentary", "closing"]
+  },
+  "production": {
+    "visualStyle": "cinematic-3d",
+    "aspectRatio": "9:16",
+    "minDurationSeconds": 115,
+    "maxDurationSeconds": 125
+  },
+  "publishing": {
+    "approvalRequired": false,
+    "autoUpload": true,
+    "privacyMode": "private_scheduled"
+  }
+}
