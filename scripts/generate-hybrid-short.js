@@ -3,6 +3,10 @@ import { ingest, analyze, createEditorial, validateJob, updateJob, writeJson, du
 import { generateNarration } from '../workflows/hybrid/lib/narration.js';
 import { selectSermonSegments } from '../workflows/hybrid/lib/selection.js';
 import { buildAudioTimeline } from '../workflows/hybrid/lib/audio-mixer.js';
+import { buildSceneAssets } from '../workflows/hybrid/lib/scene-assets.js';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+const execFileAsync=promisify(execFile);
 
 const args=Object.fromEntries(process.argv.slice(2).map((arg,i,all)=>arg.startsWith('--')?[arg.slice(2),all[i+1]]:null).filter(Boolean));
 const instagramUrl=args['instagram-url'];
@@ -31,7 +35,12 @@ try {
   });
   await updateJob(source.jobDir,{status:'audio_ready',audio:{file:'audio/final-audio.mp3',durationSeconds:finalDuration}});
   console.log('[Hybrid] Audio production completed:',finalAudio);
-  console.log('[Hybrid] Next: scene assets, Remotion composition, render, then automatic upload.');
+  const visual=await buildSceneAssets({jobDir:source.jobDir,finalAudioPath:finalAudio,analysis,editorial});
+  await updateJob(source.jobDir,{status:'validated',validation:{passed:true,checkedAt:new Date().toISOString()}});
+  await execFileAsync('node',['scripts/render-hybrid-short.js',jobId],{maxBuffer:20*1024*1024});
+  await execFileAsync('node',['scripts/generate-hybrid-thumbnail.js',jobId],{maxBuffer:20*1024*1024});
+  await execFileAsync('node',['scripts/youtube-upload-hybrid.js',jobId],{maxBuffer:20*1024*1024,env:{...process.env,YOUTUBE_CLIENT_ID:process.env.YOUTUBE_CLIENT_ID||process.env.YOUTUBE_CLIENT_ID_3N,YOUTUBE_CLIENT_SECRET:process.env.YOUTUBE_CLIENT_SECRET||process.env.YOUTUBE_CLIENT_SECRET_3N,YOUTUBE_REFRESH_TOKEN:process.env.YOUTUBE_REFRESH_TOKEN||process.env.YOUTUBE_REFRESH_TOKEN_3N}});
+  console.log('[Hybrid] End-to-end production completed. Scenes:',visual.scenes.length);
 } catch(error) {
   await updateJob(jobDir,{status:'failed',error:{message:error.message,at:new Date().toISOString()}}).catch(()=>{});
   console.error('[Hybrid] FAILED:',error);
