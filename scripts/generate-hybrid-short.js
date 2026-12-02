@@ -23,18 +23,15 @@ try {
   const editorial=await createEditorial({jobDir:source.jobDir,analysis});
   const narration=await generateNarration({jobDir:source.jobDir,editorial});
 
-  // Target 120 seconds overall; calculate the sermon allowance from the actual TTS files.
+  // 120 seconds is a preferred ceiling target, not a mandatory duration.
   const ttsDurations = {
     hook: await duration(narration.hook),
     commentary: await duration(narration.commentary),
     closing: await duration(narration.closing)
   };
   const totalTtsSeconds = Object.values(ttsDurations).reduce((sum,value)=>sum+value,0);
-  const targetSermonSeconds = 120 - totalTtsSeconds;
-  if (targetSermonSeconds <= 0) {
-    throw new Error(`Total TTS ${totalTtsSeconds.toFixed(2)} detik sudah melebihi target total 120 detik.`);
-  }
-  console.log(`[Hybrid] TTS ${totalTtsSeconds.toFixed(2)}s; memilih segmen ceramah hingga ${targetSermonSeconds.toFixed(2)}s.`);
+  const targetSermonSeconds = Math.max(0,120-totalTtsSeconds);
+  console.log(`[Hybrid] TTS ${totalTtsSeconds.toFixed(2)}s; memilih segmen ceramah hingga ${targetSermonSeconds.toFixed(2)}s (fleksibel mengikuti materi sumber).`);
   const {segments,selectedSeconds}=selectSermonSegments(analysis.segments,targetSermonSeconds);
   const finalAudio=path.join(source.jobDir,'audio','final-audio.mp3');
   await buildAudioTimeline({
@@ -47,14 +44,12 @@ try {
     outputPath:finalAudio
   });
   const finalDuration=await duration(finalAudio);
-  if(finalDuration<115||finalDuration>125) {
-    throw new Error(`Durasi final ${finalDuration.toFixed(2)} detik di luar target 115-125 detik. TTS=${totalTtsSeconds.toFixed(2)}s, segmen ceramah terpilih=${selectedSeconds.toFixed(2)}s, target ceramah=${targetSermonSeconds.toFixed(2)}s. Periksa cakupan timestamp segmen Gemini atau durasi editorial.`);
-  }
+  console.log(`[Hybrid] Final audio duration: ${finalDuration.toFixed(2)}s (no fixed 115-125s requirement).`);
   await validateJob({jobDir:source.jobDir,analysis,editorial,audioDuration:source.audioDuration});
   await writeJson(path.join(source.jobDir,'audio','timeline.json'),{
     jobId,sourceSegments:segments.map(({start,end,text})=>({start,end,text})),
     selectedSourceSeconds:selectedSeconds,
-    targetSermonSeconds,
+    preferredTargetSermonSeconds:targetSermonSeconds,
     ttsDurations,
     finalAudio:'audio/final-audio.mp3',
     finalDurationSeconds:finalDuration,
