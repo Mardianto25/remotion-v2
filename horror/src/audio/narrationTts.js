@@ -29,10 +29,19 @@ function toVttTime(seconds) {
 function createEstimatedVtt(text, durationSeconds) {
   const words = String(text).trim().split(/\s+/).filter(Boolean);
   if (!words.length) throw new Error("Teks narasi kosong.");
-  // Gemini TTS returns WAV audio but no word timestamps. Build phrase-level
-  // VTT cues proportionally; episode-stage expands these into estimated word captions.
+  // Gemini TTS does not expose word timestamps. Keep short phrase-level cues
+  // instead of pretending estimated per-word timing is accurate.
   const groups = [];
-  for (let i = 0; i < words.length; i += 7) groups.push(words.slice(i, i + 7));
+  let current = [];
+  for (const word of words) {
+    current.push(word);
+    const endsSentence = /[.!?…][”"'’)]?$/.test(word);
+    if (current.length >= 5 || (current.length >= 3 && endsSentence)) {
+      groups.push(current);
+      current = [];
+    }
+  }
+  if (current.length) groups.push(current);
   const weights = groups.map(group => group.reduce((sum, word) => sum + Math.max(1, word.replace(/[^\p{L}\p{N}]/gu, "").length), 0));
   const total = weights.reduce((sum, value) => sum + value, 0);
   let cursor = 0;
