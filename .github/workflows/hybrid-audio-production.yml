@@ -1,0 +1,58 @@
+name: Hybrid Audio Production
+
+on:
+  workflow_dispatch:
+    inputs:
+      instagram_url:
+        description: Instagram Reel URL
+        required: true
+        type: string
+      job_id:
+        description: Unique job ID
+        required: true
+        default: ig-DgKNjJUzCIC
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hybrid-audio-${{ github.event.inputs.job_id }}
+  cancel-in-progress: false
+
+jobs:
+  generate-audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Install FFmpeg and yt-dlp
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg yt-dlp
+      - name: Install dependencies
+        run: npm ci
+      - name: Generate hybrid source analysis and audio
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GEMINI_TTS_MODEL: ${{ vars.GEMINI_TTS_MODEL }}
+          GEMINI_TTS_VOICE: ${{ vars.GEMINI_TTS_VOICE }}
+        run: |
+          node scripts/generate-hybrid-short.js \
+            --instagram-url "${{ inputs.instagram_url }}" \
+            --job-id "${{ inputs.job_id }}"
+      - name: Upload hybrid job artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-${{ inputs.job_id }}-audio
+          path: data/hybrid-jobs/${{ inputs.job_id }}/
+          if-no-files-found: error
+          retention-days: 7
