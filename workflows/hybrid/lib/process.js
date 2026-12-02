@@ -61,16 +61,8 @@ export async function ingest({ jobId, instagramUrl }) {
   const productionFile = path.join(jobDir, 'production.json');
   let production;
   try { production = await readJson(productionFile); }
-  catch {
-    production = {
-      jobId: id, mode: 'hybrid', status: 'created',
-      source: { type: 'instagram', url: parsed.url, shortcode: parsed.shortcode, permissionStatus: 'user_confirmed', permissionEvidence: null },
-      audioPolicy: { originalAudioRole: 'main', ttsRoles: ['hook','commentary','closing'] },
-      production: { visualStyle: 'cinematic-3d', aspectRatio: '9:16', minDurationSeconds: 115, maxDurationSeconds: 125 },
-      publishing: { approvalRequired: false, autoUpload: true, privacyMode: 'private_scheduled' },
-      createdAt: new Date().toISOString()
-    };
-  }
+  catch { throw new Error(`Job ${id} belum memiliki production.json. Buat konfigurasi job dan konfirmasi hak penggunaan audio sebelum menjalankan workflow.`); }
+  if (production.source?.shortcode && production.source.shortcode !== parsed.shortcode) throw new Error('Shortcode sumber tidak cocok dengan konfigurasi job.');
   if (production.source.permissionStatus !== 'user_confirmed') throw new Error('Izin penggunaan audio belum dikonfirmasi. Ingestion diblokir.');
   await writeJson(productionFile, production);
 
