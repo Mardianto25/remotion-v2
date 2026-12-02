@@ -16,8 +16,8 @@ async function toMp3(pcmBase64,outputPath){
 }
 
 export async function generateNarration({jobDir,editorial}){
-  const apiKeys=[...new Set([process.env.GEMINI_API_KEY,process.env.GEMINI_API_KEY_2].filter(Boolean))];
-  if(!apiKeys.length) throw new Error('GEMINI_API_KEY atau GEMINI_API_KEY_2 belum tersedia.');
+  const apiKeys=[...new Set([process.env.GEMINI_API_KEY,process.env.GEMINI_API_KEY_V2].filter(Boolean))];
+  if(!apiKeys.length) throw new Error('GEMINI_API_KEY atau GEMINI_API_KEY_V2 belum tersedia.');
   const clients=apiKeys.map(apiKey=>new GoogleGenAI({apiKey}));
   const dir=path.join(jobDir,'narration'); await fs.mkdir(dir,{recursive:true});
   const model=process.env.GEMINI_TTS_MODEL||'gemini-2.5-flash-preview-tts';
