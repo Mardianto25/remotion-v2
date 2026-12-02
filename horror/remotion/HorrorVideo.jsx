@@ -7,16 +7,18 @@ const Caption = () => {
   const seconds = frame / (generatedStory.fps || 30);
   const active = generatedStory.captions?.find(c => seconds >= c.start && seconds < c.end);
   if (!active) return null;
-  const pop = interpolate(frame - Math.round(active.start * (generatedStory.fps || 30)), [0, 5], [0.88, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const pop = interpolate(frame - Math.round(active.start * (generatedStory.fps || 30)), [0, 6], [0.98, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return <div style={{
-    position: "absolute", top: "54%", left: 48, right: 48,
-    transform: "translateY(-50%) scale(" + pop + ")", textAlign: "center",
-    color: "#FFD84D", fontSize: 54, fontWeight: 950, lineHeight: 1.15,
-    letterSpacing: 1, WebkitTextStroke: "1px rgba(20,12,5,.9)",
-    textShadow: "0 4px 14px #000, 0 0 5px #000",
-    background: "rgba(0,0,0,.38)", padding: "14px 20px",
-    borderRadius: 14, textTransform: "uppercase"
-  }}>{active.word || active.text}</div>;
+    position: "absolute", left: 76, right: 76, bottom: 300,
+    transform: "scale(" + pop + ")", textAlign: "center",
+    color: "#fff", fontSize: 46, fontWeight: 800,
+    fontFamily: "Arial, Helvetica, sans-serif",
+    lineHeight: 1.22, letterSpacing: 0.2,
+    WebkitTextStroke: "0.35px rgba(0,0,0,.75)",
+    textShadow: "0 2px 4px rgba(0,0,0,.98), 0 0 10px rgba(0,0,0,.85)",
+    background: "transparent", padding: 0, borderRadius: 0,
+    textTransform: "none", overflowWrap: "break-word"
+  }}>{active.text}</div>;
 };
 
 const Scene = ({ scene }) => {
