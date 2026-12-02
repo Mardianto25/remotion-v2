@@ -336,12 +336,9 @@ export async function executePipeline(autoPushGit = true, visualStyle = 'cinemat
     TEKS:
     - text harus merupakan kata-kata yang benar-benar terdengar, verbatim.
     - Pertahankan bahasa asli, jangan parafrase atau menghilangkan kata.
-    - Pecah subtitle menjadi frasa pendek yang nyaman dibaca, ideal 5-8 kata per scene.
-    - Utamakan satu klausa atau satu kelompok makna utuh; jangan memotong di tengah frasa.
-    - Jangan akhiri potongan dengan kata sambung/kata depan jika bagian berikutnya masih satu frasa.
+    - Pecah teks panjang menjadi potongan frasa yang nyaman dibaca (ideal 4-9 kata per scene).
     - Jangan gabungkan dua kalimat panjang ke dalam satu scene.
-    - Jika kalimat pendek, pertahankan satu kalimat utuh meskipun kurang dari 5 kata.
-    - Teks setiap potongan harus tetap verbatim dan urut sesuai audio; jangan mengubah atau menghilangkan kata.
+    - Jangan memotong frasa di tengah kata; setiap potongan harus tetap mudah dipahami.
 
     VISUAL STYLE PRESET (WAJIB DIIKUTI):
     ${styleInstructions}
