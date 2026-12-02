@@ -149,45 +149,37 @@ export const ShortsVideo = ({ subtitles = [] }) => {
         </AbsoluteFill>
       )}
 
-      {/* GRADIENT BAWAH: menjaga keterbacaan tanpa membuat kotak hitam */}
+      {/* GRADIENT */}
       <AbsoluteFill
         style={{
           background:
-            'linear-gradient(to bottom, transparent 55%, rgba(0,0,0,0.42) 100%)'
+            'linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(0,0,0,0.55))'
         }}
       />
 
-      {/* SUBTITLE: teks tajam, tanpa panel/background, pemenggalan natural */}
+      {/* SUBTITLE */}
       {hasActiveSubtitle && (
         <AbsoluteFill
           style={{
             justifyContent: 'center',
             alignItems: 'center',
-            padding: '0 72px',
-            textAlign: 'center',
-            pointerEvents: 'none'
+            padding: '0 100px',
+            textAlign: 'center'
           }}
         >
           <div
             style={{
               color: '#fff',
-              fontSize: 42,
-              fontWeight: 600,
-              fontFamily: 'Arial, Helvetica, sans-serif',
-              lineHeight: 1.24,
-              letterSpacing: '0.1px',
+              fontSize: 24,
+              fontWeight: 400,
+              fontFamily: 'system-ui, sans-serif',
+              lineHeight: 1.4,
               opacity: textSpring,
               transform: `translateY(${textTranslateY}px)`,
-              textShadow: '0 2px 4px rgba(0,0,0,0.95), 0 0 12px rgba(0,0,0,0.55)',
-              maxWidth: '900px',
-              width: '100%',
-              background: 'transparent',
-              border: 'none',
-              borderRadius: 0,
-              padding: 0,
-              overflowWrap: 'break-word',
-              wordBreak: 'normal',
-              textWrap: 'balance'
+              textShadow:
+                '1px 2px 6px rgba(0,0,0,0.9)',
+              padding: '0 15px',
+              maxWidth: '90%'
             }}
           >
             {activeSegment.text}
