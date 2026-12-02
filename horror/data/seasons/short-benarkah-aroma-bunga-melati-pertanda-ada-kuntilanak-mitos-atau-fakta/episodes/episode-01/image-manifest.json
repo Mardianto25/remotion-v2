@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "fileName": "scene-001.jpg",
+    "visualPrompt": "A young Indonesian man Dion wearing glasses and a navy jacket stands in a dark garden at night holding a flashlight, surrounded by ambient dim lighting, vertical 9:16 format."
+  },
+  {
+    "id": 2,
+    "fileName": "scene-002.jpg",
+    "visualPrompt": "Close up of vibrant white Jasminum sambac flowers with water droplets, in a bright modern botany lab background, extreme detail, 9:16 vertical orientation."
+  },
+  {
+    "id": 3,
+    "fileName": "scene-003.jpg",
+    "visualPrompt": "Dr. Maya, an Indonesian female scientist in a white lab coat, pointing at a digital screen displaying chemical molecular structures of benzyl acetate, 9:16 vertical format."
+  },
+  {
+    "id": 4,
+    "fileName": "scene-004.jpg",
+    "visualPrompt": "Cinematic wide portrait shot of a night breeze blowing through suburban trees under moonlight, faint misty air effect, 9:16 aspect ratio."
+  },
+  {
+    "id": 5,
+    "fileName": "scene-005.jpg",
+    "visualPrompt": "Dion looking around in confusion in a completely empty grassy yard at night, no flowers visible, night atmosphere, 9:16 vertical frame."
+  },
+  {
+    "id": 6,
+    "fileName": "scene-006.jpg",
+    "visualPrompt": "Close up of a hand-held electronic chemical sensor device glowing red with high concentration warning spikes in a dark outdoor garden, 9:16 portrait style."
+  }
+]
