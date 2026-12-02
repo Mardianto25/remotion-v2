@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://remotion-v2.local/schemas/hybrid-production.schema.json",
+  "title": "Hybrid Audio Production Job",
+  "type": "object",
+  "required": ["jobId", "mode", "status", "source", "audioPolicy", "production", "publishing"],
+  "properties": {
+    "jobId": { "type": "string", "pattern": "^[a-zA-Z0-9_-]+$" },
+    "mode": { "const": "hybrid" },
+    "status": {
+      "enum": ["created", "ingested", "analyzed", "editorial_ready", "audio_ready", "assets_ready", "validated", "rendered", "uploaded", "failed"]
+    },
+    "source": {
+      "type": "object",
+      "required": ["type", "url", "permissionStatus"],
+      "properties": {
+        "type": { "const": "instagram" },
+        "url": { "type": "string", "format": "uri" },
+        "shortcode": { "type": "string" },
+        "permissionStatus": { "enum": ["user_confirmed", "not_confirmed", "revoked"] },
+        "permissionEvidence": { "type": ["string", "null"] }
+      },
+      "additionalProperties": true
+    },
+    "audioPolicy": {
+      "type": "object",
+      "required": ["originalAudioRole", "ttsRoles"],
+      "properties": {
+        "originalAudioRole": { "const": "main" },
+        "ttsRoles": { "const": ["hook", "commentary", "closing"] }
+      }
+    },
+    "production": {
+      "type": "object",
+      "required": ["visualStyle", "aspectRatio", "minDurationSeconds", "maxDurationSeconds"],
+      "properties": {
+        "visualStyle": { "const": "cinematic-3d" },
+        "aspectRatio": { "const": "9:16" },
+        "minDurationSeconds": { "const": 115 },
+        "maxDurationSeconds": { "const": 125 }
+      }
+    },
+    "publishing": {
+      "type": "object",
+      "required": ["approvalRequired", "autoUpload"],
+      "properties": {
+        "approvalRequired": { "const": false },
+        "autoUpload": { "const": true },
+        "privacyMode": { "enum": ["private_scheduled", "public"] }
+      }
+    }
+  },
+  "additionalProperties": true
+}

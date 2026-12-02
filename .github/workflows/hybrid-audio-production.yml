@@ -1,0 +1,75 @@
+name: Hybrid Audio Production
+
+on:
+  workflow_dispatch:
+    inputs:
+      instagram_url:
+        description: Instagram Reel URL
+        required: true
+        type: string
+      job_id:
+        description: Existing authorized job ID
+        required: true
+        default: ig-DgKNjJUzCIC
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: hybrid-audio-${{ github.event.inputs.job_id }}
+  cancel-in-progress: false
+
+jobs:
+  hybrid-production:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Install FFmpeg and yt-dlp
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python3 -m pip install --user --upgrade yt-dlp
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Install dependencies
+        run: npm ci
+      - name: Static checks
+        run: |
+          node --check scripts/generate-hybrid-short.js
+          node --check scripts/render-hybrid-short.js
+          node --check scripts/generate-hybrid-thumbnail.js
+          node --check scripts/youtube-upload-hybrid.js
+          node --check workflows/hybrid/lib/process.js
+          node --check workflows/hybrid/lib/narration.js
+          node --check workflows/hybrid/lib/scene-assets.js
+          node --check workflows/hybrid/lib/audio-mixer.js
+          node -e "JSON.parse(require('fs').readFileSync('schemas/hybrid-production.schema.json'))"
+      - name: Run end-to-end hybrid production
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GEMINI_TTS_MODEL: ${{ vars.GEMINI_TTS_MODEL }}
+          GEMINI_TTS_VOICE: ${{ vars.GEMINI_TTS_VOICE }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID_3N }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET_3N }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN_3N }}
+        run: |
+          node scripts/generate-hybrid-short.js \
+            --instagram-url "${{ inputs.instagram_url }}" \
+            --job-id "${{ inputs.job_id }}"
+      - name: Upload production package
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-${{ inputs.job_id }}-production
+          path: data/hybrid-jobs/${{ inputs.job_id }}/
+          if-no-files-found: warn
+          retention-days: 7
