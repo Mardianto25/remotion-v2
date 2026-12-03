@@ -19,6 +19,34 @@ function cleanThumbnailLabel(value, fallback = "") {
 function escapeXml(value) {
   return String(value).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&apos;" })[c]);
 }
+
+function comparisonLabels(topic, title) {
+  const source = String(topic || "");
+  const match = source.match(/(.+?)\s+(?:vs\.?|versus|atau|dibandingkan)\s+(.+)/i) ||
+    String(title || "").match(/(.+?)\s+(?:vs\.?|versus|atau|dibandingkan)\s+(.+)/i);
+  if (!match) return ["PILIHAN 1", "PILIHAN 2"];
+  const clean = value => {
+    const parts = value.trim().split(/[|,:;.!?]/);
+    return (parts[parts.length - 1] || value).trim()
+      .replace(/^(perbandingan|pilih|mana yang lebih baik|mana|lebih baik)\s+/i, "")
+      .split(/\s+/).slice(-3).join(" ").slice(0, 18).toUpperCase();
+  };
+  return [clean(match[1]), clean(match[2])];
+}
+function makeComparisonLabels(width, height, labels) {
+  const fontSize = 28, y = 54, h = 52, pad = 18;
+  const left = String(labels[0]).slice(0, 18), right = String(labels[1]).slice(0, 18);
+  const leftWidth = Math.min(390, Math.max(140, left.length * 21 + pad * 2));
+  const rightWidth = Math.min(390, Math.max(140, right.length * 21 + pad * 2));
+  return Buffer.from('<svg width="' + width + '" height="' + height + '" xmlns="http://www.w3.org/2000/svg">' +
+    '<rect x="' + (width / 2 - 3) + '" y="0" width="6" height="' + height + '" fill="#fff" fill-opacity=".9"/>' +
+    '<rect x="32" y="' + y + '" width="' + leftWidth + '" height="' + h + '" rx="12" fill="#111" fill-opacity=".82"/>' +
+    '<text x="' + (32 + leftWidth / 2) + '" y="' + (y + 35) + '" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="' + fontSize + '" font-weight="900">' + escapeXml(left) + '</text>' +
+    '<rect x="' + (width - rightWidth - 32) + '" y="' + y + '" width="' + rightWidth + '" height="' + h + '" rx="12" fill="#111" fill-opacity=".82"/>' +
+    '<text x="' + (width - rightWidth / 2 - 32) + '" y="' + (y + 35) + '" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="' + fontSize + '" font-weight="900">' + escapeXml(right) + '</text>' +
+    '</svg>');
+}
+
 function selectedStyle() {
   const value = String(process.env.HORROR_THUMBNAIL_STYLE || process.env.HORROR_VISUAL_STYLE || "cinematic-3d").toLowerCase();
   const styles = {
@@ -93,15 +121,15 @@ function makeOverlay(width, height, text, episodeNumber, labelOverride = "", the
   const title = visibleLines.map((value, index) =>
     '<text x="' + (width / 2) + '" y="' + (firstY + index * (isLandscape ? 66 : 112)) + '" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="' + fontSize + '" font-weight="900" stroke="#120b0b" stroke-width="' + (isLandscape ? 6 : 8) + '" paint-order="stroke" letter-spacing="1">' + escapeXml(value) + '</text>'
   ).join("");
-  const episodeLabel = labelOverride || (Number.isInteger(Number(episodeNumber)) && Number(episodeNumber) > 0
+  const episodeLabel = labelOverride === "NO_BADGE" ? "" : (labelOverride || (Number.isInteger(Number(episodeNumber)) && Number(episodeNumber) > 0
     ? "EPS " + String(Number(episodeNumber)).padStart(2, "0")
-    : "EPISODE");
+    : "EPISODE"));
   const badgeWidth = isLandscape ? 250 : 300;
   const badgeHeight = isLandscape ? 76 : 92;
   const badgeX = isLandscape ? 56 : 64;
   const badgeY = isLandscape ? 48 : 70;
-  const badge = '<rect x="' + badgeX + '" y="' + badgeY + '" width="' + badgeWidth + '" height="' + badgeHeight + '" rx="14" fill="#b91c1c"/>' +
-    '<text x="' + (badgeX + badgeWidth / 2) + '" y="' + (badgeY + badgeHeight * 0.68) + '" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="' + (isLandscape ? 40 : 48) + '" font-weight="900" letter-spacing="2">' + episodeLabel + '</text>';
+  const badge = episodeLabel ? '<rect x="' + badgeX + '" y="' + badgeY + '" width="' + badgeWidth + '" height="' + badgeHeight + '" rx="14" fill="#b91c1c"/>' +
+    '<text x="' + (badgeX + badgeWidth / 2) + '" y="' + (badgeY + badgeHeight * 0.68) + '" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="' + (isLandscape ? 40 : 48) + '" font-weight="900" letter-spacing="2">' + episodeLabel + '</text>' : "";
   const endingBadge = isFinalEpisode
     ? '<rect x="' + (width - (isLandscape ? 270 : 310) - (isLandscape ? 56 : 64)) + '" y="' + badgeY + '" width="' + (isLandscape ? 270 : 310) + '" height="' + badgeHeight + '" rx="14" fill="#166534"/>' +
       '<text x="' + (width - (isLandscape ? 270 : 310) / 2 - (isLandscape ? 56 : 64)) + '" y="' + (badgeY + badgeHeight * 0.68) + '" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="' + (isLandscape ? 38 : 44) + '" font-weight="900" letter-spacing="2">TAMAT</text>'
@@ -205,25 +233,38 @@ export async function generateLongThumbnail(story, seo, topic, outputDir) {
   const style = longStyle.visual;
   const subject = String(seo.thumbnailPrompt || story.scenes?.[0]?.visualPrompt || story.title || topic);
   const characters = Array.isArray(story.characters) ? story.characters.map(c => c.name + ": " + c.visualBible).join(" | ") : "";
+  const comparisonTopic = /\b(vs\.?|versus|atau|dibandingkan|perbandingan|compare|comparison)\b/i.test(String(topic || "") + " " + String(story.title || ""));
   const prompt = [
     "Create a premium standard YouTube thumbnail, landscape 16:9, 1280x720.",
     style,
     "Genre: " + String(story.genre || process.env.STORY_GENRE || "storytelling") + ".",
     "Depict this story moment: " + subject,
     characters ? "Keep recurring character appearance consistent with this reference: " + characters : "",
-    "Strong cinematic focal subject on the right half, readable emotion, dramatic lighting, clear negative space on the left and lower third for a separately added title.",
+    comparisonTopic
+      ? "MANDATORY SPLIT-SCREEN COMPARISON COMPOSITION: divide the full canvas into two equally strong vertical halves (50:50) with a bold clean center divider. LEFT HALF: visually communicate the first option in the comparison topic using instantly recognizable, specific objects and setting. RIGHT HALF: visually communicate the second option with equally clear but contrasting objects and setting. Make the two choices visually distinct at a glance, dramatic, balanced, and emotionally compelling. No blended scene; each half must tell its own side of the comparison. Keep the lower 20 percent visually calm for a separately added short title overlay."
+      : "Strong cinematic focal subject, readable emotion, dramatic lighting, clear negative space on the left and lower third for a separately added title.",
     "No text, letters, numbers, logos, watermark, collage or border."
   ].filter(Boolean).join(" ");
-  const buffer = await generateBackground(prompt);
+  const buffer = await generateBackground(prompt, "Long Video thumbnail");
   const label = String(seo.thumbnailText || story.title || topic).trim().split(/\s+/).slice(0, 6).join(" ").slice(0, 48);
   const outputPath = path.join(outputDir, "youtube-thumbnail.jpg");
+  const overlays = [{
+    input: makeOverlay(1280, 720, label, story.episodeNumber, comparisonTopic ? "NO_BADGE" : (story.episodeNumber ? "" : "VIDEO"))
+  }];
+  if (comparisonTopic) overlays.push({ input: makeComparisonLabels(1280, 720, comparisonLabels(topic, story.title)) });
   await sharp(buffer).resize(1280, 720, { fit: "cover", position: "attention" })
-    .composite([{ input: makeOverlay(1280, 720, label, story.episodeNumber, story.episodeNumber ? "" : "VIDEO") }])
+    .composite(overlays)
     .jpeg({ quality: 92, mozjpeg: true }).toFile(outputPath);
   const metadataPath = path.join(outputDir, "youtube-metadata.json");
   await fs.writeFile(metadataPath, JSON.stringify({
     ...seo,
-    thumbnail: { version: "long-video-16x9-v1", format: "16:9", youtube: "youtube-thumbnail.jpg", visualStyle: longStyle.id }
+    thumbnail: {
+      version: "long-video-16x9-v2",
+      format: "16:9",
+      youtube: "youtube-thumbnail.jpg",
+      layout: comparisonTopic ? "split-screen-comparison" : "cinematic-single-focus",
+      visualStyle: longStyle.id
+    }
   }, null, 2));
   return { landscapePath: outputPath, metadataPath };
 }

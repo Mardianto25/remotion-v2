@@ -7,11 +7,10 @@ on:
         required: true
         type: string
       duration_minutes:
-        description: Target durasi 1-8 menit
+        description: Standalone: 5, 8, 10, 12, 15 menit; Episode: 1-8 menit sesuai Season Plan.
         required: true
-        default: "5"
-        type: choice
-        options: ["1","2","3","4","5","6","7","8"]
+        default: "10"
+        type: string
       topic:
         description: Topik untuk Single Video (kosongkan jika memakai story_file)
         required: false
@@ -76,7 +75,11 @@ jobs:
           DURATION: ${{ inputs.duration_minutes }}
         run: |
           ARGS=(story --output-id "$OUTPUT_ID" --duration "$DURATION")
+          if ! [[ "$DURATION" =~ ^([1-9]|1[0-5])$ ]]; then
+            echo "Durasi harus angka 1 sampai 15 menit"; exit 1
+          fi
           if [ -n "$SERIES_ID" ]; then
+            if [ "$DURATION" -gt 8 ]; then echo "Episode serial dibatasi 1-8 menit sesuai Season Plan"; exit 1; fi
             EP=$(printf "%02d" "$EPISODE_NUMBER")
             EXPECTED_ID="$SERIES_ID-episode-$EP"
             test "$OUTPUT_ID" = "$EXPECTED_ID" || { echo "Untuk episode, output_id harus $EXPECTED_ID"; exit 1; }
@@ -85,6 +88,7 @@ jobs:
             test -s "$STORY_FILE"
             ARGS+=(--story-file "$STORY_FILE")
           else
+            if ! [[ "$DURATION" =~ ^(5|8|10|12|15)$ ]]; then echo "Standalone hanya mendukung 5, 8, 10, 12, atau 15 menit"; exit 1; fi
             test -n "$TOPIC" || { echo "topic wajib diisi untuk Single Video"; exit 1; }
             ARGS+=(--topic "$TOPIC")
           fi

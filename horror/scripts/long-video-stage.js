@@ -11,8 +11,8 @@ import { ROOT, LONG_PUBLIC_DIR, LONG_DATA_DIR, LONG_OUT_DIR } from "../src/confi
 
 const [stage, ...args] = process.argv.slice(2);
 const arg = (name, fallback = "") => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] || fallback : fallback; };
-const durationMinutes = Number(arg("--duration", "5"));
-if (!Number.isFinite(durationMinutes) || durationMinutes < 1 || durationMinutes > 8) throw new Error("--duration harus 1 sampai 8 menit.");
+const durationMinutes = Number(arg("--duration", "10"));
+if (!Number.isFinite(durationMinutes) || durationMinutes < 1 || durationMinutes > 15) throw new Error("--duration harus 1 sampai 15 menit.");
 const storyFile = arg("--story-file");
 const topic = arg("--topic");
 const id = String(arg("--output-id", topic || path.basename(storyFile || "single-video", ".json"))).toLowerCase().normalize("NFKD").replace(/[^a-z0-9-]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 70) || "long-video";
@@ -70,7 +70,7 @@ if (stage === "story") {
  const story=await getStory(), audio=path.join(audioDir,"narration.mp3"), vtt=path.join(audioDir,"narration.vtt");
  let valid=false;try{const [a,v]=await Promise.all([fs.stat(audio),fs.stat(vtt)]);valid=a.size>1024&&v.size>0;}catch{}
  if(!valid)await generateNarration(story.narration,audio,vtt);
- const duration=await durationOf(audio);if(duration>510)throw new Error("Audio melebihi 8 menit 30 detik: "+duration.toFixed(1)+" detik.");
+ const duration=await durationOf(audio);if(duration>930)throw new Error("Audio melebihi 15 menit 30 detik: "+duration.toFixed(1)+" detik.");
  const captions=parseVtt(await fs.readFile(vtt,"utf8"));if(!captions.length)throw new Error("Subtitle VTT kosong/tidak valid.");
  await writeJson(path.join(dataDir,"audio-manifest.json"),{durationSeconds:Number(duration.toFixed(3)),captions,audio:"audio/narration.mp3",subtitles:"audio/narration.vtt"});
  console.log("[audio] Narasi dan subtitle siap:",duration.toFixed(1),"detik.");
@@ -96,7 +96,7 @@ if (stage === "story") {
  await fs.writeFile(path.join(ROOT,"remotion","generatedLongStory.js"),"export const generatedLongStory = "+JSON.stringify(manifest,null,2)+";\n");
  const video=path.join(outDir,"long-video.mp4");
  await run("npx",["remotion","render","remotion/index.jsx","LongVideo",video,"--codec=h264","--crf=22"]);
- const actual=await durationOf(video);if(actual>510.5)throw new Error("Render melebihi 8:30.");
+ const actual=await durationOf(video);if(actual>930.5)throw new Error("Render melebihi 15:30.");
  await writeJson(path.join(dataDir,"production-manifest.json"),{outputId:id,targetDurationMinutes:durationMinutes,durationSeconds:Number(actual.toFixed(2)),aspectRatio:"16:9",contentId:id,format:"long",visualStyle:process.env.HORROR_VISUAL_STYLE||"cinematic-3d",video,thumbnail:path.join(outDir,"youtube-thumbnail.jpg"),sceneCount:scenes.length});
  console.log("[render] Selesai:",video,actual.toFixed(1),"detik, 1920x1080.");
 } else throw new Error("Stage harus story|images|audio|thumbnail|render.");
