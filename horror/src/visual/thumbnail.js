@@ -27,8 +27,8 @@ async function generateBackground(prompt) {
   return Buffer.from(await response.arrayBuffer());
 }
 function comparisonLabels(topic, title) {
-  const source = String(topic || "") + " " + String(title || "");
-  const match = source.match(/(.+?)\\s+(?:vs\\.?|versus|atau|dibandingkan)\\s+(.+)/i);
+  const source = String(topic || "");
+  const match = source.match(/(.+?)\s+(?:vs\.?|versus|atau|dibandingkan)\s+(.+)/i) || String(title || "").match(/(.+?)\s+(?:vs\.?|versus|atau|dibandingkan)\s+(.+)/i);
   if (!match) return ["PILIHAN 1", "PILIHAN 2"];
   const clean = value => value.trim().split(/[|,:;.!?]/)[0].replace(/^(perbandingan|pilih|mana)\s+/i, "").slice(0, 18).toUpperCase();
   return [clean(match[1]), clean(match[2])];
