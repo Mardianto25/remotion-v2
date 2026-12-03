@@ -6,12 +6,17 @@ on:
         description: ID unik wajib diawali long-; gunakan ID yang sama di semua tahap
         required: true
         type: string
-      duration_minutes:
-        description: Target durasi 1-8 menit
+      video_mode:
+        description: Pilih produksi satu video utuh atau episode serial
         required: true
-        default: "5"
+        default: standalone
         type: choice
-        options: ["1","2","3","4","5","6","7","8"]
+        options: [standalone, series_episode]
+      duration_minutes:
+        description: Target durasi 1-30 menit (episode harus sesuai Season Plan)
+        required: true
+        default: "15"
+        type: string
       topic:
         description: Topik untuk Single Video (kosongkan jika memakai story_file)
         required: false
@@ -68,12 +73,18 @@ jobs:
           HORROR_VISUAL_STYLE: ${{ inputs.visual_style }}
           TOPIC: ${{ inputs.topic }}
           SERIES_ID: ${{ inputs.series_id }}
+          VIDEO_MODE: ${{ inputs.video_mode }}
           EPISODE_NUMBER: ${{ inputs.episode_number }}
           OUTPUT_ID: ${{ inputs.output_id }}
           DURATION: ${{ inputs.duration_minutes }}
         run: |
           ARGS=(story --output-id "$OUTPUT_ID" --duration "$DURATION")
-          if [ -n "$SERIES_ID" ]; then
+          if ! [[ "$DURATION" =~ ^([1-9]|[12][0-9]|30)$ ]]; then
+            echo "duration_minutes harus angka 1 sampai 30"; exit 1
+          fi
+          if [ "$VIDEO_MODE" = "series_episode" ]; then
+            test -n "$SERIES_ID" || { echo "series_id wajib untuk mode series_episode"; exit 1; }
+            test -z "$TOPIC" || { echo "topic harus kosong untuk mode series_episode"; exit 1; }
             EP=$(printf "%02d" "$EPISODE_NUMBER")
             EXPECTED_ID="$SERIES_ID-episode-$EP"
             test "$OUTPUT_ID" = "$EXPECTED_ID" || { echo "Untuk episode, output_id harus $EXPECTED_ID"; exit 1; }
@@ -81,9 +92,12 @@ jobs:
             STORY_FILE="data/long-seasons/$SERIES_ID/episodes/episode-$EP/story.json"
             test -s "$STORY_FILE"
             ARGS+=(--story-file "$STORY_FILE")
-          else
-            test -n "$TOPIC" || { echo "topic wajib diisi untuk Single Video"; exit 1; }
+          elif [ "$VIDEO_MODE" = "standalone" ]; then
+            test -z "$SERIES_ID" || { echo "series_id harus kosong untuk mode standalone"; exit 1; }
+            test -n "$TOPIC" || { echo "topic wajib diisi untuk mode standalone"; exit 1; }
             ARGS+=(--topic "$TOPIC")
+          else
+            echo "video_mode harus standalone atau series_episode"; exit 1
           fi
           node scripts/long-video-stage.js "${ARGS[@]}"
       - name: Persist Long Video checkpoint
