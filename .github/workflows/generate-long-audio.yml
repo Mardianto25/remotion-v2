@@ -8,9 +8,9 @@ on:
         required: true
         type: string
       duration_minutes:
-        description: "Standalone: 10, 12, 15 menit; Episode: 1-8 menit."
+        description: "Standalone: batas/panduan 3-15 menit; Episode: 1-8 menit."
         required: true
-        default: "10"
+        default: "6"
         type: string
 
 permissions:
