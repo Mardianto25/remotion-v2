@@ -14,9 +14,9 @@ const arg = (name, fallback = "") => {
   const index = args.indexOf(name);
   return index >= 0 ? args[index + 1] || fallback : fallback;
 };
-const durationMinutes = Number(arg("--duration", "5"));
-if (!Number.isFinite(durationMinutes) || durationMinutes < 1 || durationMinutes > 8) {
-  throw new Error("--duration harus 1 sampai 8 menit.");
+const durationMinutes = Number(arg("--duration", "10"));
+if (!Number.isFinite(durationMinutes) || durationMinutes < 1 || durationMinutes > 15) {
+  throw new Error("--duration harus 1 sampai 15 menit.");
 }
 const storyFile = arg("--story-file");
 const topic = arg("--topic");
@@ -81,7 +81,7 @@ const audioPath = path.join(audioDir, "narration.mp3");
 const subtitlePath = path.join(audioDir, "narration.vtt");
 await generateNarration(story.narration, audioPath, subtitlePath);
 const duration = await durationOf(audioPath);
-if (duration > 510) {
+if (duration > 930) {
   throw new Error("Durasi audio " + duration.toFixed(1) + " detik melebihi batas Long Video 8 menit 30 detik. Audio tidak dipotong otomatis.");
 }
 const captions = parseVtt(await fs.readFile(subtitlePath, "utf8"));
@@ -117,7 +117,7 @@ await fs.writeFile(
 const videoPath = path.join(outDir, "long-video.mp4");
 await run("npx", ["remotion", "render", "remotion/index.jsx", "LongVideo", videoPath, "--codec=h264", "--crf=22"]);
 const renderedDuration = await durationOf(videoPath);
-if (renderedDuration > 510.5) throw new Error("Video render melebihi toleransi 8 menit 30 detik.");
+if (renderedDuration > 930.5) throw new Error("Video render melebihi toleransi 8 menit 30 detik.");
 await writeJson(path.join(dataDir, "production-manifest.json"), {
   mode: storyFile ? "series-episode" : "single-video",
   targetDurationMinutes: durationMinutes,
