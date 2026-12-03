@@ -8,7 +8,7 @@ on:
         required: true
         type: string
       duration_minutes:
-        description: Standalone: 10, 12, 15 menit; Episode: 1-8 menit sesuai Season Plan.
+        description: "Standalone: 10, 12, 15 menit; Episode: 1-8 menit sesuai Season Plan."
         required: true
         default: "10"
         type: string
