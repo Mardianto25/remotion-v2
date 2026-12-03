@@ -65,15 +65,15 @@ function makeOverlay(width, height, text, episodeNumber, labelOverride = "") {
   const title = visibleLines.map((value, index) =>
     '<text x="' + (width / 2) + '" y="' + (firstY + index * (isLandscape ? 66 : 112)) + '" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="' + fontSize + '" font-weight="900" stroke="#120b0b" stroke-width="' + (isLandscape ? 6 : 8) + '" paint-order="stroke" letter-spacing="1">' + escapeXml(value) + '</text>'
   ).join("");
-  const episodeLabel = labelOverride || (Number.isInteger(Number(episodeNumber)) && Number(episodeNumber) > 0
+  const episodeLabel = labelOverride === "NO_BADGE" ? "" : (labelOverride || (Number.isInteger(Number(episodeNumber)) && Number(episodeNumber) > 0
     ? "EPS " + String(Number(episodeNumber)).padStart(2, "0")
-    : "EPISODE");
+    : "EPISODE"));
   const badgeWidth = isLandscape ? 250 : 300;
   const badgeHeight = isLandscape ? 76 : 92;
   const badgeX = isLandscape ? 56 : 64;
   const badgeY = isLandscape ? 48 : 70;
-  const badge = '<rect x="' + badgeX + '" y="' + badgeY + '" width="' + badgeWidth + '" height="' + badgeHeight + '" rx="14" fill="#b91c1c"/>' +
-    '<text x="' + (badgeX + badgeWidth / 2) + '" y="' + (badgeY + badgeHeight * 0.68) + '" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="' + (isLandscape ? 40 : 48) + '" font-weight="900" letter-spacing="2">' + episodeLabel + '</text>';
+  const badge = episodeLabel ? '<rect x="' + badgeX + '" y="' + badgeY + '" width="' + badgeWidth + '" height="' + badgeHeight + '" rx="14" fill="#b91c1c"/>' +
+    '<text x="' + (badgeX + badgeWidth / 2) + '" y="' + (badgeY + badgeHeight * 0.68) + '" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="' + (isLandscape ? 40 : 48) + '" font-weight="900" letter-spacing="2">' + episodeLabel + '</text>' : "";
   const shadeStart = isLandscape ? 0.60 : 0.72;
   const shadeRectY = Math.round(height * shadeStart);
   return Buffer.from('<svg width="' + width + '" height="' + height + '" xmlns="http://www.w3.org/2000/svg">' +
@@ -156,7 +156,7 @@ export async function generateLongThumbnail(story, seo, topic, outputDir) {
   const buffer = await generateBackground(prompt);
   const label = String(seo.thumbnailText || story.title || topic).trim().split(/\s+/).slice(0, 6).join(" ").slice(0, 48);
   const outputPath = path.join(outputDir, "youtube-thumbnail.jpg");
-  const overlays = [{ input: makeOverlay(1280, 720, label, story.episodeNumber, story.episodeNumber ? "" : "VIDEO") }];
+  const overlays = [{ input: makeOverlay(1280, 720, label, story.episodeNumber, comparisonTopic ? "NO_BADGE" : (story.episodeNumber ? "" : "VIDEO")) }];
   if (comparisonTopic) overlays.push({ input: makeComparisonLabels(1280, 720, comparisonLabels(topic, story.title)) });
   await sharp(buffer).resize(1280, 720, { fit: "cover", position: "attention" })
     .composite(overlays)
