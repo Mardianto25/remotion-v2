@@ -28,8 +28,8 @@ const CommentOutro = () => {
   return <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", background: "rgba(0,0,0,.62)", opacity, padding: 80 }}>
     <div style={{ transform: "translateY(" + y + "px)", textAlign: "center", maxWidth: 1450, padding: "42px 56px", borderRadius: 28, border: "2px solid rgba(255,212,92,.8)", background: "rgba(8,12,18,.92)", boxShadow: "0 18px 70px rgba(0,0,0,.55)" }}>
       <div style={{ color: "#ffd45c", fontSize: 28, fontWeight: 900, letterSpacing: 5, marginBottom: 20 }}>SEKARANG GILIRAN KALIAN</div>
-      <div style={{ color: "#fff", fontSize: 54, fontWeight: 900, lineHeight: 1.18 }}>Menurut kalian, pilih mana?</div>
-      <div style={{ color: "#fff", fontSize: 40, fontWeight: 750, marginTop: 20 }}>Tulis jawaban kalian di komentar!</div>
+      <div style={{ color: "#fff", fontSize: 54, fontWeight: 900, lineHeight: 1.18 }}>Menurut kalian bagaimana?</div>
+      <div style={{ color: "#fff", fontSize: 40, fontWeight: 750, marginTop: 20 }}>Tulis pendapat kalian di komentar!</div>
     </div>
   </AbsoluteFill>;
 };
