@@ -25,7 +25,6 @@ const Scene = ({ scene }) => {
   return <AbsoluteFill style={{ backgroundColor: "#080808", overflow: "hidden" }}>
     <Img src={staticFile(generatedLongStory.assetPrefix + "/assets/" + scene.fileName)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: "scale(" + scale + ") translateX(" + x + "px)" }} />
     <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,.42), transparent 42%, transparent 70%, rgba(0,0,0,.38))" }} />
-    <div style={{ position: "absolute", top: 0, left: 0, height: 6, width: (progress * 100) + "%", background: "#f5b942", opacity: 0.9 }} />
   </AbsoluteFill>;
 };
 export const LongVideo = () => <AbsoluteFill style={{ backgroundColor: "#000" }}>
