@@ -23,7 +23,7 @@ Jalankan tahap 02–07 secara manual sesuai urutan. Gunakan `output_id` yang sam
 
 Pada workflow 09:
 - Isi `output_id` dengan ID yang diawali `long-`, misalnya `long-kisah-keluarga`.
-- Isi topik, genre, durasi 10, 12, atau 15 menit, dan visual style. Default 10 menit; maksimum 15 menit.
+- Isi topik, genre, batas/panduan durasi 3–15 menit (default 6 menit), dan visual style. Durasi bukan target wajib; naskah boleh selesai dalam 5–6 menit jika materi sudah tuntas.
 - Kosongkan `series_id`.
 
 ## Series / Episode
@@ -39,7 +39,9 @@ Upload default menggunakan status **PRIVATE**. Gunakan `new_video` untuk upload 
 
 ## Batasan
 
-- Standalone: 10, 12, atau 15 menit (default 10); episode serial: 1–8 menit sesuai Season Plan. Audio maksimal 15 menit 30 detik.
+- Standalone: batas/panduan 3–15 menit (default 6); episode serial: 1–8 menit sesuai Season Plan. Durasi akhir mengikuti kebutuhan materi dan tidak boleh dipanjangkan dengan filler. Audio maksimal 15 menit 30 detik.
+- Story wajib membuka dengan hook 5–15 detik, langsung masuk inti, dan untuk topik perbandingan memakai struktur head-to-head dengan angka/asumsi yang jelas.
+- Render memberi gerakan kamera pada gambar, judul scene yang masuk dengan animasi, progress accent, serta SFX whoosh/impact/tick yang dibuat lokal dan disinkronkan per scene.
 - Output landscape 1920×1080 (16:9), thumbnail 1280×720.
 - Long Video tidak memakai hashtag `#Shorts`.
 - Folder dan data Long Video terpisah dari Shorts.
