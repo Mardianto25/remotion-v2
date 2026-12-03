@@ -7,9 +7,9 @@ on:
         required: true
         type: string
       duration_minutes:
-        description: Target durasi 1-30 menit (untuk episode gunakan durasi sesuai Season Plan)
+        description: Durasi target 1-15 menit (episode gunakan durasi sesuai Season Plan)
         required: true
-        default: "15"
+        default: "10"
         type: string
 
 permissions:
