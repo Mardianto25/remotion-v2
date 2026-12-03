@@ -82,7 +82,7 @@ const subtitlePath = path.join(audioDir, "narration.vtt");
 await generateNarration(story.narration, audioPath, subtitlePath);
 const duration = await durationOf(audioPath);
 if (duration > 930) {
-  throw new Error("Durasi audio " + duration.toFixed(1) + " detik melebihi batas Long Video 8 menit 30 detik. Audio tidak dipotong otomatis.");
+  throw new Error("Durasi audio " + duration.toFixed(1) + " detik melebihi batas Long Video 15 menit 30 detik. Audio tidak dipotong otomatis.");
 }
 const captions = parseVtt(await fs.readFile(subtitlePath, "utf8"));
 if (!captions.length) throw new Error("Subtitle VTT kosong/tidak valid.");
@@ -117,7 +117,7 @@ await fs.writeFile(
 const videoPath = path.join(outDir, "long-video.mp4");
 await run("npx", ["remotion", "render", "remotion/index.jsx", "LongVideo", videoPath, "--codec=h264", "--crf=22"]);
 const renderedDuration = await durationOf(videoPath);
-if (renderedDuration > 930.5) throw new Error("Video render melebihi toleransi 8 menit 30 detik.");
+if (renderedDuration > 930.5) throw new Error("Video render melebihi toleransi 15 menit 30 detik.");
 await writeJson(path.join(dataDir, "production-manifest.json"), {
   mode: storyFile ? "series-episode" : "single-video",
   targetDurationMinutes: durationMinutes,
