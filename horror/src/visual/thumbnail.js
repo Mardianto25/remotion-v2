@@ -122,13 +122,16 @@ export async function generateLongThumbnail(story, seo, topic, outputDir) {
     : "high-end cinematic 3D CGI, realistic physically based materials, detailed environment, expressive character design, dramatic film lighting";
   const subject = String(seo.thumbnailPrompt || story.scenes?.[0]?.visualPrompt || story.title || topic);
   const characters = Array.isArray(story.characters) ? story.characters.map(c => c.name + ": " + c.visualBible).join(" | ") : "";
+  const comparisonTopic = /\b(vs\.?|versus|atau|dibandingkan|perbandingan|compare|comparison)\b/i.test(String(topic || "") + " " + String(story.title || ""));
   const prompt = [
     "Create a premium standard YouTube thumbnail, landscape 16:9, 1280x720.",
     style,
     "Genre: " + String(story.genre || process.env.STORY_GENRE || "storytelling") + ".",
     "Depict this story moment: " + subject,
     characters ? "Keep recurring character appearance consistent with this reference: " + characters : "",
-    "Strong cinematic focal subject on the right half, readable emotion, dramatic lighting, clear negative space on the left and lower third for a separately added title.",
+    comparisonTopic
+      ? "MANDATORY SPLIT-SCREEN COMPARISON COMPOSITION: divide the full canvas into two equally strong vertical halves (50:50) with a bold clean center divider. LEFT HALF: visually communicate the first option in the comparison topic using instantly recognizable, specific objects and setting. RIGHT HALF: visually communicate the second option with equally clear but contrasting objects and setting. Make the two choices visually distinct at a glance, dramatic, balanced, and emotionally compelling. No blended scene; each half must tell its own side of the comparison. Keep the lower 20 percent visually calm for a separately added short title overlay."
+      : "Strong cinematic focal subject, readable emotion, dramatic lighting, clear negative space on the left and lower third for a separately added title.",
     "No text, letters, numbers, logos, watermark, collage or border."
   ].filter(Boolean).join(" ");
   const buffer = await generateBackground(prompt);
@@ -140,7 +143,7 @@ export async function generateLongThumbnail(story, seo, topic, outputDir) {
   const metadataPath = path.join(outputDir, "youtube-metadata.json");
   await fs.writeFile(metadataPath, JSON.stringify({
     ...seo,
-    thumbnail: { version: "long-video-16x9-v1", format: "16:9", youtube: "youtube-thumbnail.jpg", visualStyle: is2d ? "2d-animation" : "cinematic-3d" }
+    thumbnail: { version: "long-video-16x9-v2", format: "16:9", youtube: "youtube-thumbnail.jpg", layout: comparisonTopic ? "split-screen-comparison" : "cinematic-single-focus", visualStyle: is2d ? "2d-animation" : "cinematic-3d" }
   }, null, 2));
   return { landscapePath: outputPath, metadataPath };
 }
