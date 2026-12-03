@@ -21,17 +21,21 @@ function escapeXml(value) {
 }
 
 function comparisonLabels(topic, title) {
-  const source = String(topic || "");
-  const match = source.match(/(.+?)\s+(?:vs\.?|versus|atau|dibandingkan)\s+(.+)/i) ||
-    String(title || "").match(/(.+?)\s+(?:vs\.?|versus|atau|dibandingkan)\s+(.+)/i);
-  if (!match) return ["PILIHAN 1", "PILIHAN 2"];
-  const clean = value => {
-    const parts = value.trim().split(/[|,:;.!?]/);
-    return (parts[parts.length - 1] || value).trim()
+  const sources = [String(topic || ""), String(title || "")];
+  for (const source of sources) {
+    // Stop at punctuation so explanatory subtitles are never mistaken for option 2.
+    const match = source.match(/^\s*(.{1,45}?)\s+(?:vs\.?|versus|atau|dibandingkan)\s+([^:?!,;|.]{1,45})/i);
+    if (!match) continue;
+    const clean = value => value.trim()
       .replace(/^(perbandingan|pilih|mana yang lebih baik|mana|lebih baik)\s+/i, "")
-      .split(/\s+/).slice(-3).join(" ").slice(0, 18).toUpperCase();
-  };
-  return [clean(match[1]), clean(match[2])];
+      .replace(/\s+/g, " ")
+      .slice(0, 18)
+      .toUpperCase();
+    const left = clean(match[1]);
+    const right = clean(match[2]);
+    if (left && right) return [left, right];
+  }
+  return ["PILIHAN 1", "PILIHAN 2"];
 }
 function makeComparisonLabels(width, height, labels) {
   const fontSize = 28, y = 54, h = 52, pad = 18;
@@ -234,16 +238,18 @@ export async function generateLongThumbnail(story, seo, topic, outputDir) {
   const subject = String(seo.thumbnailPrompt || story.scenes?.[0]?.visualPrompt || story.title || topic);
   const characters = Array.isArray(story.characters) ? story.characters.map(c => c.name + ": " + c.visualBible).join(" | ") : "";
   const comparisonTopic = /\b(vs\.?|versus|atau|dibandingkan|perbandingan|compare|comparison)\b/i.test(String(topic || "") + " " + String(story.title || ""));
+  const options = comparisonTopic ? comparisonLabels(topic, story.title) : [];
   const prompt = [
-    "Create a premium standard YouTube thumbnail, landscape 16:9, 1280x720.",
+    "Create a premium standard YouTube thumbnail, landscape 16:9, 1280x720, composed edge-to-edge for a professional high-CTR YouTube cover.",
     style,
+    "The selected art direction is mandatory: cinematic 3D realistic CGI with lifelike human proportions, realistic materials and skin, physically based rendering, cinematic lens, rich detailed environments and dramatic film lighting. It must look like a serious live-action film rendered in high-end 3D, NOT a cartoon, anime, children's animation, caricature, illustration, toy, or low-poly game.",
     "Genre: " + String(story.genre || process.env.STORY_GENRE || "storytelling") + ".",
-    "Depict this story moment: " + subject,
-    characters ? "Keep recurring character appearance consistent with this reference: " + characters : "",
     comparisonTopic
-      ? "MANDATORY SPLIT-SCREEN COMPARISON COMPOSITION: divide the full canvas into two equally strong vertical halves (50:50) with a bold clean center divider. LEFT HALF: visually communicate the first option in the comparison topic using instantly recognizable, specific objects and setting. RIGHT HALF: visually communicate the second option with equally clear but contrasting objects and setting. Make the two choices visually distinct at a glance, dramatic, balanced, and emotionally compelling. No blended scene; each half must tell its own side of the comparison. Keep the lower 20 percent visually calm for a separately added short title overlay."
-      : "Strong cinematic focal subject, readable emotion, dramatic lighting, clear negative space on the left and lower third for a separately added title.",
-    "No text, letters, numbers, logos, watermark, collage or border."
+      ? "The video compares exactly these two choices: " + options[0] + " versus " + options[1] + ". Create a powerful, instantly understandable 50:50 vertical split-screen. LEFT HALF represents ONLY " + options[0] + " with a large, close, unmistakable cinematic subject and relevant environment. RIGHT HALF represents ONLY " + options[1] + " with an equally large, visually contrasting cinematic subject and relevant environment. For a home-buying versus renting comparison, show a beautiful realistic owned family house on the left, and a stylish realistic rental apartment/interior with moving boxes or keys on the right. Fill both halves with meaningful visual content; subjects must occupy most of each half. Use a clear central divider, balanced visual weight, strong warm-versus-cool contrast, and dramatic but natural lighting. No tiny distant subjects, no huge empty sky, no empty upper half, no unrelated laptop dashboard or random charts. Keep only the bottom 18 percent slightly darker and visually simple for the title overlay."
+      : "Depict this story moment: " + subject + ". Use one large unmistakable focal subject, dramatic readable emotion, detailed cinematic environment, and strong foreground-background separation. Avoid empty sky and tiny distant subjects. Keep only the bottom 18 percent slightly darker for a separately added title.",
+    characters ? "Keep recurring character appearance consistent with this reference: " + characters : "",
+    "Image artwork only. Absolutely no text, letters, numbers, labels, badges, logos, watermark, signage, collage, poster layout, or border. Text is added separately by code.",
+    longStyle.avoid
   ].filter(Boolean).join(" ");
   const buffer = await generateBackground(prompt, "Long Video thumbnail");
   const label = String(seo.thumbnailText || story.title || topic).trim().split(/\s+/).slice(0, 6).join(" ").slice(0, 48);
@@ -259,7 +265,7 @@ export async function generateLongThumbnail(story, seo, topic, outputDir) {
   await fs.writeFile(metadataPath, JSON.stringify({
     ...seo,
     thumbnail: {
-      version: "long-video-16x9-v2",
+      version: "long-video-16x9-v3-realistic-comparison",
       format: "16:9",
       youtube: "youtube-thumbnail.jpg",
       layout: comparisonTopic ? "split-screen-comparison" : "cinematic-single-focus",
