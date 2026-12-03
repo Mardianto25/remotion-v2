@@ -14,7 +14,7 @@ const arg = (name, fallback = "") => {
   const index = args.indexOf(name);
   return index >= 0 ? args[index + 1] || fallback : fallback;
 };
-const durationMinutes = Number(arg("--duration", "5"));
+const durationMinutes = Number(arg("--duration", "10"));
 if (!Number.isFinite(durationMinutes) || durationMinutes < 1 || durationMinutes > 15) {
   throw new Error("--duration harus 1 sampai 15 menit.");
 }
