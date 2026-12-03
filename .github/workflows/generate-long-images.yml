@@ -1,4 +1,5 @@
 name: 10 - LONG 03 | Images
+# Workflow metadata refresh
 on:
   workflow_dispatch:
     inputs:
