@@ -26,6 +26,21 @@ const readJson = async file => JSON.parse(await fs.readFile(file, "utf8"));
 const writeJson = async (file, value) => { await fs.mkdir(path.dirname(file), { recursive: true }); await fs.writeFile(file, JSON.stringify(value, null, 2) + "\n"); };
 const requireFile = async file => { try { await fs.access(file); } catch { throw new Error("File belum tersedia: " + file + ". Jalankan workflow tahap sebelumnya."); } };
 const run = (cmd, argv) => new Promise((resolve, reject) => { const p = spawn(cmd, argv, { stdio: "inherit" }); p.on("error", reject); p.on("close", code => code === 0 ? resolve() : reject(new Error(cmd + " exit code " + code))); });
+const ensureSoundEffects = async () => {
+ const sfxDir=path.join(LONG_PUBLIC_DIR,id,"sfx");
+ await fs.mkdir(sfxDir,{recursive:true});
+ const sounds=[
+  ["whoosh.wav","anoisesrc=color=white:sample_rate=44100:duration=0.55:amplitude=0.24","highpass=f=450,lowpass=f=9000,afade=t=in:st=0:d=0.04,afade=t=out:st=0.12:d=0.43,volume=0.22"],
+  ["impact.wav","sine=frequency=72:sample_rate=44100:duration=0.42","afade=t=in:st=0:d=0.01,afade=t=out:st=0.08:d=0.34,volume=0.32"],
+  ["tick.wav","sine=frequency=1250:sample_rate=44100:duration=0.11","afade=t=in:st=0:d=0.005,afade=t=out:st=0.025:d=0.08,volume=0.16"]
+ ];
+ for(const [name,source,filter] of sounds){
+  const target=path.join(sfxDir,name);
+  try{const st=await fs.stat(target);if(st.size>1000)continue;}catch{}
+  await run("ffmpeg",["-y","-f","lavfi","-i",source,"-af",filter,"-ac","2","-ar","44100",target]);
+ }
+ return "long-video/"+id+"/sfx";
+};
 const durationOf = file => new Promise((resolve, reject) => { const p = spawn("ffprobe", ["-v","error","-show_entries","format=duration","-of","default=noprint_wrappers=1:nokey=1",file]); let out=""; p.stdout.on("data", c => out += c); p.on("error",reject); p.on("close",code => code === 0 ? resolve(Number(out.trim())) : reject(new Error("ffprobe gagal: "+file))); });
 function parseVtt(vtt) {
  return vtt.replace(/\r/g,"").split(/\n\n+/).flatMap(block => {
@@ -92,7 +107,9 @@ if (stage === "story") {
  const words=story.scenes.map(s=>(String(s.narration||"").match(/\S+/g)||[]).length),total=words.reduce((a,b)=>a+b,0)||1;
  let cursor=0;
  const scenes=story.scenes.map((scene,i)=>{const startFrame=cursor,frames=i===story.scenes.length-1?totalFrames-cursor:Math.max(1,Math.round(totalFrames*words[i]/total));cursor+=frames;return {...scene,fileName:imageManifest[i].fileName,startFrame,durationInFrames:frames};});
- const manifest={assetPrefix:"long-video/"+id,title:story.title,description:story.description||"",disclaimer:story.disclaimer||"",durationInFrames:totalFrames,fps,scenes,captions:audioManifest.captions};
+ const sfxPrefix=await ensureSoundEffects();
+ const enhancedScenes=scenes.map((scene,i)=>({...scene,sfxType:/\b(rp|rupiah|biaya|harga|cicilan|persen|\d+|angka|total|hemat|untung|rugi)\b/i.test(String(scene.heading||"")+" "+String(scene.narration||""))?"tick":(i===0||i%4===3?"impact":(i>0?"whoosh":"none"))}));
+ const manifest={assetPrefix:"long-video/"+id,sfxPrefix,title:story.title,description:story.description||"",disclaimer:story.disclaimer||"",durationInFrames:totalFrames,fps,scenes:enhancedScenes,captions:audioManifest.captions};
  await fs.writeFile(path.join(ROOT,"remotion","generatedLongStory.js"),"export const generatedLongStory = "+JSON.stringify(manifest,null,2)+";\n");
  const video=path.join(outDir,"long-video.mp4");
  await run("npx",["remotion","render","remotion/index.jsx","LongVideo",video,"--codec=h264","--crf=22"]);
