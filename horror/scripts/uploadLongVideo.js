@@ -28,6 +28,22 @@ let state={channelId:channel.id,channelTitle:channel.snippet?.title};
 try{state={...state,...JSON.parse(await fs.readFile(statePath,"utf8"))};}catch(e){if(e.code!=="ENOENT")throw e;}
 if(state.channelId!==channel.id)throw new Error("State upload berasal dari channel berbeda.");
 const save=()=>fs.writeFile(statePath,JSON.stringify(state,null,2)+"\n");
+function nextJakartaPublishTime(now=new Date()){
+ const parts=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Jakarta",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(now);
+ const values=Object.fromEntries(parts.map(part=>[part.type,part.value]));
+ const date=values.year+"-"+values.month+"-"+values.day;
+ const hour=Number(values.hour);
+ const minute=Number(values.minute);
+ const slot=hour<6?6:(hour<19?19:30);
+ const dayOffset=slot===30?1:0;
+ const publishHour=slot===30?6:slot;
+ const jakartaDate=new Date(date+"T00:00:00+07:00");
+ jakartaDate.setUTCDate(jakartaDate.getUTCDate()+dayOffset);
+ const y=jakartaDate.getUTCFullYear();
+ const m=String(jakartaDate.getUTCMonth()+1).padStart(2,"0");
+ const d=String(jakartaDate.getUTCDate()).padStart(2,"0");
+ return {publishAt:y+"-"+m+"-"+d+"T"+String(publishHour).padStart(2,"0")+":00:00+07:00",slotLabel:String(publishHour).padStart(2,"0")+":00 WIB"};
+}
 async function setThumbnail(){
  if(!state.videoId)throw new Error("Video ID belum tersedia.");
  const result=await youtube.thumbnails.set({videoId:state.videoId,media:{mimeType:"image/jpeg",body:createReadStream(thumbnailPath)}});
@@ -41,11 +57,11 @@ if(mode==="retry_thumbnail"){
 const description=String(metadata.description||"").slice(0,4900);
 const {data}=await youtube.videos.insert({
  part:["snippet","status"],
- requestBody:{snippet:{title:String(metadata.title||"Video Cerita Indonesia").slice(0,100),description,tags:[...new Set([...(metadata.tags||[]),"cerita indonesia","storytelling"])].slice(0,18),categoryId:"22",defaultLanguage:"id",defaultAudioLanguage:"id"},status:{privacyStatus:"private",selfDeclaredMadeForKids:false}},
+ requestBody:(()=>{const schedule=nextJakartaPublishTime();state.scheduledPublishAt=schedule.publishAt;state.scheduledPublishLabel=schedule.slotLabel;return {snippet:{title:String(metadata.title||"Video Cerita Indonesia").slice(0,100),description,tags:[...new Set([...(metadata.tags||[]),"cerita indonesia","storytelling"])].slice(0,18),categoryId:"22",defaultLanguage:"id",defaultAudioLanguage:"id"},status:{privacyStatus:"private",publishAt:schedule.publishAt,selfDeclaredMadeForKids:false}};})(),
  media:{body:createReadStream(videoPath)}
 });
 if(!data.id)throw new Error("YouTube tidak mengembalikan video ID.");
-state={...state,videoId:data.id,title:metadata.title,privacyStatus:"private",uploadedAt:new Date().toISOString(),url:"https://www.youtube.com/watch?v="+data.id,thumbnailUploaded:false};
+state={...state,videoId:data.id,title:metadata.title,privacyStatus:"private",publicationStatus:"scheduled",uploadedAt:new Date().toISOString(),url:"https://www.youtube.com/watch?v="+data.id,thumbnailUploaded:false};
 await save();
 await setThumbnail();
-console.log("Upload Long Video PRIVATE berhasil:",state.url);
+console.log("Upload Long Video berhasil dan dijadwalkan:",state.url,"| Publikasi:",state.scheduledPublishAt,"(WIB)");
