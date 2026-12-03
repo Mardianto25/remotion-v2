@@ -1,58 +1,74 @@
 [
   {
     "start": 0,
-    "end": 4.5,
-    "text": "Sering ya, kita sering bilang, nanti kalau sudah sukses baru mau menikmati hidup.",
-    "keyword": "person looking out window",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. A person viewed from behind looking out a large rainy window of a modern high-rise building, city lights blurred in the distance, contemplative mood.",
-    "image": "images/video-2026-12-02_10-05-50-181Z/scene-001-1796205950185-843.png"
+    "end": 1.938,
+    "text": "secantik apapun seorang perempuan,",
+    "keyword": "elegant woman silhouette",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, silhouette of an elegant woman wearing a modest hijab seen from behind standing in soft diffused window light.",
+    "image": "images/video-2026-12-03_00-30-50-319Z/scene-001-1796257850322-7275.png"
   },
   {
-    "start": 5,
-    "end": 7,
-    "text": "Nanti kalau sudah punya uang, baru mau tenang.",
-    "keyword": "stack of money",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. A neat stack of currency notes resting on a dark wooden desk under a warm desk lamp, soft shadows.",
-    "image": "images/video-2026-12-02_10-05-50-181Z/scene-002-1796205954554-520.png"
+    "start": 1.938,
+    "end": 5.718,
+    "text": "sehebat apapun dirinya dan sekaya apapun hartanya,",
+    "keyword": "luxurious classic interior",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, a luxurious classic room interior with warm golden sunlight filtering through sheer curtains, timeless wealth and elegance.",
+    "image": "images/video-2026-12-03_00-30-50-319Z/scene-002-1796257854298-6668.png"
   },
   {
-    "start": 7,
-    "end": 12.1,
-    "text": "Nanti kalau sudah urusan semua selesai, baru mau meluangkan waktu untuk keluarga.",
-    "keyword": "empty family dinner table",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. An empty dining table set for a family dinner with warm ambient lighting casting gentle glows on empty chairs.",
-    "image": "images/video-2026-12-02_10-05-50-181Z/scene-003-1796205956919-8746.png"
+    "start": 5.718,
+    "end": 13.568,
+    "text": "dan sebagus apapun bentuk tubuhnya, semua itu bisa kalah oleh satu hal, yaitu akhlak dan cara dia memperlakukan lelakinya.",
+    "keyword": "hands holding in respect",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, close-up of two adult hands gently interacting with utmost respect and warmth, warm cinematic color grading.",
+    "image": "images/video-2026-12-03_00-30-50-319Z/scene-003-1796257865241-236.png"
   },
   {
-    "start": 12.5,
-    "end": 17.7,
-    "text": "Tapi kenyataannya, setelah satu urusan selesai datang lagi urusan yang lain.",
-    "keyword": "stack of paperwork",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. A messy stack of important documents and folders piled high on an office table, shallow depth of field.",
-    "image": "images/video-2026-12-02_10-05-50-181Z/scene-004-1796205959360-8580.png"
+    "start": 13.568,
+    "end": 17.768,
+    "text": "Banyak perempuan sibuk merawat wajahnya supaya dipuji orang lain,",
+    "keyword": "dressing table mirror reflection",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, a vintage wooden dressing table with a clear mirror reflecting a soft warm glowing lamp in a cozy bedroom.",
+    "image": "images/video-2026-12-03_00-30-50-319Z/scene-004-1796257868239-6375.png"
   },
   {
-    "start": 18.1,
-    "end": 22.2,
-    "text": "Kalau terus menunggu semuanya sempurna, kawan, kapan kita akan bersyukur?",
-    "keyword": "hourglass on table",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. A classic glass hourglass standing on a rustic wooden surface, sand grains flowing steadily down, soft natural window light.",
-    "image": "images/video-2026-12-02_10-05-50-181Z/scene-005-1796205961821-4181.png"
+    "start": 17.768,
+    "end": 21.808,
+    "text": "tapi lupa menjaga tutur kata kepada laki-laki yang setiap hari berjuang untuknya.",
+    "keyword": "diligent working hands",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, close-up of a hardworking man's hands reviewing papers on a rustic wooden desk under a warm desk lamp.",
+    "image": "images/video-2026-12-03_00-30-50-319Z/scene-005-1796257872643-2859.png"
   },
   {
-    "start": 23,
-    "end": 26.2,
-    "text": "Tetaplah punya cita-cita, tetaplah bekerja keras.",
-    "keyword": "notebook with pen",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. An open leather-bound journal with handwritten goals and a fountain pen resting beside it on a desk.",
-    "image": "images/video-2026-12-02_10-05-50-181Z/scene-006-1796205965312-8721.png"
+    "start": 21.808,
+    "end": 27.028,
+    "text": "Padahal yang paling berbekas di hati seorang lelaki bukan wajah yang sempurna,",
+    "keyword": "thoughtful calm expression",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, a thoughtful man sitting by a quiet window at dusk, soft dramatic side lighting emphasizing deep emotional reflection.",
+    "image": "images/video-2026-12-03_00-30-50-319Z/scene-006-1796257876311-5441.png"
   },
   {
-    "start": 26.5,
-    "end": 37.730975,
-    "text": "Tapi jangan sampai terlalu sibuk mengejar masa depan hingga lupa menghargai nikmat yang Allah berikan kepadamu hari ini.",
-    "keyword": "hands cupped in gratitude",
-    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field. A close-up of a person's hands gently cupped together in a quiet moment of reflection, soft morning sunlight illuminating the scene.",
-    "image": "images/video-2026-12-02_10-05-50-181Z/scene-007-1796205968232-5025.png"
+    "start": 27.028,
+    "end": 31.968,
+    "text": "melainkan wanita yang tahu cara menghargai, berbicara dengan lembut dan tetap menjaga adab saat marah.",
+    "keyword": "peaceful domestic moment",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, a serene home interior with soft glowing evening light, a cup of warm tea on a wooden table.",
+    "image": "images/video-2026-12-03_00-30-50-319Z/scene-007-1796257877979-7587.png"
+  },
+  {
+    "start": 31.968,
+    "end": 36.438,
+    "text": "Cantik akan dimakan usia, harta bisa habis, tubuh yang indah akan berubah,",
+    "keyword": "hourglass sand flowing",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, macro shot of an antique hourglass with fine golden sand flowing steadily, symbolizing the passage of time.",
+    "image": "images/video-2026-12-03_00-30-50-319Z/scene-008-1796257881011-8906.png"
+  },
+  {
+    "start": 36.438,
+    "end": 44.396553,
+    "text": "tapi akhlak yang baik akan membuat seseorang tetap dicintai dan dihormati sampai kapanpun.",
+    "keyword": "warm glowing lantern",
+    "imagePrompt": "Photorealistic live-action cinema still, natural human proportions, authentic real-world materials, physically plausible lighting, cinematic lens and depth of field, an antique brass lantern casting a warm, steady, comforting glow in a peaceful dark room.",
+    "image": "images/video-2026-12-03_00-30-50-319Z/scene-009-1796257884655-68.png"
   }
 ]
