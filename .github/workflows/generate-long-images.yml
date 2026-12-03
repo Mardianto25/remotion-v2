@@ -7,11 +7,10 @@ on:
         required: true
         type: string
       duration_minutes:
-        description: Target durasi 1-8 menit
+        description: Target durasi 1-30 menit (untuk episode gunakan durasi sesuai Season Plan)
         required: true
-        default: "5"
-        type: choice
-        options: ["1","2","3","4","5","6","7","8"]
+        default: "15"
+        type: string
       visual_style:
         description: Gaya visual
         required: true
@@ -24,7 +23,7 @@ permissions:
 jobs:
   images:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 360
     defaults:
       run:
         working-directory: horror
