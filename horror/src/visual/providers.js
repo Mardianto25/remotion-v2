@@ -4,6 +4,7 @@ import { config, ASSETS_DIR } from "../config.js";
 
 const VISUAL_STYLES = {
   "cinematic-3d": "premium cinematic 3D CGI, lifelike Indonesian characters, realistic anatomy and skin texture, physically based materials, detailed environments, dramatic volumetric lighting, Unreal Engine film quality",
+  "3d-cinematic-animation": "premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environments, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality",
   "photorealistic": "photorealistic live-action film still, natural human anatomy, authentic skin and fabric texture, real-world lens behavior, documentary-level environmental detail, cinematic color grading",
   "dark-fantasy": "dark fantasy concept art, semi-realistic characters, ancient mythic atmosphere, intricate environments, atmospheric fog, dramatic chiaroscuro, painterly realism",
   "stylized-3d": "high-end stylized 3D feature animation for mature audiences, detailed realistic materials, restrained proportions, expressive but believable faces, cinematic lighting, not childish",
