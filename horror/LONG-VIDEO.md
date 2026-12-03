@@ -9,7 +9,7 @@ Long Video memiliki dua mode produksi yang terpisah dari pipeline Shorts. Keduan
 Gunakan workflow **09 - LONG 02 | Story**:
 - `video_mode=standalone`
 - Isi `output_id` dengan ID unik berawalan `long-`, misalnya `long-kisah-keluarga`.
-- Isi topik, genre, visual style, dan target durasi 1–30 menit.
+- Isi topik, genre, visual style, dan target durasi 5, 8, 10, 12, atau 15 menit. Default yang disarankan adalah 10 menit.
 - Kosongkan `series_id`; jangan isi nomor episode.
 - AI menulis satu cerita lengkap dengan pembukaan, konflik, klimaks, dan ending tuntas.
 - Hasil akhirnya satu MP4 landscape 1920×1080, bukan beberapa file episode.
@@ -42,7 +42,7 @@ Upload default menggunakan status **PRIVATE**. Gunakan `new_video` untuk upload 
 
 ## Batasan
 
-- Standalone: target durasi 1–30 menit; audio/render memiliki toleransi hingga 30 menit 30 detik.
+- Standalone: target durasi 5, 8, 10, 12, atau 15 menit (default 10 menit); audio/render memiliki toleransi hingga 15 menit 30 detik.
 - Series / Episode: target durasi 1–8 menit per episode.
 - Output video landscape 1920×1080 (16:9); thumbnail 1280×720.
 - Long Video tidak memakai hashtag `#Shorts`.
