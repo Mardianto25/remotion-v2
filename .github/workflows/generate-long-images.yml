@@ -17,7 +17,7 @@ on:
         required: true
         default: cinematic-3d
         type: choice
-        options: [cinematic-3d, 2d-animation]
+        options: [cinematic-3d, 3d-cinematic-animation, 2d-animation]
       cloudflare_account:
         description: Pilih akun Cloudflare (pastikan secret profile sudah diatur)
         required: true
