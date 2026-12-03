@@ -1,37 +1,40 @@
 # Long Video Pipeline
 
-Jalur Long Video terpisah dari workflow Shorts. ID produksi diberi prefix format agar judul yang sama tidak membuat aset atau checkpoint tertukar:
-- Shorts: `short-<slug-judul>` untuk Season ID baru.
-- Long Video: `long-<slug-judul>` untuk Season ID dan `output_id`.
-Judul publik YouTube tetap natural dan boleh sama; `contentId` internal, folder, checkpoint, dan artifact menjadi pembeda.
+Long Video memiliki dua mode produksi yang terpisah dari pipeline Shorts. Keduanya memakai engine visual, audio, subtitle, thumbnail, SEO, renderer, dan uploader yang sama, tetapi memiliki sumber cerita yang berbeda.
 
-## Urutan workflow
+## Mode produksi
 
-**Shorts** tampil sebagai workflow 01–07, lalu **Long Video** tampil sebagai workflow 08–14 (label tahap Long Video tetap 01–07).
+### 1. Standalone — satu video utuh
 
-1. **Long Video 01 — Season Plan** (workflow 08) — opsional, untuk serial.
-2. **Long Video 02 — Story** (workflow 09) — membuat naskah Single Video atau mengambil naskah episode dari Season Plan.
-3. **Long Video 03 — Images** (workflow 10) — gambar landscape 16:9, mendukung resume.
-4. **Long Video 04 — Audio & Subtitles** (workflow 11) — narasi MP3 dan subtitle VTT.
-5. **Long Video 05 — Thumbnail & SEO** (workflow 12) — thumbnail 1280×720 dan metadata.
-6. **Long Video 06 — Render 16:9** (workflow 13) — render dan validasi MP4 1920×1080.
-7. **Long Video 07 — Upload YouTube** (workflow 14) — upload sebagai PRIVATE dan pasang thumbnail landscape.
+Gunakan workflow **09 - LONG 02 | Story**:
+- `video_mode=standalone`
+- Isi `output_id` dengan ID unik berawalan `long-`, misalnya `long-kisah-keluarga`.
+- Isi topik, genre, visual style, dan target durasi 1–30 menit.
+- Kosongkan `series_id`; jangan isi nomor episode.
+- AI menulis satu cerita lengkap dengan pembukaan, konflik, klimaks, dan ending tuntas.
+- Hasil akhirnya satu MP4 landscape 1920×1080, bukan beberapa file episode.
 
-Jalankan tahap 02–07 secara manual sesuai urutan. Gunakan `output_id` yang sama. Setiap tahap menyimpan checkpoint ke Git dan artifact Actions.
+### 2. Series / Episode — cerita bersambung
 
-## Single Video
+1. Jalankan workflow **08 - LONG 01 | Season Plan**. Season ID otomatis diawali `long-`.
+2. Season Plan saat ini mendukung 4, 6, 8, 10, atau 12 episode dengan target durasi 1–8 menit per episode.
+3. Jalankan workflow **09 - LONG 02 | Story** dengan `video_mode=series_episode`, `series_id`, dan `episode_number`.
+4. Isi `output_id` dengan pola `<series-id>-episode-XX`, misalnya `long-kisah-keluarga-episode-01`. Kosongkan `topic`.
+5. Setiap episode memiliki naskah dan MP4 sendiri. Episode non-finale dapat memakai cliffhanger; episode finale menyelesaikan konflik utama.
 
-Pada workflow 09:
-- Isi `output_id` dengan ID yang diawali `long-`, misalnya `long-kisah-keluarga`.
-- Isi topik, genre, durasi 1–8 menit, dan visual style.
-- Kosongkan `series_id`.
+## Tahap produksi bersama
 
-## Series / Episode
+Jalankan tahap berikut dengan `output_id` yang sama. Untuk tahap 03–07, masukkan kembali durasi yang sama seperti tahap Story.
 
-1. Jalankan workflow 08. Season ID otomatis diawali `long-`; ambil ID dari log workflow.
-2. Jalankan workflow 09 dengan `series_id` dan nomor episode.
-3. Isi `output_id` dengan pola `<series-id>-episode-XX`, misalnya `long-kisah-keluarga-episode-01`. Jangan isi topik.
-4. Jalankan workflow 10–14 dengan `output_id` yang sama dan visual style yang sama seperti tahap 09.
+1. **08 — Season Plan** (opsional, hanya untuk Series / Episode).
+2. **09 — Story** (pilih Standalone atau Series / Episode).
+3. **10 — Images** — generate gambar landscape 16:9 dan mendukung resume.
+4. **11 — Audio & Subtitles** — generate narasi MP3 dan subtitle VTT. Narasi panjang otomatis dipecah menjadi beberapa bagian TTS lalu digabungkan.
+5. **12 — Thumbnail & SEO** — thumbnail 1280×720 dan metadata video panjang.
+6. **13 — Render 16:9** — satu file MP4 1920×1080.
+7. **14 — Upload YouTube** — upload sebagai PRIVATE dan pasang thumbnail landscape.
+
+Setiap tahap menyimpan checkpoint ke Git dan artifact GitHub Actions. Shorts tetap menggunakan workflow dan foldernya sendiri.
 
 ## Upload YouTube
 
@@ -39,7 +42,8 @@ Upload default menggunakan status **PRIVATE**. Gunakan `new_video` untuk upload 
 
 ## Batasan
 
-- Durasi target 1–8 menit; audio maksimal 8 menit 30 detik.
-- Output landscape 1920×1080 (16:9), thumbnail 1280×720.
+- Standalone: target durasi 1–30 menit; audio/render memiliki toleransi hingga 30 menit 30 detik.
+- Series / Episode: target durasi 1–8 menit per episode.
+- Output video landscape 1920×1080 (16:9); thumbnail 1280×720.
 - Long Video tidak memakai hashtag `#Shorts`.
-- Folder dan data Long Video terpisah dari Shorts.
+- Data, aset, checkpoint, dan output Long Video terpisah dari Shorts.
