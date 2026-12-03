@@ -30,7 +30,7 @@ function comparisonLabels(topic, title) {
   const source = String(topic || "") + " " + String(title || "");
   const match = source.match(/(.+?)\\s+(?:vs\\.?|versus|atau|dibandingkan)\\s+(.+)/i);
   if (!match) return ["PILIHAN 1", "PILIHAN 2"];
-  const clean = value => value.trim().split(/[|,:;.!?]/)[0].replace(/^(perbandingan|pilih|mana)\\s+/i, "").slice(0, 18).toUpperCase();
+  const clean = value => value.trim().split(/[|,:;.!?]/)[0].replace(/^(perbandingan|pilih|mana)\s+/i, "").slice(0, 18).toUpperCase();
   return [clean(match[1]), clean(match[2])];
 }
 function makeComparisonLabels(width, height, labels) {
