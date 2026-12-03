@@ -7,7 +7,7 @@ on:
         required: true
         type: string
       duration_minutes:
-        description: Standalone: 5, 8, 10, 12, 15 menit; Episode: 1-8 menit sesuai Season Plan.
+        description: Standalone: 10, 12, 15 menit; Episode: 1-8 menit sesuai Season Plan.
         required: true
         default: "10"
         type: string
@@ -88,7 +88,7 @@ jobs:
             test -s "$STORY_FILE"
             ARGS+=(--story-file "$STORY_FILE")
           else
-            if ! [[ "$DURATION" =~ ^(5|8|10|12|15)$ ]]; then echo "Standalone hanya mendukung 5, 8, 10, 12, atau 15 menit"; exit 1; fi
+            if ! [[ "$DURATION" =~ ^(10|12|15)$ ]]; then echo "Standalone hanya mendukung 10, 12, atau 15 menit"; exit 1; fi
             test -n "$TOPIC" || { echo "topic wajib diisi untuk Single Video"; exit 1; }
             ARGS+=(--topic "$TOPIC")
           fi
