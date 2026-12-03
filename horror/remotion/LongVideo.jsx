@@ -40,14 +40,9 @@ const Scene = ({ scene }) => {
   const scale = interpolate(progress, [0, 1], [1.02, 1.09]);
   const direction = Number(scene.id || 0) % 2 === 0 ? 1 : -1;
   const x = interpolate(progress, [0, 1], [0, direction * 24]);
-  const titleProgress = spring({ frame, fps: useVideoConfig().fps, config: { damping: 18, stiffness: 120, mass: 0.7 } });
-  const titleY = interpolate(titleProgress, [0, 1], [24, 0]);
-  const titleOpacity = interpolate(titleProgress, [0, 1], [0, 1]);
-  const heading = String(scene.heading || "").trim();
   return <AbsoluteFill style={{ backgroundColor: "#080808", overflow: "hidden" }}>
     <Img src={staticFile(generatedLongStory.assetPrefix + "/assets/" + scene.fileName)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: "scale(" + scale + ") translateX(" + x + "px)" }} />
     <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,.42), transparent 42%, transparent 70%, rgba(0,0,0,.38))" }} />
-    {heading ? <div style={{ position: "absolute", top: 72, left: 72, maxWidth: "78%", opacity: titleOpacity, transform: "translateY(" + titleY + "px)", padding: "16px 24px", borderLeft: "6px solid #f5b942", background: "rgba(8,12,18,.66)", color: "#fff", fontSize: 34, fontWeight: 850, letterSpacing: 0.4, lineHeight: 1.18, textShadow: "0 3px 12px rgba(0,0,0,.7)" }}>{heading}</div> : null}
     <div style={{ position: "absolute", top: 0, left: 0, height: 6, width: (progress * 100) + "%", background: "#f5b942", opacity: 0.9 }} />
   </AbsoluteFill>;
 };
