@@ -18,11 +18,11 @@ on:
         default: "15"
         type: string
       topic:
-        description: Topik untuk Single Video (kosongkan jika memakai story_file)
+        description: Topik wajib untuk mode standalone
         required: false
         type: string
       series_id:
-        description: Isi untuk mode Episode dari Long Season Plan
+        description: Season ID wajib untuk mode series_episode
         required: false
         type: string
       episode_number:
@@ -84,6 +84,7 @@ jobs:
           fi
           if [ "$VIDEO_MODE" = "series_episode" ]; then
             test -n "$SERIES_ID" || { echo "series_id wajib untuk mode series_episode"; exit 1; }
+            if [ "$DURATION" -gt 8 ]; then echo "Episode serial saat ini dibatasi 1-8 menit sesuai Season Plan"; exit 1; fi
             test -z "$TOPIC" || { echo "topic harus kosong untuk mode series_episode"; exit 1; }
             EP=$(printf "%02d" "$EPISODE_NUMBER")
             EXPECTED_ID="$SERIES_ID-episode-$EP"
