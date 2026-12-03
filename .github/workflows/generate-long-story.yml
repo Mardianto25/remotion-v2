@@ -1,4 +1,5 @@
 name: 09 - LONG 02 | Story
+# Workflow metadata refresh
 on:
   workflow_dispatch:
     inputs:
