@@ -11,7 +11,7 @@ import { ROOT, LONG_PUBLIC_DIR, LONG_DATA_DIR, LONG_OUT_DIR } from "../src/confi
 
 const [stage, ...args] = process.argv.slice(2);
 const arg = (name, fallback = "") => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] || fallback : fallback; };
-const durationMinutes = Number(arg("--duration", "5"));
+const durationMinutes = Number(arg("--duration", "10"));
 if (!Number.isFinite(durationMinutes) || durationMinutes < 1 || durationMinutes > 15) throw new Error("--duration harus 1 sampai 15 menit.");
 const storyFile = arg("--story-file");
 const topic = arg("--topic");
