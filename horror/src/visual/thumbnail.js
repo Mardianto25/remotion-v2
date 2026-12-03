@@ -39,6 +39,7 @@ function makeComparisonLabels(width, height, labels) {
   const leftWidth = Math.min(390, Math.max(140, left.length * 21 + pad * 2));
   const rightWidth = Math.min(390, Math.max(140, right.length * 21 + pad * 2));
   return Buffer.from('<svg width="' + width + '" height="' + height + '" xmlns="http://www.w3.org/2000/svg">' +
+    '<rect x="' + (width / 2 - 3) + '" y="0" width="6" height="' + height + '" fill="#fff" fill-opacity=".9"/>' +
     '<rect x="32" y="' + y + '" width="' + leftWidth + '" height="' + h + '" rx="12" fill="#111" fill-opacity=".82"/>' +
     '<text x="' + (32 + leftWidth / 2) + '" y="' + (y + 35) + '" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="' + fontSize + '" font-weight="900">' + escapeXml(left) + '</text>' +
     '<rect x="' + (width - rightWidth - 32) + '" y="' + y + '" width="' + rightWidth + '" height="' + h + '" rx="12" fill="#111" fill-opacity=".82"/>' +
