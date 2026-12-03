@@ -26,6 +26,25 @@ async function generateBackground(prompt) {
   }
   return Buffer.from(await response.arrayBuffer());
 }
+function comparisonLabels(topic, title) {
+  const source = String(topic || "") + " " + String(title || "");
+  const match = source.match(/(.+?)\\s+(?:vs\\.?|versus|atau|dibandingkan)\\s+(.+)/i);
+  if (!match) return ["PILIHAN 1", "PILIHAN 2"];
+  const clean = value => value.trim().split(/[|,:;.!?]/)[0].replace(/^(perbandingan|pilih|mana)\\s+/i, "").slice(0, 18).toUpperCase();
+  return [clean(match[1]), clean(match[2])];
+}
+function makeComparisonLabels(width, height, labels) {
+  const fontSize = 28, y = 54, h = 52, pad = 18;
+  const left = String(labels[0]).slice(0, 18), right = String(labels[1]).slice(0, 18);
+  const leftWidth = Math.min(390, Math.max(140, left.length * 21 + pad * 2));
+  const rightWidth = Math.min(390, Math.max(140, right.length * 21 + pad * 2));
+  return Buffer.from('<svg width="' + width + '" height="' + height + '" xmlns="http://www.w3.org/2000/svg">' +
+    '<rect x="32" y="' + y + '" width="' + leftWidth + '" height="' + h + '" rx="12" fill="#111" fill-opacity=".82"/>' +
+    '<text x="' + (32 + leftWidth / 2) + '" y="' + (y + 35) + '" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="' + fontSize + '" font-weight="900">' + escapeXml(left) + '</text>' +
+    '<rect x="' + (width - rightWidth - 32) + '" y="' + y + '" width="' + rightWidth + '" height="' + h + '" rx="12" fill="#111" fill-opacity=".82"/>' +
+    '<text x="' + (width - rightWidth / 2 - 32) + '" y="' + (y + 35) + '" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="' + fontSize + '" font-weight="900">' + escapeXml(right) + '</text>' +
+    '</svg>');
+}
 function makeOverlay(width, height, text, episodeNumber, labelOverride = "") {
   const isLandscape = width > height;
   const maxChars = isLandscape ? 24 : 18;
@@ -137,8 +156,10 @@ export async function generateLongThumbnail(story, seo, topic, outputDir) {
   const buffer = await generateBackground(prompt);
   const label = String(seo.thumbnailText || story.title || topic).trim().split(/\s+/).slice(0, 6).join(" ").slice(0, 48);
   const outputPath = path.join(outputDir, "youtube-thumbnail.jpg");
+  const overlays = [{ input: makeOverlay(1280, 720, label, story.episodeNumber, story.episodeNumber ? "" : "VIDEO") }];
+  if (comparisonTopic) overlays.push({ input: makeComparisonLabels(1280, 720, comparisonLabels(topic, story.title)) });
   await sharp(buffer).resize(1280, 720, { fit: "cover", position: "attention" })
-    .composite([{ input: makeOverlay(1280, 720, label, story.episodeNumber, story.episodeNumber ? "" : "VIDEO") }])
+    .composite(overlays)
     .jpeg({ quality: 92, mozjpeg: true }).toFile(outputPath);
   const metadataPath = path.join(outputDir, "youtube-metadata.json");
   await fs.writeFile(metadataPath, JSON.stringify({
