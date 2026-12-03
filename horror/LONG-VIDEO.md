@@ -23,7 +23,7 @@ Jalankan tahap 02–07 secara manual sesuai urutan. Gunakan `output_id` yang sam
 
 Pada workflow 09:
 - Isi `output_id` dengan ID yang diawali `long-`, misalnya `long-kisah-keluarga`.
-- Isi topik, genre, durasi 1–8 menit, dan visual style.
+- Isi topik, genre, durasi 5, 8, 10, 12, atau 15 menit, dan visual style. Default 10 menit; maksimum 15 menit.
 - Kosongkan `series_id`.
 
 ## Series / Episode
@@ -39,7 +39,7 @@ Upload default menggunakan status **PRIVATE**. Gunakan `new_video` untuk upload 
 
 ## Batasan
 
-- Durasi target 1–8 menit; audio maksimal 8 menit 30 detik.
+- Standalone: 5, 8, 10, 12, atau 15 menit (default 10); episode serial: 1–8 menit sesuai Season Plan. Audio maksimal 15 menit 30 detik.
 - Output landscape 1920×1080 (16:9), thumbnail 1280×720.
 - Long Video tidak memakai hashtag `#Shorts`.
 - Folder dan data Long Video terpisah dari Shorts.
