@@ -1,4 +1,5 @@
 name: 13 - LONG 06 | Render 16:9
+# Workflow metadata refresh
 on:
   workflow_dispatch:
     inputs:
