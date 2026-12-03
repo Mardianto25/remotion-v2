@@ -7,7 +7,7 @@ on:
         required: true
         type: string
       duration_minutes:
-        description: Standalone: 5, 8, 10, 12, 15 menit; Episode: 1-8 menit.
+        description: Standalone: 10, 12, 15 menit; Episode: 1-8 menit.
         required: true
         default: "10"
         type: string
@@ -54,7 +54,7 @@ jobs:
           H=$(ffprobe -v error -select_streams v:0 -show_entries stream=height -of csv=s=x:p=0 "$VIDEO")
           D=$(ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 "$VIDEO")
           test "$W" -eq 1920 && test "$H" -eq 1080
-          awk -v d="$D" 'BEGIN { if (d > 510.5) exit 1 }'
+          awk -v d="$D" 'BEGIN { if (d > 930.5) exit 1 }'
           echo "Output valid: ${W}x${H}, ${D}s"
       - name: Persist Long Video checkpoint
         if: always()
