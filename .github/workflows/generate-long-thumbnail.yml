@@ -1,4 +1,5 @@
 name: 12 - LONG 05 | Thumbnail & SEO
+# Workflow metadata refresh
 on:
   workflow_dispatch:
     inputs:
