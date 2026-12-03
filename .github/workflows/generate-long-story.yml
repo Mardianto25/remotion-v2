@@ -13,9 +13,9 @@ on:
         type: choice
         options: [standalone, series_episode]
       duration_minutes:
-        description: Target durasi 1-30 menit (episode harus sesuai Season Plan)
+        description: Standalone: 5, 8, 10, 12 atau 15 menit. Episode: 1-8 menit sesuai Season Plan.
         required: true
-        default: "15"
+        default: "10"
         type: string
       topic:
         description: Topik wajib untuk mode standalone
@@ -79,8 +79,8 @@ jobs:
           DURATION: ${{ inputs.duration_minutes }}
         run: |
           ARGS=(story --output-id "$OUTPUT_ID" --duration "$DURATION")
-          if ! [[ "$DURATION" =~ ^([1-9]|[12][0-9]|30)$ ]]; then
-            echo "duration_minutes harus angka 1 sampai 30"; exit 1
+          if ! [[ "$DURATION" =~ ^([1-9]|1[0-5])$ ]]; then
+            echo "duration_minutes harus angka 1 sampai 15"; exit 1
           fi
           if [ "$VIDEO_MODE" = "series_episode" ]; then
             test -n "$SERIES_ID" || { echo "series_id wajib untuk mode series_episode"; exit 1; }
@@ -94,6 +94,7 @@ jobs:
             test -s "$STORY_FILE"
             ARGS+=(--story-file "$STORY_FILE")
           elif [ "$VIDEO_MODE" = "standalone" ]; then
+            if ! [[ "$DURATION" =~ ^(5|8|10|12|15)$ ]]; then echo "Standalone hanya mendukung 5, 8, 10, 12, atau 15 menit"; exit 1; fi
             test -z "$SERIES_ID" || { echo "series_id harus kosong untuk mode standalone"; exit 1; }
             test -n "$TOPIC" || { echo "topic wajib diisi untuk mode standalone"; exit 1; }
             ARGS+=(--topic "$TOPIC")
