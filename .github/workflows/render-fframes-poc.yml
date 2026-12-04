@@ -184,10 +184,10 @@ jobs:
 
                   let left_leg = scene.add_to(root, Node::group().at(-0.2, 1.12, 0.0));
                   scene.add_to(left_leg, Node::mesh(
-                      Geometry::rounded_box(0.23, 0.72, 0.25, 0.07, 3), trousers,
+                      Geometry::rounded_box(0.23, 0.72, 0.25, 0.07, 3), trousers.clone(),
                   ).at(0.0, -0.36, 0.0));
                   scene.add_to(left_leg, Node::mesh(
-                      Geometry::rounded_box(0.27, 0.14, 0.42, 0.05, 3), shoes,
+                      Geometry::rounded_box(0.27, 0.14, 0.42, 0.05, 3), shoes.clone(),
                   ).at(0.0, -0.73, 0.09));
 
                   let right_leg = scene.add_to(root, Node::group().at(0.2, 1.12, 0.0));
@@ -203,7 +203,7 @@ jobs:
                       Geometry::rounded_box(0.2, 0.72, 0.22, 0.07, 3), coat.clone(),
                   ).at(0.0, -0.34, 0.0));
                   scene.add_to(left_arm, Node::mesh(
-                      Geometry::sphere(0.105, 16, 12), skin,
+                      Geometry::sphere(0.105, 16, 12), skin.clone(),
                   ).at(0.0, -0.72, 0.0));
 
                   let right_arm = scene.add_to(root, Node::group().at(0.43, 1.88, 0.0));
@@ -282,8 +282,6 @@ jobs:
                       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
                           <image href={image.href()} x="0" y="0" width="1080" height="1920" />
                           <rect x="52" y="1450" width="976" height="300" rx="28" fill="#050914" opacity="0.34" />
-                          <text x="72" y="1530" fill="#dbeafe" font-size="40" font-family="sans-serif">SEBUAH LANGKAH DI TENGAH HUJAN</text>
-                          <text x="72" y="1600" fill="#93c5fd" font-size="28" font-family="sans-serif">3D CINEMATIC • NARRATIVE MOTION TEST</text>
                       </svg>
                   )
               }
