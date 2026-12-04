@@ -122,6 +122,7 @@ jobs:
           use fframes::three_d::*;
 
           include_media_dir!(pub struct FframesPocMedia, "media");
+          pub type FframesPocProjectMedia = FframesPocMedia;
           pub const WIDTH: usize = 1080;
           pub const HEIGHT: usize = 1920;
           const RENDER_WIDTH: u32 = 540;
@@ -137,6 +138,9 @@ jobs:
               right_arm: NodeId,
               rain: NodeId,
           }
+
+          // Keep the names expected by the generated fframes binary entrypoint.
+          pub type FframesPocProjectVideo = FframesPocVideo;
 
           impl FframesPocVideo {
               pub fn new(_media: &FframesPocMedia, _title: &str) -> Self {
