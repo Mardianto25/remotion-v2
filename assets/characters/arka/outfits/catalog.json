@@ -1,0 +1,5 @@
+{
+  "character": "Arka",
+  "outfits": ["casual_hoodie", "home_tshirt", "sleepwear", "cooking_apron", "cleaning", "office_formal", "office_smart_casual", "meeting_blazer", "travel_jacket", "rain_jacket", "sportswear", "worship_simple"],
+  "note": "Wardrobe slots; separate garment meshes/material variants still need to be modeled."
+}
