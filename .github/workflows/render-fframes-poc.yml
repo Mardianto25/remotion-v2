@@ -40,22 +40,19 @@ jobs:
       - name: Install Rust toolchain
         uses: dtolnay/rust-toolchain@stable
 
-      - name: Cache Cargo
-        uses: Swatinem/rust-cache@v2
-
       - name: Install fframes CLI
         run: cargo install --locked cargo-fframes
 
       - name: Generate portrait video project
         run: |
-          cargo fframes new fframes-poc \
+          cargo fframes new fframes-poc-project \
             --template single-scene \
             --format portrait \
             --fps 30 \
             --title "${{ inputs.title || 'Satu langkah kecil' }}"
 
       - name: Set test duration to 10 seconds
-        working-directory: fframes-poc
+        working-directory: fframes-poc-project
         run: |
           python3 - <<'PY'
           from pathlib import Path
@@ -78,11 +75,11 @@ jobs:
           PY
 
       - name: Render MP4
-        working-directory: fframes-poc
+        working-directory: fframes-poc-project
         run: cargo run --release -- render
 
       - name: Verify output
-        working-directory: fframes-poc
+        working-directory: fframes-poc-project
         run: |
           test -s out.mp4
           ffprobe -v error -show_entries format=duration:stream=width,height,codec_name \
@@ -92,6 +89,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: fframes-10s-poc
-          path: fframes-poc/out.mp4
+          path: fframes-poc-project/out.mp4
           if-no-files-found: error
           retention-days: 7
