@@ -100,6 +100,102 @@ jobs:
           path.write_text(source)
           PY
 
+      - name: Add narrative motion scene (rainy night walk)
+        working-directory: fframes-poc-project
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          path = Path("src/lib.rs")
+          source = path.read_text()
+
+          anchor = "        let (cx, cy) = (WIDTH as f32 / 2., HEIGHT as f32 / 2.);"
+          motion = """        // Narrative motion: a lone person walks through a rainy city at night.
+                  // All movement is sampled from the same 10-second video timeline.
+                  let walk = frame.animate(&fframes::timeline!(
+                      at 0.0 => 10.0,
+                      animate Transform::translate(-420.0, 24.0) => Transform::translate(420.0, 0.0),
+                      Easing::Linear
+                  ));
+                  let rain = frame.animate(&fframes::timeline!(
+                      at 0.0 => 10.0,
+                      animate Transform::translate(0.0, -180.0) => Transform::translate(0.0, 420.0),
+                      Easing::Linear
+                  ));
+                  let camera = frame.animate(&fframes::timeline!(
+                      at 0.0 => 10.0,
+                      animate Transform::translate(0.0, 0.0) => Transform::translate(-48.0, 0.0),
+                      Easing::EaseInOut
+                  ));
+                  let body_bob = frame.animate(&fframes::timeline!(
+                      at 0.0 => 0.5, animate 0.0_f32 => -12.0, Easing::EaseInOut,
+                      at 0.5 => 1.0, animate -12.0_f32 => 0.0, Easing::EaseInOut,
+                      at 1.0 => 1.5, animate 0.0_f32 => -12.0, Easing::EaseInOut,
+                      at 1.5 => 2.0, animate -12.0_f32 => 0.0, Easing::EaseInOut,
+                      at 2.0 => 2.5, animate 0.0_f32 => -12.0, Easing::EaseInOut,
+                      at 2.5 => 3.0, animate -12.0_f32 => 0.0, Easing::EaseInOut,
+                      at 3.0 => 3.5, animate 0.0_f32 => -12.0, Easing::EaseInOut,
+                      at 3.5 => 4.0, animate -12.0_f32 => 0.0, Easing::EaseInOut,
+                      at 4.0 => 4.5, animate 0.0_f32 => -12.0, Easing::EaseInOut,
+                      at 4.5 => 5.0, animate -12.0_f32 => 0.0, Easing::EaseInOut,
+                      at 5.0 => 5.5, animate 0.0_f32 => -12.0, Easing::EaseInOut,
+                      at 5.5 => 6.0, animate -12.0_f32 => 0.0, Easing::EaseInOut,
+                      at 6.0 => 6.5, animate 0.0_f32 => -12.0, Easing::EaseInOut,
+                      at 6.5 => 7.0, animate -12.0_f32 => 0.0, Easing::EaseInOut,
+                      at 7.0 => 7.5, animate 0.0_f32 => -12.0, Easing::EaseInOut,
+                      at 7.5 => 8.0, animate -12.0_f32 => 0.0, Easing::EaseInOut,
+                      at 8.0 => 8.5, animate 0.0_f32 => -12.0, Easing::EaseInOut,
+                      at 8.5 => 9.0, animate -12.0_f32 => 0.0, Easing::EaseInOut,
+                      at 9.0 => 9.5, animate 0.0_f32 => -12.0, Easing::EaseInOut,
+                      at 9.5 => 10.0, animate -12.0_f32 => 0.0, Easing::EaseInOut
+                  ));
+
+          """
+          if anchor not in source:
+              raise SystemExit("Could not find render-frame insertion point")
+          source = source.replace(anchor, motion + anchor, 1)
+
+          background = '                <rect width={WIDTH} height={HEIGHT} fill="#f8fafc" />'
+          scene = '''                <rect width={WIDTH} height={HEIGHT} fill="#080f20" />
+                          <circle cx={WIDTH as f32 * 0.72} cy={HEIGHT as f32 * 0.28} r={520. * UNIT} fill="#172a48" />
+                          <g transform={camera}>
+                              <path d="M0 1120 L1080 980 L1080 1920 L0 1920 Z" fill="#111827" />
+                              <path d="M0 1470 L1080 1370" stroke="#334155" stroke-width={8. * UNIT} />
+                              <g fill="#17243a">
+                                  <rect x="20" y="520" width="210" height="780" />
+                                  <rect x="270" y="390" width="250" height="900" />
+                                  <rect x="560" y="610" width="190" height="700" />
+                                  <rect x="790" y="450" width="270" height="850" />
+                              </g>
+                              <g fill="#fbbf24" opacity="0.55">
+                                  <rect x="60" y="590" width="22" height="42" /><rect x="120" y="680" width="22" height="42" />
+                                  <rect x="320" y="470" width="24" height="44" /><rect x="420" y="570" width="24" height="44" />
+                                  <rect x="840" y="540" width="24" height="44" /><rect x="940" y="650" width="24" height="44" />
+                              </g>
+                          </g>
+                          <g transform={rain} opacity="0.72" stroke="#93c5fd" stroke-width={3. * UNIT} stroke-linecap="round">
+                              <path d="M90 80 l-70 180 M230 20 l-70 180 M370 120 l-70 180 M510 30 l-70 180 M650 90 l-70 180 M790 10 l-70 180 M930 110 l-70 180 M1060 30 l-70 180" />
+                              <path d="M170 560 l-70 180 M310 500 l-70 180 M450 620 l-70 180 M590 520 l-70 180 M730 580 l-70 180 M870 510 l-70 180 M1010 630 l-70 180" />
+                              <path d="M80 1080 l-70 180 M250 1010 l-70 180 M420 1120 l-70 180 M590 1030 l-70 180 M760 1110 l-70 180 M930 1020 l-70 180" />
+                          </g>
+                          <g transform={walk}>
+                              <g transform={Transform::translate(0.0, body_bob)}>
+                                  <circle cx={WIDTH as f32 / 2.} cy={HEIGHT as f32 * 0.49} r={58. * UNIT} fill="#05070d" />
+                                  <path d="M486 1240 Q540 1150 594 1240 L630 1530 L450 1530 Z" fill="#05070d" />
+                                  <path d="M485 1280 L420 1510 L390 1500 L440 1260 Z" fill="#05070d" />
+                                  <path d="M595 1280 L660 1500 L690 1490 L640 1260 Z" fill="#05070d" />
+                                  <path d="M485 1510 L460 1780 L420 1780 L440 1500 Z" fill="#05070d" />
+                                  <path d="M595 1510 L620 1780 L660 1780 L640 1500 Z" fill="#05070d" />
+                                  <path d="M435 1780 L400 1800 L470 1800 L480 1780 Z M610 1780 L600 1800 L680 1800 L655 1780 Z" fill="#02040a" />
+                              </g>
+                          </g>
+                          <rect y={HEIGHT as f32 * 0.83} width={WIDTH} height={HEIGHT as f32 * 0.17} fill="#050914" opacity="0.58" />'''
+          if background not in source:
+              raise SystemExit("Could not find generated background insertion point")
+          source = source.replace(background, scene, 1)
+          path.write_text(source)
+          PY
+
       - name: Render MP4 (CPU backend)
         working-directory: fframes-poc-project
         run: cargo run --release -- render
