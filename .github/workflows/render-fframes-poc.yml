@@ -51,6 +51,22 @@ jobs:
             --fps 30 \
             --title "${{ inputs.title || 'Satu langkah kecil' }}"
 
+      - name: Configure portable FFmpeg build
+        working-directory: fframes-poc-project
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          path = Path("Cargo.toml")
+          source = path.read_text()
+          old = 'features = ["h264", "libav-agree-gpl"]'
+          new = 'features = ["h264", "libav-agree-gpl", "build-portable"]'
+
+          if old not in source:
+              raise SystemExit("Expected fframes codec feature declaration was not found")
+          path.write_text(source.replace(old, new, 1))
+          PY
+
       - name: Set test duration to 10 seconds
         working-directory: fframes-poc-project
         run: |
