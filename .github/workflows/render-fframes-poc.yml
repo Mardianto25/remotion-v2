@@ -170,11 +170,11 @@ jobs:
                   // Torso and head: stylized but modeled from real 3D meshes.
                   scene.add_to(root, Node::mesh(
                       Geometry::rounded_box(0.72, 0.92, 0.38, 0.12, 4),
-                      coat,
+                      coat.clone(),
                   ).at(0.0, 1.55, 0.0));
                   scene.add_to(root, Node::mesh(
                       Geometry::sphere(0.25, 24, 16),
-                      skin,
+                      skin.clone(),
                   ).at(0.0, 2.22, 0.015));
                   // Hood and hair silhouette.
                   scene.add_to(root, Node::mesh(
@@ -200,7 +200,7 @@ jobs:
 
                   let left_arm = scene.add_to(root, Node::group().at(-0.43, 1.88, 0.0));
                   scene.add_to(left_arm, Node::mesh(
-                      Geometry::rounded_box(0.2, 0.72, 0.22, 0.07, 3), coat,
+                      Geometry::rounded_box(0.2, 0.72, 0.22, 0.07, 3), coat.clone(),
                   ).at(0.0, -0.34, 0.0));
                   scene.add_to(left_arm, Node::mesh(
                       Geometry::sphere(0.105, 16, 12), skin,
