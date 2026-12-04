@@ -35,7 +35,9 @@ jobs:
           sudo apt-get install -y \
             yasm nasm ffmpeg libx264-dev libx265-dev libopus-dev \
             libclang-dev clang ninja-build libvpx-dev libasound2-dev \
-            libvulkan1 mesa-vulkan-drivers libfreetype-dev libfontconfig1-dev
+            libvulkan1 libvulkan-dev mesa-vulkan-drivers vulkan-tools xvfb \
+            libx11-dev libxrandr-dev libxinerama-dev libxcursor-dev \
+            libfreetype-dev libfontconfig1-dev
 
       - name: Install Rust toolchain
         uses: dtolnay/rust-toolchain@stable
@@ -99,9 +101,18 @@ jobs:
           path.write_text(source)
           PY
 
-      - name: Render MP4
+      - name: Inspect Vulkan runtime
+        run: |
+          echo "Vulkan loader and driver diagnostics"
+          vulkaninfo --summary || true
+          echo "Available Vulkan instance extensions"
+          vulkaninfo 2>/dev/null | sed -n '/Instance Extensions:/,/Layers:/p' | head -80 || true
+
+      - name: Render MP4 (headless X server)
         working-directory: fframes-poc-project
-        run: cargo run --release -- render
+        env:
+          VK_ICD_FILENAMES: /usr/share/vulkan/icd.d/lvp_icd.x86_64.json
+        run: xvfb-run -a -s "-screen 0 1280x720x24" cargo run --release -- render
 
       - name: Verify output
         working-directory: fframes-poc-project
