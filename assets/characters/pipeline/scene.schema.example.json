@@ -1,0 +1,26 @@
+{
+  "sceneId": "ep001_scene01",
+  "fps": 30,
+  "resolution": [1080, 1920],
+  "durationSeconds": 10,
+  "characters": [
+    {
+      "id": "arka",
+      "asset": "assets/characters/arka/3d-model/arka.glb",
+      "outfit": "casual_hoodie",
+      "animation": "idle",
+      "expression": "neutral",
+      "transform": {"position": [0, 0, 0], "rotation": [0, 0, 0], "scale": 1}
+    },
+    {
+      "id": "alina",
+      "asset": "assets/characters/alina/3d-model/alina.glb",
+      "outfit": "campus_navy",
+      "animation": "idle",
+      "expression": "neutral",
+      "transform": {"position": [1, 0, 0], "rotation": [0, 0, 0], "scale": 1}
+    }
+  ],
+  "camera": {"type": "perspective", "lens": 50, "movement": "static"},
+  "lighting": "cinematic_soft_key_fill_rim"
+}
