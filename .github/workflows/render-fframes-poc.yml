@@ -1,6 +1,12 @@
 name: Render fframes 10s POC
 
 on:
+  push:
+    branches:
+      - experiment/fframes-10s-poc
+    paths:
+      - ".github/workflows/render-fframes-poc.yml"
+      - "fframes-poc/**"
   workflow_dispatch:
     inputs:
       title:
@@ -46,7 +52,7 @@ jobs:
             --template single-scene \
             --format portrait \
             --fps 30 \
-            --title "${{ inputs.title }}"
+            --title "${{ inputs.title || 'Satu langkah kecil' }}"
 
       - name: Set test duration to 10 seconds
         working-directory: fframes-poc
