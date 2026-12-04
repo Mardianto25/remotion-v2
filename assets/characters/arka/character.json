@@ -1,0 +1,21 @@
+{
+  "name": "Arka",
+  "age": 24,
+  "role": "Karyawan (Analis Data)",
+  "height_cm": 175,
+  "weight_kg": 68,
+  "personality": ["cerdas", "pekerja keras", "bertanggung jawab", "penyayang"],
+  "style": "cinematic stylized realism",
+  "hair": "black wavy medium-length hair",
+  "outfit": "navy zip hoodie, white crew-neck shirt, charcoal trousers, white sneakers",
+  "palette": {
+    "navy": "#17263F",
+    "shirt": "#E9E8E5",
+    "trousers": "#343943",
+    "hair": "#17151A",
+    "skin": "#D9A47F",
+    "shoe": "#E9E9E7"
+  },
+  "accessories": ["wristwatch", "backpack", "headphones", "ID card"],
+  "dimensions_m": {"height": 1.75}
+}
