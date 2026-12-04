@@ -1,0 +1,91 @@
+name: Render fframes 10s POC
+
+on:
+  workflow_dispatch:
+    inputs:
+      title:
+        description: "Text displayed in the test video"
+        required: true
+        default: "Satu langkah kecil"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fframes-10s-poc
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Linux rendering dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            yasm nasm ffmpeg libx264-dev libx265-dev libopus-dev \
+            libclang-dev clang ninja-build libvpx-dev libasound2-dev \
+            libvulkan1 mesa-vulkan-drivers
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Cargo
+        uses: Swatinem/rust-cache@v2
+
+      - name: Install fframes CLI
+        run: cargo install --locked cargo-fframes
+
+      - name: Generate portrait video project
+        run: |
+          cargo fframes new fframes-poc \
+            --template single-scene \
+            --format portrait \
+            --fps 30 \
+            --title "${{ inputs.title }}"
+
+      - name: Set test duration to 10 seconds
+        working-directory: fframes-poc
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          path = Path("src/lib.rs")
+          source = path.read_text()
+
+          replacements = {
+              "Duration::Seconds(6.0)": "Duration::Seconds(10.0)",
+              "at 5.4 => 5.9": "at 9.4 => 9.9",
+              "at 0.0 => 6.0": "at 0.0 => 10.0",
+          }
+
+          for old, new in replacements.items():
+              if old not in source:
+                  raise SystemExit(f"Expected template fragment not found: {old}")
+              source = source.replace(old, new, 1)
+
+          path.write_text(source)
+          PY
+
+      - name: Render MP4
+        working-directory: fframes-poc
+        run: cargo run --release -- render
+
+      - name: Verify output
+        working-directory: fframes-poc
+        run: |
+          test -s out.mp4
+          ffprobe -v error -show_entries format=duration:stream=width,height,codec_name \
+            -of default=noprint_wrappers=1 out.mp4
+
+      - name: Upload rendered video artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: fframes-10s-poc
+          path: fframes-poc/out.mp4
+          if-no-files-found: error
+          retention-days: 7
