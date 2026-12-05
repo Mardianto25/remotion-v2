@@ -1,374 +1,400 @@
 export const generatedLongStory = {
-  "assetPrefix": "long-video/long-menikah-muda",
-  "sfxPrefix": "long-video/long-menikah-muda/sfx",
-  "title": "Menikah Muda atau Mapan Dulu? Ini Jawaban Realistisnya",
-  "description": "Menikah muda mumpung ada tenaga dan waktu, atau kerja keras sampai mapan dulu baru berani melangkah? Kita bedah perbandingan biaya nyata, risiko tersembunyi, dan faktor penentu kebahagiaan rumah tangga.",
-  "disclaimer": "Video ini ditujukan untuk tujuan edukasi dan pertimbangan finansial serta kesiapan mental secara umum, bukan pengganti konseling pernikahan profesional.",
-  "durationInFrames": 7483,
+  "assetPrefix": "long-video/long-bertahan-atau-tinggalkan",
+  "sfxPrefix": "long-video/long-bertahan-atau-tinggalkan/sfx",
+  "title": "Bertahan atau Pergi? Cara Logis Menentukan Nasib Hubunganmu",
+  "description": "Panduan reflektif dan rasional untuk kamu yang sedang bimbang menentukan apakah harus bertahan dalam hubungan yang melelahkan atau berani melangkah pergi.",
+  "disclaimer": "Video ini bersifat edukatif dan reflektif berdasarkan prinsip psikologi relasional serta perilaku pengambilan keputusan, bukan pengganti konseling pernikahan atau terapi psikologis profesional.",
+  "durationInFrames": 8109,
   "fps": 30,
   "scenes": [
     {
       "id": 1,
-      "heading": "Dilema Dua Nasihat Klasik",
-      "narration": "Kamu pasti sering mendengar dua nasihat yang saling bertolak belakang. Di satu sisi, orang tua berkata, \"Menikahlah, nanti pintu rezeki akan terbuka sendiri.\" Tapi di sisi lain, teman atau media mengingatkan, \"Jangan nekat, kalau belum mapan nanti rumah tanggamu cuma makan cinta.\"",
-      "visualPrompt": "Close-up cinematic shot of an expressive 25-year-old Indonesian young man with neat short black hair and a thoughtful face, wearing a navy blue casual shirt, looking down at his glowing smartphone screen displaying a digital wedding invitation on one half and a banking app on the other, soft indoor warm lamp light, shallow depth of field, premium cinematic 3D animated feature-film style, fully modeled expressive character, landscape 16:9, no text, no watermark.",
-      "searchQuery": "young man thinking dilemma smartphone 3D animation",
-      "mood": "Contemplative",
+      "heading": "Dilema di Tengah Malam",
+      "narration": "Pernahkah kamu duduk sendirian di malam hari, menatap layar ponsel, dan bertanya dalam hati: apakah hubungan ini masih layak diperjuangkan, atau aku cuma takut memulai lagi dari nol?",
+      "visualPrompt": "Close-up shot of a 28-year-old Indonesian man with short neat dark brown hair and tired, expressive brown eyes, wearing a charcoal grey knit sweater, sitting in a dimly lit modern apartment living room at night. The soft blue glow from his smartphone illuminates his conflicted facial expression, premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environments, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "person looking at phone at night alone contemplative",
+      "mood": "Melancholic and contemplative",
       "fileName": "scene-001.jpg",
       "startFrame": 0,
-      "durationInFrames": 562,
+      "durationInFrames": 362,
       "sfxType": "impact"
     },
     {
       "id": 2,
-      "heading": "Tekanan Sosial di Sekitar Kita",
-      "narration": "Dilema ini terasa makin berat saat linimasa media sosialmu dipenuhi foto undangan pernikahan teman sebaya, sementara rekening tabunganmu masih naik turun hanya untuk mencukupi kebutuhan sendiri setiap akhir bulan.",
-      "visualPrompt": "Medium shot of a young Indonesian adult man sitting at a neat wooden desk in a comfortable modern home interior during the evening. He looks thoughtful while reviewing an open notebook, with a small glass savings jar containing a few coins placed beside it. Soft blue evening light blends with a warm desk lamp, creating a calm and reflective atmosphere. Premium cinematic 3D animated feature-film style, expressive character, natural human proportions, detailed 3D materials, beautiful cinematic lighting, landscape 16:9 composition, no text, no logo, no watermark.",
-      "searchQuery": "young adult budgeting desk night 3D animation",
-      "mood": "Melancholic",
+      "heading": "Persimpangan Batin yang Melelahkan",
+      "narration": "Rasa bimbang ini sangat melelahkan. Di satu sisi, ada kenangan manis, janji masa depan, dan tahun-tahun yang sudah kamu korbankan. Di sisi lain, ada rasa hampa, sakit hati, dan kelelahan batin yang terus menggerogoti setiap hari. Kamu merasa terjebak di persimpangan tanpa tahu ke mana harus melangkah.",
+      "visualPrompt": "Medium shot of the same 28-year-old Indonesian man standing by a rain-streaked apartment window, looking out over a blurred city skyline. One half of his face caught in the warm amber lamp light from indoors, the other half in the cool moody blue of the night rain outside, premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environments, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "thoughtful person looking out rainy window cinematic",
+      "mood": "Tense and sorrowful",
       "fileName": "scene-002.jpg",
-      "startFrame": 562,
-      "durationInFrames": 388,
+      "startFrame": 362,
+      "durationInFrames": 607,
       "sfxType": "whoosh"
     },
     {
       "id": 3,
-      "heading": "Mencari Jawaban Rasional",
-      "narration": "Pertanyaannya, mana pilihan yang paling rasional untuk masa depanmu? Memulai lebih awal mumpung fisik masih prima, atau menahan diri sampai finansial benar-benar mapan? Mari kita bedah perbandingannya secara jujur dan transparan.",
-      "visualPrompt": "Low angle wide shot of the Indonesian man standing at a symbolic fork in a scenic paved park trail at twilight, looking between two paths—one leading toward an illuminated warm cozy neighborhood, the other toward a modern high-rise city center skyline, vibrant atmospheric mist, polished Unreal Engine lighting, cinematic depth, landscape 16:9, no text.",
-      "searchQuery": "crossroads decision pathway twilight 3D animation",
-      "mood": "Determined",
+      "heading": "Alasan Waktu yang Telah Terlewat",
+      "narration": "Alasan paling umum yang membuat kita sulit pergi adalah rasa sayang pada waktu yang sudah terlanjur lewat. Kamu mungkin sering berkata pada diri sendiri, \"Kami sudah bersama empat tahun, masa harus berakhir sia-sia begitu saja?\"",
+      "visualPrompt": "Over-the-shoulder shot of the same Indonesian man looking at a wooden bookshelf where framed photographs of past happy vacations with his partner, a 27-year-old Indonesian woman with shoulder-length wavy black hair, are displayed, warm golden nostalgic haze, premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environments, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "looking at old framed couple photos nostalgic",
+      "mood": "Nostalgic and wistful",
       "fileName": "scene-003.jpg",
-      "startFrame": 950,
-      "durationInFrames": 415,
+      "startFrame": 969,
+      "durationInFrames": 452,
       "sfxType": "whoosh"
     },
     {
       "id": 4,
-      "heading": "Hitungan Riil Kebutuhan Dasar",
-      "narration": "Langkah pertama adalah menghitung angka riil kebutuhan dasar berdua. Anggaplah kamu tinggal di kota berkembang dengan gaya hidup sangat sederhana. Sewa tempat tinggal membutuhkan sekitar satu setengah hingga dua juta rupiah per bulan.",
-      "visualPrompt": "Over-the-shoulder medium shot focusing on a neat minimalist dining table where a miniature architectural 3D model of a modest starter apartment stands alongside a simple calculator and notebook, soft morning light filtering through sheer curtains, detailed cloth textures, premium cinematic 3D animated feature-film style, landscape 16:9, no text.",
-      "searchQuery": "calculating living costs budget 3D animation",
-      "mood": "Analytical",
+      "heading": "Jebakan Biaya Hangus (Sunk Cost Fallacy)",
+      "narration": "Dalam psikologi dan ekonomi perilaku, pola pikir ini disebut jebakan biaya hangus atau sunk cost fallacy. Waktu, air mata, dan pengorbanan yang sudah kamu berikan di masa lalu tidak akan pernah bisa ditarik kembali, apa pun keputusanmu hari ini.",
+      "visualPrompt": "Medium shot of the man sitting at a rustic wooden table with an elegant glass hourglass in front of him, the sand running down completely to the bottom, delicate lighting emphasizing the permanence of spent time, premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environments, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "hourglass sand running out time concept cinematic 3D",
+      "mood": "Analytical and sober",
       "fileName": "scene-004.jpg",
-      "startFrame": 1365,
-      "durationInFrames": 442,
+      "startFrame": 1421,
+      "durationInFrames": 504,
       "sfxType": "tick"
     },
     {
       "id": 5,
-      "heading": "Total Biaya Minimal Hidup Berdua",
-      "narration": "Biaya makan berdua setidaknya dua juta rupiah, kebutuhan listrik, internet, dan transportasi sekitar satu setengah juta, ditambah tabungan darurat minimal satu juta rupiah. Artinya, tanpa cicilan apa pun dan tanpa liburan mewah, rumah tangga membutuhkan pemasukan bersih minimal enam hingga tujuh juta rupiah per bulan.",
-      "visualPrompt": "Medium wide shot of an organized, modest modern kitchen and dining space, fresh groceries on the wooden counter, a digital display clock and calendar glowing softly, warm natural ambient illumination, subtle cinematic reflections, realistic surface shading, premium cinematic 3D animated feature-film style, landscape 16:9, no text.",
-      "searchQuery": "modest domestic home interior kitchen 3D animation",
-      "mood": "Realistic",
+      "heading": "Pertanyaan Jujur pada Diri Sendiri",
+      "narration": "Pertanyaan yang sebenarnya bukanlah berapa lama kalian sudah bertahan, melainkan jika kamu baru bertemu dia hari ini dengan sikapnya yang sekarang, apakah kamu tetap akan memilih jatuh cinta padanya? Sisa masa depanmu jauh lebih berharga daripada masa lalu yang sudah selesai.",
+      "visualPrompt": "Close-up mirror reflection shot of the 28-year-old Indonesian man looking directly at his own reflection in the bathroom mirror, clean ambient lighting, a moment of profound internal realization and honesty, premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environments, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "person looking at self in mirror realization",
+      "mood": "Introspective and clarifying",
       "fileName": "scene-005.jpg",
-      "startFrame": 1807,
-      "durationInFrames": 602,
-      "sfxType": "tick"
+      "startFrame": 1925,
+      "durationInFrames": 529,
+      "sfxType": "whoosh"
     },
     {
       "id": 6,
-      "heading": "Opsi Pertama: Menikah Muda dan Berjuang Bersama",
-      "narration": "Sekarang mari timbang opsi pertama: menikah muda, misalnya di usia awal dua puluh tahun. Keuntungan terbesarnya adalah waktu dan energi. Kamu dan pasangan memiliki kesempatan bertumbuh bersama dari nol, saling mendukung saat merintis karier, dan memiliki jarak usia yang relatif dekat dengan anak.",
-      "visualPrompt": "Medium two-shot of the 25-year-old Indonesian man and his partner, a young Indonesian woman with shoulder-length black hair in a modest soft beige cardigan, smiling warmly at each other while setting up a small living room together, golden afternoon sun rays streaming through the window, hopeful atmosphere, premium cinematic 3D animated feature-film style, landscape 16:9, no text.",
-      "searchQuery": "young couple hopeful starter home 3D animation",
-      "mood": "Hopeful",
+      "heading": "Masalah Situasi yang Dapat Diselesaikan",
+      "narration": "Faktor kedua yang harus kamu timbang adalah membedakan masalah situasi dengan masalah pola karakter. Masalah situasi datang dari luar, misalnya tekanan pekerjaan, kesulitan finansial sementara, atau jarak tempuh yang melelahkan. Masalah seperti ini selalu punya jalan keluar jika dibicarakan bersama.",
+      "visualPrompt": "Medium two-shot of the Indonesian man and his partner, the 27-year-old Indonesian woman wearing an olive-green cardigan, sitting together across a dining table looking at a laptop and budgeting papers, looking stressed by external work but leaning gently towards each other in cooperation, warm balanced interior lighting, premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environments, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "couple discussing work and bills at table supportive",
+      "mood": "Constructive and grounded",
       "fileName": "scene-006.jpg",
-      "startFrame": 2409,
-      "durationInFrames": 576,
+      "startFrame": 2454,
+      "durationInFrames": 516,
       "sfxType": "whoosh"
     },
     {
       "id": 7,
-      "heading": "Tantangan Penghasilan dan Emosi Pemula",
-      "narration": "Namun, ada risiko besar yang sering ditutupi romantisme. Di usia awal dua puluh, penghasilan rata-rata masih berada di tingkat pemula, kestabilan kerja belum teruji, dan kedewasaan emosional masih dalam tahap pembentukan.",
-      "visualPrompt": "Medium close-up shot of the young Indonesian man sitting in a small home office corner late at night, staring at a laptop screen filled with job spreadsheets, rubbing his forehead with a tired yet resilient expression, cool blue laptop glow casting dramatic shadows, high cinematic detail, premium cinematic 3D animated feature-film style, landscape 16:9, no text.",
-      "searchQuery": "young man stressed working late 3D animation",
-      "mood": "Tense",
+      "heading": "Masalah Pola Karakter yang Merusak",
+      "narration": "Namun, masalah karakter adalah pola berulang yang merusak: kebohongan yang terus terulang, sikap manipulatif, meremehkan perasaanmu, atau keengganan untuk meminta maaf. Bila kamu sudah bicara dengan tenang berkali-kali namun responsnya selalu menyalahkanmu kembali, itu bukan lagi ujian cinta, melainkan tanda bahwa dia tidak berniat untuk berubah.",
+      "visualPrompt": "Low-angle medium shot inside the apartment, the Indonesian woman standing with crossed arms turned away indifferently, while the Indonesian man sits slouched on a wooden dining chair looking exhausted and silenced, high-contrast emotional cinematic lighting, premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environments, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "couple conflict emotional distance defensive gesture",
+      "mood": "Strained and painful",
       "fileName": "scene-007.jpg",
-      "startFrame": 2985,
-      "durationInFrames": 415,
+      "startFrame": 2970,
+      "durationInFrames": 594,
       "sfxType": "whoosh"
     },
     {
       "id": 8,
-      "heading": "Tekanan Ekonomi dan Konflik Awal",
-      "narration": "Ketika tagihan bulanan datang beruntun dan uang tabungan menipis, stres finansial ini sangat mudah berubah menjadi pertengkaran rumah tangga. Data pengadilan agama bahkan membuktikan bahwa faktor ekonomi dan ketidaksiapan mental merupakan penyebab perceraian tertinggi pada lima tahun pertama pernikahan.",
-      "visualPrompt": "Wide shot of a dimly lit small living room in the evening, the young Indonesian man and woman sitting at opposite ends of a simple fabric sofa, looking down in deep thought with tense body language, unpaid utility envelopes resting on the coffee table, cinematic moody lighting, emotionally resonant, premium cinematic 3D animated feature-film style, landscape 16:9, no text.",
-      "searchQuery": "domestic tension couple financial stress 3D animation",
-      "mood": "Somber",
+      "heading": "Hitungan Logis Tiga Puluh Hari",
+      "narration": "Sekarang, coba gunakan hitungan sederhana yang transparan. Dalam tiga puluh hari terakhir, berapa hari kamu merasa tenang, dihargai, dan dicintai? Dan berapa hari kamu merasa cemas, menangis, atau harus berhati-hati berbicara seolah berjalan di atas pecahan kaca?",
+      "visualPrompt": "Over-the-shoulder shot looking down at a wooden study desk where a monthly paper desk calendar lies open; several days are clearly circled with subtle blue peaceful marks while the majority are crossed with stark faded red markers, the man holding a pen hesitantly, premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environments, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "calendar tracking days desk pen emotional assessment",
+      "mood": "Reflective and evaluative",
       "fileName": "scene-008.jpg",
-      "startFrame": 3400,
-      "durationInFrames": 522,
+      "startFrame": 3564,
+      "durationInFrames": 478,
       "sfxType": "impact"
     },
     {
       "id": 9,
-      "heading": "Opsi Kedua: Mengejar Mapan Terlebih Dahulu",
-      "narration": "Sekarang, bagaimana dengan opsi kedua: fokus mengejar karier dan baru menikah setelah benar-benar mapan di usia akhir dua puluh atau awal tiga puluh tahun?",
-      "visualPrompt": "Low angle tracking shot of the same Indonesian man, now looking slightly more mature around 29 years old, sharply dressed in a tailored casual blazer, walking with confident strides through a brightly lit, elegant modern corporate corridor with glass walls, premium cinematic 3D animated feature-film style, landscape 16:9, no text.",
-      "searchQuery": "confident professional man walking office 3D animation",
-      "mood": "Ambitious",
+      "heading": "Kecemasan yang Menguras Batin",
+      "narration": "Jika dalam sebulan ada lebih dari dua puluh hari yang dihabiskan dengan rasa sesak dan air mata, itu bukan sekadar fase sulit biasa. Hubungan yang sehat seharusnya menjadi tempat beristirahat yang aman dari kerasnya dunia, bukan menjadi sumber utama kecemasan dan stres harianmu.",
+      "visualPrompt": "Medium close-up shot of the Indonesian man lying awake in bed late at night, staring up at the ceiling with furrowed brows, his face shadowed by pale moonbeams passing through the window blinds, capturing sleepless exhaustion, premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environments, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "person lying awake in bed worrying night",
+      "mood": "Heavy and draining",
       "fileName": "scene-009.jpg",
-      "startFrame": 3922,
-      "durationInFrames": 321,
+      "startFrame": 4042,
+      "durationInFrames": 555,
       "sfxType": "whoosh"
     },
     {
       "id": 10,
-      "heading": "Fondasi Keuangan yang Lebih Kuat",
-      "narration": "Keunggulannya sangat jelas. Kamu sudah memiliki fondasi keuangan yang kokoh, tabungan darurat yang aman, tempat tinggal yang layak, serta pengendalian emosi yang jauh lebih stabil dalam menghadapi masalah sehari-hari tanpa panik.",
-      "visualPrompt": "Medium shot of the mature Indonesian man relaxing comfortably on an ergonomic armchair in a beautifully designed, spacious modern apartment, holding a warm ceramic mug and peacefully looking out at a scenic city view at sunrise, soft golden hour rim lighting, calm and orderly environment, premium cinematic 3D animated feature-film style, landscape 16:9, no text.",
-      "searchQuery": "peaceful financial security modern apartment 3D animation",
-      "mood": "Calm",
+      "heading": "Ilusi Berjuang Sendirian",
+      "narration": "Risiko yang sering luput kita sadari adalah ilusi berjuang sendirian. Kamu mungkin bertahan karena berharap suatu hari nanti dia akan sadar dan berubah jika kamu mencintainya lebih sabar. Padahal, seseorang hanya berubah ketika dia sendiri yang menginginkannya, bukan karena dipaksa oleh pengorbananmu.",
+      "visualPrompt": "Wide cinematic shot in a poetic metaphoric scene: a modest wooden rowboat floating on a vast, misty still lake at dusk. The Indonesian man is sitting at the center, holding heavy wooden oars, looking physically worn, while the Indonesian woman sits at the bow staring into the distance, completely passive, premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environments, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "wooden rowboat on misty lake two people cinematic",
+      "mood": "Solemn and poignant",
       "fileName": "scene-010.jpg",
-      "startFrame": 4243,
-      "durationInFrames": 415,
+      "startFrame": 4597,
+      "durationInFrames": 542,
       "sfxType": "whoosh"
     },
     {
       "id": 11,
-      "heading": "Jebakan Nyaman Sendirian",
-      "narration": "Meski demikian, opsi ini menyimpan jebakan tersendiri. Semakin lama kamu menunda, definisi \"mapan\" sering kali bergeser semakin tinggi dan tak pernah terasa cukup. Kamu juga bisa terbiasa hidup nyaman sendirian, sehingga menjadi jauh lebih kaku saat harus berbagi ruang, waktu, dan keputusan dengan orang lain.",
-      "visualPrompt": "Wide establishing shot of the mature Indonesian man sitting alone at a large, pristine wooden dining table set for four in a luxurious apartment, silence filling the room, cool evening ambient light highlighting the spacious yet solitary space, subtle atmospheric haze, premium cinematic 3D animated feature-film style, landscape 16:9, no text.",
-      "searchQuery": "solitary man luxurious empty home 3D animation",
-      "mood": "Introspective",
+      "heading": "Menunda Waktu Tenggelam",
+      "narration": "Hubungan itu seperti mendayung perahu berdua. Bila hanya kamu yang mendayung sekuat tenaga sampai kehabisan napas sementara pasanganmu hanya diam atau bahkan melubangi perahu dari dalam, perahu itu cepat atau lambat pasti akan tenggelam. Kamu tidak sedang berjuang, kamu hanya menunda kehancuran.",
+      "visualPrompt": "Low-angle dramatic medium shot of the rowboat, ripples of dark lake water gently lapping near the gunwale, the man resting his blistered hands from the oars, breathing heavily as mist swirls around them, realizing the futility of rowing alone, premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environments, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "rowing alone exhausted dramatic water cinematic",
+      "mood": "Desolating and eye-opening",
       "fileName": "scene-011.jpg",
-      "startFrame": 4658,
-      "durationInFrames": 602,
+      "startFrame": 5139,
+      "durationInFrames": 542,
       "sfxType": "whoosh"
     },
     {
       "id": 12,
-      "heading": "Makna Mapan yang Sebenarnya",
-      "narration": "Di sinilah letak kesimpulan penting yang sering disalahpahami. Mapan ternyata bukanlah nominal angka puluhan juta di rekening atau kepemilikan mobil pribadi. Mapan adalah kondisi di mana kamu memiliki arus kas positif, tidak bergantung pada utang konsumtif, dan memiliki kendali penuh atas pengeluaranmu.",
-      "visualPrompt": "Close-up macro shot of steady hands carefully arranging two neat, labeled budget envelopes on a wooden desk next to a glowing smartphone showing a balanced zero-debt financial dashboard, warm balanced lighting, crisp surface textures, depth of field, premium cinematic 3D animated feature-film style, landscape 16:9, no text.",
-      "searchQuery": "financial literacy budget envelope planning 3D animation",
-      "mood": "Enlightening",
+      "heading": "Rasa Takut akan Kesepian",
+      "narration": "Ketakutan terbesar yang menahanmu untuk melangkah biasanya adalah rasa takut kesepian dan takut tidak ada orang lain yang mau menerimamu. Kita sering membesar-besarkan risiko sendiri, seolah-olah hidup kita akan runtuh selamanya setelah berpisah.",
+      "visualPrompt": "Wide shot of the Indonesian man standing alone on the open balcony of his apartment at dawn, surrounded by the vast morning sky tinged with soft violet and lavender clouds, silhouetted yet standing upright, premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environments, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "person standing on balcony looking at sunrise dawn",
+      "mood": "Quiet and expansive",
       "fileName": "scene-012.jpg",
-      "startFrame": 5260,
-      "durationInFrames": 562,
-      "sfxType": "tick"
+      "startFrame": 5681,
+      "durationInFrames": 426,
+      "sfxType": "impact"
     },
     {
       "id": 13,
-      "heading": "Kunci Sukses Menikah Muda",
-      "narration": "Banyak pasangan yang menikah muda berhasil bertahan karena sejak awal mereka jujur tentang kondisi dompet, mau menurunkan gengsi, dan bersepakat membagi peran secara adil tanpa saling menyalahkan saat kondisi sulit.",
-      "visualPrompt": "Medium shot of two young Indonesian adults sitting comfortably together on a soft rug in a welcoming home interior. They lean slightly toward each other with warm, natural smiles while looking at an open planning notebook placed between them. Their expressions show happiness, trust, and togetherness. Soft golden afternoon sunlight fills the room, creating a peaceful and harmonious atmosphere. Premium cinematic 3D animated feature-film style, expressive characters, natural proportions, detailed 3D materials, beautiful cinematic lighting, landscape 16:9 composition, no text, no logo, no watermark.",
-      "mood": "Heartwarming",
+      "heading": "Kesepian yang Sebenarnya",
+      "narration": "Padahal, rasa sepi paling menyiksa bukanlah saat kamu sendirian di kamar yang hening. Rasa sepi paling menyakitkan adalah saat kamu duduk berdampingan dengan pasanganmu, namun jiwamu merasa benar-benar terasing dan tidak dimengerti. Hidup sendiri memberi ruang damai untuk memulihkan harga dirimu yang sempat hilang.",
+      "visualPrompt": "Medium two-shot of the Indonesian man and woman sitting on opposite ends of a large sofa in the living room; between them lies an immense gulf of empty cushion space, both looking in different directions, an overwhelming sense of emotional isolation despite physical proximity, premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environments, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "couple sitting distant on sofa emotionally disconnected",
+      "mood": "Profoundly lonely yet clarifying",
       "fileName": "scene-013.jpg",
-      "startFrame": 5822,
-      "durationInFrames": 402,
-      "sfxType": "whoosh"
+      "startFrame": 6107,
+      "durationInFrames": 568,
+      "sfxType": "tick"
     },
     {
       "id": 14,
-      "heading": "Jebakan Mapan Tanpa Karakter",
-      "narration": "Sebaliknya, seseorang yang berpenghasilan besar pun bisa hancur rumah tangganya jika memiliki gaya hidup boros, tertutup soal uang, atau merasa superior di hadapan pasangannya hanya karena menghasilkan uang lebih banyak.",
-      "visualPrompt": "Cinematic medium shot of an affluent man looking cold and disconnected while checking expensive luxury watches on a marble display counter, turning his back on his partner who looks emotionally distant in the background of a lavish showroom, dramatic high-contrast lighting, premium cinematic 3D animated feature-film style, landscape 16:9, no text.",
-      "searchQuery": "wealthy lifestyle disconnection tension 3D animation",
-      "mood": "Cautionary",
+      "heading": "Ujian Masa Depan Lima Tahun",
+      "narration": "Coba bayangkan hidupmu lima tahun dari sekarang jika tidak ada satu hal pun yang berubah dari hubungan ini. Apakah kamu bangga dan bahagia melihat dirimu di masa depan, atau kamu justru melihat sosok yang semakin layu dan kehilangan jati diri?",
+      "visualPrompt": "Over-the-shoulder shot of the Indonesian man looking toward a sunlit open door at the end of a corridor, warm golden light spilling across the wooden floorboards, symbolizing the path forward and future clarity, premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environments, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "door opening to warm sunlight hopeful future",
+      "mood": "Awakening and resolute",
       "fileName": "scene-014.jpg",
-      "startFrame": 6224,
-      "durationInFrames": 402,
+      "startFrame": 6675,
+      "durationInFrames": 516,
       "sfxType": "whoosh"
     },
     {
       "id": 15,
-      "heading": "Bukan Perlombaan Usia",
-      "narration": "Jadi, jawabannya bukan soal berapa angka usiamu di KTP, melainkan seberapa siap mental dan finansialmu untuk bertanggung jawab atas hidup orang lain. Menikah adalah perjalanan seumur hidup, bukan perlombaan siapa yang paling cepat sampai ke pelaminan.",
-      "visualPrompt": "Cinematic profile close-up of the Indonesian man gazing forward toward an expansive, glowing sunrise over a vibrant Indonesian city skyline, a calm, wise, and grounded expression on his face, wind gently moving his hair, soft cinematic bokeh, Unreal Engine rendering quality, landscape 16:9, no text.",
-      "searchQuery": "man looking at city sunrise wisdom 3D animation",
-      "mood": "Inspiring",
+      "heading": "Melepaskan Demi Menjaga Rasa Hormat",
+      "narration": "Memilih pergi bukanlah tanda bahwa kamu gagal atau kalah. Justru, melepaskan sering kali menjadi satu-satunya cara paling jujur untuk menyelamatkan sisa rasa hormat dan kenangan baik yang pernah ada, sebelum semuanya hancur menjadi dendam dan kepahitan.",
+      "visualPrompt": "Medium shot of the Indonesian man gently placing a single house key onto a polished wooden console table by the front door; his expression transitions from heavy sorrow into calm, peaceful dignity and acceptance, soft morning sunbeams illuminating the table, premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environments, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "leaving keys on table letting go peaceful closure",
+      "mood": "Dignified, peaceful, and cathartic",
       "fileName": "scene-015.jpg",
-      "startFrame": 6626,
-      "durationInFrames": 482,
-      "sfxType": "tick"
+      "startFrame": 7191,
+      "durationInFrames": 465,
+      "sfxType": "whoosh"
     },
     {
       "id": 16,
-      "heading": "Pilihan Ada di Tanganmu",
-      "narration": "Setelah melihat perbandingan ini, kamu sendiri lebih sepakat untuk menikah muda dan berjuang bersama, atau memastikan diri mapan dulu baru melangkah? Tulis pandangan dan alasanmu di kolom komentar.",
-      "visualPrompt": "Direct medium shot of the Indonesian young man standing in a warm, welcoming home library study room, looking directly at the camera with a gentle, friendly, and respectful smile, gesturing slightly with an open palm toward the viewer, warm inviting rim lighting, premium cinematic 3D animated feature-film style, landscape 16:9, no text.",
-      "searchQuery": "man speaking to audience warm room 3D animation",
-      "mood": "Engaging",
+      "heading": "Langkah Menuju Kedamaian Diri",
+      "narration": "Hubungan yang tepat akan mendewasakanmu tanpa merampas kedamaian batinmu. Kalau kamu sedang berada di persimpangan ini, apakah kamu memilih bertahan untuk memperbaiki atau melangkah pergi demi masa depanmu? Tulis pendapat dan ceritamu di kolom komentar.",
+      "visualPrompt": "Wide shot of the Indonesian man walking briskly along a peaceful tree-lined city pedestrian walkway on a crisp, bright morning. Sunlight filters through green leaves, casting dappled patterns on his sweater, with a serene, hopeful expression as he looks forward, premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environments, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "person walking in sunny park fresh start hopeful",
+      "mood": "Hopeful and empowering",
       "fileName": "scene-016.jpg",
-      "startFrame": 7108,
-      "durationInFrames": 375,
+      "startFrame": 7656,
+      "durationInFrames": 453,
       "sfxType": "impact"
     }
   ],
   "captions": [
     {
       "start": 0.1,
-      "end": 4.382,
-      "text": "Kamu pasti sering mendengar dua nasihat yang saling bertolak belakang."
+      "end": 11.272,
+      "text": "Pernahkah kamu duduk sendirian di malam hari, menatap layar ponsel, dan bertanya dalam hati: apakah hubungan ini masih layak diperjuangkan, atau aku cuma takut memulai lagi dari nol?"
     },
     {
-      "start": 4.332,
-      "end": 11.367,
-      "text": "Di satu sisi, orang tua berkata, \"Menikahlah, nanti pintu rezeki akan terbuka sendiri.\""
+      "start": 11.222,
+      "end": 14.289,
+      "text": "Rasa bimbang ini sangat melelahkan."
     },
     {
-      "start": 11.367,
-      "end": 19.358,
-      "text": "Tapi di sisi lain, teman atau media mengingatkan, \"Jangan nekat, kalau belum mapan nanti rumah tanggamu cuma makan cinta.\""
+      "start": 14.289,
+      "end": 21.521,
+      "text": "Di satu sisi, ada kenangan manis, janji masa depan, dan tahun-tahun yang sudah kamu korbankan."
     },
     {
-      "start": 19.358,
-      "end": 31.1,
-      "text": "Dilema ini terasa makin berat saat linimasa media sosialmu dipenuhi foto undangan pernikahan teman sebaya, sementara rekening tabunganmu masih naik turun hanya untuk mencukupi kebutuhan sendiri setiap akhir bulan."
+      "start": 21.521,
+      "end": 29.116,
+      "text": "Di sisi lain, ada rasa hampa, sakit hati, dan kelelahan batin yang terus menggerogoti setiap hari."
     },
     {
-      "start": 31.1,
-      "end": 35.921,
-      "text": "Pertanyaannya, mana pilihan yang paling rasional untuk masa depanmu?"
+      "start": 29.116,
+      "end": 33.829,
+      "text": "Kamu merasa terjebak di persimpangan tanpa tahu ke mana harus melangkah."
     },
     {
-      "start": 35.921,
-      "end": 42.173,
-      "text": "Memulai lebih awal mumpung fisik masih prima, atau menahan diri sampai finansial benar-benar mapan?"
+      "start": 33.829,
+      "end": 39.834,
+      "text": "Alasan paling umum yang membuat kita sulit pergi adalah rasa sayang pada waktu yang sudah terlanjur lewat."
     },
     {
-      "start": 42.173,
-      "end": 46.465,
-      "text": "Mari kita bedah perbandingannya secara jujur dan transparan."
+      "start": 39.834,
+      "end": 47.253,
+      "text": "Kamu mungkin sering berkata pada diri sendiri, \"Kami sudah bersama empat tahun, masa harus berakhir sia-sia begitu saja?\""
     },
     {
-      "start": 46.465,
-      "end": 50.894,
-      "text": "Langkah pertama adalah menghitung angka riil kebutuhan dasar berdua."
+      "start": 47.253,
+      "end": 54.347,
+      "text": "Dalam psikologi dan ekonomi perilaku, pola pikir ini disebut jebakan biaya hangus atau sunk cost fallacy."
     },
     {
-      "start": 50.894,
-      "end": 55.582,
-      "text": "Anggaplah kamu tinggal di kota berkembang dengan gaya hidup sangat sederhana."
+      "start": 54.347,
+      "end": 63.695,
+      "text": "Waktu, air mata, dan pengorbanan yang sudah kamu berikan di masa lalu tidak akan pernah bisa ditarik kembali, apa pun keputusanmu hari ini."
     },
     {
-      "start": 55.582,
-      "end": 60.853,
-      "text": "Sewa tempat tinggal membutuhkan sekitar satu setengah hingga dua juta rupiah per bulan."
+      "start": 63.695,
+      "end": 74.388,
+      "text": "Pertanyaan yang sebenarnya bukanlah berapa lama kalian sudah bertahan, melainkan jika kamu baru bertemu dia hari ini dengan sikapnya yang sekarang, apakah kamu tetap akan memilih jatuh cinta padanya?"
     },
     {
-      "start": 60.853,
-      "end": 72.146,
-      "text": "Biaya makan berdua setidaknya dua juta rupiah, kebutuhan listrik, internet, dan transportasi sekitar satu setengah juta, ditambah tabungan darurat minimal satu juta rupiah."
+      "start": 74.388,
+      "end": 79.481,
+      "text": "Sisa masa depanmu jauh lebih berharga daripada masa lalu yang sudah selesai."
     },
     {
-      "start": 72.146,
-      "end": 81.345,
-      "text": "Artinya, tanpa cicilan apa pun dan tanpa liburan mewah, rumah tangga membutuhkan pemasukan bersih minimal enam hingga tujuh juta rupiah per bulan."
+      "start": 79.481,
+      "end": 85.446,
+      "text": "Faktor kedua yang harus kamu timbang adalah membedakan masalah situasi dengan masalah pola karakter."
     },
     {
-      "start": 81.345,
-      "end": 87.717,
-      "text": "Sekarang mari timbang opsi pertama: menikah muda, misalnya di usia awal dua puluh tahun."
+      "start": 85.446,
+      "end": 94.089,
+      "text": "Masalah situasi datang dari luar, misalnya tekanan pekerjaan, kesulitan finansial sementara, atau jarak tempuh yang melelahkan."
     },
     {
-      "start": 87.717,
-      "end": 91.356,
-      "text": "Keuntungan terbesarnya adalah waktu dan energi."
+      "start": 94.089,
+      "end": 98.89699999999999,
+      "text": "Masalah seperti ini selalu punya jalan keluar jika dibicarakan bersama."
     },
     {
-      "start": 91.356,
-      "end": 100.624,
-      "text": "Kamu dan pasangan memiliki kesempatan bertumbuh bersama dari nol, saling mendukung saat merintis karier, dan memiliki jarak usia yang relatif dekat dengan anak."
+      "start": 98.89699999999999,
+      "end": 110.027,
+      "text": "Namun, masalah karakter adalah pola berulang yang merusak: kebohongan yang terus terulang, sikap manipulatif, meremehkan perasaanmu, atau keengganan untuk meminta maaf."
     },
     {
-      "start": 100.624,
-      "end": 105.092,
-      "text": "Namun, ada risiko besar yang sering ditutupi romantisme."
+      "start": 110.027,
+      "end": 120.584,
+      "text": "Bila kamu sudah bicara dengan tenang berkali-kali namun responsnya selalu menyalahkanmu kembali, itu bukan lagi ujian cinta, melainkan tanda bahwa dia tidak berniat untuk berubah."
     },
     {
-      "start": 105.092,
-      "end": 115.57,
-      "text": "Di usia awal dua puluh, penghasilan rata-rata masih berada di tingkat pemula, kestabilan kerja belum teruji, dan kedewasaan emosional masih dalam tahap pembentukan."
+      "start": 120.584,
+      "end": 125.201,
+      "text": "Sekarang, coba gunakan hitungan sederhana yang transparan."
     },
     {
-      "start": 115.57,
-      "end": 123.695,
-      "text": "Ketika tagihan bulanan datang beruntun dan uang tabungan menipis, stres finansial ini sangat mudah berubah menjadi pertengkaran rumah tangga."
+      "start": 125.201,
+      "end": 131.698,
+      "text": "Dalam tiga puluh hari terakhir, berapa hari kamu merasa tenang, dihargai, dan dicintai?"
     },
     {
-      "start": 123.695,
-      "end": 133,
-      "text": "Data pengadilan agama bahkan membuktikan bahwa faktor ekonomi dan ketidaksiapan mental merupakan penyebab perceraian tertinggi pada lima tahun pertama pernikahan."
+      "start": 131.698,
+      "end": 139.089,
+      "text": "Dan berapa hari kamu merasa cemas, menangis, atau harus berhati-hati berbicara seolah berjalan di atas pecahan kaca?"
     },
     {
-      "start": 133,
-      "end": 142.173,
-      "text": "Sekarang, bagaimana dengan opsi kedua: fokus mengejar karier dan baru menikah setelah benar-benar mapan di usia akhir dua puluh atau awal tiga puluh tahun?"
+      "start": 139.089,
+      "end": 147.065,
+      "text": "Jika dalam sebulan ada lebih dari dua puluh hari yang dihabiskan dengan rasa sesak dan air mata, itu bukan sekadar fase sulit biasa."
     },
     {
-      "start": 142.173,
-      "end": 144.766,
-      "text": "Keunggulannya sangat jelas."
+      "start": 147.065,
+      "end": 155.353,
+      "text": "Hubungan yang sehat seharusnya menjadi tempat beristirahat yang aman dari kerasnya dunia, bukan menjadi sumber utama kecemasan dan stres harianmu."
     },
     {
-      "start": 144.766,
-      "end": 156.195,
-      "text": "Kamu sudah memiliki fondasi keuangan yang kokoh, tabungan darurat yang aman, tempat tinggal yang layak, serta pengendalian emosi yang jauh lebih stabil dalam menghadapi masalah sehari-hari tanpa panik."
+      "start": 155.353,
+      "end": 160.037,
+      "text": "Risiko yang sering luput kita sadari adalah ilusi berjuang sendirian."
     },
     {
-      "start": 156.195,
-      "end": 160.649,
-      "text": "Meski demikian, opsi ini menyimpan jebakan tersendiri."
+      "start": 160.037,
+      "end": 166.641,
+      "text": "Kamu mungkin bertahan karena berharap suatu hari nanti dia akan sadar dan berubah jika kamu mencintainya lebih sabar."
     },
     {
-      "start": 160.649,
-      "end": 168.097,
-      "text": "Semakin lama kamu menunda, definisi \"mapan\" sering kali bergeser semakin tinggi dan tak pernah terasa cukup."
+      "start": 166.641,
+      "end": 173.885,
+      "text": "Padahal, seseorang hanya berubah ketika dia sendiri yang menginginkannya, bukan karena dipaksa oleh pengorbananmu."
     },
     {
-      "start": 168.097,
-      "end": 177.663,
-      "text": "Kamu juga bisa terbiasa hidup nyaman sendirian, sehingga menjadi jauh lebih kaku saat harus berbagi ruang, waktu, dan keputusan dengan orang lain."
+      "start": 173.885,
+      "end": 177.346,
+      "text": "Hubungan itu seperti mendayung perahu berdua."
     },
     {
-      "start": 177.663,
-      "end": 181.804,
-      "text": "Di sinilah letak kesimpulan penting yang sering disalahpahami."
+      "start": 177.346,
+      "end": 187.513,
+      "text": "Bila hanya kamu yang mendayung sekuat tenaga sampai kehabisan napas sementara pasanganmu hanya diam atau bahkan melubangi perahu dari dalam, perahu itu cepat atau lambat pasti akan tenggelam."
     },
     {
-      "start": 181.804,
-      "end": 187.688,
-      "text": "Mapan ternyata bukanlah nominal angka puluhan juta di rekening atau kepemilikan mobil pribadi."
+      "start": 187.513,
+      "end": 191.872,
+      "text": "Kamu tidak sedang berjuang, kamu hanya menunda kehancuran."
     },
     {
-      "start": 187.688,
-      "end": 196.61599999999999,
-      "text": "Mapan adalah kondisi di mana kamu memiliki arus kas positif, tidak bergantung pada utang konsumtif, dan memiliki kendali penuh atas pengeluaranmu."
+      "start": 191.872,
+      "end": 199.345,
+      "text": "Ketakutan terbesar yang menahanmu untuk melangkah biasanya adalah rasa takut kesepian dan takut tidak ada orang lain yang mau menerimamu."
     },
     {
-      "start": 196.61599999999999,
-      "end": 208.546,
-      "text": "Banyak pasangan yang menikah muda berhasil bertahan karena sejak awal mereka jujur tentang kondisi dompet, mau menurunkan gengsi, dan bersepakat membagi peran secara adil tanpa saling menyalahkan saat kondisi sulit."
+      "start": 199.345,
+      "end": 205.84199999999998,
+      "text": "Kita sering membesar-besarkan risiko sendiri, seolah-olah hidup kita akan runtuh selamanya setelah berpisah."
     },
     {
-      "start": 208.708,
-      "end": 221.171,
-      "text": "Sebaliknya, seseorang yang berpenghasilan besar pun bisa hancur rumah tangganya jika memiliki gaya hidup boros, tertutup soal uang, atau merasa superior di hadapan pasangannya hanya karena menghasilkan uang lebih banyak."
+      "start": 205.84199999999998,
+      "end": 211.46699999999998,
+      "text": "Padahal, rasa sepi paling menyiksa bukanlah saat kamu sendirian di kamar yang hening."
     },
     {
-      "start": 221.121,
-      "end": 230.686,
-      "text": "Jadi, jawabannya bukan soal berapa angka usiamu di KTP, melainkan seberapa siap mental dan finansialmu untuk bertanggung jawab atas hidup orang lain."
+      "start": 211.636,
+      "end": 220.159,
+      "text": "Rasa sepi paling menyakitkan adalah saat kamu duduk berdampingan dengan pasanganmu, namun jiwamu merasa benar-benar terasing dan tidak dimengerti."
     },
     {
-      "start": 230.686,
-      "end": 237.072,
-      "text": "Menikah adalah perjalanan seumur hidup, bukan perlombaan siapa yang paling cepat sampai ke pelaminan."
+      "start": 220.109,
+      "end": 225.215,
+      "text": "Hidup sendiri memberi ruang damai untuk memulihkan harga dirimu yang sempat hilang."
     },
     {
-      "start": 237.072,
-      "end": 245.822,
-      "text": "Setelah melihat perbandingan ini, kamu sendiri lebih sepakat untuk menikah muda dan berjuang bersama, atau memastikan diri mapan dulu baru melangkah?"
+      "start": 225.215,
+      "end": 231.18,
+      "text": "Coba bayangkan hidupmu lima tahun dari sekarang jika tidak ada satu hal pun yang berubah dari hubungan ini."
     },
     {
-      "start": 245.822,
-      "end": 249.38,
-      "text": "Tulis pandangan dan alasanmu di kolom komentar."
+      "start": 231.18,
+      "end": 239.022,
+      "text": "Apakah kamu bangga dan bahagia melihat dirimu di masa depan, atau kamu justru melihat sosok yang semakin layu dan kehilangan jati diri?"
+    },
+    {
+      "start": 239.022,
+      "end": 243.122,
+      "text": "Memilih pergi bukanlah tanda bahwa kamu gagal atau kalah."
+    },
+    {
+      "start": 243.122,
+      "end": 254.47,
+      "text": "Justru, melepaskan sering kali menjadi satu-satunya cara paling jujur untuk menyelamatkan sisa rasa hormat dan kenangan baik yang pernah ada, sebelum semuanya hancur menjadi dendam dan kepahitan."
+    },
+    {
+      "start": 254.47,
+      "end": 259.359,
+      "text": "Hubungan yang tepat akan mendewasakanmu tanpa merampas kedamaian batinmu."
+    },
+    {
+      "start": 259.359,
+      "end": 266.766,
+      "text": "Kalau kamu sedang berada di persimpangan ini, apakah kamu memilih bertahan untuk memperbaiki atau melangkah pergi demi masa depanmu?"
+    },
+    {
+      "start": 266.766,
+      "end": 270.243,
+      "text": "Tulis pendapat dan ceritamu di kolom komentar."
     }
   ]
 };
