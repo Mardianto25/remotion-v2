@@ -54,7 +54,7 @@ function makeComparisonLabels(width, height, labels) {
 function selectedStyle() {
   const value = String(process.env.HORROR_THUMBNAIL_STYLE || process.env.HORROR_VISUAL_STYLE || "cinematic-3d").toLowerCase();
   const styles = {
-    "cinematic-3d": { visual: "premium cinematic 3D CGI, lifelike Indonesian human characters, realistic facial anatomy and skin texture, physically accurate clothing, detailed environments, dramatic volumetric film lighting, serious live-action horror film frame", avoid: "no cartoon, no anime, no caricature, no oversized eyes or heads, no toy-like plastic skin, no childish family animation" },
+    "cinematic-3d": { visual: "premium stylized 3D animated feature-film frame, appealing fictional Indonesian cartoon characters, slightly exaggerated expressive eyes and facial features, softly rounded face shapes, polished character modeling, smooth detailed materials, richly modeled environments, cinematic animated-film lighting, high-end stylized 3D animation", avoid: "absolutely no photorealistic humans, no live-action, no real-person photography, no realistic skin pores, no documentary photography, no horror-film live-action look" },
     "3d-cinematic-animation": { visual: "premium cinematic 3D animated feature-film frame, fully modeled expressive 3D characters, natural human proportions, subtle believable facial expressions and body language, detailed physically based materials, richly modeled environments, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality", avoid: "no flat 2D illustration, no anime, no low-poly game look, no exaggerated cartoon proportions, no childish toy-like appearance" },
     "photorealistic": { visual: "photorealistic live-action Indonesian mystery film still, natural skin pores, realistic facial anatomy, authentic wardrobe and locations, cinematic lens depth, subtle film grain, dramatic low-key lighting", avoid: "no illustration, no cartoon, no anime, no CGI toy appearance" },
     "dark-fantasy": { visual: "dark fantasy cinematic concept art, semi-realistic human characters, ancient Indonesian myth atmosphere, intricate supernatural environment, painterly realism, volumetric mist, dramatic chiaroscuro", avoid: "no cute cartoon, no childish proportions, no bright family animation" },
@@ -243,7 +243,7 @@ export async function generateLongThumbnail(story, seo, topic, outputDir) {
   const prompt = [
     "Create a premium standard YouTube thumbnail, landscape 16:9, 1280x720, composed edge-to-edge for a professional high-CTR YouTube cover.",
     style,
-    "The selected art direction is mandatory: cinematic 3D realistic CGI with lifelike human proportions, realistic materials and skin, physically based rendering, cinematic lens, rich detailed environments and dramatic film lighting. It must look like a serious live-action film rendered in high-end 3D, NOT a cartoon, anime, children's animation, caricature, illustration, toy, or low-poly game.",
+    "The selected art direction is mandatory: clearly stylized 3D animated movie with fictional cartoon-like characters, slightly exaggerated expressive eyes and facial features, softly rounded face shapes, polished 3D character modeling, detailed animated environments and cinematic animation lighting. It must unmistakably look like a high-budget 3D animated film, NOT real people, NOT photorealistic, NOT live action, NOT human photography.",
     "Genre: " + String(story.genre || process.env.STORY_GENRE || "storytelling") + ".",
     comparisonTopic
       ? "The video compares exactly these two choices: " + options[0] + " versus " + options[1] + ". Create a powerful, instantly understandable 50:50 vertical split-screen. LEFT HALF represents ONLY " + options[0] + " with a large, close, unmistakable cinematic subject and relevant environment. RIGHT HALF represents ONLY " + options[1] + " with an equally large, visually contrasting cinematic subject and relevant environment. For a home-buying versus renting comparison, show a beautiful realistic owned family house on the left, and a stylish realistic rental apartment/interior with moving boxes or keys on the right. Fill both halves with meaningful visual content; subjects must occupy most of each half. Use a clear central divider, balanced visual weight, strong warm-versus-cool contrast, and dramatic but natural lighting. No tiny distant subjects, no huge empty sky, no empty upper half, no unrelated laptop dashboard or random charts. Keep only the bottom 18 percent slightly darker and visually simple for the title overlay."
@@ -266,7 +266,7 @@ export async function generateLongThumbnail(story, seo, topic, outputDir) {
   await fs.writeFile(metadataPath, JSON.stringify({
     ...seo,
     thumbnail: {
-      version: "long-video-16x9-v3-realistic-comparison",
+      version: "long-video-16x9-v4-stylized-3d-animation",
       format: "16:9",
       youtube: "youtube-thumbnail.jpg",
       layout: comparisonTopic ? "split-screen-comparison" : "cinematic-single-focus",
