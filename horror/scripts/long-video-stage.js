@@ -52,6 +52,7 @@ const splitVisualBeats = (text,maxChars=180) => {
  return beats;
 };
 const durationOf = file => new Promise((resolve, reject) => { const p = spawn("ffprobe", ["-v","error","-show_entries","format=duration","-of","default=noprint_wrappers=1:nokey=1",file]); let out=""; p.stdout.on("data", c => out += c); p.on("error",reject); p.on("close",code => code === 0 ? resolve(Number(out.trim())) : reject(new Error("ffprobe gagal: "+file))); });
+const stamp = seconds => { const ms=Math.max(0,Math.round(Number(seconds)*1000)); const h=Math.floor(ms/3600000); const m=Math.floor((ms%3600000)/60000); const s=Math.floor((ms%60000)/1000); const milli=ms%1000; return String(h).padStart(2,"0")+":"+String(m).padStart(2,"0")+":"+String(s).padStart(2,"0")+"."+String(milli).padStart(3,"0"); };
 function parseVtt(vtt) {
  return vtt.replace(/\r/g,"").split(/\n\n+/).flatMap(block => {
   const lines=block.split("\n"), line=lines.find(x=>x.includes("-->")); if(!line)return [];
