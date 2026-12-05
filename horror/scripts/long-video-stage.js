@@ -41,6 +41,11 @@ const ensureSoundEffects = async () => {
  }
  return "long-video/"+id+"/sfx";
 };
+const splitVisualBeats = text => {
+ const words=String(text||"").trim().split(/\\s+/).filter(Boolean);
+ const beats=[]; for(let i=0;i<words.length;i+=12) beats.push(words.slice(i,i+12).join(" "));
+ return beats;
+};
 const durationOf = file => new Promise((resolve, reject) => { const p = spawn("ffprobe", ["-v","error","-show_entries","format=duration","-of","default=noprint_wrappers=1:nokey=1",file]); let out=""; p.stdout.on("data", c => out += c); p.on("error",reject); p.on("close",code => code === 0 ? resolve(Number(out.trim())) : reject(new Error("ffprobe gagal: "+file))); });
 function parseVtt(vtt) {
  return vtt.replace(/\r/g,"").split(/\n\n+/).flatMap(block => {
@@ -71,16 +76,20 @@ if (stage === "story") {
 } else if (stage === "images") {
  const story=await getStory();
  process.env.STORY_GENRE=String(story.genre||story.category||"mystery");
- for(let i=0;i<story.scenes.length;i++){
-  const file=path.join(assetsDir,"scene-"+String(i+1).padStart(3,"0")+".jpg");
-  try{const st=await fs.stat(file);if(st.size>1024){console.log("[images] Skip scene",i+1);continue;}}catch{}
-  console.log("[images] Generate",i+1,"/",story.scenes.length);
-  await getSceneImage(story.scenes[i],i,assetsDir,story.characters||[],{aspectRatio:"16:9"});
-  const st=await fs.stat(file);if(st.size<=1024)throw new Error("Image scene "+(i+1)+" tidak valid.");
-  await writeJson(path.join(dataDir,"image-progress.json"),{completed:i+1,total:story.scenes.length,updatedAt:new Date().toISOString()});
+ const beats=story.scenes.flatMap((scene,sceneIndex)=>splitVisualBeats(scene.narration||scene.heading||"").map(narration=>({scene,sceneIndex,narration})));
+ if(!beats.length)throw new Error("Tidak ada beat visual dari naskah.");
+ const manifest=[];
+ for(let i=0;i<beats.length;i++){
+  const beat=beats[i],fileName="beat-"+String(i+1).padStart(3,"0")+".jpg",file=path.join(assetsDir,fileName);
+  try{const st=await fs.stat(file);if(st.size>1024){manifest.push({id:"beat-"+(i+1),fileName,narration:beat.narration,sceneIndex:beat.sceneIndex});continue;}}catch{}
+  const visualScene={...beat.scene,narration:beat.narration,visualPrompt:String(beat.scene.visualPrompt||"").slice(0,900)+". Specific visual moment: "+beat.narration+". Distinct cinematic shot with a changed camera angle or character action."};
+  console.log("[images] Generate beat",i+1,"/",beats.length);
+  await getSceneImage(visualScene,i,assetsDir,story.characters||[],{aspectRatio:"16:9"});
+  await fs.rename(path.join(assetsDir,"scene-"+String(i+1).padStart(3,"0")+".jpg"),file);
+  manifest.push({id:"beat-"+(i+1),fileName,narration:beat.narration,sceneIndex:beat.sceneIndex});
+  await writeJson(path.join(dataDir,"image-progress.json"),{completed:i+1,total:beats.length,updatedAt:new Date().toISOString()});
  }
- await writeJson(path.join(dataDir,"image-manifest.json"),story.scenes.map((s,i)=>({id:s.id,fileName:"scene-"+String(i+1).padStart(3,"0")+".jpg",visualPrompt:s.visualPrompt||""})));
- console.log("[images] Semua gambar tersedia.");
+ await writeJson(path.join(dataDir,"image-manifest.json"),manifest);
 } else if (stage === "audio") {
  const story=await getStory(), audio=path.join(audioDir,"narration.mp3"), vtt=path.join(audioDir,"narration.vtt");
  let valid=false;try{const [a,v]=await Promise.all([fs.stat(audio),fs.stat(vtt)]);valid=a.size>1024&&v.size>0;}catch{}
@@ -102,11 +111,12 @@ if (stage === "story") {
  const audioManifest=await readJson(path.join(dataDir,"audio-manifest.json"));
  const imageManifest=await readJson(path.join(dataDir,"image-manifest.json"));
  await requireFile(path.join(audioDir,"narration.mp3"));
- if(imageManifest.length!==story.scenes.length)throw new Error("Jumlah gambar tidak sama dengan jumlah scene.");
+
+ if(!imageManifest.length)throw new Error("Image manifest kosong.");
  const fps=30,duration=Number(audioManifest.durationSeconds),totalFrames=Math.ceil(duration*fps);
- const words=story.scenes.map(s=>(String(s.narration||"").match(/\S+/g)||[]).length),total=words.reduce((a,b)=>a+b,0)||1;
+ const weights=imageManifest.map(item=>(String(item.narration||"").match(/\\S+/g)||[]).length),total=weights.reduce((a,b)=>a+b,0)||1;
  let cursor=0;
- const scenes=story.scenes.map((scene,i)=>{const startFrame=cursor,frames=i===story.scenes.length-1?totalFrames-cursor:Math.max(1,Math.round(totalFrames*words[i]/total));cursor+=frames;return {...scene,fileName:imageManifest[i].fileName,startFrame,durationInFrames:frames};});
+ const scenes=imageManifest.map((item,i)=>{const startFrame=cursor,frames=i===imageManifest.length-1?totalFrames-cursor:Math.max(1,Math.round(totalFrames*weights[i]/total));cursor+=frames;return {id:item.id,fileName:item.fileName,startFrame,durationInFrames:frames,narration:item.narration};});
  const sfxPrefix=await ensureSoundEffects();
  const enhancedScenes=scenes.map((scene,i)=>({...scene,sfxType:/\b(rp|rupiah|biaya|harga|cicilan|persen|\d+|angka|total|hemat|untung|rugi)\b/i.test(String(scene.heading||"")+" "+String(scene.narration||""))?"tick":(i===0||i%4===3?"impact":(i>0?"whoosh":"none"))}));
  const manifest={assetPrefix:"long-video/"+id,sfxPrefix,title:story.title,description:story.description||"",disclaimer:story.disclaimer||"",durationInFrames:totalFrames,fps,scenes:enhancedScenes,captions:audioManifest.captions};
