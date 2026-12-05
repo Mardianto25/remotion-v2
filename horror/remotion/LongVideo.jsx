@@ -26,12 +26,22 @@ const Scene = ({ scene }) => {
     <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,.42), transparent 42%, transparent 70%, rgba(0,0,0,.38))" }} />
   </AbsoluteFill>;
 };
-export const LongVideo = () => <AbsoluteFill style={{ backgroundColor: "#000" }}>
+export const LongVideo = () => {
+  const frame = useCurrentFrame();
+  const fps = generatedLongStory.fps || 30;
+  const seconds = frame / fps;
+  const speaking = generatedLongStory.captions?.some(cue => seconds >= cue.start && seconds <= cue.end) ?? true;
+  const musicBase = generatedLongStory.musicBed?.volume ?? 0.16;
+  const musicVolume = speaking ? musicBase * 0.42 : musicBase;
+  return <AbsoluteFill style={{ backgroundColor: "#000" }}>
   {generatedLongStory.scenes.map(scene => <Sequence key={scene.fileName} from={scene.startFrame} durationInFrames={scene.durationInFrames}><Scene scene={scene} /></Sequence>)}
-  {generatedLongStory.scenes.filter(scene => scene.sfxType && scene.sfxType !== "none").map(scene => <Sequence key={"sfx-" + scene.fileName} from={scene.startFrame} durationInFrames={18}><Audio src={staticFile(generatedLongStory.sfxPrefix + "/" + scene.sfxType + ".wav")} volume={scene.sfxType === "impact" ? 0.22 : 0.12} /></Sequence>)}
+  {generatedLongStory.soundBeds?.map((bed,index) => <Sequence key={"bed-"+index} from={bed.startFrame} durationInFrames={bed.durationInFrames}><Audio src={staticFile(generatedLongStory.sfxPrefix+"/"+bed.asset)} loop volume={bed.volume ?? 0.06}/></Sequence>)}
+  {generatedLongStory.soundEffects?.map((effect,index) => <Sequence key={"sfx-"+index} from={effect.startFrame}><Audio src={staticFile(generatedLongStory.sfxPrefix+"/"+effect.asset)} volume={effect.volume ?? 0.12}/></Sequence>)}
+  {generatedLongStory.musicBed?.asset && <Audio src={staticFile(generatedLongStory.musicBed.asset)} volume={musicVolume}/>}
   <Audio src={staticFile(generatedLongStory.assetPrefix + "/audio/narration.mp3")} volume={1} />
   <Caption />
   <AbsoluteFill style={{ top: 34, left: 64, right: 64, bottom: "auto", height: 40, alignItems: "flex-end" }}>
     <div style={{ color: "rgba(255,255,255,.6)", fontSize: 18, fontWeight: 700, letterSpacing: 3, textTransform: "uppercase" }}>RUANG CERITA INDONESIA</div>
   </AbsoluteFill>
 </AbsoluteFill>;
+};
