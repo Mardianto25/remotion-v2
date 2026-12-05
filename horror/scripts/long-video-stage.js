@@ -42,7 +42,7 @@ const ensureSoundEffects = async () => {
  return "long-video/"+id+"/sfx";
 };
 const splitVisualBeats = text => {
- const words=String(text||"").trim().split(/\\s+/).filter(Boolean);
+ const words=String(text||"").trim().split(/\s+/).filter(Boolean);
  const beats=[]; for(let i=0;i<words.length;i+=12) beats.push(words.slice(i,i+12).join(" "));
  return beats;
 };
