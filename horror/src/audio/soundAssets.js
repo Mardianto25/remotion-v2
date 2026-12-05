@@ -3,7 +3,7 @@ import path from "node:path";
 import { spawn } from "node:child_process";
 import { AUDIO_DIR } from "../config.js";
 
-const outputDir = path.join(AUDIO_DIR, "sfx");
+const DEFAULT_OUTPUT_DIR = path.join(AUDIO_DIR, "sfx");
 const assets = [
   ["drone.wav", "sine=frequency=52:duration=10", "volume=0.22,lowpass=f=180"],
   ["night-wind.wav", "anoisesrc=color=pink:duration=10", "lowpass=f=520,volume=0.12,tremolo=f=0.18:d=0.55"],
@@ -22,7 +22,12 @@ const assets = [
   ["shriek.wav", "aevalsrc=0.24*sin(2*PI*(620*t-95*t*t))*if(lt(t\\,0.12)\\,t/0.12\\,exp(-1.25*(t-0.12))):s=44100:d=2.1", "highpass=f=350,lowpass=f=3200,afade=t=out:st=1.1:d=1"],
   ["gasp.wav", "anoisesrc=color=pink:duration=0.8", "highpass=f=450,lowpass=f=2600,volume=0.55,afade=t=in:st=0:d=0.04,afade=t=out:st=0.25:d=0.5"],
   ["breathing.wav", "anoisesrc=color=pink:duration=2.4", "highpass=f=180,lowpass=f=1100,volume=0.24,tremolo=f=0.7:d=0.85"],
-  ["whisper.wav", "anoisesrc=color=pink:duration=1.8", "highpass=f=700,lowpass=f=4200,volume=0.16,tremolo=f=13:d=0.7"]
+  ["whisper.wav", "anoisesrc=color=pink:duration=1.8", "highpass=f=700,lowpass=f=4200,volume=0.16,tremolo=f=13:d=0.7"],
+  ["alarm.wav", "sine=frequency=880:duration=1.1", "volume=0.32,afade=t=out:st=0.85:d=0.25"],
+  ["water.wav", "anoisesrc=color=white:duration=5", "highpass=f=500,lowpass=f=5000,volume=0.12,tremolo=f=0.35:d=0.25"],
+  ["birds.wav", "sine=frequency=2100:duration=10", "volume=0.015,tremolo=f=0.7:d=0.8"],
+  ["clock.wav", "aevalsrc=0.35*sin(2*PI*1200*t)*exp(-38*mod(t\\,1)):s=44100:d=10", "highpass=f=500,volume=0.35"],
+  ["notification.wav", "sine=frequency=1046:duration=0.32", "volume=0.3,afade=t=out:st=0.12:d=0.2"]
 ];
 
 function run(args) {
@@ -33,7 +38,7 @@ function run(args) {
   });
 }
 
-export async function generateSoundAssets() {
+export async function generateSoundAssets({ outputDir = DEFAULT_OUTPUT_DIR } = {}) {
   await fs.mkdir(outputDir, { recursive: true });
   for (const [name, source, filters] of assets) {
     const target = path.join(outputDir, name);
