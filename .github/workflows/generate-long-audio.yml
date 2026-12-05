@@ -61,7 +61,7 @@ jobs:
           ARBOTTS_URL: http://127.0.0.1:8000
           ARBOTTS_VOICE: nina
           ARBOTTS_TIER: standard
-          ARBOTTS_SPEED: "0.82"
+          ARBOTTS_SPEED: "0.92"
           OUTPUT_ID: ${{ inputs.output_id }}
           DURATION: ${{ inputs.duration_minutes }}
         run: node scripts/long-video-stage.js audio --output-id "$OUTPUT_ID" --duration "$DURATION"
