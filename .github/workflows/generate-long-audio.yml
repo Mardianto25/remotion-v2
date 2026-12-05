@@ -38,6 +38,9 @@ jobs:
           sudo apt-get install -y espeak-ng
           git clone --depth 1 https://github.com/ARBO-TEAM/arboTTS.git /tmp/arboTTS
           python -m pip install --upgrade pip
+          # ArboTTS imports torch from its package initializer even for REST TTS.
+          # Install the CPU wheel only; GitHub Actions runner does not need CUDA.
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
           python -m pip install -e /tmp/arboTTS
       - name: Start ArboTTS API
         run: |
