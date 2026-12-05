@@ -21,9 +21,10 @@ oauth.setCredentials({refresh_token:process.env.YOUTUBE_REFRESH_TOKEN_V2});
 const youtube=google.youtube({version:"v3",auth:oauth});
 const {data:channels}=await youtube.channels.list({part:["snippet"],mine:true});
 const channel=channels.items?.[0];if(!channel)throw new Error("OAuth tidak memiliki akses ke channel YouTube.");
-const expected=(process.env.YOUTUBE_CHANNEL_NAME||"Ruang Cerita Indonesia").trim().toLocaleLowerCase("id-ID");
-const actual=String(channel.snippet?.title||"").trim().toLocaleLowerCase("id-ID");
-if(!actual.includes(expected))throw new Error('Channel tidak cocok. Expected "'+expected+'", actual "'+actual+'".');
+const expectedHandle=String(process.env.YOUTUBE_CHANNEL_HANDLE||process.env.YOUTUBE_CHANNEL_NAME||(targetChannel==="3N"?"3n04":"Ruang Cerita Indonesia")).trim().replace(/^@/,"").toLocaleLowerCase("id-ID");
+const actualHandle=String(channel.snippet?.customUrl||"").trim().replace(/^@/,"").toLocaleLowerCase("id-ID");
+const actualTitle=String(channel.snippet?.title||"").trim();
+if(actualHandle!==expectedHandle)throw new Error('Channel tidak cocok. Expected handle "@'+expectedHandle+'", actual handle "'+(actualHandle?"@"+actualHandle:"tidak tersedia") +'", title "'+actualTitle+'", channelId "'+channel.id+'".');
 let state={channelId:channel.id,channelTitle:channel.snippet?.title};
 try{state={...state,...JSON.parse(await fs.readFile(statePath,"utf8"))};}catch(e){if(e.code!=="ENOENT")throw e;}
 if(state.channelId!==channel.id)throw new Error("State upload berasal dari channel berbeda.");
