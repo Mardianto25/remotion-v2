@@ -95,9 +95,10 @@ if (stage === "story") {
   return {scene:story.scenes[sceneIndex],sceneIndex,narration};
  });
  const manifest=[];
+ const previousManifest=await readJson(path.join(dataDir,"image-manifest.json")).catch(()=>[]);
  for(let i=0;i<beats.length;i++){
   const beat=beats[i],fileName="beat-"+String(i+1).padStart(3,"0")+".jpg",file=path.join(assetsDir,fileName);
-  try{const st=await fs.stat(file);if(st.size>1024){manifest.push({id:"beat-"+(i+1),fileName,narration:beat.narration,sceneIndex:beat.sceneIndex});continue;}}catch{}
+  try{const st=await fs.stat(file);const previous=previousManifest[i];if(st.size>1024&&previous?.fileName===fileName&&previous?.narration===beat.narration){manifest.push({id:"beat-"+(i+1),fileName,narration:beat.narration,sceneIndex:beat.sceneIndex});continue;}}catch{}
   const visualScene={...beat.scene,narration:beat.narration,visualPrompt:String(beat.scene.visualPrompt||"").slice(0,900)+". Specific visual moment: "+beat.narration+". Distinct cinematic shot with a changed camera angle or character action."};
   console.log("[images] Generate beat",i+1,"/",beats.length);
   await getSceneImage(visualScene,i,assetsDir,story.characters||[],{aspectRatio:"16:9"});
@@ -115,7 +116,7 @@ if (stage === "story") {
  const expectedSpeed=Number(process.env.ARBOTTS_SPEED||"0.85");
  const previous=await readJson(path.join(dataDir,"audio-manifest.json")).catch(()=>null);
  const [audioStat,vttStat]=await Promise.all([fs.stat(audio).catch(()=>null),fs.stat(vtt).catch(()=>null)]);
- const valid=audioStat?.size>1024&&vttStat?.size>0&&previous?.alignmentMode==="one-audio-per-visual-beat"&&previous?.voice===expectedVoice&&previous?.tier===expectedTier&&Number(previous?.speed)===expectedSpeed&&previous?.beatCount===imageManifest.length;
+ const valid=audioStat?.size>1024&&vttStat?.size>0&&previous?.alignmentMode==="one-audio-per-visual-beat"&&previous?.voice===expectedVoice&&previous?.tier===expectedTier&&Number(previous?.speed)===expectedSpeed&&previous?.beatCount===imageManifest.length&&imageManifest.every((item,index)=>previous?.beats?.[index]?.fileName===item.fileName&&previous?.beats?.[index]?.narration===item.narration);
  if(!valid){
   const temp=await fs.mkdtemp(path.join(os.tmpdir(),"long-beat-audio-"));
   const concatParts=[],captions=[],beatTimings=[];
