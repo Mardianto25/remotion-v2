@@ -236,7 +236,8 @@ export async function generateLongThumbnail(story, seo, topic, outputDir) {
   await fs.mkdir(outputDir, { recursive: true });
   const longStyle = selectedStyle();
   const style = longStyle.visual;
-  const subject = String(seo.thumbnailPrompt || story.scenes?.[0]?.visualPrompt || story.title || topic);
+  const videoTitle = String(seo.title || story.title || topic).trim();
+  const subject = videoTitle;
   const characters = Array.isArray(story.characters) ? story.characters.map(c => c.name + ": " + c.visualBible).join(" | ") : "";
   const comparisonTopic = /\b(vs\.?|versus|atau|dibandingkan|perbandingan|compare|comparison)\b/i.test(String(topic || "") + " " + String(story.title || ""));
   const options = comparisonTopic ? comparisonLabels(topic, story.title) : [];
@@ -247,13 +248,13 @@ export async function generateLongThumbnail(story, seo, topic, outputDir) {
     "Genre: " + String(story.genre || process.env.STORY_GENRE || "storytelling") + ".",
     comparisonTopic
       ? "The video compares exactly these two choices: " + options[0] + " versus " + options[1] + ". Create a powerful, instantly understandable 50:50 vertical split-screen. LEFT HALF represents ONLY " + options[0] + " with a large, close, unmistakable cinematic subject and relevant environment. RIGHT HALF represents ONLY " + options[1] + " with an equally large, visually contrasting cinematic subject and relevant environment. For a home-buying versus renting comparison, show a beautiful realistic owned family house on the left, and a stylish realistic rental apartment/interior with moving boxes or keys on the right. Fill both halves with meaningful visual content; subjects must occupy most of each half. Use a clear central divider, balanced visual weight, strong warm-versus-cool contrast, and dramatic but natural lighting. No tiny distant subjects, no huge empty sky, no empty upper half, no unrelated laptop dashboard or random charts. Keep only the bottom 18 percent slightly darker and visually simple for the title overlay."
-      : "Depict this story moment: " + subject + ". Use one large unmistakable focal subject, dramatic readable emotion, detailed cinematic environment, and strong foreground-background separation. Avoid empty sky and tiny distant subjects. Keep only the bottom 18 percent slightly darker for a separately added title.",
+      : "Build the entire thumbnail concept directly from this exact video title: " + subject + ". Translate the title into one instantly readable visual metaphor or dramatic moment that makes viewers curious to click. Prioritize the central conflict, emotional stakes, and strongest recognizable object or action implied by the title. Do not invent a different story premise. Use one large unmistakable focal subject, dramatic readable emotion, detailed cinematic environment, and strong foreground-background separation. Avoid empty sky and tiny distant subjects. Keep only the bottom 18 percent slightly darker for the title overlay, which is derived from the same video title.",
     characters ? "Keep recurring character appearance consistent with this reference: " + characters : "",
     "Image artwork only. Absolutely no text, letters, numbers, labels, badges, logos, watermark, signage, collage, poster layout, or border. Text is added separately by code.",
     longStyle.avoid
   ].filter(Boolean).join(" ");
   const buffer = await generateBackground(prompt, "Long Video thumbnail");
-  const label = String(seo.thumbnailText || story.title || topic).trim().split(/\s+/).slice(0, 6).join(" ").slice(0, 48);
+  const label = videoTitle.replace(/^\s*POV\s*[:|-]\s*/i, "").trim().split(/\s+/).slice(0, 6).join(" ").slice(0, 48);
   const outputPath = path.join(outputDir, "youtube-thumbnail.jpg");
   const overlays = [{
     input: makeOverlay(1280, 720, label, story.episodeNumber, comparisonTopic ? "NO_BADGE" : (story.episodeNumber ? "" : "VIDEO"))
