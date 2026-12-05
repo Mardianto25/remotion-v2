@@ -4,7 +4,7 @@ import os from "node:os";
 import { spawn } from "node:child_process";
 
 const API = (process.env.ARBOTTS_URL || "http://127.0.0.1:8000").replace(/\/$/, "");
-const VOICE = process.env.ARBOTTS_VOICE || "danu";
+const VOICE = process.env.ARBOTTS_VOICE || "nina";
 const TIER = process.env.ARBOTTS_TIER || "standard";
 const SPEED = Number(process.env.ARBOTTS_SPEED || "0.82");
 
@@ -75,7 +75,7 @@ export async function generateArboNarration(text, audioPath, subtitlePath) {
       cues.push({ start: offset, end: offset + duration, text: chunks[i] });
       offset += duration;
       parts.push(wav);
-      console.log("[arbotts] Danu " + (i + 1) + "/" + chunks.length + " selesai (" + duration.toFixed(2) + "s)");
+      console.log("[arbotts] Nina " + (i + 1) + "/" + chunks.length + " selesai (" + duration.toFixed(2) + "s)");
     }
     const concat = path.join(temp, "concat.txt");
     await fs.writeFile(concat, parts.map(file => "file '" + file.replace(/'/g, "'\\''") + "'").join("\n") + "\n");
