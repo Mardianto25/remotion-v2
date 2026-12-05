@@ -66,7 +66,6 @@ export const Storytelling2D = () => {
   const index=Math.max(0,storytelling2DSegments.findIndex((s,i)=>seconds>=s.start&&(seconds<s.end||i===storytelling2DSegments.length-1)));
   const active=storytelling2DSegments[index];
   const local=seconds-active.start;
-  const opacity=interpolate(local,[0,.35,.end??0], [0,1,1], {extrapolateLeft:'clamp',extrapolateRight:'clamp'});
   const fade=interpolate(local,[0,.3], [0,1], {extrapolateLeft:'clamp',extrapolateRight:'clamp'});
   return <AbsoluteFill style={{backgroundColor:'#a9cbe5'}}>
     <svg viewBox="0 0 540 960" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
