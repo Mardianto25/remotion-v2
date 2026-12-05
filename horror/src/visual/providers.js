@@ -3,7 +3,7 @@ import path from "node:path";
 import { config, ASSETS_DIR } from "../config.js";
 
 const VISUAL_STYLES = {
-  "cinematic-3d": "premium cinematic 3D CGI, lifelike Indonesian characters, realistic anatomy and skin texture, physically based materials, detailed environments, dramatic volumetric lighting, Unreal Engine film quality",
+  "cinematic-3d": "stylized 3D animated feature-film aesthetic, appealing cartoon-like Indonesian characters, slightly exaggerated expressive eyes and facial features, softly rounded face shapes, smooth detailed 3D materials, polished animated character design, richly modeled environments, cinematic composition, dramatic but warm animated-film lighting, high-end family-friendly 3D animation quality. Clearly animated fictional characters, NOT real people, NOT photorealistic, NOT live action, NOT realistic human photography",
   "3d-cinematic-animation": "premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environments, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality",
   "photorealistic": "photorealistic live-action film still, natural human anatomy, authentic skin and fabric texture, real-world lens behavior, documentary-level environmental detail, cinematic color grading",
   "dark-fantasy": "dark fantasy concept art, semi-realistic characters, ancient mythic atmosphere, intricate environments, atmospheric fog, dramatic chiaroscuro, painterly realism",
@@ -45,7 +45,8 @@ function buildVisualPrompt(prompt, aspectRatio = "9:16") {
   };
   const mood = moodByGenre[genre] || "genre-appropriate cinematic visual storytelling";
   const orientation = aspectRatio === "16:9" ? "Landscape horizontal 16:9 cinematic composition for standard YouTube video" : "Portrait vertical 9:16 composition for mobile video";
-  const suffix = ". " + style + ". " + mood + ". " + orientation + ", no text, no logo, no watermark.";
+  const styleGuard = styleKey === "cinematic-3d" ? " Strong stylized animation art direction in every scene: visibly animated 3D cartoon characters, expressive designed faces, slightly exaggerated proportions; absolutely avoid photorealistic humans, live-action appearance, real-person skin pores or documentary photography." : "";
+  const suffix = ". " + style + styleGuard + ". " + mood + ". " + orientation + ", no text, no logo, no watermark.";
   const base = String(prompt || "A cinematic scene with a clear central subject")
     .replace(/\\b(photorealistic|cinematic)\\b/gi, "")
     .trim();
