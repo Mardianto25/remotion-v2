@@ -33,7 +33,7 @@ on:
         required: true
         default: v2
         type: choice
-        options: [v2, v3, v4]
+        options: [default, v2, v3, v4]
       regenerate_images:
         description: Generate ulang semua gambar? Gambar lama dicadangkan sebagai artifact.
         required: true
@@ -94,6 +94,8 @@ jobs:
       - name: Select Cloudflare account and token
         env:
           CF_ACCOUNT_PROFILE: ${{ inputs.cloudflare_account }}
+          CF_ACCOUNT_ID_DEFAULT: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN_DEFAULT: ${{ secrets.CF_API_TOKEN }}
           CF_ACCOUNT_ID_V2: ${{ secrets.CF_ACCOUNT_ID_V2 }}
           CF_API_TOKEN_V2: ${{ secrets.CF_API_TOKEN_V2 }}
           CF_ACCOUNT_ID_V3: ${{ secrets.CF_ACCOUNT_ID_V3 }}
@@ -102,6 +104,7 @@ jobs:
           CF_API_TOKEN_V4: ${{ secrets.CF_API_TOKEN_V4 }}
         run: |
           case "$CF_ACCOUNT_PROFILE" in
+            default) ACCOUNT_ID="$CF_ACCOUNT_ID_DEFAULT"; API_TOKEN="$CF_API_TOKEN_DEFAULT" ;;
             v2) ACCOUNT_ID="$CF_ACCOUNT_ID_V2"; API_TOKEN="$CF_API_TOKEN_V2" ;;
             v3) ACCOUNT_ID="$CF_ACCOUNT_ID_V3"; API_TOKEN="$CF_API_TOKEN_V3" ;;
             v4) ACCOUNT_ID="$CF_ACCOUNT_ID_V4"; API_TOKEN="$CF_API_TOKEN_V4" ;;
