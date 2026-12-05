@@ -126,9 +126,30 @@ if (stage === "story") {
 
  if(!imageManifest.length)throw new Error("Image manifest kosong.");
  const fps=30,duration=Number(audioManifest.durationSeconds),totalFrames=Math.ceil(duration*fps);
- const weights=imageManifest.map(item=>Math.max(1,(String(item.narration||"").trim().match(/\S+/g)||[]).length)),total=weights.reduce((a,b)=>a+b,0)||1;
- let cursor=0;
- const scenes=imageManifest.map((item,i)=>{const startFrame=cursor,frames=i===imageManifest.length-1?totalFrames-cursor:Math.max(1,Math.round(totalFrames*weights[i]/total));cursor+=frames;return {id:item.id,fileName:item.fileName,startFrame,durationInFrames:frames,narration:item.narration};});
+ // Align each visual beat to narration subtitle timestamps rather than dividing the video by image word counts.
+ const captionTimeline=(audioManifest.captions||[]).map(cue=>({start:Number(cue.start),end:Number(cue.end),words:String(cue.text||"").trim().split(/\\s+/).filter(Boolean).length})).filter(cue=>cue.words>0&&cue.end>cue.start);
+ const totalCaptionWords=captionTimeline.reduce((sum,cue)=>sum+cue.words,0);
+ const imageBeats=imageManifest.map(item=>({...item,wordCount:Math.max(1,(String(item.narration||"").trim().match(/\\S+/g)||[]).length)}));
+ const totalImageWords=imageBeats.reduce((sum,item)=>sum+item.wordCount,0);
+ const timeAtWord=wordIndex=>{
+   if(!totalCaptionWords)return duration*wordIndex/Math.max(1,totalImageWords);
+   let consumed=0;
+   for(const cue of captionTimeline){
+     if(wordIndex<=consumed+cue.words)return cue.start+(cue.end-cue.start)*Math.max(0,wordIndex-consumed)/cue.words;
+     consumed+=cue.words;
+   }
+   return duration;
+ };
+ let consumedWords=0;
+ const scenes=imageBeats.map(item=>{
+   const startSeconds=timeAtWord(consumedWords);
+   consumedWords+=item.wordCount;
+   const endSeconds=timeAtWord(consumedWords);
+   const startFrame=Math.min(totalFrames-1,Math.max(0,Math.round(startSeconds*fps)));
+   const endFrame=Math.min(totalFrames,Math.max(startFrame+1,Math.round(endSeconds*fps)));
+   return {id:item.id,fileName:item.fileName,startFrame,durationInFrames:endFrame-startFrame,narration:item.narration};
+ });
+ if(scenes.length){const last=scenes[scenes.length-1];last.durationInFrames=Math.max(1,totalFrames-last.startFrame);}
  const sfxPrefix=await ensureSoundEffects();
  const enhancedScenes=scenes.map((scene,i)=>({...scene,sfxType:/\b(rp|rupiah|biaya|harga|cicilan|persen|\d+|angka|total|hemat|untung|rugi)\b/i.test(String(scene.heading||"")+" "+String(scene.narration||""))?"tick":(i===0||i%4===3?"impact":(i>0?"whoosh":"none"))}));
  const manifest={assetPrefix:"long-video/"+id,sfxPrefix,title:story.title,description:story.description||"",disclaimer:story.disclaimer||"",durationInFrames:totalFrames,fps,scenes:enhancedScenes,captions:audioManifest.captions};
