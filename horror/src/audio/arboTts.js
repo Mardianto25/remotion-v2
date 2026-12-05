@@ -6,7 +6,7 @@ import { spawn } from "node:child_process";
 const API = (process.env.ARBOTTS_URL || "http://127.0.0.1:8000").replace(/\/$/, "");
 const VOICE = process.env.ARBOTTS_VOICE || "nina";
 const TIER = process.env.ARBOTTS_TIER || "nina";
-const SPEED = Number(process.env.ARBOTTS_SPEED || "0.75");
+const SPEED = Number(process.env.ARBOTTS_SPEED || "0.85");
 
 function run(command, args, capture = false) {
   return new Promise((resolve, reject) => {
@@ -77,8 +77,20 @@ export async function generateArboNarration(text, audioPath, subtitlePath) {
       parts.push(wav);
       console.log("[arbotts] Female Nina model (" + TIER + ") " + (i + 1) + "/" + chunks.length + " selesai (" + duration.toFixed(2) + "s)");
     }
+    // Insert short natural pauses between sentence chunks for a storytelling cadence.
+    const concatParts = [];
+    for (let i = 0; i < parts.length; i++) {
+      concatParts.push(parts[i]);
+      if (i < parts.length - 1) {
+        const ending = chunks[i].trim().slice(-1);
+        const pause = /[?!…]/.test(ending) ? 0.8 : /[,;:]$/.test(chunks[i].trim()) ? 0.3 : 0.5;
+        const silence = path.join(temp, "pause-" + String(i + 1).padStart(3, "0") + ".wav");
+        await run("ffmpeg", ["-y", "-f", "lavfi", "-i", "anullsrc=r=22050:cl=mono", "-t", String(pause), "-c:a", "pcm_s16le", silence]);
+        concatParts.push(silence);
+      }
+    }
     const concat = path.join(temp, "concat.txt");
-    await fs.writeFile(concat, parts.map(file => "file '" + file.replace(/'/g, "'\\''") + "'").join("\n") + "\n");
+    await fs.writeFile(concat, concatParts.map(file => "file '" + file.replace(/'/g, "'\\''") + "'").join("\n") + "\n");
     await fs.mkdir(path.dirname(audioPath), { recursive: true });
     await fs.mkdir(path.dirname(subtitlePath), { recursive: true });
     await run("ffmpeg", ["-y", "-f", "concat", "-safe", "0", "-i", concat, "-ar", "44100", "-ac", "2", "-b:a", "192k", audioPath]);
