@@ -166,17 +166,15 @@ if (stage === "story") {
 
  if(!imageManifest.length)throw new Error("Image manifest kosong.");
  const fps=30,duration=Number(audioManifest.durationSeconds),totalFrames=Math.ceil(duration*fps);
- // Safe proportional allocation: every image gets a share of the actual audio duration.
- // Do not map image word counts onto subtitle word counts because story narration and scene narration may differ.
- const weights=imageManifest.map(item=>Math.max(1,(String(item.narration||"").trim().match(/\\S+/g)||[]).length));
- const totalWeight=weights.reduce((sum,value)=>sum+value,0)||1;
- let cursor=0;
+ if(audioManifest.alignmentMode!=="one-audio-per-visual-beat"||!Array.isArray(audioManifest.beats)||audioManifest.beats.length!==imageManifest.length){
+   throw new Error("Audio belum memiliki alignment per visual beat. Jalankan ulang workflow Audio & Subtitles setelah Images.");
+ }
  const scenes=imageManifest.map((item,index)=>{
-   const startFrame=cursor;
-   const endFrame=index===imageManifest.length-1
-     ? totalFrames
-     : Math.min(totalFrames,Math.max(startFrame+1,Math.round(totalFrames*weights.slice(0,index+1).reduce((sum,value)=>sum+value,0)/totalWeight)));
-   cursor=endFrame;
+   const timing=audioManifest.beats[index];
+   if(timing.fileName!==item.fileName||timing.narration!==item.narration)throw new Error("Visual beat dan audio beat tidak cocok pada index "+index);
+   const startFrame=Math.min(totalFrames-1,Math.max(0,Math.round(Number(timing.start)*fps)));
+   const nextStart=index<imageManifest.length-1?Number(audioManifest.beats[index+1].start):duration;
+   const endFrame=Math.min(totalFrames,Math.max(startFrame+1,Math.round(nextStart*fps)));
    return {id:item.id,fileName:item.fileName,startFrame,durationInFrames:endFrame-startFrame,narration:item.narration};
  });
  const sfxPrefix=await ensureSoundEffects();
