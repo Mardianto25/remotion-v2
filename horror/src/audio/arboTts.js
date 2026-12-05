@@ -6,7 +6,7 @@ import { spawn } from "node:child_process";
 const API = (process.env.ARBOTTS_URL || "http://127.0.0.1:8000").replace(/\/$/, "");
 const VOICE = process.env.ARBOTTS_VOICE || "nina";
 const TIER = process.env.ARBOTTS_TIER || "nina";
-const SPEED = Number(process.env.ARBOTTS_SPEED || "0.92");
+const SPEED = Number(process.env.ARBOTTS_SPEED || "0.75");
 
 function run(command, args, capture = false) {
   return new Promise((resolve, reject) => {
