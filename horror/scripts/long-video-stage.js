@@ -41,9 +41,14 @@ const ensureSoundEffects = async () => {
  }
  return "long-video/"+id+"/sfx";
 };
-const splitVisualBeats = text => {
- const words=String(text||"").trim().split(/\s+/).filter(Boolean);
- const beats=[]; for(let i=0;i<words.length;i+=12) beats.push(words.slice(i,i+12).join(" "));
+const splitVisualBeats = (text,maxChars=180) => {
+ const sentences=String(text||"").replace(/\r/g,"").split(/(?<=[.!?…])\s+/);
+ const beats=[];let current="";
+ for(const sentence of sentences){const part=sentence.trim();if(!part)continue;
+  if(current&&current.length+part.length+1>maxChars){beats.push(current);current=part;}
+  else current=current?current+" "+part:part;
+ }
+ if(current)beats.push(current);
  return beats;
 };
 const durationOf = file => new Promise((resolve, reject) => { const p = spawn("ffprobe", ["-v","error","-show_entries","format=duration","-of","default=noprint_wrappers=1:nokey=1",file]); let out=""; p.stdout.on("data", c => out += c); p.on("error",reject); p.on("close",code => code === 0 ? resolve(Number(out.trim())) : reject(new Error("ffprobe gagal: "+file))); });
@@ -76,8 +81,19 @@ if (stage === "story") {
 } else if (stage === "images") {
  const story=await getStory();
  process.env.STORY_GENRE=String(story.genre||story.category||"mystery");
- const beats=story.scenes.flatMap((scene,sceneIndex)=>splitVisualBeats(scene.narration||scene.heading||"").map(narration=>({scene,sceneIndex,narration})));
- if(!beats.length)throw new Error("Tidak ada beat visual dari naskah.");
+ const narrationBeats=splitVisualBeats(story.narration||"");
+ if(!narrationBeats.length)throw new Error("Tidak ada beat narasi dari naskah.");
+ const sceneWeights=story.scenes.map(scene=>Math.max(1,String(scene.narration||"").trim().split(/\s+/).filter(Boolean).length));
+ const totalSceneWords=sceneWeights.reduce((a,b)=>a+b,0)||1;
+ const totalBeatWords=narrationBeats.reduce((sum,text)=>sum+text.split(/\s+/).filter(Boolean).length,0)||1;
+ let consumedBeatWords=0;
+ const beats=narrationBeats.map((narration,index)=>{
+  const midpoint=(consumedBeatWords+narration.split(/\s+/).filter(Boolean).length/2)/totalBeatWords*totalSceneWords;
+  consumedBeatWords+=narration.split(/\s+/).filter(Boolean).length;
+  let cumulative=0,sceneIndex=sceneWeights.findIndex(weight=>{cumulative+=weight;return midpoint<=cumulative;});
+  if(sceneIndex<0)sceneIndex=story.scenes.length-1;
+  return {scene:story.scenes[sceneIndex],sceneIndex,narration};
+ });
  const manifest=[];
  for(let i=0;i<beats.length;i++){
   const beat=beats[i],fileName="beat-"+String(i+1).padStart(3,"0")+".jpg",file=path.join(assetsDir,fileName);
