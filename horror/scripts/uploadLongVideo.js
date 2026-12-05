@@ -70,10 +70,10 @@ if(!data.id)throw new Error("YouTube tidak mengembalikan video ID.");
 state={...state,videoId:data.id,title:metadata.title,privacyStatus:"private",publicationStatus:"verification_pending",scheduledPublishAt:schedule.publishAt,scheduledPublishLabel:schedule.slotLabel,uploadedAt:new Date().toISOString(),url:"https://www.youtube.com/watch?v="+data.id,thumbnailUploaded:false};
 await save();
 const {data:verified}=await youtube.videos.list({part:["status","snippet"],id:data.id});
-const actual=verified.items?.[0];
-if(!actual)throw new Error("Video sudah di-upload, tetapi YouTube API belum mengembalikan detail untuk verifikasi. Video ID: "+data.id);
-const actualPrivacy=actual.status?.privacyStatus;
-const actualPublishAt=actual.status?.publishAt;
+const actualVideo=verified.items?.[0];
+if(!actualVideo)throw new Error("Video sudah di-upload, tetapi YouTube API belum mengembalikan detail untuk verifikasi. Video ID: "+data.id);
+const actualPrivacy=actualVideo.status?.privacyStatus;
+const actualPublishAt=actualVideo.status?.publishAt;
 if(actualPrivacy!=="private"){
  state.privacyStatus=actualPrivacy||"unknown";state.publicationStatus="verification_failed";await save();
  throw new Error("Keamanan upload gagal: YouTube mengembalikan privacyStatus="+actualPrivacy+"; video tidak boleh dianggap terjadwal. Video ID: "+data.id);
