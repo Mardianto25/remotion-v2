@@ -6,7 +6,7 @@ import { spawn } from "node:child_process";
 const API = (process.env.ARBOTTS_URL || "http://127.0.0.1:8000").replace(/\/$/, "");
 const VOICE = process.env.ARBOTTS_VOICE || "nina";
 const TIER = process.env.ARBOTTS_TIER || "standard";
-const SPEED = Number(process.env.ARBOTTS_SPEED || "0.82");
+const SPEED = Number(process.env.ARBOTTS_SPEED || "0.92");
 
 function run(command, args, capture = false) {
   return new Promise((resolve, reject) => {
@@ -22,7 +22,7 @@ function run(command, args, capture = false) {
   });
 }
 
-function splitSentences(text, maxChars = 700) {
+function splitSentences(text, maxChars = 180) {
   const sentences = String(text).replace(/\r/g, "").split(/(?<=[.!?…])\s+/);
   const chunks = [];
   let current = "";
@@ -82,7 +82,14 @@ export async function generateArboNarration(text, audioPath, subtitlePath) {
     await fs.mkdir(path.dirname(audioPath), { recursive: true });
     await fs.mkdir(path.dirname(subtitlePath), { recursive: true });
     await run("ffmpeg", ["-y", "-f", "concat", "-safe", "0", "-i", concat, "-ar", "44100", "-ac", "2", "-b:a", "192k", audioPath]);
-    const vtt = "WEBVTT\n\n" + cues.map(c => stamp(c.start) + " --> " + stamp(c.end) + "\n" + c.text).join("\n\n") + "\n";
+    const captionCues=[];
+    for(const cue of cues){
+      const words=cue.text.split(/\\s+/).filter(Boolean),groups=[];
+      for(let i=0;i<words.length;i+=6)groups.push(words.slice(i,i+6).join(" "));
+      const span=cue.end-cue.start;
+      groups.forEach((text,index)=>captionCues.push({start:cue.start+span*index/groups.length,end:cue.start+span*(index+1)/groups.length,text}));
+    }
+    const vtt = "WEBVTT\\n\\n" + captionCues.map(c => stamp(c.start) + " --> " + stamp(c.end) + "\\n" + c.text).join("\\n\\n") + "\\n";
     await fs.writeFile(subtitlePath, vtt, "utf8");
     const stat = await fs.stat(audioPath);
     if (stat.size < 1024) throw new Error("File narasi final kosong.");
