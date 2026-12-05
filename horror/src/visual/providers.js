@@ -69,18 +69,49 @@ async function saveCloudflareImage(response, destination) {
   }
 }
 
-export async function cloudflareImage(prompt, destination, aspectRatio = "9:16") {
-  if (!config.cloudflareAccountId || !config.cloudflareApiToken) throw new Error("Cloudflare credentials belum tersedia.");
-  const endpoint = "https://api.cloudflare.com/client/v4/accounts/" + config.cloudflareAccountId + "/ai/run/" + config.cloudflareModel;
+function isNsfwPromptRejection(status, body) {
+  return status === 400 && /Input prompt contains NSFW content|code"?\\s*:\\s*8007/i.test(String(body || ""));
+}
+function safeRewritePrompt(aspectRatio = "9:16", attempt = 1) {
+  const selectedStyle = (process.env.HORROR_VISUAL_STYLE || "cinematic-3d").toLowerCase();
+  const styleKey = selectedStyle === "2d" ? "2d-animation" : selectedStyle;
+  const style = VISUAL_STYLES[styleKey] || VISUAL_STYLES["cinematic-3d"];
+  const orientation = aspectRatio === "16:9"
+    ? "Wide landscape 16:9 composition for a YouTube film"
+    : "Vertical 9:16 composition for a mobile film";
+  const subject = attempt === 1
+    ? "A fictional adult Indonesian character, fully clothed in ordinary modest everyday clothing, showing a thoughtful concerned expression in a familiar everyday setting. Use a clear medium-wide camera shot and a simple readable action."
+    : "A peaceful cinematic establishing shot of a modest Indonesian home interior, warm practical lighting, a table, chair and window, carefully composed environment, no people.";
+  return subject + " " + style + ". Polished animated film composition, expressive storytelling through pose and environment, balanced cinematic lighting, detailed 3D materials. " + orientation + ". Family-friendly, non-graphic, ordinary everyday scene. No lettering, captions, logos or watermark.";
+}
+async function requestCloudflareImage(endpoint, prompt) {
   const response = await fetch(endpoint, {
     method: "POST",
     headers: { Authorization: "Bearer " + config.cloudflareApiToken, "Content-Type": "application/json" },
-    body: JSON.stringify({
-      prompt: buildVisualPrompt(prompt, aspectRatio),
-      steps: 4
-    })
+    body: JSON.stringify({ prompt, steps: 4 })
   });
-  await saveCloudflareImage(response, destination);
+  if (!response.ok) {
+    const detail = (await response.text()).slice(0, 1200);
+    return { response, detail };
+  }
+  return { response, detail: "" };
+}
+export async function cloudflareImage(prompt, destination, aspectRatio = "9:16") {
+  if (!config.cloudflareAccountId || !config.cloudflareApiToken) throw new Error("Cloudflare credentials belum tersedia.");
+  const endpoint = "https://api.cloudflare.com/client/v4/accounts/" + config.cloudflareAccountId + "/ai/run/" + config.cloudflareModel;
+  let result = await requestCloudflareImage(endpoint, buildVisualPrompt(prompt, aspectRatio));
+  if (!result.response.ok && isNsfwPromptRejection(result.response.status, result.detail)) {
+    console.warn("[visual] Prompt ditolak filter keamanan Cloudflare (8007). Menulis ulang prompt visual yang aman dan mencoba ulang...");
+    result = await requestCloudflareImage(endpoint, safeRewritePrompt(aspectRatio, 1));
+  }
+  if (!result.response.ok && isNsfwPromptRejection(result.response.status, result.detail)) {
+    console.warn("[visual] Prompt hasil rewrite masih ditolak. Mencoba visual establishing shot netral...");
+    result = await requestCloudflareImage(endpoint, safeRewritePrompt(aspectRatio, 2));
+  }
+  if (!result.response.ok) {
+    throw new Error("Cloudflare HTTP " + result.response.status + (result.detail ? ": " + result.detail : ""));
+  }
+  await saveCloudflareImage(result.response, destination);
   return { provider: "cloudflare-workers-ai", model: config.cloudflareModel, visualStyle: (process.env.HORROR_VISUAL_STYLE || "cinematic-3d").toLowerCase() === "2d" ? "2d-animation" : (process.env.HORROR_VISUAL_STYLE || "cinematic-3d").toLowerCase(), genre: process.env.STORY_GENRE || "mystery", sourceUrl: null, fileName: path.basename(destination) };
 }
 
