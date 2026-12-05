@@ -1,7 +1,6 @@
 import "dotenv/config";
 import fs from "node:fs/promises";
 import path from "node:path";
-import os from "node:os";
 import { spawn } from "node:child_process";
 import { generateStory } from "../src/ai/storyGenerator.js";
 import { generateSeo } from "../src/ai/seoGenerator.js";
@@ -119,7 +118,8 @@ if (stage === "story") {
  const [audioStat,vttStat]=await Promise.all([fs.stat(audio).catch(()=>null),fs.stat(vtt).catch(()=>null)]);
  const valid=audioStat?.size>1024&&vttStat?.size>0&&previous?.alignmentMode==="one-audio-per-visual-beat"&&previous?.voice===expectedVoice&&previous?.tier===expectedTier&&Number(previous?.speed)===expectedSpeed&&previous?.beatCount===imageManifest.length&&imageManifest.every((item,index)=>previous?.beats?.[index]?.fileName===item.fileName&&previous?.beats?.[index]?.narration===item.narration);
  if(!valid){
-  const temp=await fs.mkdtemp(path.join(os.tmpdir(),"long-beat-audio-"));
+  const temp=path.join(dataDir,".tmp-beat-audio-"+process.pid+"-"+Date.now());
+  await fs.mkdir(temp,{recursive:true});
   const concatParts=[],captions=[],beatTimings=[];
   let offset=0;
   try{
