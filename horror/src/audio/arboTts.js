@@ -5,7 +5,7 @@ import { spawn } from "node:child_process";
 
 const API = (process.env.ARBOTTS_URL || "http://127.0.0.1:8000").replace(/\/$/, "");
 const VOICE = process.env.ARBOTTS_VOICE || "nina";
-const TIER = process.env.ARBOTTS_TIER || "standard";
+const TIER = process.env.ARBOTTS_TIER || "nina";
 const SPEED = Number(process.env.ARBOTTS_SPEED || "0.92");
 
 function run(command, args, capture = false) {
@@ -75,7 +75,7 @@ export async function generateArboNarration(text, audioPath, subtitlePath) {
       cues.push({ start: offset, end: offset + duration, text: chunks[i] });
       offset += duration;
       parts.push(wav);
-      console.log("[arbotts] Nina " + (i + 1) + "/" + chunks.length + " selesai (" + duration.toFixed(2) + "s)");
+      console.log("[arbotts] Female Nina model (" + TIER + ") " + (i + 1) + "/" + chunks.length + " selesai (" + duration.toFixed(2) + "s)");
     }
     const concat = path.join(temp, "concat.txt");
     await fs.writeFile(concat, parts.map(file => "file '" + file.replace(/'/g, "'\\''") + "'").join("\n") + "\n");
@@ -93,7 +93,7 @@ export async function generateArboNarration(text, audioPath, subtitlePath) {
     await fs.writeFile(subtitlePath, vtt, "utf8");
     const stat = await fs.stat(audioPath);
     if (stat.size < 1024) throw new Error("File narasi final kosong.");
-    return { audioPath, subtitlePath, chunks: chunks.length, voice: VOICE, tier: TIER };
+    return { audioPath, subtitlePath, chunks: chunks.length, voice: "nina", tier: TIER, speed: SPEED };
   } finally {
     await fs.rm(temp, { recursive: true, force: true });
   }
