@@ -1,106 +1,154 @@
 [
   {
-    "start": 0.6,
+    "start": 0,
     "end": 4.1,
-    "text": "Sekarang baru saya faham kenapa Allah membuat hidup saya demikian,",
-    "keyword": "contemplative morning light",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. Close-up of open hands resting on a wooden table, soft morning sunlight streaming through a window, casting gentle shadows. Quiet contemplative mood.",
-    "image": "images/video-2026-12-05_01-04-30-725Z/scene-001-1796432670735-6184.png"
+    "text": "Sekarang baru saya faham, kenapa Allah membuat hidup saya demikian,",
+    "keyword": "contemplative window rain",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. A quiet contemplative interior with warm morning light streaming through a rain-streaked window. A vintage wooden desk holds an open notebook and a ceramic cup of warm tea emitting gentle steam. Authentic textures of weathered wood and glass, shallow depth of field, poetic and thoughtful mood, no people, no text.",
+    "image": "images/video-2026-12-05_02-09-18-509Z/scene-001-1796436558511-4954.png"
   },
   {
-    "start": 4.5,
-    "end": 8,
+    "start": 4.4,
+    "end": 8.1,
     "text": "supaya saya pandai merasakan perasaan orang lain.",
-    "keyword": "empathy symbolic heart",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. A warm glowing vintage lantern sitting on a rustic wooden sill against a soft-focus rainy background, symbolizing empathy and emotional warmth.",
-    "image": "images/video-2026-12-05_01-04-30-725Z/scene-002-1796432672744-4588.png"
+    "keyword": "empathy symbolic reflections",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. Cinematic close-up on two sets of footprints side by side along a peaceful sandy shore at dusk, bathed in gentle warm ambient light. Soft ocean ripples approaching, capturing a serene mood of companionship and understanding. Natural textures, cinematic lens, rich warm color grading, no faces visible, no text.",
+    "image": "images/video-2026-12-05_02-09-18-509Z/scene-002-1796436561381-2634.png"
   },
   {
     "start": 8.8,
-    "end": 9.8,
+    "end": 9.7,
     "text": "Maksudnya?",
-    "keyword": "curious glance teacup",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. Two ceramic teacups on a dark wooden table in an intimate studio setting, steam rising gently, shallow depth of field, warm indoor lighting.",
-    "image": "images/video-2026-12-05_01-04-30-725Z/scene-003-1796432674840-2427.png"
+    "keyword": "microphone audio recording",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. A detailed close-up shot of a professional studio broadcast microphone set against a softly blurred, moody warm studio interior. Subtle soundboard dials and audio cables visible in the background with soft bokeh. Cinematic lighting, authentic metallic and foam textures, no people, no text.",
+    "image": "images/video-2026-12-05_02-09-18-509Z/scene-003-1796436563121-1863.png"
   },
   {
     "start": 10.4,
-    "end": 15.3,
-    "text": "Kalau saya dibesarkan bersama ibu saya, saya tidak bisa merasakan perasaan orang lain.",
-    "keyword": "mother and child home",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. Wide shot from behind of a mother wearing a modest hijab holding hands with a young boy walking down a quiet village path, soft warm afternoon light.",
-    "image": "images/video-2026-12-05_01-04-30-725Z/scene-004-1796432676393-8462.png"
+    "end": 13,
+    "text": "Kalau saya dibesarkan bersama ibu saya,",
+    "keyword": "mother holding child hand",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. Close-up shot focusing on an older woman's gentle hand lovingly holding a young boy's hand. The woman wears a simple modest fabric sleeve, natural warm afternoon sunlight filtering through tree leaves above. Detailed skin texture, deeply tender atmosphere, camera framed at hand level, no faces shown, no text.",
+    "image": "images/video-2026-12-05_02-09-18-509Z/scene-004-1796436566154-4844.png"
   },
   {
-    "start": 15.9,
-    "end": 21.8,
-    "text": "Tapi begitu saya tinggal di rumah kakak ibu saya, saya mesti pandai merasakan perasaan dia,",
-    "keyword": "traditional house corridor",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. Interior hallway of a traditional Indonesian house with polished timber floors, natural ambient light entering from open doors, quiet atmosphere.",
-    "image": "images/video-2026-12-05_01-04-30-725Z/scene-005-1796432678575-8139.png"
+    "start": 13.2,
+    "end": 15.6,
+    "text": "saya tidak bisa merasakan perasaan orang lain.",
+    "keyword": "solitary wooden chair",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. A solitary vintage wooden chair standing alone in an empty sunlit room with polished wooden floorboards. A solitary beam of light cuts through dust motes across the room. Cinematic atmosphere of isolation, authentic interior architecture, deep shadows, no people, no text.",
+    "image": "images/video-2026-12-05_02-09-18-509Z/scene-005-1796436569067-8369.png"
   },
   {
-    "start": 22,
+    "start": 16.2,
+    "end": 19.3,
+    "text": "Tapi begitu saya tinggal di rumah kakak ibu saya,",
+    "keyword": "traditional house exterior",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. Exterior view of an authentic traditional Southeast Asian family home porch, with potted plants, wooden railings, and woven bamboo chairs. Warm golden hour sunlight illuminating the welcoming entrance door. Rich natural textures, cinematic depth of field, peaceful domestic environment, no people, no text.",
+    "image": "images/video-2026-12-05_02-09-18-509Z/scene-006-1796436570798-8284.png"
+  },
+  {
+    "start": 19.5,
+    "end": 22.8,
+    "text": "saya mesti pandai merasakan perasaan dia, suaminya,",
+    "keyword": "family dining table preparation",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. A warm living room setting with a neatly prepared wooden dining table holding traditional teacups and a teapot on a woven runner. In the soft background, two elderly figures are seen from behind sitting on a sofa looking out a window. Cinematic ambient lighting, gentle family warmth, no faces visible, no text.",
+    "image": "images/video-2026-12-05_02-09-18-509Z/scene-007-1796436572734-2438.png"
+  },
+  {
+    "start": 22.9,
     "end": 25.4,
-    "text": "suaminya, anaknya, menantunya, cucunya.",
-    "keyword": "extended family living room",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. A warm, lived-in living room with multiple mismatched vintage chairs, family shoes lined up neatly by the doorway, soft natural light.",
-    "image": "images/video-2026-12-05_01-04-30-725Z/scene-006-1796432680409-3858.png"
+    "text": "anaknya, mantunya, cucunya.",
+    "keyword": "family shoes doorway",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. Close-up perspective shot of various family shoes lined up neatly at a wooden home entrance threshold—men's sandals, women's modest slippers, and tiny children's shoes. Soft indoor daylight illuminating the terracotta tiles, capturing the feeling of a multi-generational bustling household, no people, no text.",
+    "image": "images/video-2026-12-05_02-09-18-509Z/scene-008-1796436574468-5097.png"
   },
   {
     "start": 25.8,
-    "end": 32.7,
-    "text": "Lalu kemudian tahun '90 sampai '95 saya tinggal di Medan di rumah orang tua angkat saya, di rumah itu sebanyak 25 orang.",
-    "keyword": "spacious family compound",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. Exterior wide shot of a large retro 1990s Indonesian urban house in Medan with a wide veranda and parked bicycles, overcast daylight.",
-    "image": "images/video-2026-12-05_01-04-30-725Z/scene-007-1796432682502-2319.png"
+    "end": 29.2,
+    "text": "Lalu kemudian tahun '90 sampai '95 saya tinggal di Medan,",
+    "keyword": "vintage medan streetscape",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. A cinematic 1990s retro street scene in Medan during late afternoon, showing vintage parked bicycles and classic cars alongside colonial-influenced Indonesian townhouses. Warm nostalgic color palette, cinematic haze, authentic period ambiance, no identifiable faces, no text.",
+    "image": "images/video-2026-12-05_02-09-18-509Z/scene-009-1796436576202-170.png"
   },
   {
-    "start": 33.1,
-    "end": 39.8,
-    "text": "Saya mesti pandai merasakan perasaan ayah angkat saya, ibu angkat saya, anaknya dua, menantunya, cucunya,",
-    "keyword": "busy dining table",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. A long wooden dining table set with many plates, bowls, and glasses, viewed from eye level with cinematic depth of field, soft indoor lighting.",
-    "image": "images/video-2026-12-05_01-04-30-725Z/scene-008-1796432684820-4692.png"
+    "start": 29.3,
+    "end": 33,
+    "text": "di rumah orang tua angkat saya, di rumah itu sebanyak 25 orang.",
+    "keyword": "large family house interior",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. Wide shot looking down a spacious, busy hallway of a large Indonesian family house with multiple open doorways. Softly out-of-focus silhouettes of family members moving naturally in the distant background. Warm domestic interior lighting, authentic tiled floors, lived-in communal atmosphere, no clear faces, no text.",
+    "image": "images/video-2026-12-05_02-09-18-509Z/scene-010-1796436578378-43.png"
   },
   {
-    "start": 40.1,
-    "end": 43.1,
-    "text": "baby sitter-nya, driver-nya, koki tukang masaknya.",
-    "keyword": "home kitchen activity",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. Detail shot of a bustling home kitchen with steaming pots, ladles, and fresh cooking ingredients on the counter, authentic warm kitchen ambiance.",
-    "image": "images/video-2026-12-05_01-04-30-725Z/scene-009-1796432686694-6773.png"
+    "start": 33.2,
+    "end": 36.6,
+    "text": "Saya mesti pandai merasakan perasaan ayah angkat saya,",
+    "keyword": "foster father chair",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. Cinematic angle on a respected patriarch's corner in a cozy living room: a classic leather armchair, reading glasses resting beside a folded newspaper and an ornate wooden walking cane. Warm lamplight creating rich textures and dignified mood, no people, no text.",
+    "image": "images/video-2026-12-05_02-09-18-509Z/scene-011-1796436581334-5313.png"
   },
   {
-    "start": 43.5,
+    "start": 36.7,
+    "end": 40.2,
+    "text": "ibu angkat saya, anaknya dua, menantunya, cucunya,",
+    "keyword": "living room tea set",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. A warm communal living room setting with a cluster of various mugs and glasses on a low wooden coffee table, surrounded by cozy cushions and handwoven carpets. Soft morning sunlight filtering through lace curtains, conveying a home full of life and care, no people, no text.",
+    "image": "images/video-2026-12-05_02-09-18-509Z/scene-012-1796436583370-2896.png"
+  },
+  {
+    "start": 40.4,
+    "end": 43.5,
+    "text": "babysitter-nya, driver-nya, koki tukang masaknya.",
+    "keyword": "bustling kitchen domestic",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. Detailed shot of a bustling home kitchen counter with traditional Indonesian spices, fresh ingredients, a simmering wok releasing fragrant steam, and a neatly hung apron. Realistic warm kitchen lighting, authentic culinary details, capturing hard daily labor with respect, no faces visible, no text.",
+    "image": "images/video-2026-12-05_02-09-18-509Z/scene-013-1796436587659-2688.png"
+  },
+  {
+    "start": 43.6,
     "end": 48,
     "text": "Sehingga saya bisa berhubungan baik dengan orang, bagaimana saya bisa merasakan perasaan orang lain.",
-    "keyword": "handshake greeting shadow",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. Medium shot focusing on two pairs of hands warmly clasping in a respectful greeting, natural sidelight, warm muted color palette.",
-    "image": "images/video-2026-12-05_01-04-30-725Z/scene-010-1796432689227-5241.png"
+    "keyword": "warm handshake greeting",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. Close-up on two men warmly clasping both hands together in a respectful Indonesian greeting gesture of sincerity and connection. Natural golden sunlight falling on their hands and traditional batik patterned cuffs. Authentic fabric textures, shallow depth of field, no faces visible, no text.",
+    "image": "images/video-2026-12-05_02-09-18-509Z/scene-014-1796436591552-3198.png"
   },
   {
-    "start": 48.4,
-    "end": 55.3,
-    "text": "Saya yakin dan percaya Allah mempersiapkan hidup saya agar saya bisa merasakan perasaan orang lain,",
-    "keyword": "sunbeam on prayer rug",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. Golden sunbeam illuminating a neatly folded prayer mat on a wooden floor, quiet, spiritual and peaceful atmosphere.",
-    "image": "images/video-2026-12-05_01-04-30-725Z/scene-011-1796432691052-2441.png"
+    "start": 48.6,
+    "end": 52,
+    "text": "Saya yakin dan percaya, Allah mempersiapkan hidup saya,",
+    "keyword": "dawn light path",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. A scenic winding stone pathway stretching forward toward a luminous morning horizon at dawn. Mist gently rolling over lush greenery beside the path as rays of golden sunlight break through morning clouds. Serene, hopeful atmosphere symbolizing destiny and guidance, no people, no text.",
+    "image": "images/video-2026-12-05_02-09-18-509Z/scene-015-1796436593294-5723.png"
+  },
+  {
+    "start": 52.2,
+    "end": 55.4,
+    "text": "agar saya bisa merasakan perasaan orang lain,",
+    "keyword": "shared warmth umbrella",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. A person seen from behind holding a shared umbrella over an elderly pedestrian under gentle rain on a city sidewalk. Warm reflections of street lights on wet asphalt. A heartwarming gesture of empathy and care, cinematic depth of field, atmospheric rain, no faces shown, no text.",
+    "image": "images/video-2026-12-05_02-09-18-509Z/scene-016-1796436595120-6775.png"
   },
   {
     "start": 55.6,
-    "end": 60.8,
-    "text": "supaya saya tidak membenci orang lain, supaya saya bisa menebarkan kasih sayang buat orang lain.",
-    "keyword": "blooming flower open air",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. A single blooming white jasmine flower with dew drops on fresh green foliage, illuminated by gentle morning dawn light, shallow depth of field.",
-    "image": "images/video-2026-12-05_01-04-30-725Z/scene-012-1796432692562-3604.png"
+    "end": 58.1,
+    "text": "supaya saya tidak membenci orang lain,",
+    "keyword": "peaceful open hands",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. Cinematic close-up of open, relaxed hands resting gently palms-up on lap, bathed in serene soft morning light. The posture signifies inner peace, letting go of anger, and complete humility. Soft textured linen clothing, calm and harmonious background, no face shown, no text.",
+    "image": "images/video-2026-12-05_02-09-18-509Z/scene-017-1796436597108-2495.png"
   },
   {
-    "start": 61,
+    "start": 58.3,
+    "end": 61,
+    "text": "supaya saya bisa menebarkan kasih sayang buat orang lain.",
+    "keyword": "giving charity bread",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. Close-up on hands gently offering fresh warm bread and a cup of water wrapped in a woven basket to another set of receiving hands. Warm golden backlight, deep sense of benevolence, empathy, and kindness. Authentic materials and cinematic lighting, no faces visible, no text.",
+    "image": "images/video-2026-12-05_02-09-18-509Z/scene-018-1796436601112-7524.png"
+  },
+  {
+    "start": 61.2,
     "end": 62.136599,
     "text": "Wow.",
-    "keyword": "soft cinematic blur",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. Softly focused studio interior with microphone stands and subtle bokeh background, cinematic moody lighting, reflective atmosphere.",
-    "image": "images/video-2026-12-05_01-04-30-725Z/scene-013-1796432693995-4578.png"
+    "keyword": "studio mic silhouette",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. Wide silhouette of an intimate podcast recording booth, soft acoustic panel walls with amber ambient backlight glowing quietly. A subtle atmospheric glow lingering in the studio space, capturing a lingering moment of profound realization. Cinematic depth of field, no clear faces, no text.",
+    "image": "images/video-2026-12-05_02-09-18-509Z/scene-019-1796436602692-9074.png"
   }
 ]
