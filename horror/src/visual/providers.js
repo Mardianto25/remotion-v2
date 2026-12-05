@@ -37,7 +37,7 @@ function buildVisualPrompt(prompt, aspectRatio = "9:16") {
     mystery: "intriguing investigative atmosphere, clues, layered mystery",
     islamic: "respectful warm spiritual atmosphere, modest clothing, peaceful cinematic lighting",
     inspirational: "hopeful emotional atmosphere, human resilience, uplifting cinematic lighting",
-    drama: "emotionally expressive realistic human drama, believable everyday locations",
+    drama: "emotionally expressive stylized animated storytelling, relatable everyday locations, warm character-driven cinematic atmosphere",
     history: "period-appropriate historical setting, authentic clothing and architecture",
     adventure: "dynamic adventurous atmosphere, exploration, scale and discovery",
     fantasy: "immersive imaginative world, magical atmosphere, original fantasy design",
