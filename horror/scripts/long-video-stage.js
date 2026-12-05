@@ -94,7 +94,7 @@ if (stage === "story") {
  const story=await getStory(), audio=path.join(audioDir,"narration.mp3"), vtt=path.join(audioDir,"narration.vtt");
  const expectedVoice=String(process.env.ARBOTTS_VOICE||"nina").toLowerCase();
  const expectedTier=String(process.env.ARBOTTS_TIER||"standard").toLowerCase();
- const expectedSpeed=Number(process.env.ARBOTTS_SPEED||"0.92");
+ const expectedSpeed=Number(process.env.ARBOTTS_SPEED||"0.75");
  let previous=null,valid=false;
  try{
   previous=await readJson(path.join(dataDir,"audio-manifest.json"));
