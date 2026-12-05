@@ -41,7 +41,7 @@ jobs:
           python -m pip install -e /tmp/arboTTS
       - name: Start ArboTTS API
         run: |
-          nohup arbotts serve --host 0.0.0.0 --port 8000 >/tmp/arbotts.log 2>&1 &
+          nohup arbotts serve --port 8000 >/tmp/arbotts.log 2>&1 &
           for i in $(seq 1 60); do
             if curl -fsS http://127.0.0.1:8000/health >/dev/null 2>&1 || curl -fsS http://127.0.0.1:8000/ >/dev/null 2>&1; then
               echo "ArboTTS API ready"
