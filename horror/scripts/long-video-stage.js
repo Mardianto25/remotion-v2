@@ -5,7 +5,7 @@ import { spawn } from "node:child_process";
 import { generateStory } from "../src/ai/storyGenerator.js";
 import { generateSeo } from "../src/ai/seoGenerator.js";
 import { getSceneImage } from "../src/visual/providers.js";
-import { generateNarration } from "../src/audio/edgeTts.js";
+import { generateArboNarration } from "../src/audio/arboTts.js";
 import { generateLongThumbnail } from "../src/visual/thumbnail.js";
 import { ROOT, LONG_PUBLIC_DIR, LONG_DATA_DIR, LONG_OUT_DIR } from "../src/config.js";
 
@@ -84,7 +84,7 @@ if (stage === "story") {
 } else if (stage === "audio") {
  const story=await getStory(), audio=path.join(audioDir,"narration.mp3"), vtt=path.join(audioDir,"narration.vtt");
  let valid=false;try{const [a,v]=await Promise.all([fs.stat(audio),fs.stat(vtt)]);valid=a.size>1024&&v.size>0;}catch{}
- if(!valid)await generateNarration(story.narration,audio,vtt);
+ if(!valid)await generateArboNarration(story.narration,audio,vtt);
  const duration=await durationOf(audio);if(duration>930)throw new Error("Audio melebihi 15 menit 30 detik: "+duration.toFixed(1)+" detik.");
  const captions=parseVtt(await fs.readFile(vtt,"utf8"));if(!captions.length)throw new Error("Subtitle VTT kosong/tidak valid.");
  await writeJson(path.join(dataDir,"audio-manifest.json"),{durationSeconds:Number(duration.toFixed(3)),captions,audio:"audio/narration.mp3",subtitles:"audio/narration.vtt"});
