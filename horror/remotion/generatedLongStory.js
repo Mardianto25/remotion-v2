@@ -11,479 +11,479 @@ export const generatedLongStory = {
       "id": "beat-1",
       "fileName": "beat-001.jpg",
       "startFrame": 0,
-      "durationInFrames": 179,
+      "durationInFrames": 75,
       "narration": "Tabungan 150 juta rupiah hasil kerja kerasmu bertahun-tahun, ludes tak bersisa hanya",
       "sfxType": "tick"
     },
     {
       "id": "beat-2",
       "fileName": "beat-002.jpg",
-      "startFrame": 179,
-      "durationInFrames": 179,
+      "startFrame": 75,
+      "durationInFrames": 74,
       "narration": "dalam empat jam pesta megah, atau dijadikan fondasi aman untuk tiga tahun",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-3",
       "fileName": "beat-003.jpg",
-      "startFrame": 358,
-      "durationInFrames": 179,
+      "startFrame": 149,
+      "durationInFrames": 75,
       "narration": "pertama pernikahanmu? Pertanyaan sederhana ini nyatanya menjadi dilema paling menguras emosi yang",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-4",
       "fileName": "beat-004.jpg",
-      "startFrame": 537,
-      "durationInFrames": 119,
+      "startFrame": 224,
+      "durationInFrames": 75,
       "narration": "dihadapi jutaan pasangan muda sebelum melangkah ke pelaminan.",
       "sfxType": "impact"
     },
     {
       "id": "beat-5",
       "fileName": "beat-005.jpg",
-      "startFrame": 656,
-      "durationInFrames": 179,
+      "startFrame": 299,
+      "durationInFrames": 74,
       "narration": "Bayangkan malam ini kamu dan pasangan duduk berdua di meja makan, menatap",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-6",
       "fileName": "beat-006.jpg",
-      "startFrame": 835,
-      "durationInFrames": 179,
+      "startFrame": 373,
+      "durationInFrames": 110,
       "narration": "buku catatan yang penuh coretan biaya vendor pernikahan. Di satu sisi, ada",
       "sfxType": "tick"
     },
     {
       "id": "beat-7",
       "fileName": "beat-007.jpg",
-      "startFrame": 1014,
-      "durationInFrames": 179,
+      "startFrame": 483,
+      "durationInFrames": 86,
       "narration": "ekspektasi keluarga besar dan impian pesta yang indah. Di sisi lain, ada",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-8",
       "fileName": "beat-008.jpg",
-      "startFrame": 1193,
-      "durationInFrames": 164,
+      "startFrame": 569,
+      "durationInFrames": 85,
       "narration": "kenyataan pahit bahwa hidup berumah tangga butuh modal yang tidak sedikit.",
       "sfxType": "impact"
     },
     {
       "id": "beat-9",
       "fileName": "beat-009.jpg",
-      "startFrame": 1357,
-      "durationInFrames": 179,
+      "startFrame": 654,
+      "durationInFrames": 81,
       "narration": "Mari kita bedah opsi pertama secara jujur: menggelar resepsi mewah di ballroom",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-10",
       "fileName": "beat-010.jpg",
-      "startFrame": 1536,
-      "durationInFrames": 179,
+      "startFrame": 735,
+      "durationInFrames": 66,
       "narration": "hotel dengan lima ratus tamu undangan. Di mata keluarga dan linimasa media",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-11",
       "fileName": "beat-011.jpg",
-      "startFrame": 1715,
-      "durationInFrames": 179,
+      "startFrame": 801,
+      "durationInFrames": 66,
       "narration": "sosial, momen ini tampak luar biasa sempurna. Gaun pengantin berkilau, dekorasi bunga",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-12",
       "fileName": "beat-012.jpg",
-      "startFrame": 1894,
-      "durationInFrames": 164,
+      "startFrame": 867,
+      "durationInFrames": 66,
       "narration": "segar yang megah, serta sorot lampu panggung yang membuatmu merasa istimewa.",
       "sfxType": "impact"
     },
     {
       "id": "beat-13",
       "fileName": "beat-013.jpg",
-      "startFrame": 2058,
-      "durationInFrames": 179,
+      "startFrame": 933,
+      "durationInFrames": 86,
       "narration": "Namun, mari kita bedah rincian biayanya secara transparan. Sewa gedung dan katering",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-14",
       "fileName": "beat-014.jpg",
-      "startFrame": 2237,
-      "durationInFrames": 179,
+      "startFrame": 1019,
+      "durationInFrames": 71,
       "narration": "untuk lima ratus porsi menelan biaya 95 juta rupiah. Riasan pengantin, busana,",
       "sfxType": "tick"
     },
     {
       "id": "beat-15",
       "fileName": "beat-015.jpg",
-      "startFrame": 2416,
-      "durationInFrames": 179,
+      "startFrame": 1090,
+      "durationInFrames": 72,
       "narration": "dan dokumentasi video sinematik menyedot 30 juta rupiah. Dekorasi panggung, undangan, dan",
       "sfxType": "tick"
     },
     {
       "id": "beat-16",
       "fileName": "beat-016.jpg",
-      "startFrame": 2595,
-      "durationInFrames": 179,
+      "startFrame": 1162,
+      "durationInFrames": 71,
       "narration": "suvenir menghabiskan 25 juta rupiah. Total 150 juta rupiah tabunganmu ludes seketika",
       "sfxType": "tick"
     },
     {
       "id": "beat-17",
       "fileName": "beat-017.jpg",
-      "startFrame": 2774,
-      "durationInFrames": 60,
+      "startFrame": 1233,
+      "durationInFrames": 71,
       "narration": "hanya dalam satu malam.",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-18",
       "fileName": "beat-018.jpg",
-      "startFrame": 2834,
-      "durationInFrames": 179,
+      "startFrame": 1304,
+      "durationInFrames": 87,
       "narration": "Banyak orang menenangkan diri dengan harapan amplop sumbangan tamu akan menutup kembali",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-19",
       "fileName": "beat-019.jpg",
-      "startFrame": 3013,
-      "durationInFrames": 179,
+      "startFrame": 1391,
+      "durationInFrames": 71,
       "narration": "biaya pesta tersebut. Namun fakta di lapangan berbicara lain. Rata-rata pengembalian dari",
       "sfxType": "tick"
     },
     {
       "id": "beat-20",
       "fileName": "beat-020.jpg",
-      "startFrame": 3192,
-      "durationInFrames": 179,
+      "startFrame": 1462,
+      "durationInFrames": 72,
       "narration": "amplop tamu di perkotaan hanya menutup 30 sampai 40 persen saja. Sisanya",
       "sfxType": "tick"
     },
     {
       "id": "beat-21",
       "fileName": "beat-021.jpg",
-      "startFrame": 3371,
-      "durationInFrames": 164,
+      "startFrame": 1534,
+      "durationInFrames": 74,
       "narration": "hangus menjadi biaya konsumsi sesaat yang langsung habis begitu acara selesai.",
       "sfxType": "tick"
     },
     {
       "id": "beat-22",
       "fileName": "beat-022.jpg",
-      "startFrame": 3535,
-      "durationInFrames": 179,
+      "startFrame": 1608,
+      "durationInFrames": 59,
       "narration": "Begitu hari Senin tiba, keajaiban pesta itu langsung berakhir. Bunga-bunga dekorasi mulai",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-23",
       "fileName": "beat-023.jpg",
-      "startFrame": 3714,
-      "durationInFrames": 179,
+      "startFrame": 1667,
+      "durationInFrames": 59,
       "narration": "layu, baju pengantin dikembalikan ke penyewa, dan kamu berdua melangkah masuk ke",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-24",
       "fileName": "beat-024.jpg",
-      "startFrame": 3893,
-      "durationInFrames": 179,
+      "startFrame": 1726,
+      "durationInFrames": 108,
       "narration": "rumah kontrakan dengan saldo tabungan yang menyentuh angka nol. Di hari pertama",
       "sfxType": "tick"
     },
     {
       "id": "beat-25",
       "fileName": "beat-025.jpg",
-      "startFrame": 4072,
-      "durationInFrames": 149,
+      "startFrame": 1834,
+      "durationInFrames": 93,
       "narration": "pernikahan, kamu sudah disambut oleh kecemasan finansial yang menyesakkan dada.",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-26",
       "fileName": "beat-026.jpg",
-      "startFrame": 4221,
-      "durationInFrames": 179,
+      "startFrame": 1927,
+      "durationInFrames": 93,
       "narration": "Sekarang, mari kita putar balik skenarionya ke opsi kedua: pernikahan sederhana yang",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-27",
       "fileName": "beat-027.jpg",
-      "startFrame": 4400,
-      "durationInFrames": 179,
+      "startFrame": 2020,
+      "durationInFrames": 93,
       "narration": "intim. Kamu dan pasangan memilih melangsungkan akad nikah yang khidmat di kantor",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-28",
       "fileName": "beat-028.jpg",
-      "startFrame": 4579,
-      "durationInFrames": 179,
+      "startFrame": 2113,
+      "durationInFrames": 109,
       "narration": "urusan agama atau masjid terdekat, lalu dilanjutkan dengan jamuan makan siang yang",
       "sfxType": "impact"
     },
     {
       "id": "beat-29",
       "fileName": "beat-029.jpg",
-      "startFrame": 4758,
-      "durationInFrames": 179,
+      "startFrame": 2222,
+      "durationInFrames": 94,
       "narration": "hangat bersama 40 orang keluarga inti dan sahabat terdekat di restoran keluarga.",
       "sfxType": "tick"
     },
     {
       "id": "beat-30",
       "fileName": "beat-030.jpg",
-      "startFrame": 4937,
-      "durationInFrames": 179,
+      "startFrame": 2316,
+      "durationInFrames": 94,
       "narration": "Hitungan biayanya jauh lebih masuk akal dan melegakan. Biaya resmi nikah di",
       "sfxType": "tick"
     },
     {
       "id": "beat-31",
       "fileName": "beat-031.jpg",
-      "startFrame": 5116,
-      "durationInFrames": 179,
+      "startFrame": 2410,
+      "durationInFrames": 94,
       "narration": "luar jam kantor hanya 600 ribu rupiah. Sewa busana rapi dan tata",
       "sfxType": "tick"
     },
     {
       "id": "beat-32",
       "fileName": "beat-032.jpg",
-      "startFrame": 5295,
-      "durationInFrames": 179,
+      "startFrame": 2504,
+      "durationInFrames": 99,
       "narration": "rias pengantin elegan cukup 6 juta rupiah. Jamuan makan lezat untuk seluruh",
       "sfxType": "tick"
     },
     {
       "id": "beat-33",
       "fileName": "beat-033.jpg",
-      "startFrame": 5474,
-      "durationInFrames": 179,
+      "startFrame": 2603,
+      "durationInFrames": 85,
       "narration": "tamu terdekat menghabiskan 18 juta rupiah. Total pengeluaranmu hanya sekitar 25 juta",
       "sfxType": "tick"
     },
     {
       "id": "beat-34",
       "fileName": "beat-034.jpg",
-      "startFrame": 5653,
-      "durationInFrames": 30,
+      "startFrame": 2688,
+      "durationInFrames": 85,
       "narration": "rupiah saja.",
       "sfxType": "tick"
     },
     {
       "id": "beat-35",
       "fileName": "beat-035.jpg",
-      "startFrame": 5683,
-      "durationInFrames": 179,
+      "startFrame": 2773,
+      "durationInFrames": 84,
       "narration": "Perhatikan perbedaannya: kamu masih memegang uang tunai 125 juta rupiah utuh di",
       "sfxType": "tick"
     },
     {
       "id": "beat-36",
       "fileName": "beat-036.jpg",
-      "startFrame": 5862,
-      "durationInFrames": 179,
+      "startFrame": 2857,
+      "durationInFrames": 90,
       "narration": "rekening bank. Uang ini bukan sekadar angka tabungan, melainkan jaminan ketenangan batin.",
       "sfxType": "tick"
     },
     {
       "id": "beat-37",
       "fileName": "beat-037.jpg",
-      "startFrame": 6041,
-      "durationInFrames": 179,
+      "startFrame": 2947,
+      "durationInFrames": 75,
       "narration": "Angka tersebut bisa menjadi dana darurat hidup selama setahun penuh, biaya sewa",
       "sfxType": "tick"
     },
     {
       "id": "beat-38",
       "fileName": "beat-038.jpg",
-      "startFrame": 6220,
-      "durationInFrames": 179,
+      "startFrame": 3022,
+      "durationInFrames": 74,
       "narration": "tempat tinggal yang nyaman, atau uang muka rumah pertama yang aman tanpa",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-39",
       "fileName": "beat-039.jpg",
-      "startFrame": 6399,
-      "durationInFrames": 60,
+      "startFrame": 3096,
+      "durationInFrames": 75,
       "narration": "jeratan utang berbunga tinggi.",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-40",
       "fileName": "beat-040.jpg",
-      "startFrame": 6459,
-      "durationInFrames": 179,
+      "startFrame": 3171,
+      "durationInFrames": 90,
       "narration": "Tetapi nikah sederhana bukan berarti tanpa risiko. Risiko terbesarnya bukan terletak pada",
       "sfxType": "impact"
     },
     {
       "id": "beat-41",
       "fileName": "beat-041.jpg",
-      "startFrame": 6638,
-      "durationInFrames": 179,
+      "startFrame": 3261,
+      "durationInFrames": 76,
       "narration": "uang, melainkan pada tekanan sosial dan mental. Kamu harus siap menghadapi cibiran",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-42",
       "fileName": "beat-042.jpg",
-      "startFrame": 6817,
-      "durationInFrames": 179,
+      "startFrame": 3337,
+      "durationInFrames": 76,
       "narration": "kerabat jauh yang merasa tidak dihargai karena tak diundang, atau rasa gengsi",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-43",
       "fileName": "beat-043.jpg",
-      "startFrame": 6996,
-      "durationInFrames": 164,
+      "startFrame": 3413,
+      "durationInFrames": 75,
       "narration": "orang tua yang merasa malu jika pesta anaknya terlihat terlalu seadanya.",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-44",
       "fileName": "beat-044.jpg",
-      "startFrame": 7160,
-      "durationInFrames": 179,
+      "startFrame": 3488,
+      "durationInFrames": 76,
       "narration": "Kunci menghadapinya adalah komunikasi yang dewasa dan penuh empati sejak awal. Jelaskan",
       "sfxType": "impact"
     },
     {
       "id": "beat-45",
       "fileName": "beat-045.jpg",
-      "startFrame": 7339,
-      "durationInFrames": 179,
+      "startFrame": 3564,
+      "durationInFrames": 83,
       "narration": "kepada orang tua bahwa kalian memilih mengamankan masa depan rumah tangga daripada",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-46",
       "fileName": "beat-046.jpg",
-      "startFrame": 7518,
-      "durationInFrames": 179,
+      "startFrame": 3647,
+      "durationInFrames": 69,
       "narration": "sekadar memamerkan kemewahan sesaat. Dengarkan kekhawatiran mereka, ajak berdiskusi dengan tenang, dan",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-47",
       "fileName": "beat-047.jpg",
-      "startFrame": 7697,
-      "durationInFrames": 179,
+      "startFrame": 3716,
+      "durationInFrames": 95,
       "narration": "carilah jalan tengah yang tetap menghormati keluarga tanpa harus membobol tabungan masa",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-48",
       "fileName": "beat-048.jpg",
-      "startFrame": 7876,
-      "durationInFrames": 15,
+      "startFrame": 3811,
+      "durationInFrames": 81,
       "narration": "depan.",
       "sfxType": "impact"
     },
     {
       "id": "beat-49",
       "fileName": "beat-049.jpg",
-      "startFrame": 7891,
-      "durationInFrames": 179,
+      "startFrame": 3892,
+      "durationInFrames": 81,
       "narration": "Rumus keputusannya sebenarnya sangat sederhana. Pesta mewah hanya layak diambil jika biayanya",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-50",
       "fileName": "beat-050.jpg",
-      "startFrame": 8070,
-      "durationInFrames": 179,
+      "startFrame": 3973,
+      "durationInFrames": 80,
       "narration": "murni berasal dari dana lebih, tanpa mengorbankan dana darurat, tanpa membebani orang",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-51",
       "fileName": "beat-051.jpg",
-      "startFrame": 8249,
-      "durationInFrames": 179,
+      "startFrame": 4053,
+      "durationInFrames": 78,
       "narration": "tua, dan mutlak tanpa bantuan pinjaman uang. Jika kamu harus berutang atau",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-52",
       "fileName": "beat-052.jpg",
-      "startFrame": 8428,
-      "durationInFrames": 179,
+      "startFrame": 4131,
+      "durationInFrames": 62,
       "narration": "menguras tabungan pokok demi gengsi sehari, pesta itu jelas sebuah kesalahan finansial.",
       "sfxType": "impact"
     },
     {
       "id": "beat-53",
       "fileName": "beat-053.jpg",
-      "startFrame": 8607,
-      "durationInFrames": 179,
+      "startFrame": 4193,
+      "durationInFrames": 63,
       "narration": "Ingatlah selalu bahwa esensi pernikahan adalah jutaan hari yang akan kamu jalani",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-54",
       "fileName": "beat-054.jpg",
-      "startFrame": 8786,
-      "durationInFrames": 179,
+      "startFrame": 4256,
+      "durationInFrames": 80,
       "narration": "setelah akad, bukan empat jam pertunjukan di atas panggung pelaminan. Para tamu",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-55",
       "fileName": "beat-055.jpg",
-      "startFrame": 8965,
-      "durationInFrames": 179,
+      "startFrame": 4336,
+      "durationInFrames": 64,
       "narration": "undangan hanya datang mencicipi hidangan selama beberapa jam lalu kembali ke kehidupan",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-56",
       "fileName": "beat-056.jpg",
-      "startFrame": 9144,
-      "durationInFrames": 179,
+      "startFrame": 4400,
+      "durationInFrames": 65,
       "narration": "mereka masing-masing, sementara kamu dan pasanganlah yang harus menanggung beban tagihan seumur",
       "sfxType": "impact"
     },
     {
       "id": "beat-57",
       "fileName": "beat-057.jpg",
-      "startFrame": 9323,
-      "durationInFrames": 15,
+      "startFrame": 4465,
+      "durationInFrames": 97,
       "narration": "hidup.",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-58",
       "fileName": "beat-058.jpg",
-      "startFrame": 9338,
-      "durationInFrames": 179,
+      "startFrame": 4562,
+      "durationInFrames": 82,
       "narration": "Jadi, kalau kamu sendiri yang berada di persimpangan jalan ini, mana yang",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-59",
       "fileName": "beat-059.jpg",
-      "startFrame": 9517,
-      "durationInFrames": 179,
+      "startFrame": 4644,
+      "durationInFrames": 83,
       "narration": "akan kamu pilih: pesta mewah sehari demi gengsi keluarga, atau hidup tenang",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-60",
       "fileName": "beat-060.jpg",
-      "startFrame": 9696,
-      "durationInFrames": 147,
+      "startFrame": 4727,
+      "durationInFrames": 5116,
       "narration": "bertahun-tahun dengan tabungan aman? Tuliskan pilihan dan alasanmu di kolom komentar.",
       "sfxType": "impact"
     }
