@@ -84,12 +84,12 @@ export async function generateArboNarration(text, audioPath, subtitlePath) {
     await run("ffmpeg", ["-y", "-f", "concat", "-safe", "0", "-i", concat, "-ar", "44100", "-ac", "2", "-b:a", "192k", audioPath]);
     const captionCues=[];
     for(const cue of cues){
-      const words=cue.text.split(/\\s+/).filter(Boolean),groups=[];
+      const words=cue.text.split(/\s+/).filter(Boolean),groups=[];
       for(let i=0;i<words.length;i+=6)groups.push(words.slice(i,i+6).join(" "));
       const span=cue.end-cue.start;
       groups.forEach((text,index)=>captionCues.push({start:cue.start+span*index/groups.length,end:cue.start+span*(index+1)/groups.length,text}));
     }
-    const vtt = "WEBVTT\\n\\n" + captionCues.map(c => stamp(c.start) + " --> " + stamp(c.end) + "\\n" + c.text).join("\\n\\n") + "\\n";
+    const vtt = "WEBVTT\n\n" + captionCues.map(c => stamp(c.start) + " --> " + stamp(c.end) + "\n" + c.text).join("\n\n") + "\n";
     await fs.writeFile(subtitlePath, vtt, "utf8");
     const stat = await fs.stat(audioPath);
     if (stat.size < 1024) throw new Error("File narasi final kosong.");
