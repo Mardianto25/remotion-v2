@@ -1,1113 +1,826 @@
 export const generatedLongStory = {
-  "assetPrefix": "long-video/long-nikah-sederhana-v2",
-  "sfxPrefix": "long-video/long-nikah-sederhana-v2/sfx",
-  "title": "POV: Lu Nikah Sederhana vs Nikah Mewah",
-  "description": "Perbandingan realistis antara pernikahan mewah dan pernikahan sederhana dari sudut pandang finansial, emosional, dan masa depan rumah tangga.",
-  "disclaimer": "Simulasi biaya dan skenario didasarkan pada rata-rata biaya pernikahan dan survei perencana pernikahan perkotaan di Indonesia. Keputusan akhir bergantung pada kondisi finansial dan kesepakatan masing-masing keluarga.",
-  "durationInFrames": 9843,
+  "assetPrefix": "long-video/long-hari-terakhir",
+  "sfxPrefix": "long-video/long-hari-terakhir/sfx",
+  "title": "POV: Jika Hari Ini Adalah Hari Terakhirmu",
+  "description": "Naskah video refleksi islami yang mengajak penonton membedah prioritas hidup, hisab waktu, dan bekal akhirat melalui sudut pandang orang kedua yang mendalam dan realistis.",
+  "disclaimer": "Video ini merupakan narasi perenungan berdasarkan hadis Rasulullah shallallahu 'alaihi wa sallam tentang mengingat kematian dan hak sesama manusia, disajikan dalam bentuk skenario simulasi kontemplatif.",
+  "durationInFrames": 8496,
   "fps": 30,
   "scenes": [
     {
       "id": "beat-1",
       "fileName": "beat-001.jpg",
       "startFrame": 0,
-      "durationInFrames": 75,
-      "narration": "Tabungan 150 juta rupiah hasil kerja kerasmu bertahun-tahun, ludes tak bersisa hanya",
-      "sfxType": "tick"
+      "durationInFrames": 337,
+      "narration": "Bayangkan jam dinding di kamarmu tiba-tiba berdetak mundur, dan ada kepastian mutlak yang menusuk ke dalam hatimu: hidupmu cuma tersisa sampai matahari terbenam petang ini.",
+      "sfxType": "impact"
     },
     {
       "id": "beat-2",
       "fileName": "beat-002.jpg",
-      "startFrame": 75,
-      "durationInFrames": 74,
-      "narration": "dalam empat jam pesta megah, atau dijadikan fondasi aman untuk tiga tahun",
+      "startFrame": 337,
+      "durationInFrames": 335,
+      "narration": "Apa hal pertama yang langsung terlintas di kepalamu? Bukan rapat kerja, bukan juga saldo tabungan, melainkan satu rasa sesak karena kamu merasa belum siap.",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-3",
       "fileName": "beat-003.jpg",
-      "startFrame": 149,
-      "durationInFrames": 75,
-      "narration": "pertama pernikahanmu? Pertanyaan sederhana ini nyatanya menjadi dilema paling menguras emosi yang",
+      "startFrame": 672,
+      "durationInFrames": 261,
+      "narration": "Pikiranmu seketika berputar liar memeriksa hal-hal yang selama ini kamu tunda. Ponsel di genggamanmu terasa luar biasa berat.",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-4",
       "fileName": "beat-004.jpg",
-      "startFrame": 224,
-      "durationInFrames": 75,
-      "narration": "dihadapi jutaan pasangan muda sebelum melangkah ke pelaminan.",
+      "startFrame": 933,
+      "durationInFrames": 333,
+      "narration": "Ada pesan dari orang tua yang cuma kamu baca tanpa sempat kamu balas dengan hangat, serta obrolan dingin dengan pasangan yang belum sempat kamu luruskan hanya karena gengsi.",
       "sfxType": "impact"
     },
     {
       "id": "beat-5",
       "fileName": "beat-005.jpg",
-      "startFrame": 299,
-      "durationInFrames": 74,
-      "narration": "Bayangkan malam ini kamu dan pasangan duduk berdua di meja makan, menatap",
+      "startFrame": 1266,
+      "durationInFrames": 166,
+      "narration": "Kita sering terjebak hidup dalam ilusi bahwa usia kita masih puluhan tahun lagi.",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-6",
       "fileName": "beat-006.jpg",
-      "startFrame": 373,
-      "durationInFrames": 110,
-      "narration": "buku catatan yang penuh coretan biaya vendor pernikahan. Di satu sisi, ada",
-      "sfxType": "tick"
+      "startFrame": 1432,
+      "durationInFrames": 441,
+      "narration": "Secara hitungan kasar dan nyata, rata-rata kita menghabiskan empat puluh jam per minggu untuk pekerjaan, puluhan jam menatap layar gawai, tapi sering kali memotong waktu salat menjadi sangat buru-buru hanya lima menit saja.",
+      "sfxType": "whoosh"
     },
     {
       "id": "beat-7",
       "fileName": "beat-007.jpg",
-      "startFrame": 483,
-      "durationInFrames": 86,
-      "narration": "ekspektasi keluarga besar dan impian pesta yang indah. Di sisi lain, ada",
-      "sfxType": "whoosh"
+      "startFrame": 1873,
+      "durationInFrames": 302,
+      "narration": "Kalau dihitung secara matematika waktu, dalam setahun penuh, ibadah khusyuk kita bahkan tidak sampai lima persen dari total seluruh waktu hidup kita.",
+      "sfxType": "tick"
     },
     {
       "id": "beat-8",
       "fileName": "beat-008.jpg",
-      "startFrame": 569,
-      "durationInFrames": 85,
-      "narration": "kenyataan pahit bahwa hidup berumah tangga butuh modal yang tidak sedikit.",
+      "startFrame": 2175,
+      "durationInFrames": 291,
+      "narration": "Sisanya habis mengejar target yang tidak akan pernah kita bawa masuk ke liang kubur. Sekarang, bayangkan jam menunjukkan pukul sepuluh pagi.",
       "sfxType": "impact"
     },
     {
       "id": "beat-9",
       "fileName": "beat-009.jpg",
-      "startFrame": 654,
-      "durationInFrames": 81,
-      "narration": "Mari kita bedah opsi pertama secara jujur: menggelar resepsi mewah di ballroom",
+      "startFrame": 2466,
+      "durationInFrames": 163,
+      "narration": "Kamu mulai panik memikirkan utang-utang kecil yang dulu kamu anggap sepele.",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-10",
       "fileName": "beat-010.jpg",
-      "startFrame": 735,
-      "durationInFrames": 66,
-      "narration": "hotel dengan lima ratus tamu undangan. Di mata keluarga dan linimasa media",
+      "startFrame": 2629,
+      "durationInFrames": 253,
+      "narration": "Traktiran teman yang belum diganti, janji remeh yang terlupakan, sampai barang pinjaman yang masih tersimpan di lemarimu.",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-11",
       "fileName": "beat-011.jpg",
-      "startFrame": 801,
-      "durationInFrames": 66,
-      "narration": "sosial, momen ini tampak luar biasa sempurna. Gaun pengantin berkilau, dekorasi bunga",
+      "startFrame": 2882,
+      "durationInFrames": 191,
+      "narration": "Risiko terbesar yang sering luput dari kesadaran kita bukanlah jatuh miskin atau gagal karier.",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-12",
       "fileName": "beat-012.jpg",
-      "startFrame": 867,
-      "durationInFrames": 66,
-      "narration": "segar yang megah, serta sorot lampu panggung yang membuatmu merasa istimewa.",
+      "startFrame": 3073,
+      "durationInFrames": 443,
+      "narration": "Risiko paling nyata dalam Islam adalah 'Muflis', yaitu orang yang membawa pahala melimpah di akhirat, tapi pahalanya ludes dibagi-bagikan kepada orang-orang yang pernah ia sakiti dan ia zalimi selama di dunia.",
       "sfxType": "impact"
     },
     {
       "id": "beat-13",
       "fileName": "beat-013.jpg",
-      "startFrame": 933,
-      "durationInFrames": 86,
-      "narration": "Namun, mari kita bedah rincian biayanya secara transparan. Sewa gedung dan katering",
+      "startFrame": 3516,
+      "durationInFrames": 163,
+      "narration": "Kamu melangkah ke ruang tengah dan menatap saldo rekening tabungan di layar ponselmu.",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-14",
       "fileName": "beat-014.jpg",
-      "startFrame": 1019,
-      "durationInFrames": 71,
-      "narration": "untuk lima ratus porsi menelan biaya 95 juta rupiah. Riasan pengantin, busana,",
+      "startFrame": 3679,
+      "durationInFrames": 249,
+      "narration": "Angka-angka yang kamu kumpulkan lewat lembur larut malam dan rasa lelah menahun itu mendadak kehilangan seluruh maknanya.",
       "sfxType": "tick"
     },
     {
       "id": "beat-15",
       "fileName": "beat-015.jpg",
-      "startFrame": 1090,
-      "durationInFrames": 72,
-      "narration": "dan dokumentasi video sinematik menyedot 30 juta rupiah. Dekorasi panggung, undangan, dan",
-      "sfxType": "tick"
+      "startFrame": 3928,
+      "durationInFrames": 294,
+      "narration": "Uang itu resmi menjadi milik ahli waris, sementara kamu sendiri yang harus mempertanggungjawabkan dari mana setiap rupiahnya kamu dapatkan.",
+      "sfxType": "whoosh"
     },
     {
       "id": "beat-16",
       "fileName": "beat-016.jpg",
-      "startFrame": 1162,
-      "durationInFrames": 71,
-      "narration": "suvenir menghabiskan 25 juta rupiah. Total 150 juta rupiah tabunganmu ludes seketika",
-      "sfxType": "tick"
+      "startFrame": 4222,
+      "durationInFrames": 192,
+      "narration": "Masuk waktu Zuhur, kamu mengambil wudu dengan cara yang belum pernah kamu lakukan sebelumnya.",
+      "sfxType": "impact"
     },
     {
       "id": "beat-17",
       "fileName": "beat-017.jpg",
-      "startFrame": 1233,
-      "durationInFrames": 71,
-      "narration": "hanya dalam satu malam.",
+      "startFrame": 4414,
+      "durationInFrames": 383,
+      "narration": "Setiap basuhan air di wajah terasa begitu berharga, menyadari betapa murahnya ampunan Allah selama napas masih berhembus, dan betapa sombongnya kita saat menunda tobat selama bertahun-tahun.",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-18",
       "fileName": "beat-018.jpg",
-      "startFrame": 1304,
-      "durationInFrames": 87,
-      "narration": "Banyak orang menenangkan diri dengan harapan amplop sumbangan tamu akan menutup kembali",
+      "startFrame": 4797,
+      "durationInFrames": 172,
+      "narration": "Kamu bersujud, dan untuk pertama kalinya, kamu tidak terburu-buru berdiri.",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-19",
       "fileName": "beat-019.jpg",
-      "startFrame": 1391,
-      "durationInFrames": 71,
-      "narration": "biaya pesta tersebut. Namun fakta di lapangan berbicara lain. Rata-rata pengembalian dari",
-      "sfxType": "tick"
+      "startFrame": 4969,
+      "durationInFrames": 259,
+      "narration": "Tidak ada notifikasi yang lebih penting daripada pengakuan atas dosa-dosa rahasia yang cuma kamu dan Sang Pencipta yang tahu.",
+      "sfxType": "whoosh"
     },
     {
       "id": "beat-20",
       "fileName": "beat-020.jpg",
-      "startFrame": 1462,
-      "durationInFrames": 72,
-      "narration": "amplop tamu di perkotaan hanya menutup 30 sampai 40 persen saja. Sisanya",
+      "startFrame": 5228,
+      "durationInFrames": 233,
+      "narration": "Di titik ini, kamu sadar bahwa ketenangan sejati bukan tentang pencapaian, melainkan kepasrahan total.",
       "sfxType": "tick"
     },
     {
       "id": "beat-21",
       "fileName": "beat-021.jpg",
-      "startFrame": 1534,
-      "durationInFrames": 74,
-      "narration": "hangus menjadi biaya konsumsi sesaat yang langsung habis begitu acara selesai.",
-      "sfxType": "tick"
+      "startFrame": 5461,
+      "durationInFrames": 177,
+      "narration": "Menjelang asar, kamu mengambil langkah konkret yang paling berat tapi mendesak.",
+      "sfxType": "whoosh"
     },
     {
       "id": "beat-22",
       "fileName": "beat-022.jpg",
-      "startFrame": 1608,
-      "durationInFrames": 59,
-      "narration": "Begitu hari Senin tiba, keajaiban pesta itu langsung berakhir. Bunga-bunga dekorasi mulai",
+      "startFrame": 5638,
+      "durationInFrames": 297,
+      "narration": "Kamu menekan egomu, menelepon orang tua untuk meminta rida, dan mengirim pesan tulus memohon maaf kepada orang-orang yang pernah kamu lukai.",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-23",
       "fileName": "beat-023.jpg",
-      "startFrame": 1667,
-      "durationInFrames": 59,
-      "narration": "layu, baju pengantin dikembalikan ke penyewa, dan kamu berdua melangkah masuk ke",
+      "startFrame": 5935,
+      "durationInFrames": 155,
+      "narration": "Beban di pundakmu perlahan luruh, berganti rasa lega yang luar biasa.",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-24",
       "fileName": "beat-024.jpg",
-      "startFrame": 1726,
-      "durationInFrames": 108,
-      "narration": "rumah kontrakan dengan saldo tabungan yang menyentuh angka nol. Di hari pertama",
-      "sfxType": "tick"
+      "startFrame": 6090,
+      "durationInFrames": 349,
+      "narration": "Rasulullah shallallahu 'alaihi wa sallam pernah menasihati kita untuk hidup di dunia layaknya orang asing atau musafir yang sekadar berteduh sebentar di bawah pohon.",
+      "sfxType": "impact"
     },
     {
       "id": "beat-25",
       "fileName": "beat-025.jpg",
-      "startFrame": 1834,
-      "durationInFrames": 93,
-      "narration": "pernikahan, kamu sudah disambut oleh kecemasan finansial yang menyesakkan dada.",
+      "startFrame": 6439,
+      "durationInFrames": 298,
+      "narration": "Seorang musafir yang cerdas tidak akan sibuk membangun istana di bawah pohon itu, melainkan fokus menyiapkan bekal perjalanan panjang yang sesungguhnya.",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-26",
       "fileName": "beat-026.jpg",
-      "startFrame": 1927,
-      "durationInFrames": 93,
-      "narration": "Sekarang, mari kita putar balik skenarionya ke opsi kedua: pernikahan sederhana yang",
+      "startFrame": 6737,
+      "durationInFrames": 245,
+      "narration": "Kini, langit sore mulai berubah jingga keemasan. Kamu duduk menatap matahari yang perlahan turun di ufuk barat.",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-27",
       "fileName": "beat-027.jpg",
-      "startFrame": 2020,
-      "durationInFrames": 93,
-      "narration": "intim. Kamu dan pasangan memilih melangsungkan akad nikah yang khidmat di kantor",
+      "startFrame": 6982,
+      "durationInFrames": 303,
+      "narration": "Ketakutan yang mencekam di pagi hari kini berubah menjadi harapan yang tenang, karena kamu akhirnya menggunakan sisa waktumu untuk memperbaiki apa yang rusak.",
       "sfxType": "whoosh"
     },
     {
       "id": "beat-28",
       "fileName": "beat-028.jpg",
-      "startFrame": 2113,
-      "durationInFrames": 109,
-      "narration": "urusan agama atau masjid terdekat, lalu dilanjutkan dengan jamuan makan siang yang",
+      "startFrame": 7285,
+      "durationInFrames": 260,
+      "narration": "Tapi inilah kenyataan yang mengubah cara pandangmu: saat ini kamu masih bernapas, dan jantungmu masih berdetak normal.",
       "sfxType": "impact"
     },
     {
       "id": "beat-29",
       "fileName": "beat-029.jpg",
-      "startFrame": 2222,
-      "durationInFrames": 94,
-      "narration": "hangat bersama 40 orang keluarga inti dan sahabat terdekat di restoran keluarga.",
-      "sfxType": "tick"
+      "startFrame": 7545,
+      "durationInFrames": 359,
+      "narration": "Hari ini mungkin bukan hari terakhirmu secara pasti, tetapi kematian tidak pernah sekali pun mengirim undangan atau pemberitahuan kalender kepada siapa pun sebelum ia datang menjemput.",
+      "sfxType": "whoosh"
     },
     {
       "id": "beat-30",
       "fileName": "beat-030.jpg",
-      "startFrame": 2316,
-      "durationInFrames": 94,
-      "narration": "Hitungan biayanya jauh lebih masuk akal dan melegakan. Biaya resmi nikah di",
-      "sfxType": "tick"
+      "startFrame": 7904,
+      "durationInFrames": 263,
+      "narration": "Jangan tunggu sampai alarm kematian berbunyi untuk mulai memaafkan, melunasi hak orang lain, dan menyempurnakan sujudmu.",
+      "sfxType": "whoosh"
     },
     {
       "id": "beat-31",
       "fileName": "beat-031.jpg",
-      "startFrame": 2410,
-      "durationInFrames": 94,
-      "narration": "luar jam kantor hanya 600 ribu rupiah. Sewa busana rapi dan tata",
-      "sfxType": "tick"
-    },
-    {
-      "id": "beat-32",
-      "fileName": "beat-032.jpg",
-      "startFrame": 2504,
-      "durationInFrames": 99,
-      "narration": "rias pengantin elegan cukup 6 juta rupiah. Jamuan makan lezat untuk seluruh",
-      "sfxType": "tick"
-    },
-    {
-      "id": "beat-33",
-      "fileName": "beat-033.jpg",
-      "startFrame": 2603,
-      "durationInFrames": 85,
-      "narration": "tamu terdekat menghabiskan 18 juta rupiah. Total pengeluaranmu hanya sekitar 25 juta",
-      "sfxType": "tick"
-    },
-    {
-      "id": "beat-34",
-      "fileName": "beat-034.jpg",
-      "startFrame": 2688,
-      "durationInFrames": 85,
-      "narration": "rupiah saja.",
-      "sfxType": "tick"
-    },
-    {
-      "id": "beat-35",
-      "fileName": "beat-035.jpg",
-      "startFrame": 2773,
-      "durationInFrames": 84,
-      "narration": "Perhatikan perbedaannya: kamu masih memegang uang tunai 125 juta rupiah utuh di",
-      "sfxType": "tick"
-    },
-    {
-      "id": "beat-36",
-      "fileName": "beat-036.jpg",
-      "startFrame": 2857,
-      "durationInFrames": 90,
-      "narration": "rekening bank. Uang ini bukan sekadar angka tabungan, melainkan jaminan ketenangan batin.",
-      "sfxType": "tick"
-    },
-    {
-      "id": "beat-37",
-      "fileName": "beat-037.jpg",
-      "startFrame": 2947,
-      "durationInFrames": 75,
-      "narration": "Angka tersebut bisa menjadi dana darurat hidup selama setahun penuh, biaya sewa",
-      "sfxType": "tick"
-    },
-    {
-      "id": "beat-38",
-      "fileName": "beat-038.jpg",
-      "startFrame": 3022,
-      "durationInFrames": 74,
-      "narration": "tempat tinggal yang nyaman, atau uang muka rumah pertama yang aman tanpa",
+      "startFrame": 8167,
+      "durationInFrames": 329,
+      "narration": "Jika hari ini benar-benar hari terakhirmu, penyesalan terbesar apa yang paling ingin kamu perbaiki sekarang? Tulis di kolom komentar, mari kita saling mengingatkan.",
       "sfxType": "whoosh"
-    },
-    {
-      "id": "beat-39",
-      "fileName": "beat-039.jpg",
-      "startFrame": 3096,
-      "durationInFrames": 75,
-      "narration": "jeratan utang berbunga tinggi.",
-      "sfxType": "whoosh"
-    },
-    {
-      "id": "beat-40",
-      "fileName": "beat-040.jpg",
-      "startFrame": 3171,
-      "durationInFrames": 90,
-      "narration": "Tetapi nikah sederhana bukan berarti tanpa risiko. Risiko terbesarnya bukan terletak pada",
-      "sfxType": "impact"
-    },
-    {
-      "id": "beat-41",
-      "fileName": "beat-041.jpg",
-      "startFrame": 3261,
-      "durationInFrames": 76,
-      "narration": "uang, melainkan pada tekanan sosial dan mental. Kamu harus siap menghadapi cibiran",
-      "sfxType": "whoosh"
-    },
-    {
-      "id": "beat-42",
-      "fileName": "beat-042.jpg",
-      "startFrame": 3337,
-      "durationInFrames": 76,
-      "narration": "kerabat jauh yang merasa tidak dihargai karena tak diundang, atau rasa gengsi",
-      "sfxType": "whoosh"
-    },
-    {
-      "id": "beat-43",
-      "fileName": "beat-043.jpg",
-      "startFrame": 3413,
-      "durationInFrames": 75,
-      "narration": "orang tua yang merasa malu jika pesta anaknya terlihat terlalu seadanya.",
-      "sfxType": "whoosh"
-    },
-    {
-      "id": "beat-44",
-      "fileName": "beat-044.jpg",
-      "startFrame": 3488,
-      "durationInFrames": 76,
-      "narration": "Kunci menghadapinya adalah komunikasi yang dewasa dan penuh empati sejak awal. Jelaskan",
-      "sfxType": "impact"
-    },
-    {
-      "id": "beat-45",
-      "fileName": "beat-045.jpg",
-      "startFrame": 3564,
-      "durationInFrames": 83,
-      "narration": "kepada orang tua bahwa kalian memilih mengamankan masa depan rumah tangga daripada",
-      "sfxType": "whoosh"
-    },
-    {
-      "id": "beat-46",
-      "fileName": "beat-046.jpg",
-      "startFrame": 3647,
-      "durationInFrames": 69,
-      "narration": "sekadar memamerkan kemewahan sesaat. Dengarkan kekhawatiran mereka, ajak berdiskusi dengan tenang, dan",
-      "sfxType": "whoosh"
-    },
-    {
-      "id": "beat-47",
-      "fileName": "beat-047.jpg",
-      "startFrame": 3716,
-      "durationInFrames": 95,
-      "narration": "carilah jalan tengah yang tetap menghormati keluarga tanpa harus membobol tabungan masa",
-      "sfxType": "whoosh"
-    },
-    {
-      "id": "beat-48",
-      "fileName": "beat-048.jpg",
-      "startFrame": 3811,
-      "durationInFrames": 81,
-      "narration": "depan.",
-      "sfxType": "impact"
-    },
-    {
-      "id": "beat-49",
-      "fileName": "beat-049.jpg",
-      "startFrame": 3892,
-      "durationInFrames": 81,
-      "narration": "Rumus keputusannya sebenarnya sangat sederhana. Pesta mewah hanya layak diambil jika biayanya",
-      "sfxType": "whoosh"
-    },
-    {
-      "id": "beat-50",
-      "fileName": "beat-050.jpg",
-      "startFrame": 3973,
-      "durationInFrames": 80,
-      "narration": "murni berasal dari dana lebih, tanpa mengorbankan dana darurat, tanpa membebani orang",
-      "sfxType": "whoosh"
-    },
-    {
-      "id": "beat-51",
-      "fileName": "beat-051.jpg",
-      "startFrame": 4053,
-      "durationInFrames": 78,
-      "narration": "tua, dan mutlak tanpa bantuan pinjaman uang. Jika kamu harus berutang atau",
-      "sfxType": "whoosh"
-    },
-    {
-      "id": "beat-52",
-      "fileName": "beat-052.jpg",
-      "startFrame": 4131,
-      "durationInFrames": 62,
-      "narration": "menguras tabungan pokok demi gengsi sehari, pesta itu jelas sebuah kesalahan finansial.",
-      "sfxType": "impact"
-    },
-    {
-      "id": "beat-53",
-      "fileName": "beat-053.jpg",
-      "startFrame": 4193,
-      "durationInFrames": 63,
-      "narration": "Ingatlah selalu bahwa esensi pernikahan adalah jutaan hari yang akan kamu jalani",
-      "sfxType": "whoosh"
-    },
-    {
-      "id": "beat-54",
-      "fileName": "beat-054.jpg",
-      "startFrame": 4256,
-      "durationInFrames": 80,
-      "narration": "setelah akad, bukan empat jam pertunjukan di atas panggung pelaminan. Para tamu",
-      "sfxType": "whoosh"
-    },
-    {
-      "id": "beat-55",
-      "fileName": "beat-055.jpg",
-      "startFrame": 4336,
-      "durationInFrames": 64,
-      "narration": "undangan hanya datang mencicipi hidangan selama beberapa jam lalu kembali ke kehidupan",
-      "sfxType": "whoosh"
-    },
-    {
-      "id": "beat-56",
-      "fileName": "beat-056.jpg",
-      "startFrame": 4400,
-      "durationInFrames": 65,
-      "narration": "mereka masing-masing, sementara kamu dan pasanganlah yang harus menanggung beban tagihan seumur",
-      "sfxType": "impact"
-    },
-    {
-      "id": "beat-57",
-      "fileName": "beat-057.jpg",
-      "startFrame": 4465,
-      "durationInFrames": 97,
-      "narration": "hidup.",
-      "sfxType": "whoosh"
-    },
-    {
-      "id": "beat-58",
-      "fileName": "beat-058.jpg",
-      "startFrame": 4562,
-      "durationInFrames": 82,
-      "narration": "Jadi, kalau kamu sendiri yang berada di persimpangan jalan ini, mana yang",
-      "sfxType": "whoosh"
-    },
-    {
-      "id": "beat-59",
-      "fileName": "beat-059.jpg",
-      "startFrame": 4644,
-      "durationInFrames": 83,
-      "narration": "akan kamu pilih: pesta mewah sehari demi gengsi keluarga, atau hidup tenang",
-      "sfxType": "whoosh"
-    },
-    {
-      "id": "beat-60",
-      "fileName": "beat-060.jpg",
-      "startFrame": 4727,
-      "durationInFrames": 5116,
-      "narration": "bertahun-tahun dengan tabungan aman? Tuliskan pilihan dan alasanmu di kolom komentar.",
-      "sfxType": "impact"
     }
   ],
   "captions": [
     {
       "start": 0,
-      "end": 2.489,
-      "text": "Tabungan 150 juta rupiah hasil kerja"
+      "end": 2.157,
+      "text": "Bayangkan jam dinding di kamarmu tiba-tiba"
     },
     {
-      "start": 2.489,
-      "end": 4.979,
-      "text": "kerasmu bertahun-tahun, ludes tak bersisa hanya"
+      "start": 2.157,
+      "end": 4.315,
+      "text": "berdetak mundur, dan ada kepastian mutlak"
     },
     {
-      "start": 4.979,
-      "end": 7.468,
-      "text": "dalam empat jam pesta megah, atau"
+      "start": 4.315,
+      "end": 6.472,
+      "text": "yang menusuk ke dalam hatimu: hidupmu"
     },
     {
-      "start": 7.468,
-      "end": 9.958,
-      "text": "dijadikan fondasi aman untuk tiga tahun"
+      "start": 6.472,
+      "end": 8.63,
+      "text": "cuma tersisa sampai matahari terbenam petang"
     },
     {
-      "start": 9.958,
-      "end": 12.447,
-      "text": "pertama pernikahanmu?"
+      "start": 8.63,
+      "end": 10.787,
+      "text": "ini."
     },
     {
-      "start": 13.247,
-      "end": 16.099,
-      "text": "Pertanyaan sederhana ini nyatanya menjadi dilema"
+      "start": 11.237,
+      "end": 13.913,
+      "text": "Apa hal pertama yang langsung terlintas"
     },
     {
-      "start": 16.099,
-      "end": 18.952,
-      "text": "paling menguras emosi yang dihadapi jutaan"
+      "start": 13.913,
+      "end": 16.588,
+      "text": "di kepalamu? Bukan rapat kerja, bukan"
     },
     {
-      "start": 18.952,
-      "end": 21.804,
-      "text": "pasangan muda sebelum melangkah ke pelaminan."
+      "start": 16.588,
+      "end": 19.264,
+      "text": "juga saldo tabungan, melainkan satu rasa"
     },
     {
-      "start": 22.304,
-      "end": 24.501,
-      "text": "Bayangkan malam ini kamu dan pasangan"
+      "start": 19.264,
+      "end": 21.94,
+      "text": "sesak karena kamu merasa belum siap."
     },
     {
-      "start": 24.501,
-      "end": 26.699,
-      "text": "duduk berdua di meja makan, menatap"
+      "start": 22.39,
+      "end": 25.145,
+      "text": "Pikiranmu seketika berputar liar memeriksa hal-hal"
     },
     {
-      "start": 26.699,
-      "end": 28.896,
-      "text": "buku catatan yang penuh coretan biaya"
+      "start": 25.145,
+      "end": 27.9,
+      "text": "yang selama ini kamu tunda. Ponsel"
     },
     {
-      "start": 28.896,
-      "end": 31.093,
-      "text": "vendor pernikahan."
+      "start": 27.9,
+      "end": 30.654,
+      "text": "di genggamanmu terasa luar biasa berat."
     },
     {
-      "start": 31.593,
-      "end": 33.971,
-      "text": "Di satu sisi, ada ekspektasi keluarga"
+      "start": 31.104,
+      "end": 33.233,
+      "text": "Ada pesan dari orang tua yang"
     },
     {
-      "start": 33.971,
-      "end": 36.348,
-      "text": "besar dan impian pesta yang indah."
+      "start": 33.233,
+      "end": 35.363,
+      "text": "cuma kamu baca tanpa sempat kamu"
     },
     {
-      "start": 36.348,
-      "end": 38.725,
-      "text": "Di sisi lain, ada kenyataan pahit"
+      "start": 35.363,
+      "end": 37.492,
+      "text": "balas dengan hangat, serta obrolan dingin"
     },
     {
-      "start": 38.725,
-      "end": 41.103,
-      "text": "bahwa hidup berumah tangga butuh modal"
+      "start": 37.492,
+      "end": 39.622,
+      "text": "dengan pasangan yang belum sempat kamu"
     },
     {
-      "start": 41.103,
-      "end": 43.48,
-      "text": "yang tidak sedikit."
+      "start": 39.622,
+      "end": 41.751,
+      "text": "luruskan hanya karena gengsi."
     },
     {
-      "start": 43.98,
-      "end": 46.36,
-      "text": "Mari kita bedah opsi pertama secara"
+      "start": 42.201,
+      "end": 43.9,
+      "text": "Kita sering terjebak hidup dalam ilusi"
     },
     {
-      "start": 46.36,
-      "end": 48.74,
-      "text": "jujur: menggelar resepsi mewah di ballroom"
+      "start": 43.9,
+      "end": 45.599,
+      "text": "bahwa usia kita masih puluhan tahun"
     },
     {
-      "start": 48.74,
-      "end": 51.12,
-      "text": "hotel dengan lima ratus tamu undangan."
+      "start": 45.599,
+      "end": 47.298,
+      "text": "lagi."
     },
     {
-      "start": 51.62,
-      "end": 53.59,
-      "text": "Di mata keluarga dan linimasa media"
+      "start": 47.748,
+      "end": 50.121,
+      "text": "Secara hitungan kasar dan nyata, rata-rata"
     },
     {
-      "start": 53.59,
-      "end": 55.56,
-      "text": "sosial, momen ini tampak luar biasa"
+      "start": 50.121,
+      "end": 52.493,
+      "text": "kita menghabiskan empat puluh jam per"
     },
     {
-      "start": 55.56,
-      "end": 57.53,
-      "text": "sempurna."
+      "start": 52.493,
+      "end": 54.866,
+      "text": "minggu untuk pekerjaan, puluhan jam menatap"
     },
     {
-      "start": 58.03,
-      "end": 61.129,
-      "text": "Gaun pengantin berkilau, dekorasi bunga segar"
+      "start": 54.866,
+      "end": 57.239,
+      "text": "layar gawai, tapi sering kali memotong"
     },
     {
-      "start": 61.129,
-      "end": 64.228,
-      "text": "yang megah, serta sorot lampu panggung"
+      "start": 57.239,
+      "end": 59.611,
+      "text": "waktu salat menjadi sangat buru-buru hanya"
     },
     {
-      "start": 64.228,
-      "end": 67.328,
-      "text": "yang membuatmu merasa istimewa. Namun, mari"
+      "start": 59.611,
+      "end": 61.984,
+      "text": "lima menit saja."
     },
     {
-      "start": 67.328,
-      "end": 70.42699999999999,
-      "text": "kita bedah rincian biayanya secara transparan."
+      "start": 62.434,
+      "end": 64.836,
+      "text": "Kalau dihitung secara matematika waktu, dalam"
     },
     {
-      "start": 70.92699999999999,
-      "end": 74.059,
-      "text": "Sewa gedung dan katering untuk lima"
+      "start": 64.836,
+      "end": 67.238,
+      "text": "setahun penuh, ibadah khusyuk kita bahkan"
     },
     {
-      "start": 74.059,
-      "end": 77.19,
-      "text": "ratus porsi menelan biaya 95 juta"
+      "start": 67.238,
+      "end": 69.639,
+      "text": "tidak sampai lima persen dari total"
     },
     {
-      "start": 77.19,
-      "end": 80.321,
-      "text": "rupiah. Riasan pengantin, busana, dan dokumentasi"
+      "start": 69.639,
+      "end": 72.041,
+      "text": "seluruh waktu hidup kita."
     },
     {
-      "start": 80.321,
-      "end": 83.453,
-      "text": "video sinematik menyedot 30 juta rupiah."
+      "start": 72.491,
+      "end": 74.804,
+      "text": "Sisanya habis mengejar target yang tidak"
     },
     {
-      "start": 83.953,
-      "end": 86.776,
-      "text": "Dekorasi panggung, undangan, dan suvenir menghabiskan"
+      "start": 74.804,
+      "end": 77.117,
+      "text": "akan pernah kita bawa masuk ke"
     },
     {
-      "start": 86.776,
-      "end": 89.6,
-      "text": "25 juta rupiah. Total 150 juta"
+      "start": 77.117,
+      "end": 79.429,
+      "text": "liang kubur. Sekarang, bayangkan jam menunjukkan"
     },
     {
-      "start": 89.6,
-      "end": 92.424,
-      "text": "rupiah tabunganmu ludes seketika hanya dalam"
+      "start": 79.429,
+      "end": 81.742,
+      "text": "pukul sepuluh pagi."
     },
     {
-      "start": 92.424,
-      "end": 95.247,
-      "text": "satu malam."
+      "start": 82.192,
+      "end": 84.688,
+      "text": "Kamu mulai panik memikirkan utang-utang kecil"
     },
     {
-      "start": 95.747,
-      "end": 98.23400000000001,
-      "text": "Banyak orang menenangkan diri dengan harapan"
+      "start": 84.688,
+      "end": 87.184,
+      "text": "yang dulu kamu anggap sepele."
     },
     {
-      "start": 98.23400000000001,
-      "end": 100.721,
-      "text": "amplop sumbangan tamu akan menutup kembali"
+      "start": 87.634,
+      "end": 90.293,
+      "text": "Traktiran teman yang belum diganti, janji"
     },
     {
-      "start": 100.721,
-      "end": 103.208,
-      "text": "biaya pesta tersebut. Namun fakta di"
+      "start": 90.293,
+      "end": 92.951,
+      "text": "remeh yang terlupakan, sampai barang pinjaman"
     },
     {
-      "start": 103.208,
-      "end": 105.695,
-      "text": "lapangan berbicara lain."
+      "start": 92.951,
+      "end": 95.61,
+      "text": "yang masih tersimpan di lemarimu."
     },
     {
-      "start": 106.195,
-      "end": 108.71600000000001,
-      "text": "Rata-rata pengembalian dari amplop tamu di"
+      "start": 96.06,
+      "end": 98.038,
+      "text": "Risiko terbesar yang sering luput dari"
     },
     {
-      "start": 108.71600000000001,
-      "end": 111.238,
-      "text": "perkotaan hanya menutup 30 sampai 40"
+      "start": 98.038,
+      "end": 100.015,
+      "text": "kesadaran kita bukanlah jatuh miskin atau"
     },
     {
-      "start": 111.238,
-      "end": 113.759,
-      "text": "persen saja. Sisanya hangus menjadi biaya"
+      "start": 100.015,
+      "end": 101.993,
+      "text": "gagal karier."
     },
     {
-      "start": 113.759,
-      "end": 116.28,
-      "text": "konsumsi sesaat yang langsung habis begitu"
+      "start": 102.442,
+      "end": 104.824,
+      "text": "Risiko paling nyata dalam Islam adalah"
     },
     {
-      "start": 116.28,
-      "end": 118.80199999999999,
-      "text": "acara selesai."
+      "start": 104.824,
+      "end": 107.206,
+      "text": "'Muflis', yaitu orang yang membawa pahala"
     },
     {
-      "start": 119.30199999999999,
-      "end": 121.577,
-      "text": "Begitu hari Senin tiba, keajaiban pesta"
+      "start": 107.206,
+      "end": 109.589,
+      "text": "melimpah di akhirat, tapi pahalanya ludes"
     },
     {
-      "start": 121.577,
-      "end": 123.853,
-      "text": "itu langsung berakhir."
+      "start": 109.589,
+      "end": 111.971,
+      "text": "dibagi-bagikan kepada orang-orang yang pernah ia"
     },
     {
-      "start": 124.353,
-      "end": 127.041,
-      "text": "Bunga-bunga dekorasi mulai layu, baju pengantin"
+      "start": 111.971,
+      "end": 114.353,
+      "text": "sakiti dan ia zalimi selama di"
     },
     {
-      "start": 127.041,
-      "end": 129.72899999999998,
-      "text": "dikembalikan ke penyewa, dan kamu berdua"
+      "start": 114.353,
+      "end": 116.735,
+      "text": "dunia."
     },
     {
-      "start": 129.72899999999998,
-      "end": 132.417,
-      "text": "melangkah masuk ke rumah kontrakan dengan"
+      "start": 117.186,
+      "end": 118.854,
+      "text": "Kamu melangkah ke ruang tengah dan"
     },
     {
-      "start": 132.417,
-      "end": 135.105,
-      "text": "saldo tabungan yang menyentuh angka nol."
+      "start": 118.854,
+      "end": 120.522,
+      "text": "menatap saldo rekening tabungan di layar"
     },
     {
-      "start": 135.605,
-      "end": 137.691,
-      "text": "Di hari pertama pernikahan, kamu sudah"
+      "start": 120.522,
+      "end": 122.19,
+      "text": "ponselmu."
     },
     {
-      "start": 137.691,
-      "end": 139.777,
-      "text": "disambut oleh kecemasan finansial yang menyesakkan"
+      "start": 122.64,
+      "end": 125.256,
+      "text": "Angka-angka yang kamu kumpulkan lewat lembur"
     },
     {
-      "start": 139.777,
-      "end": 141.863,
-      "text": "dada."
+      "start": 125.256,
+      "end": 127.872,
+      "text": "larut malam dan rasa lelah menahun"
     },
     {
-      "start": 142.363,
-      "end": 144.518,
-      "text": "Sekarang, mari kita putar balik skenarionya"
+      "start": 127.872,
+      "end": 130.488,
+      "text": "itu mendadak kehilangan seluruh maknanya."
     },
     {
-      "start": 144.518,
-      "end": 146.674,
-      "text": "ke opsi kedua: pernikahan sederhana yang"
+      "start": 130.938,
+      "end": 133.278,
+      "text": "Uang itu resmi menjadi milik ahli"
     },
     {
-      "start": 146.674,
-      "end": 148.829,
-      "text": "intim."
+      "start": 133.278,
+      "end": 135.617,
+      "text": "waris, sementara kamu sendiri yang harus"
     },
     {
-      "start": 149.329,
-      "end": 152.072,
-      "text": "Kamu dan pasangan memilih melangsungkan akad"
+      "start": 135.617,
+      "end": 137.957,
+      "text": "mempertanggungjawabkan dari mana setiap rupiahnya kamu"
     },
     {
-      "start": 152.072,
-      "end": 154.814,
-      "text": "nikah yang khidmat di kantor urusan"
+      "start": 137.957,
+      "end": 140.296,
+      "text": "dapatkan."
     },
     {
-      "start": 154.814,
-      "end": 157.55599999999998,
-      "text": "agama atau masjid terdekat, lalu dilanjutkan"
+      "start": 140.746,
+      "end": 142.727,
+      "text": "Masuk waktu Zuhur, kamu mengambil wudu"
     },
     {
-      "start": 157.55599999999998,
-      "end": 160.298,
-      "text": "dengan jamuan makan siang yang hangat"
+      "start": 142.727,
+      "end": 144.709,
+      "text": "dengan cara yang belum pernah kamu"
     },
     {
-      "start": 160.298,
-      "end": 163.04,
-      "text": "bersama 40 orang keluarga inti dan"
+      "start": 144.709,
+      "end": 146.69,
+      "text": "lakukan sebelumnya."
     },
     {
-      "start": 163.04,
-      "end": 165.78199999999998,
-      "text": "sahabat terdekat di restoran keluarga."
+      "start": 147.141,
+      "end": 149.603,
+      "text": "Setiap basuhan air di wajah terasa"
     },
     {
-      "start": 166.28199999999998,
-      "end": 168.261,
-      "text": "Hitungan biayanya jauh lebih masuk akal"
+      "start": 149.603,
+      "end": 152.064,
+      "text": "begitu berharga, menyadari betapa murahnya ampunan"
     },
     {
-      "start": 168.261,
-      "end": 170.24,
-      "text": "dan melegakan. Biaya resmi nikah di"
+      "start": 152.064,
+      "end": 154.526,
+      "text": "Allah selama napas masih berhembus, dan"
     },
     {
-      "start": 170.24,
-      "end": 172.219,
-      "text": "luar jam kantor hanya 600 ribu"
+      "start": 154.526,
+      "end": 156.987,
+      "text": "betapa sombongnya kita saat menunda tobat"
     },
     {
-      "start": 172.219,
-      "end": 174.198,
-      "text": "rupiah."
+      "start": 156.987,
+      "end": 159.449,
+      "text": "selama bertahun-tahun."
     },
     {
-      "start": 174.698,
-      "end": 177.461,
-      "text": "Sewa busana rapi dan tata rias"
+      "start": 159.898,
+      "end": 162.539,
+      "text": "Kamu bersujud, dan untuk pertama kalinya,"
     },
     {
-      "start": 177.461,
-      "end": 180.224,
-      "text": "pengantin elegan cukup 6 juta rupiah."
+      "start": 162.539,
+      "end": 165.181,
+      "text": "kamu tidak terburu-buru berdiri."
     },
     {
-      "start": 180.224,
-      "end": 182.986,
-      "text": "Jamuan makan lezat untuk seluruh tamu"
+      "start": 165.631,
+      "end": 167.675,
+      "text": "Tidak ada notifikasi yang lebih penting"
     },
     {
-      "start": 182.986,
-      "end": 185.749,
-      "text": "terdekat menghabiskan 18 juta rupiah."
+      "start": 167.675,
+      "end": 169.718,
+      "text": "daripada pengakuan atas dosa-dosa rahasia yang"
     },
     {
-      "start": 186.249,
-      "end": 189.131,
-      "text": "Total pengeluaranmu hanya sekitar 25 juta"
+      "start": 169.718,
+      "end": 171.762,
+      "text": "cuma kamu dan Sang Pencipta yang"
     },
     {
-      "start": 189.131,
-      "end": 192.013,
-      "text": "rupiah saja. Perhatikan perbedaannya: kamu masih"
+      "start": 171.762,
+      "end": 173.805,
+      "text": "tahu."
     },
     {
-      "start": 192.013,
-      "end": 194.894,
-      "text": "memegang uang tunai 125 juta rupiah"
+      "start": 174.255,
+      "end": 176.701,
+      "text": "Di titik ini, kamu sadar bahwa"
     },
     {
-      "start": 194.894,
-      "end": 197.776,
-      "text": "utuh di rekening bank."
+      "start": 176.701,
+      "end": 179.147,
+      "text": "ketenangan sejati bukan tentang pencapaian, melainkan"
     },
     {
-      "start": 198.276,
-      "end": 200.61,
-      "text": "Uang ini bukan sekadar angka tabungan,"
+      "start": 179.147,
+      "end": 181.593,
+      "text": "kepasrahan total."
     },
     {
-      "start": 200.61,
-      "end": 202.943,
-      "text": "melainkan jaminan ketenangan batin."
+      "start": 182.043,
+      "end": 184.76,
+      "text": "Menjelang asar, kamu mengambil langkah konkret"
     },
     {
-      "start": 203.443,
-      "end": 205.775,
-      "text": "Angka tersebut bisa menjadi dana darurat"
+      "start": 184.76,
+      "end": 187.476,
+      "text": "yang paling berat tapi mendesak."
     },
     {
-      "start": 205.775,
-      "end": 208.106,
-      "text": "hidup selama setahun penuh, biaya sewa"
+      "start": 187.926,
+      "end": 190.292,
+      "text": "Kamu menekan egomu, menelepon orang tua"
     },
     {
-      "start": 208.106,
-      "end": 210.438,
-      "text": "tempat tinggal yang nyaman, atau uang"
+      "start": 190.292,
+      "end": 192.658,
+      "text": "untuk meminta rida, dan mengirim pesan"
     },
     {
-      "start": 210.438,
-      "end": 212.769,
-      "text": "muka rumah pertama yang aman tanpa"
+      "start": 192.658,
+      "end": 195.024,
+      "text": "tulus memohon maaf kepada orang-orang yang"
     },
     {
-      "start": 212.769,
-      "end": 215.101,
-      "text": "jeratan utang berbunga tinggi."
+      "start": 195.024,
+      "end": 197.389,
+      "text": "pernah kamu lukai."
     },
     {
-      "start": 215.601,
-      "end": 217.992,
-      "text": "Tetapi nikah sederhana bukan berarti tanpa"
+      "start": 197.84,
+      "end": 200.203,
+      "text": "Beban di pundakmu perlahan luruh, berganti"
     },
     {
-      "start": 217.992,
-      "end": 220.383,
-      "text": "risiko. Risiko terbesarnya bukan terletak pada"
+      "start": 200.203,
+      "end": 202.565,
+      "text": "rasa lega yang luar biasa."
     },
     {
-      "start": 220.383,
-      "end": 222.775,
-      "text": "uang, melainkan pada tekanan sosial dan"
+      "start": 203.015,
+      "end": 205.807,
+      "text": "Rasulullah shallallahu 'alaihi wa sallam pernah"
     },
     {
-      "start": 222.775,
-      "end": 225.166,
-      "text": "mental."
+      "start": 205.807,
+      "end": 208.6,
+      "text": "menasihati kita untuk hidup di dunia"
     },
     {
-      "start": 225.666,
-      "end": 228.023,
-      "text": "Kamu harus siap menghadapi cibiran kerabat"
+      "start": 208.6,
+      "end": 211.392,
+      "text": "layaknya orang asing atau musafir yang"
     },
     {
-      "start": 228.023,
-      "end": 230.38,
-      "text": "jauh yang merasa tidak dihargai karena"
+      "start": 211.392,
+      "end": 214.184,
+      "text": "sekadar berteduh sebentar di bawah pohon."
     },
     {
-      "start": 230.38,
-      "end": 232.737,
-      "text": "tak diundang, atau rasa gengsi orang"
+      "start": 214.634,
+      "end": 217.006,
+      "text": "Seorang musafir yang cerdas tidak akan"
     },
     {
-      "start": 232.737,
-      "end": 235.094,
-      "text": "tua yang merasa malu jika pesta"
+      "start": 217.006,
+      "end": 219.377,
+      "text": "sibuk membangun istana di bawah pohon"
     },
     {
-      "start": 235.094,
-      "end": 237.451,
-      "text": "anaknya terlihat terlalu seadanya."
+      "start": 219.377,
+      "end": 221.749,
+      "text": "itu, melainkan fokus menyiapkan bekal perjalanan"
     },
     {
-      "start": 237.951,
-      "end": 240.702,
-      "text": "Kunci menghadapinya adalah komunikasi yang dewasa"
+      "start": 221.749,
+      "end": 224.12,
+      "text": "panjang yang sesungguhnya."
     },
     {
-      "start": 240.702,
-      "end": 243.454,
-      "text": "dan penuh empati sejak awal."
+      "start": 224.57,
+      "end": 227.139,
+      "text": "Kini, langit sore mulai berubah jingga"
     },
     {
-      "start": 243.954,
-      "end": 246.562,
-      "text": "Jelaskan kepada orang tua bahwa kalian"
+      "start": 227.139,
+      "end": 229.708,
+      "text": "keemasan. Kamu duduk menatap matahari yang"
     },
     {
-      "start": 246.562,
-      "end": 249.17,
-      "text": "memilih mengamankan masa depan rumah tangga"
+      "start": 229.708,
+      "end": 232.277,
+      "text": "perlahan turun di ufuk barat."
     },
     {
-      "start": 249.17,
-      "end": 251.779,
-      "text": "daripada sekadar memamerkan kemewahan sesaat."
+      "start": 232.728,
+      "end": 235.146,
+      "text": "Ketakutan yang mencekam di pagi hari"
     },
     {
-      "start": 252.279,
-      "end": 254.88,
-      "text": "Dengarkan kekhawatiran mereka, ajak berdiskusi dengan"
+      "start": 235.146,
+      "end": 237.564,
+      "text": "kini berubah menjadi harapan yang tenang,"
     },
     {
-      "start": 254.88,
-      "end": 257.481,
-      "text": "tenang, dan carilah jalan tengah yang"
+      "start": 237.564,
+      "end": 239.981,
+      "text": "karena kamu akhirnya menggunakan sisa waktumu"
     },
     {
-      "start": 257.481,
-      "end": 260.082,
-      "text": "tetap menghormati keluarga tanpa harus membobol"
+      "start": 239.981,
+      "end": 242.399,
+      "text": "untuk memperbaiki apa yang rusak."
     },
     {
-      "start": 260.082,
-      "end": 262.683,
-      "text": "tabungan masa depan."
+      "start": 242.849,
+      "end": 245.577,
+      "text": "Tapi inilah kenyataan yang mengubah cara"
     },
     {
-      "start": 263.183,
-      "end": 266.677,
-      "text": "Rumus keputusannya sebenarnya sangat sederhana."
+      "start": 245.577,
+      "end": 248.306,
+      "text": "pandangmu: saat ini kamu masih bernapas,"
     },
     {
-      "start": 267.177,
-      "end": 269.625,
-      "text": "Pesta mewah hanya layak diambil jika"
+      "start": 248.306,
+      "end": 251.034,
+      "text": "dan jantungmu masih berdetak normal."
     },
     {
-      "start": 269.625,
-      "end": 272.073,
-      "text": "biayanya murni berasal dari dana lebih,"
+      "start": 251.484,
+      "end": 253.79,
+      "text": "Hari ini mungkin bukan hari terakhirmu"
     },
     {
-      "start": 272.073,
-      "end": 274.521,
-      "text": "tanpa mengorbankan dana darurat, tanpa membebani"
+      "start": 253.79,
+      "end": 256.096,
+      "text": "secara pasti, tetapi kematian tidak pernah"
     },
     {
-      "start": 274.521,
-      "end": 276.968,
-      "text": "orang tua, dan mutlak tanpa bantuan"
+      "start": 256.096,
+      "end": 258.402,
+      "text": "sekali pun mengirim undangan atau pemberitahuan"
     },
     {
-      "start": 276.968,
-      "end": 279.416,
-      "text": "pinjaman uang."
+      "start": 258.402,
+      "end": 260.708,
+      "text": "kalender kepada siapa pun sebelum ia"
     },
     {
-      "start": 279.916,
-      "end": 282.668,
-      "text": "Jika kamu harus berutang atau menguras"
+      "start": 260.708,
+      "end": 263.013,
+      "text": "datang menjemput."
     },
     {
-      "start": 282.668,
-      "end": 285.419,
-      "text": "tabungan pokok demi gengsi sehari, pesta"
+      "start": 263.463,
+      "end": 266.234,
+      "text": "Jangan tunggu sampai alarm kematian berbunyi"
     },
     {
-      "start": 285.419,
-      "end": 288.171,
-      "text": "itu jelas sebuah kesalahan finansial."
+      "start": 266.234,
+      "end": 269.005,
+      "text": "untuk mulai memaafkan, melunasi hak orang"
     },
     {
-      "start": 288.671,
-      "end": 291.161,
-      "text": "Ingatlah selalu bahwa esensi pernikahan adalah"
+      "start": 269.005,
+      "end": 271.776,
+      "text": "lain, dan menyempurnakan sujudmu."
     },
     {
-      "start": 291.161,
-      "end": 293.651,
-      "text": "jutaan hari yang akan kamu jalani"
+      "start": 272.226,
+      "end": 274.967,
+      "text": "Jika hari ini benar-benar hari terakhirmu,"
     },
     {
-      "start": 293.651,
-      "end": 296.14,
-      "text": "setelah akad, bukan empat jam pertunjukan"
+      "start": 274.967,
+      "end": 277.707,
+      "text": "penyesalan terbesar apa yang paling ingin"
     },
     {
-      "start": 296.14,
-      "end": 298.63,
-      "text": "di atas panggung pelaminan."
+      "start": 277.707,
+      "end": 280.448,
+      "text": "kamu perbaiki sekarang? Tulis di kolom"
     },
     {
-      "start": 299.13,
-      "end": 301.589,
-      "text": "Para tamu undangan hanya datang mencicipi"
-    },
-    {
-      "start": 301.589,
-      "end": 304.048,
-      "text": "hidangan selama beberapa jam lalu kembali"
-    },
-    {
-      "start": 304.048,
-      "end": 306.507,
-      "text": "ke kehidupan mereka masing-masing, sementara kamu"
-    },
-    {
-      "start": 306.507,
-      "end": 308.966,
-      "text": "dan pasanganlah yang harus menanggung beban"
-    },
-    {
-      "start": 308.966,
-      "end": 311.425,
-      "text": "tagihan seumur hidup."
-    },
-    {
-      "start": 311.925,
-      "end": 314.322,
-      "text": "Jadi, kalau kamu sendiri yang berada"
-    },
-    {
-      "start": 314.322,
-      "end": 316.719,
-      "text": "di persimpangan jalan ini, mana yang"
-    },
-    {
-      "start": 316.719,
-      "end": 319.116,
-      "text": "akan kamu pilih: pesta mewah sehari"
-    },
-    {
-      "start": 319.116,
-      "end": 321.513,
-      "text": "demi gengsi keluarga, atau hidup tenang"
-    },
-    {
-      "start": 321.513,
-      "end": 323.91,
-      "text": "bertahun-tahun dengan tabungan aman?"
-    },
-    {
-      "start": 324.71,
-      "end": 326.399,
-      "text": "Tuliskan pilihan dan alasanmu di kolom"
-    },
-    {
-      "start": 326.399,
-      "end": 328.088,
-      "text": "komentar."
+      "start": 280.448,
+      "end": 283.188,
+      "text": "komentar, mari kita saling mengingatkan."
     }
   ]
 };
