@@ -33,14 +33,30 @@ jobs:
         run: |
           sudo apt-get update && sudo apt-get install -y ffmpeg
           npm install
-      - name: Install Edge TTS
-        run: python -m pip install --upgrade edge-tts
+      - name: Install ArboTTS (Danu Indonesian narrator)
+        run: |
+          sudo apt-get install -y espeak-ng
+          git clone --depth 1 https://github.com/ARBO-TEAM/arboTTS.git /tmp/arboTTS
+          python -m pip install --upgrade pip
+          python -m pip install -e /tmp/arboTTS
+      - name: Start ArboTTS API
+        run: |
+          nohup arbotts serve --host 0.0.0.0 --port 8000 >/tmp/arbotts.log 2>&1 &
+          for i in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:8000/health >/dev/null 2>&1 || curl -fsS http://127.0.0.1:8000/ >/dev/null 2>&1; then
+              echo "ArboTTS API ready"
+              exit 0
+            fi
+            sleep 2
+          done
+          cat /tmp/arbotts.log
+          exit 1
       - name: Generate narration and subtitles (reuse existing files)
         env:
-          EDGE_TTS_VOICE: id-ID-ArdiNeural
-          EDGE_TTS_RATE: "-8%"
-          EDGE_TTS_PITCH: "-5Hz"
-          PYTHON_BIN: python
+          ARBOTTS_URL: http://127.0.0.1:8000
+          ARBOTTS_VOICE: danu
+          ARBOTTS_TIER: standard
+          ARBOTTS_SPEED: "0.82"
           OUTPUT_ID: ${{ inputs.output_id }}
           DURATION: ${{ inputs.duration_minutes }}
         run: node scripts/long-video-stage.js audio --output-id "$OUTPUT_ID" --duration "$DURATION"
