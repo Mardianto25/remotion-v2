@@ -41,6 +41,8 @@ jobs:
           # ArboTTS imports torch from its package initializer even for REST TTS.
           # Install the CPU wheel only; GitHub Actions runner does not need CUDA.
           python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          # Install the optional HTTP server dependencies explicitly.
+          python -m pip install fastapi "uvicorn[standard]" python-multipart
           python -m pip install -e /tmp/arboTTS
       - name: Start ArboTTS API
         run: |
