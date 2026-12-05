@@ -1,0 +1,48 @@
+name: Frames Test - Render 2D Storytelling
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: frames-test-storytelling2d
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout Frames test branch
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install Remotion browser dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxrandr2 libgbm1 libpango-1.0-0 libcairo2 libasound2t64 ffmpeg
+
+      - name: Install project dependencies
+        run: npm ci
+
+      - name: Render 2D storytelling video
+        run: npm run render:storytelling2d
+
+      - name: Validate MP4
+        run: |
+          test -s out/storytelling-2d.mp4
+          ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 out/storytelling-2d.mp4
+
+      - name: Upload MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: frames-test-storytelling-2d
+          path: out/storytelling-2d.mp4
+          retention-days: 7
