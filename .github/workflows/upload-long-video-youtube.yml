@@ -42,7 +42,7 @@ jobs:
           YOUTUBE_CLIENT_ID: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_ID_3N || secrets.YOUTUBE_CLIENT_ID_RC }}
           YOUTUBE_CLIENT_SECRET: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_SECRET_3N || secrets.YOUTUBE_CLIENT_SECRET_RC }}
           YOUTUBE_REFRESH_TOKEN_V2: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_REFRESH_TOKEN_3N || secrets.YOUTUBE_REFRESH_TOKEN_RC }}
-          YOUTUBE_CHANNEL_NAME: ${{ inputs.target_channel == '3N' && '3n04' || 'Ruang Cerita Indonesia' }}
+          YOUTUBE_CHANNEL_HANDLE: ${{ inputs.target_channel == '3N' && '3n04' || 'Ruang Cerita Indonesia' }}
           LONG_VIDEO_ID: ${{ inputs.output_id }}
           LONG_VIDEO_UPLOAD_MODE: ${{ inputs.upload_mode }}
           TARGET_CHANNEL: ${{ inputs.target_channel }}
