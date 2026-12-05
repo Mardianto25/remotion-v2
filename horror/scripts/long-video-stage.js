@@ -108,24 +108,48 @@ if (stage === "story") {
  await writeJson(path.join(dataDir,"image-manifest.json"),manifest);
 } else if (stage === "audio") {
  const story=await getStory(), audio=path.join(audioDir,"narration.mp3"), vtt=path.join(audioDir,"narration.vtt");
+ const imageManifest=await readJson(path.join(dataDir,"image-manifest.json"));
+ if(!imageManifest.length)throw new Error("Image manifest kosong. Jalankan tahap images terlebih dahulu.");
  const expectedVoice=String(process.env.ARBOTTS_VOICE||"nina").toLowerCase();
  const expectedTier=String(process.env.ARBOTTS_TIER||"nina").toLowerCase();
  const expectedSpeed=Number(process.env.ARBOTTS_SPEED||"0.85");
- let previous=null,valid=false;
- try{
-  previous=await readJson(path.join(dataDir,"audio-manifest.json"));
-  const [a,v]=await Promise.all([fs.stat(audio),fs.stat(vtt)]);
-  valid=a.size>1024&&v.size>0&&String(previous.voice||"").toLowerCase()===expectedVoice&&String(previous.tier||"").toLowerCase()===expectedTier&&Number(previous.speed)===expectedSpeed;
- }catch{}
- let voiceMeta=previous||{};
+ const previous=await readJson(path.join(dataDir,"audio-manifest.json")).catch(()=>null);
+ const [audioStat,vttStat]=await Promise.all([fs.stat(audio).catch(()=>null),fs.stat(vtt).catch(()=>null)]);
+ const valid=audioStat?.size>1024&&vttStat?.size>0&&previous?.alignmentMode==="one-audio-per-visual-beat"&&previous?.voice===expectedVoice&&previous?.tier===expectedTier&&Number(previous?.speed)===expectedSpeed&&previous?.beatCount===imageManifest.length;
  if(!valid){
-  voiceMeta=await generateArboNarration(story.narration,audio,vtt);
-  console.log("[audio] Audio lama tidak cocok dengan konfigurasi voice; dibuat ulang:",expectedVoice);
- }
- const duration=await durationOf(audio);if(duration>930)throw new Error("Audio melebihi 15 menit 30 detik: "+duration.toFixed(1)+" detik.");
- const captions=parseVtt(await fs.readFile(vtt,"utf8"));if(!captions.length)throw new Error("Subtitle VTT kosong/tidak valid.");
- await writeJson(path.join(dataDir,"audio-manifest.json"),{durationSeconds:Number(duration.toFixed(3)),captions,voice:expectedVoice,tier:expectedTier,speed:expectedSpeed,audio:"audio/narration.mp3",subtitles:"audio/narration.vtt"});
- console.log("[audio] Narasi dan subtitle siap:",duration.toFixed(1),"detik.");
+  const temp=await fs.mkdtemp(path.join(os.tmpdir(),"long-beat-audio-"));
+  const concatParts=[],captions=[],beatTimings=[];
+  let offset=0;
+  try{
+   for(let i=0;i<imageManifest.length;i++){
+    const beat=imageManifest[i],part=path.join(temp,"beat-"+String(i+1).padStart(4,"0")+".mp3"),partVtt=path.join(temp,"beat-"+String(i+1).padStart(4,"0")+".vtt");
+    console.log("[audio] Generate beat",i+1,"/",imageManifest.length,beat.narration);
+    await generateArboNarration(beat.narration,part,partVtt);
+    const beatDuration=await durationOf(part);
+    beatTimings.push({id:beat.id,fileName:beat.fileName,start:offset,end:offset+beatDuration,duration:beatDuration,narration:beat.narration});
+    const cues=parseVtt(await fs.readFile(partVtt,"utf8"));
+    for(const cue of cues)captions.push({start:Number((offset+cue.start).toFixed(3)),end:Number((offset+cue.end).toFixed(3)),text:cue.text});
+    concatParts.push(part);
+    offset+=beatDuration;
+    if(i<imageManifest.length-1){
+     const pause=path.join(temp,"pause-"+String(i+1).padStart(4,"0")+".mp3");
+     await run("ffmpeg",["-y","-f","lavfi","-i","anullsrc=r=44100:cl=stereo","-t","0.45","-c:a","libmp3lame","-b:a","192k",pause]);
+     concatParts.push(pause);
+     offset+=0.45;
+    }
+   }
+   const concat=path.join(temp,"concat.txt");
+   await fs.writeFile(concat,concatParts.map(file=>"file '"+file.replace(/'/g,"'\\''")+"'").join("\n")+"\n");
+   await fs.mkdir(path.dirname(audio),{recursive:true});
+   await run("ffmpeg",["-y","-f","concat","-safe","0","-i",concat,"-c:a","libmp3lame","-b:a","192k",audio]);
+   const vttText="WEBVTT\n\n"+captions.map(cue=>stamp(cue.start)+" --> "+stamp(cue.end)+"\n"+cue.text).join("\n\n")+"\n";
+   await fs.writeFile(vtt,vttText,"utf8");
+   const duration=await durationOf(audio);
+   if(duration>930)throw new Error("Audio melebihi 15 menit 30 detik: "+duration.toFixed(1)+" detik.");
+   await writeJson(path.join(dataDir,"audio-manifest.json"),{durationSeconds:Number(duration.toFixed(3)),captions,beats:beatTimings,beatCount:imageManifest.length,alignmentMode:"one-audio-per-visual-beat",voice:expectedVoice,tier:expectedTier,speed:expectedSpeed,audio:"audio/narration.mp3",subtitles:"audio/narration.vtt"});
+   console.log("[audio] Selesai:",imageManifest.length,"beat audio tersinkronisasi,",duration.toFixed(1),"detik.");
+  }finally{await fs.rm(temp,{recursive:true,force:true});}
+ }else console.log("[audio] Reuse audio beat yang sudah sinkron.");
 } else if (stage === "thumbnail") {
  const story=await getStory();process.env.STORY_GENRE=String(story.genre||story.category||"mystery");
  const seo=await generateSeo(story,topic||story.title,{format:"long"});
