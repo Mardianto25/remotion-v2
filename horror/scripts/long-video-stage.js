@@ -92,11 +92,23 @@ if (stage === "story") {
  await writeJson(path.join(dataDir,"image-manifest.json"),manifest);
 } else if (stage === "audio") {
  const story=await getStory(), audio=path.join(audioDir,"narration.mp3"), vtt=path.join(audioDir,"narration.vtt");
- let valid=false;try{const [a,v]=await Promise.all([fs.stat(audio),fs.stat(vtt)]);valid=a.size>1024&&v.size>0;}catch{}
- if(!valid)await generateArboNarration(story.narration,audio,vtt);
+ const expectedVoice=String(process.env.ARBOTTS_VOICE||"nina").toLowerCase();
+ const expectedTier=String(process.env.ARBOTTS_TIER||"standard").toLowerCase();
+ const expectedSpeed=Number(process.env.ARBOTTS_SPEED||"0.92");
+ let previous=null,valid=false;
+ try{
+  previous=await readJson(path.join(dataDir,"audio-manifest.json"));
+  const [a,v]=await Promise.all([fs.stat(audio),fs.stat(vtt)]);
+  valid=a.size>1024&&v.size>0&&String(previous.voice||"").toLowerCase()===expectedVoice&&String(previous.tier||"").toLowerCase()===expectedTier&&Number(previous.speed)===expectedSpeed;
+ }catch{}
+ let voiceMeta=previous||{};
+ if(!valid){
+  voiceMeta=await generateArboNarration(story.narration,audio,vtt);
+  console.log("[audio] Audio lama tidak cocok dengan konfigurasi voice; dibuat ulang:",expectedVoice);
+ }
  const duration=await durationOf(audio);if(duration>930)throw new Error("Audio melebihi 15 menit 30 detik: "+duration.toFixed(1)+" detik.");
  const captions=parseVtt(await fs.readFile(vtt,"utf8"));if(!captions.length)throw new Error("Subtitle VTT kosong/tidak valid.");
- await writeJson(path.join(dataDir,"audio-manifest.json"),{durationSeconds:Number(duration.toFixed(3)),captions,audio:"audio/narration.mp3",subtitles:"audio/narration.vtt"});
+ await writeJson(path.join(dataDir,"audio-manifest.json"),{durationSeconds:Number(duration.toFixed(3)),captions,voice:expectedVoice,tier:expectedTier,speed:expectedSpeed,audio:"audio/narration.mp3",subtitles:"audio/narration.vtt"});
  console.log("[audio] Narasi dan subtitle siap:",duration.toFixed(1),"detik.");
 } else if (stage === "thumbnail") {
  const story=await getStory();process.env.STORY_GENRE=String(story.genre||story.category||"mystery");
@@ -114,7 +126,7 @@ if (stage === "story") {
 
  if(!imageManifest.length)throw new Error("Image manifest kosong.");
  const fps=30,duration=Number(audioManifest.durationSeconds),totalFrames=Math.ceil(duration*fps);
- const weights=imageManifest.map(item=>(String(item.narration||"").match(/\\S+/g)||[]).length),total=weights.reduce((a,b)=>a+b,0)||1;
+ const weights=imageManifest.map(item=>Math.max(1,(String(item.narration||"").trim().match(/\S+/g)||[]).length)),total=weights.reduce((a,b)=>a+b,0)||1;
  let cursor=0;
  const scenes=imageManifest.map((item,i)=>{const startFrame=cursor,frames=i===imageManifest.length-1?totalFrames-cursor:Math.max(1,Math.round(totalFrames*weights[i]/total));cursor+=frames;return {id:item.id,fileName:item.fileName,startFrame,durationInFrames:frames,narration:item.narration};});
  const sfxPrefix=await ensureSoundEffects();
