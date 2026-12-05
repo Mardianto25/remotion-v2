@@ -33,7 +33,7 @@ jobs:
         run: |
           sudo apt-get update && sudo apt-get install -y ffmpeg
           npm install
-      - name: Install ArboTTS (Danu Indonesian narrator)
+      - name: Install ArboTTS (Nina Indonesian narrator)
         run: |
           sudo apt-get install -y espeak-ng
           git clone --depth 1 https://github.com/ARBO-TEAM/arboTTS.git /tmp/arboTTS
@@ -59,7 +59,7 @@ jobs:
       - name: Generate narration and subtitles (reuse existing files)
         env:
           ARBOTTS_URL: http://127.0.0.1:8000
-          ARBOTTS_VOICE: danu
+          ARBOTTS_VOICE: nina
           ARBOTTS_TIER: standard
           ARBOTTS_SPEED: "0.82"
           OUTPUT_ID: ${{ inputs.output_id }}
