@@ -74,6 +74,10 @@ export async function generateArboNarration(text, audioPath, subtitlePath) {
       const duration = await durationOf(wav);
       cues.push({ start: offset, end: offset + duration, text: chunks[i] });
       offset += duration;
+      if (i < chunks.length - 1) {
+        const ending = chunks[i].trim().slice(-1);
+        offset += /[?!…]/.test(ending) ? 0.8 : /[,;:]$/.test(chunks[i].trim()) ? 0.3 : 0.5;
+      }
       parts.push(wav);
       console.log("[arbotts] Female Nina model (" + TIER + ") " + (i + 1) + "/" + chunks.length + " selesai (" + duration.toFixed(2) + "s)");
     }
