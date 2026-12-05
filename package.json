@@ -12,7 +12,8 @@
     "export:capcut": "node scripts/export-capcut.js",
     "youtube:package": "node scripts/youtube-agent-package.js",
     "youtube:evaluate": "node scripts/youtube-agent-evaluate.js",
-    "hybrid:generate": "node scripts/generate-hybrid-short.js"
+    "hybrid:generate": "node scripts/generate-hybrid-short.js",
+    "render:storytelling2d": "remotion render src/index.js Storytelling2D out/storytelling-2d.mp4 --gl=swangle"
   },
   "dependencies": {
     "@composio/core": "^0.29.0",
