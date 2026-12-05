@@ -1,0 +1,6 @@
+{
+  "character": "Arka",
+  "actions": ["idle", "walk_cycle", "run_cycle", "wave", "talk_gesture", "look_at_phone", "sit", "think"],
+  "fps": 30,
+  "looping": ["idle", "walk_cycle", "run_cycle"]
+}

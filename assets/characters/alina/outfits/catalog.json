@@ -1,0 +1,5 @@
+{
+  "character": "Alina",
+  "outfits": ["campus_navy", "home_relaxed", "sleepwear", "cooking_apron", "cleaning", "campus_formal", "presentation_blazer", "hangout", "rain_jacket", "sportswear_modest", "worship_prayerwear", "simple_party"],
+  "note": "Wardrobe slots; separate garment meshes/material variants still need to be modeled."
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Alina",
+  "age": 22,
+  "role": "Mahasiswi",
+  "height_cm": 162,
+  "weight_kg": 50,
+  "personality": ["lembut", "ramah", "cerdas", "perhatian"],
+  "style": "cinematic stylized realism",
+  "hair": "covered by hijab",
+  "hijab": "warm beige layered hijab",
+  "outfit": "navy modest long-sleeve top, charcoal trousers, white sneakers, beige crossbody bag",
+  "palette": {
+    "navy": "#17263F",
+    "hijab": "#D8B99F",
+    "trousers": "#343943",
+    "skin": "#E7B99D",
+    "shoe": "#E9E9E7",
+    "bag": "#CDAF91"
+  },
+  "accessories": ["round glasses", "beige crossbody bag", "simple jacket buttons"],
+  "dimensions_m": {"height": 1.62}
+}
