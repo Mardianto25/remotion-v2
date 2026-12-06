@@ -7,9 +7,9 @@ const IMAGE_SKILL_URL = new URL("../../../.agents/skills/image-generation/SKILL.
 
 function loadImageRuntimeRules() {
   const skill = readFileSync(IMAGE_SKILL_URL, "utf8");
-  const section = skill.match(/## Runtime prompt rules\\s+([\\s\\S]*?)(?:\\n## |$)/);
+  const section = skill.match(/## Runtime prompt rules\s+([\s\S]*?)(?:\n## |$)/);
   if (!section?.[1]) throw new Error("Runtime prompt rules tidak ditemukan pada Image Generation Skill.");
-  return section[1].replace(/\\s+/g, " ").trim();
+  return section[1].replace(/\s+/g, " ").trim();
 }
 
 const IMAGE_RUNTIME_RULES = loadImageRuntimeRules();
@@ -83,7 +83,7 @@ async function saveCloudflareImage(response, destination) {
 }
 
 function isNsfwPromptRejection(status, body) {
-  return status === 400 && /Input prompt contains NSFW content|code"?\\s*:\\s*8007/i.test(String(body || ""));
+  return status === 400 && /Input prompt contains NSFW content|code"?\s*:\s*8007/i.test(String(body || ""));
 }
 function safeRewritePrompt(aspectRatio = "9:16", attempt = 1) {
   const selectedStyle = (process.env.HORROR_VISUAL_STYLE || "cinematic-3d").toLowerCase();
