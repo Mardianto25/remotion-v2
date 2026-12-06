@@ -7,7 +7,7 @@ const YOUTUBE_SEO_SKILL_URL = new URL("../../../.agents/skills/youtube-seo-packa
 
 function loadYoutubeSeoSkill() {
   const markdown = readFileSync(YOUTUBE_SEO_SKILL_URL, "utf8");
-  const section = markdown.match(/## Runtime prompt rules\\s+([\\s\\S]*?)(?:\\n## |$)/);
+  const section = markdown.match(/## Runtime prompt rules\s+([\s\S]*?)(?:\n## |$)/);
   return section ? section[1].trim() : markdown.replace(/^---\\r?\\n[\\s\\S]*?\\r?\\n---\\r?\\n/, "").trim();
 }
 
