@@ -1,6 +1,18 @@
 import fs from "node:fs/promises";
+import { readFileSync } from "node:fs";
 import path from "node:path";
 import { config, ASSETS_DIR } from "../config.js";
+
+const IMAGE_SKILL_URL = new URL("../../../.agents/skills/image-generation/SKILL.md", import.meta.url);
+
+function loadImageRuntimeRules() {
+  const skill = readFileSync(IMAGE_SKILL_URL, "utf8");
+  const section = skill.match(/## Runtime prompt rules\\s+([\\s\\S]*?)(?:\\n## |$)/);
+  if (!section?.[1]) throw new Error("Runtime prompt rules tidak ditemukan pada Image Generation Skill.");
+  return section[1].replace(/\\s+/g, " ").trim();
+}
+
+const IMAGE_RUNTIME_RULES = loadImageRuntimeRules();
 
 const VISUAL_STYLES = {
   "2d-animation": "beautiful cinematic 2D animated story illustration, warm Indonesian slice-of-life storybook aesthetic, expressive stylized cartoon characters with natural proportions, clean delicate linework, hand-painted digital backgrounds, soft painterly shading, rich warm golden-hour colors, detailed village and suburban environments, charming but emotionally mature character acting, cohesive animated film art direction, polished high-quality 2D animation still. Clearly illustrated and animated, NOT photorealistic, NOT live action, NOT 3D CGI",
@@ -47,7 +59,7 @@ function buildVisualPrompt(prompt, aspectRatio = "9:16") {
   const mood = moodByGenre[genre] || "genre-appropriate cinematic visual storytelling";
   const orientation = aspectRatio === "16:9" ? "Landscape horizontal 16:9 cinematic composition for standard YouTube video" : "Portrait vertical 9:16 composition for mobile video";
   const styleGuard = styleKey === "cinematic-3d" ? " Strong stylized animation art direction in every scene: visibly animated 3D cartoon characters, expressive designed faces, slightly exaggerated proportions; absolutely avoid photorealistic humans, live-action appearance, real-person skin pores or documentary photography." : styleKey === "2d-animation" ? " Maintain a consistent 2D illustrated animation look in every scene: visible clean linework, hand-painted backgrounds, expressive drawn characters, soft painterly shading, warm storybook color palette. Never switch to 3D CGI, photorealism or live action." : "";
-  const suffix = ". " + style + styleGuard + ". " + mood + ". " + orientation + ", no text, no logo, no watermark.";
+  const suffix = ". " + IMAGE_RUNTIME_RULES + ". " + style + styleGuard + ". " + mood + ". " + orientation + ", no text, no logo, no watermark.";
   const base = String(prompt || "A cinematic scene with a clear central subject")
     .replace(/\\b(photorealistic|cinematic)\\b/gi, "")
     .trim();
