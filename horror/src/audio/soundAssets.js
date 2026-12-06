@@ -28,7 +28,17 @@ const assets = [
   ["birds.wav", "sine=frequency=2100:duration=10", "volume=0.015,tremolo=f=0.7:d=0.8"],
   ["clock.wav", "aevalsrc=0.35*sin(2*PI*1200*t)*exp(-38*mod(t\\,1)):s=44100:d=10", "highpass=f=500,volume=0.35"],
   ["notification.wav", "sine=frequency=1046:duration=0.32", "volume=0.3,afade=t=out:st=0.12:d=0.2"],
-  ["phone-ringtone.wav", "aevalsrc=0.20*sin(2*PI*440*t)+0.20*sin(2*PI*480*t):s=44100:d=2.2", "volume=0.75,tremolo=f=2:d=0.25,afade=t=in:st=0:d=0.02,afade=t=out:st=1.75:d=0.4"]
+  ["phone-ringtone.wav", "aevalsrc=0.20*sin(2*PI*440*t)+0.20*sin(2*PI*480*t):s=44100:d=2.2", "volume=0.75,tremolo=f=2:d=0.25,afade=t=in:st=0:d=0.02,afade=t=out:st=1.75:d=0.4"],
+  ["phone-vibration.wav", "anoisesrc=color=brown:duration=0.65", "lowpass=f=240,volume=0.7,tremolo=f=24:d=0.9,afade=t=out:st=0.35:d=0.3"],
+  ["running.wav", "anoisesrc=color=brown:duration=1.5", "highpass=f=90,lowpass=f=500,volume=0.65,tremolo=f=5:d=0.7,afade=t=out:st=1:d=0.5"],
+  ["door-close.wav", "anoisesrc=color=brown:duration=0.65", "lowpass=f=280,volume=0.8,afade=t=out:st=0.08:d=0.55"],
+  ["thunder.wav", "anoisesrc=color=pink:duration=3.5", "lowpass=f=220,volume=0.8,afade=t=in:st=0:d=0.1,afade=t=out:st=1.5:d=2"],
+  ["engine.wav", "sine=frequency=72:duration=5", "lowpass=f=180,volume=0.35,tremolo=f=8:d=0.25"],
+  ["horn.wav", "sine=frequency=390:duration=0.8", "volume=0.65,afade=t=out:st=0.45:d=0.35"],
+  ["typing.wav", "anoisesrc=color=white:duration=1.2", "highpass=f=1800,lowpass=f=6500,volume=0.5,tremolo=f=12:d=0.8"],
+  ["glass-break.wav", "anoisesrc=color=white:duration=1.1", "highpass=f=1200,volume=0.7,afade=t=out:st=0.25:d=0.8"],
+  ["crowd.wav", "anoisesrc=color=pink:duration=10", "highpass=f=250,lowpass=f=1800,volume=0.10,tremolo=f=0.3:d=0.25"],
+  ["room-tone.wav", "anoisesrc=color=pink:duration=10", "lowpass=f=420,volume=0.035"]
 ];
 
 function run(args) {
