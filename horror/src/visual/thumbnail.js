@@ -267,10 +267,10 @@ export async function generateLongThumbnail(story, seo, topic, outputDir) {
     longStyle.avoid
   ].filter(Boolean).join(" ");
   const buffer = await generateBackground(prompt, "Long Video thumbnail");
-  const label = videoTitle.replace(/^\s*POV\s*[:|-]\s*/i, "").trim().split(/\s+/).slice(0, 6).join(" ").slice(0, 48);
+  const label = cleanThumbnailLabel(seo.thumbnailText, videoTitle.replace(/^\s*POV\s*[:|-]\s*/i, "").trim());
   const outputPath = path.join(outputDir, "youtube-thumbnail.jpg");
   const overlays = [{
-    input: makeOverlay(1280, 720, label, story.episodeNumber, comparisonTopic ? "NO_BADGE" : (story.episodeNumber ? "" : "VIDEO"))
+    input: makeOverlay(1280, 720, label, story.episodeNumber, "NO_BADGE")
   }];
   if (comparisonTopic) overlays.push({ input: makeComparisonLabels(1280, 720, comparisonLabels(topic, story.title)) });
   await sharp(buffer).resize(1280, 720, { fit: "cover", position: "attention" })
@@ -280,7 +280,7 @@ export async function generateLongThumbnail(story, seo, topic, outputDir) {
   await fs.writeFile(metadataPath, JSON.stringify({
     ...seo,
     thumbnail: {
-      version: "long-video-16x9-v4-stylized-3d-animation",
+      version: "long-video-16x9-v5-style-aware-short-hook",
       format: "16:9",
       youtube: "youtube-thumbnail.jpg",
       layout: comparisonTopic ? "split-screen-comparison" : "cinematic-single-focus",
