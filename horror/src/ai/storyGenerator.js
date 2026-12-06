@@ -1,6 +1,19 @@
 import { GoogleGenAI } from "@google/genai";
+import { readFileSync } from "node:fs";
 import { config } from "../config.js";
 import { generateGeminiContent } from "./geminiFallback.js";
+
+const STORYTELLING_SKILL_URL = new URL("../../../.agents/skills/pov-storytelling/SKILL.md", import.meta.url);
+
+function loadStorytellingSkill() {
+  const markdown = readFileSync(STORYTELLING_SKILL_URL, "utf8");
+  // Frontmatter and the human-facing output checklist are not prompt instructions:
+  // the generator must continue returning its strict production JSON schema.
+  return markdown
+    .replace(/^---\\r?\\n[\\s\\S]*?\\r?\\n---\\r?\\n/, "")
+    .replace(/\\n## 11\\. Required output when creating a story[\\s\\S]*$/, "")
+    .trim();
+}
 
 function extractJson(raw) {
   const text = String(raw || "").trim();
@@ -91,7 +104,10 @@ export async function generateStory(topic, options = {}) {
   const visualStylePrompt = longVideo && (selectedStyle === "2d" || selectedStyle === "2d-animation") ? "premium cinematic 2D animation, semi-realistic illustrated characters, detailed linework, hand-painted environment, textured painterly shading" : selectedStyle === "3d-cinematic-animation" ? "premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environments, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality" : "high-end cinematic 3D CGI, realistic 3D characters and environments, physically based materials, detailed textures, volumetric lighting, cinematic depth, Unreal Engine quality render";
   if (!config.geminiApiKey) throw new Error("GEMINI_API_KEY belum diatur.");
   const ai = new GoogleGenAI({ apiKey: config.geminiApiKey });
+  const storytellingSkill = loadStorytellingSkill();
   const prompt = [
+    "EDITORIAL SKILL WAJIB DITERAPKAN (gunakan sebagai pedoman kualitas cerita; jangan mengubah schema JSON produksi):\\n" + storytellingSkill,
+    "Jika pedoman skill bertentangan dengan kebutuhan format produksi, pertahankan schema JSON dan aturan teknis pada prompt ini. Untuk topik informatif/perbandingan, pertahankan akurasi, asumsi transparan, dan POV imersif tanpa memaksakan twist fiksi.",
     longVideo ? "Buat naskah video YouTube genre " + selectedGenre + " untuk Ruang Cerita Indonesia. Durasi " + durationMinutes + " menit adalah BATAS/PANDUAN MAKSIMUM, bukan target yang wajib dihabiskan. Targetkan durasi final 5–6 menit (kisaran panduan " + minWords + "-" + maxWords + " kata dengan tempo narasi natural). Jangan melewati 6 menit dan jangan menambah filler. Pastikan penonton pulang membawa jawaban praktis: apa masalah/dilema yang sedang dihadapi, faktor apa yang harus dibandingkan, contoh hitungan atau asumsi yang transparan, risiko yang sering luput, dan langkah/keputusan apa yang bisa dilakukan setelah menonton." : "Buat naskah cerita Indonesia untuk YouTube Shorts Ruang Cerita Indonesia dengan target durasi 115-125 detik, 6-8 scene, dan 240-270 kata. Jangan kurang dari 240 kata dan jangan melebihi 270 kata.",
     "Prioritaskan cerita yang padat, mengalir, sinematik, dan membuat penonton ingin terus menonton. Jangan memperpanjang cerita dengan pengulangan, basa-basi, atau deskripsi suasana yang tidak menambah ketegangan.",
     longVideo ? "GAYA BAHASA WAJIB: gunakan bahasa Indonesia sehari-hari yang sederhana, sopan, hangat, dan mudah dipahami berbagai kalangan. Jangan terlalu formal, kaku, atau memakai istilah yang terdengar tinggi/rumit. Pilih kata yang biasa dipakai saat ngobrol dengan sopan, bukan bahasa gaul berlebihan. Buat kalimat pendek dan jelas, seperti sedang menjelaskan kepada teman atau keluarga. Jika terpaksa memakai istilah teknis atau keuangan, langsung jelaskan artinya dengan contoh sederhana. Hindari jargon, kalimat berbelit, istilah asing yang tidak perlu, dan gaya menggurui. Tetap jaga kesopanan, ketepatan informasi, dan kedalaman pembahasan." : "Gunakan bahasa Indonesia yang sederhana, alami, sopan, dan mudah dipahami. Hindari kalimat kaku, istilah rumit, serta bahasa gaul yang berlebihan.",
