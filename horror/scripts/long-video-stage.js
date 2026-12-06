@@ -5,7 +5,7 @@ import { spawn } from "node:child_process";
 import { generateStory } from "../src/ai/storyGenerator.js";
 import { generateSeo } from "../src/ai/seoGenerator.js";
 import { getSceneImage } from "../src/visual/providers.js";
-import { createSceneDirection } from "../src/video/videoDirection.js";
+import { createSceneDirection, VIDEO_RUNTIME_RULES } from "../src/video/videoDirection.js";
 import { generateArboNarration } from "../src/audio/arboTts.js";
 import { buildLongAudioDesign } from "../src/audio/longAudioDesign.js";
 import { generateLongThumbnail } from "../src/visual/thumbnail.js";
@@ -184,7 +184,7 @@ if (stage === "story") {
    return {id:item.id,fileName:item.fileName,startFrame,durationInFrames:endFrame-startFrame,narration:item.narration,heading:sourceScene.heading||"",mood:sourceScene.mood||"",cameraMotion:createSceneDirection({...sourceScene,narration:item.narration},index),audioCues:Array.isArray(sourceScene.audioCues)?sourceScene.audioCues:[]};
  });
  const audioDesign=await buildLongAudioDesign({id,scenes,durationSeconds:duration,genre:story.genre||story.category||"",fps,totalFrames});
- const manifest={assetPrefix:"long-video/"+id,title:story.title,description:story.description||"",disclaimer:story.disclaimer||"",durationInFrames:totalFrames,fps,scenes,captions:audioManifest.captions,...audioDesign};
+ const manifest={assetPrefix:"long-video/"+id,title:story.title,description:story.description||"",disclaimer:story.disclaimer||"",durationInFrames:totalFrames,fps,videoDirectionGuidance:VIDEO_RUNTIME_RULES,scenes,captions:audioManifest.captions,...audioDesign};
  await fs.writeFile(path.join(ROOT,"remotion","generatedLongStory.js"),"export const generatedLongStory = "+JSON.stringify(manifest,null,2)+";\n");
  const video=path.join(outDir,"long-video.mp4");
  await run("npx",["remotion","render","remotion/index.jsx","LongVideo",video,"--codec=h264","--crf=22"]);
