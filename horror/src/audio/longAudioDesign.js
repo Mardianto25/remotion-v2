@@ -23,7 +23,7 @@ export async function buildLongAudioDesign({ id, scenes, durationSeconds, genre,
     if (assets.includes(asset) && durationInFrames > 0) soundBeds.push({ asset, startFrame, durationInFrames, volume });
   };
   const cueAssets = {
-    "phone-ringtone": "phone-ringtone.wav", "phone-vibration": "phone-vibration.wav",
+    "phone-ringtone": "phone-ringtone.wav", "phone-ring": "phone-ringtone.wav", ringtone: "phone-ringtone.wav", "incoming-call": "phone-ringtone.wav", "phone-vibration": "phone-vibration.wav",
     notification: "notification.wav", alarm: "alarm.wav", footsteps: "footsteps.wav",
     running: "running.wav", "door-knock": "knock.wav", "door-open": "creak.wav",
     "door-close": "door-close.wav", rain: "rain.wav", thunder: "thunder.wav",
@@ -58,7 +58,10 @@ export async function buildLongAudioDesign({ id, scenes, durationSeconds, genre,
       }
     }
     if (/alarm|terbangun|bangun tidur|jam berbunyi|alarm berbunyi/.test(text)) addSfx("alarm.wav", start + Math.round(fps * 0.25), 0.16);
-    if (/hp|ponsel|handphone|smartphone|telepon|telepon genggam/.test(text) && /dering|berdering|berbunyi|bunyi|menelpon|menelepon|panggilan|ringtone/.test(text)) addSfx("phone-ringtone.wav", start + Math.round(fps * 0.2), 0.19);
+    const incomingCall = /(?:telepon|ponsel|hp|handphone|smartphone|telepon genggam).{0,45}(?:berdering|dering|berbunyi|bergetar|bunyi|panggilan masuk|telepon masuk|layar panggilan)|(?:panggilan masuk|telepon masuk|ponsel berdering|hp berdering|telepon berdering)/.test(text);
+    const phoneVibrates = /(?:ponsel|hp|handphone|smartphone|telepon).{0,35}(?:bergetar|bervibrasi)|(?:bergetar|getaran).{0,25}(?:ponsel|hp|telepon)/.test(text);
+    if (incomingCall) addSfx("phone-ringtone.wav", start + Math.round(fps * 0.2), 0.19);
+    if (phoneVibrates) addSfx("phone-vibration.wav", start + Math.round(fps * 0.2), 0.13);
     if (/wudu|air mengalir|membasuh|keran|mencuci/.test(text)) addSfx("water.wav", middle, 0.10);
     if (/burung|fajar|subuh|pagi|ayam berkokok/.test(text)) addBed("birds.wav", start, scene.durationInFrames, 0.05);
     if (/hujan|gerimis|petir/.test(text)) addBed("rain.wav", start, scene.durationInFrames, 0.065);
