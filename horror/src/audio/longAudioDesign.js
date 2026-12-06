@@ -71,7 +71,6 @@ export async function buildLongAudioDesign({ id, scenes, durationSeconds, genre,
     if (suspense && index > 0 && index < scenes.length - 1 && /sosok|bayangan|muncul|terungkap|tiba-tiba|ternyata/.test(text)) addSfx("impact.wav", middle, 0.13);
   }
   if (suspense) addBed("drone.wav", 0, totalFrames, 0.05);
-  addSfx("wind-hit.wav", 0, 0.09);
   soundEffects.sort((a, b) => a.startFrame - b.startFrame);
   return {
     sfxPrefix: "long-video/" + id + "/audio/sfx",
