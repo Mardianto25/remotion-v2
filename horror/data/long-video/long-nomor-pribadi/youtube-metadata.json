@@ -1,35 +1,36 @@
 {
-  "title": "Diteror Nomor Sendiri Setiap Pukul 00.00: Ada yang Mengawasi di Kamar",
+  "title": "Pesan Malam dari Nomorku Sendiri: Siapa yang Mengawasiku?",
   "contentId": "long-nomor-pribadi",
   "format": "long",
   "titleAlternatives": [
-    "HP Mati dan Tanpa Kartu SIM, Tapi Pesan dari Nomorku Sendiri Tetap Masuk",
-    "Bagaimana Bisa Nomor Ponselmu Sendiri Mengirim Pesan di Tengah Malam?",
-    "POV: Saat Teror Pesan Jam 12 Malam Tahu Setiap Gerakanmu di Kamar",
-    "Mencabut Kartu SIM Tak Ada Gunanya, Pengirim Pesan Itu Ada di Dekatmu"
+    "Kartu SIM Dicabut, Tapi Pesan dari Nomorku Tetap Masuk",
+    "\"Jangan Buka Lemari\" — Teror Pesan Tengah Malam dari Nomor Sendiri",
+    "Saat Nomor HP-mu Sendiri Mengirim Pesan yang Mengetahui Gerak-Gerikmu",
+    "Misteri Pesan Tengah Malam: Pengirimnya Adalah Nomor Teleponku"
   ],
-  "selectionReason": "Judul utama secara instan membangun konflik kuat dan rasa penasaran tanpa membocorkan twist akhir cerita. Mengombinasikan elemen premis yang tidak masuk akal (nomor sendiri) dengan ancaman yang jelas (ada yang mengawasi), ditulis secara natural dan mudah dibaca cepat di layar ponsel.",
-  "description": "Bayangkan jika setiap jam 12 malam, ponselmu bergetar dan menampilkan pesan masuk dari nomor teleponmu sendiri. Teror pesan misterius ini tidak hanya mengganggu keheningan malam, tetapi juga mengetahui secara mendetail apa yang sedang kamu lakukan di dalam kamar yang terkunci rapat.\n\nMeski jaringan dimatikan hingga kartu SIM dicabut, notifikasi itu tetap muncul tepat di tengah malam. Siapakah sosok di balik teror ponsel ini, dan bagaimana ia bisa mengawasi setiap gerak-gerikmu dari dalam ruangan? Ikuti kisah misteri imersif yang mendebarkan ini sampai selesai.\n\nDisclaimer: Cerita ini adalah drama misteri fiksi imersif yang dirancang untuk hiburan dan pengalaman bercerita sinematik.\n\nJika kamu menyukai alur cerita suspense seperti ini, dukung kami dengan klik Like, tulis teorimu di kolom komentar, dan Subscribe ke Ruang Cerita Indonesia!\n\nCerita ini adalah drama misteri fiksi imersif yang dirancang untuk hiburan dan pengalaman bercerita sinematik.\n\nIkuti Ruang Cerita Indonesia untuk cerita dan konten menarik lainnya.\n\n#RuangCeritaIndonesia #CeritaMisteri #PesanMisterius #MisteriMalam #ThrillerIndonesia",
+  "selectionReason": "Judul utama menggabungkan elemen misteri personal (nomor sendiri) dengan pertanyaan emosional yang memancing rasa penasaran penonton tanpa membocorkan twist akhir cerita. Formats-nya pas di layar HP dan tidak mengandung kata kunci horor yang tidak relevan.",
+  "description": "Setiap jam dua belas malam, ponsel di kamar apartemen yang sunyi tiba-tiba bergetar. Misteri pesan singkat dari nomor telepon sendiri mulai meneror dan mengetahui setiap detail gerak-gerik di dalam ruangan.\n\nAwalnya dikira peretasan biasa, namun teror makin menjadi saat pesan tetap masuk meski sinyal dimatikan hingga kartu SIM dicabut. Siapakah sosok di balik pesan misterius ini dan bagaimana ia bisa tahu apa yang sedang terjadi di dalam kamar?\n\nDisclaimer: Cerita ini adalah drama misteri fiksi imersif yang dirancang untuk hiburan dan pengalaman bercerita sinematik.\n\nJangan lupa Subscribe ke Ruang Cerita Indonesia untuk menikmati kisah misteri imersif lainnya setiap minggu. Bagikan pendapat atau teorimu di kolom komentar!\n\nCerita ini adalah drama misteri fiksi imersif yang dirancang untuk hiburan dan pengalaman bercerita sinematik.\n\nIkuti Ruang Cerita Indonesia untuk cerita dan konten menarik lainnya.\n\n#RuangCeritaIndonesia #CeritaMisteri #MisteriPesan #DramaMisteri #AlurCerita",
   "hashtags": [
     "#RuangCeritaIndonesia",
     "#CeritaMisteri",
-    "#PesanMisterius",
-    "#MisteriMalam",
-    "#ThrillerIndonesia"
+    "#MisteriPesan",
+    "#DramaMisteri",
+    "#AlurCerita"
   ],
   "tags": [
-    "cerita misteri",
-    "pesan misterius",
-    "teror tengah malam",
     "ruang cerita indonesia",
-    "drama fiksi imersif",
-    "misteri HP",
-    "kisah menegangkan",
+    "cerita misteri",
+    "alur cerita misteri",
+    "pesan misterius",
+    "teror malam",
+    "misteri apartemen",
     "thriller indonesia",
-    "misteri kamar",
-    "audio drama indonesia",
-    "cerita suspense"
+    "cerita suspense",
+    "audio drama misteri",
+    "kisah misteri fiksi",
+    "misteri hp",
+    "pesan asing"
   ],
-  "thumbnailText": "ADA DI BELAKANGMU?",
-  "thumbnailPrompt": "A cinematic 16:9 horizontal shot inside a dark, dimly lit modern bedroom at midnight. In the foreground on the right, a close-up of a terrified young Indonesian person holding a brightly glowing smartphone that illuminates their shocked face. In the shadowy background on the left, a tall dark silhouette of a person stands ominously in an open doorway. Cold blue night lighting contrasting with the sharp screen light. High visual contrast, dramatic depth of field, clear composition, ample safe space on the left for text overlay, no text, no logos, no icons."
+  "thumbnailText": "PESAN DARI NOMORKU?",
+  "thumbnailPrompt": "A cinematic 16:9 landscape shot of a terrified young Indonesian man sitting in a dim, dark bedroom at midnight. He holds a brightly glowing smartphone in his hands, intense blue glow illuminating his shocked face with wide eyes and open mouth in disbelief. Dramatic low-key lighting, deep shadows around the room, soft focus dark background with an open bedroom door in the shadows. High contrast, clear single focal point on the man's expression and the glowing phone screen, clean negative space on the top left side for text overlay, no text, no visual clutter, no logos."
 }
