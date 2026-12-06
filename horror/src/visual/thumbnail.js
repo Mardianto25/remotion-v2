@@ -4,7 +4,7 @@ import sharp from "sharp";
 import { readFileSync } from "node:fs";
 import { config, DATA_DIR, OUT_DIR } from "../config.js";
 
-const THUMBNAIL_CTR_SKILL_URL = new URL("../../../../.agents/skills/thumbnail-ctr/SKILL.md", import.meta.url);
+const THUMBNAIL_CTR_SKILL_URL = new URL("../../../.agents/skills/thumbnail-ctr/SKILL.md", import.meta.url);
 
 function loadThumbnailCtrSkill() {
   const markdown = readFileSync(THUMBNAIL_CTR_SKILL_URL, "utf8");
