@@ -37,7 +37,6 @@ export function createSceneDirection(scene = {}, index = 0) {
   return {
     movement,
     direction: index % 2 === 0 ? 1 : -1,
-    intensity,
-    guidance: VIDEO_RUNTIME_RULES
+    intensity
   };
 }
