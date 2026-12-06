@@ -17,7 +17,7 @@ export async function buildLongAudioDesign({ id, scenes, durationSeconds, genre,
   const addSfx = (asset, frame, volume = 0.12) => {
     if (!assets.includes(asset)) return;
     const startFrame = Math.max(0, Math.min(totalFrames - 1, Math.round(frame)));
-    if (!soundEffects.some(item => item.asset === asset && Math.abs(item.startFrame - startFrame) < fps * 2)) soundEffects.push({ asset, startFrame, volume });
+    if (!soundEffects.some(item => item.asset === asset && Math.abs(item.startFrame - startFrame) < Math.max(2, Math.round(fps * 0.2)))) soundEffects.push({ asset, startFrame, volume });
   };
   const addBed = (asset, startFrame, durationInFrames, volume = 0.055) => {
     if (assets.includes(asset) && durationInFrames > 0) soundBeds.push({ asset, startFrame, durationInFrames, volume });
@@ -57,21 +57,59 @@ export async function buildLongAudioDesign({ id, scenes, durationSeconds, genre,
         addSfx(asset, timingFrame(cue.timing), volume);
       }
     }
-    if (/alarm|terbangun|bangun tidur|jam berbunyi|alarm berbunyi/.test(text)) addSfx("alarm.wav", start + Math.round(fps * 0.25), 0.16);
-    const incomingCall = /(?:telepon|ponsel|hp|handphone|smartphone|telepon genggam).{0,45}(?:berdering|dering|berbunyi|bergetar|bunyi|panggilan masuk|telepon masuk|layar panggilan)|(?:panggilan masuk|telepon masuk|ponsel berdering|hp berdering|telepon berdering)/.test(text);
-    const phoneVibrates = /(?:ponsel|hp|handphone|smartphone|telepon).{0,35}(?:bergetar|bervibrasi)|(?:bergetar|getaran).{0,25}(?:ponsel|hp|telepon)/.test(text);
-    if (incomingCall) addSfx("phone-ringtone.wav", start + Math.round(fps * 0.2), 0.19);
-    if (phoneVibrates) addSfx("phone-vibration.wav", start + Math.round(fps * 0.2), 0.13);
-    if (/wudu|air mengalir|membasuh|keran|mencuci/.test(text)) addSfx("water.wav", middle, 0.10);
-    if (/burung|fajar|subuh|pagi|ayam berkokok/.test(text)) addBed("birds.wav", start, scene.durationInFrames, 0.05);
-    if (/hujan|gerimis|petir/.test(text)) addBed("rain.wav", start, scene.durationInFrames, 0.065);
-    if (/angin|malam|sunyi|hening/.test(text)) addBed("night-wind.wav", start, scene.durationInFrames, 0.04);
-    if (/langkah|berjalan|menuju|melangkah/.test(text)) addSfx("footsteps.wav", middle, 0.08);
-    if (/detak|jantung|cemas|takut|panik|khawatir/.test(text)) addSfx("heartbeat.wav", middle, 0.09);
-    if (/pintu|mengetuk|ketukan/.test(text)) addSfx("knock.wav", middle, 0.12);
-    if (/jam dinding|jam menunjukkan|waktu menunjukkan/.test(text)) addSfx("clock.wav", middle, 0.07);
-    if (/notifikasi|pesan masuk|chat masuk|pesan baru|layar menyala|ponsel bergetar|hp bergetar|getaran ponsel/.test(text)) addSfx("notification.wav", middle, 0.11);
-    if (suspense && index > 0 && index < scenes.length - 1 && /sosok|bayangan|muncul|terungkap|tiba-tiba|ternyata/.test(text)) addSfx("impact.wav", middle, 0.13);
+    const cueSounds = new Set((Array.isArray(scene.audioCues) ? scene.audioCues : []).map(cue => String(cue.sound || "").toLowerCase()));
+    const has = (...names) => names.some(name => cueSounds.has(name));
+    const sfx = (sound, asset, volume = 0.11, timing = middle) => {
+      if (!has(sound) && assets.includes(asset)) addSfx(asset, timing, volume);
+    };
+    const bed = (sound, asset, volume = 0.05) => {
+      if (!has(sound) && assets.includes(asset)) addBed(asset, start, scene.durationInFrames, volume);
+    };
+    // Fallback detection: cover audible actions even when the story model omitted audioCues.
+    if (/alarm berbunyi|jam alarm|alarm menyala|alarm berbunyi|terbangun karena alarm/.test(text)) sfx("alarm", "alarm.wav", 0.16, start + Math.round(fps * 0.25));
+    if (/panggilan masuk|telepon masuk|ponsel berdering|hp berdering|telepon berdering|nada dering|dering telepon/.test(text)) sfx("phone-ringtone", "phone-ringtone.wav", 0.19, start + Math.round(fps * 0.2));
+    if (/(?:ponsel|hp|handphone|smartphone|telepon).{0,35}(?:bergetar|bervibrasi)|(?:bergetar|getaran).{0,25}(?:ponsel|hp|telepon)/.test(text)) sfx("phone-vibration", "phone-vibration.wav", 0.13, start + Math.round(fps * 0.2));
+    if (/notifikasi masuk|pesan masuk|chat masuk|pesan baru|bunyi notifikasi|notifikasi berbunyi/.test(text)) sfx("notification", "notification.wav", 0.11);
+    if (/bel pintu|bel rumah|menekan bel|bel berbunyi/.test(text)) sfx("doorbell", "doorbell.wav", 0.14);
+    if (/mengetuk pintu|ketukan pintu|pintu diketuk|ketukan terdengar/.test(text)) sfx("door-knock", "knock.wav", 0.13);
+    if (/pintu terbuka|membuka pintu|gagang pintu diputar/.test(text)) sfx("door-open", "creak.wav", 0.11);
+    if (/pintu tertutup|menutup pintu|pintu dibanting/.test(text)) sfx("door-close", "door-close.wav", 0.14);
+    if (/berlari|lari terburu|berlari menuju|langkah kaki berlari/.test(text)) sfx("running", "running.wav", 0.13);
+    else if (/melangkah|berjalan|langkah kaki|menyusuri lorong|berjalan menuju/.test(text)) {
+      const gravel = /kerikil|pasir|jalan berbatu/.test(text);
+      const wood = /lantai kayu|papan kayu|tangga kayu/.test(text);
+      sfx(gravel ? "footsteps-gravel" : wood ? "footsteps-wood" : "footsteps", gravel ? "footsteps-gravel.wav" : wood ? "footsteps-wood.wav" : "footsteps.wav", 0.09);
+    }
+    if (/hujan turun|hujan deras|gerimis|rintik hujan/.test(text)) bed("rain", "rain.wav", 0.065);
+    if (/petir menyambar|suara petir|guntur menggelegar/.test(text)) sfx("thunder", "thunder.wav", 0.16);
+    if (/angin bertiup|hembusan angin|angin berdesir/.test(text)) bed("wind", "night-wind.wav", 0.04);
+    if (/siulan angin|angin bersiul/.test(text)) sfx("wind-whistle", "wind-whistle.wav", 0.07);
+    if (/air mengalir|keran dibuka|mencuci tangan|membasuh|wudu|wudhu|menuangkan air/.test(text)) sfx("water", "water.wav", 0.10);
+    if (/tetesan air|air menetes|keran bocor/.test(text)) sfx("water-drip", "water-drip.wav", 0.10);
+    if (/mesin mobil menyala|mesin kendaraan|mobil dinyalakan|suara mesin/.test(text)) sfx("vehicle", "engine.wav", 0.10);
+    if (/mobil melintas|kendaraan melaju|mobil lewat/.test(text)) sfx("car-pass", "car-pass.wav", 0.12);
+    if (/motor melintas|sepeda motor|motor dinyalakan/.test(text)) sfx("motorcycle", "motorcycle.wav", 0.12);
+    if (/klakson|membunyikan klakson/.test(text)) sfx("horn", "horn.wav", 0.13);
+    if (/mengetik|keyboard|menekan tombol keyboard/.test(text)) sfx("typing", "typing.wav", 0.08);
+    if (/kaca pecah|gelas pecah|piring pecah|memecahkan kaca/.test(text)) sfx("glass-break", "glass-break.wav", 0.16);
+    if (/jantung berdegup|detak jantung|jantung berdebar/.test(text)) sfx("heartbeat", "heartbeat.wav", 0.09);
+    if (/napas terengah|terengah-engah|menarik napas|menghela napas|bernapas berat/.test(text)) sfx("breathing", "breathing.wav", 0.08);
+    if (/jam berdetak|detik jam|jam dinding berdetak|jarum jam bergerak/.test(text)) sfx("clock", "clock.wav", 0.07);
+    if (/kerumunan|orang-orang ramai|suasana pasar|suara penonton|riuh rendah/.test(text)) bed("crowd", "crowd.wav", 0.05);
+    if (/suasana ruangan|ruangan sunyi|dengung ruangan/.test(text)) bed("room-tone", "room-tone.wav", 0.025);
+    if (/burung berkicau|kicauan burung|ayam berkokok/.test(text)) bed("birds", "birds.wav", 0.04);
+    if (/gonggongan anjing|anjing menggonggong/.test(text)) sfx("dog-bark", "dog-bark.wav", 0.12);
+    if (/kucing mengeong|suara kucing/.test(text)) sfx("cat-meow", "cat-meow.wav", 0.10);
+    if (/ayam berkokok/.test(text)) sfx("rooster", "rooster.wav", 0.09);
+    if (/gagak berkaok|suara gagak/.test(text)) sfx("crow-caw", "crow-caw.wav", 0.10);
+    if (/menangis|terisak|isak tangis/.test(text)) sfx("crying", "crying.wav", 0.08);
+    if (/tertawa|terbahak|tawa terdengar/.test(text)) sfx("laughter", "laughter.wav", 0.08);
+    if (/api berkobar|kayu terbakar|suara api|perapian menyala/.test(text)) bed("fire", "fire.wav", 0.04);
+    if (/kunci beradu|mengambil kunci|kunci diputar/.test(text)) sfx("keys", "keys.wav", 0.08);
+    if (/menyalakan lampu|mematikan lampu|sakelar ditekan/.test(text)) sfx("light-switch", "switch.wav", 0.08);
+    if (/kertas diremas|membalik halaman|kertas dibuka|lembaran kertas/.test(text)) sfx("paper-rustle", "paper-rustle.wav", 0.07);
+    if (/pakaian bergesekan|kain bergesek|baju berdesir/.test(text)) sfx("cloth-rustle", "cloth-rustle.wav", 0.06);
+    if (suspense && index > 0 && index < scenes.length - 1 && /sosok muncul|bayangan muncul|tiba-tiba terlihat|wajah terungkap/.test(text)) sfx("impact", "impact.wav", 0.13);
   }
   if (suspense) addBed("drone.wav", 0, totalFrames, 0.05);
   soundEffects.sort((a, b) => a.startFrame - b.startFrame);
