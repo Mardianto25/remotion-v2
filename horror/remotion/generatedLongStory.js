@@ -1,826 +1,1084 @@
 export const generatedLongStory = {
-  "assetPrefix": "long-video/long-hari-terakhir",
-  "sfxPrefix": "long-video/long-hari-terakhir/sfx",
-  "title": "POV: Jika Hari Ini Adalah Hari Terakhirmu",
-  "description": "Naskah video refleksi islami yang mengajak penonton membedah prioritas hidup, hisab waktu, dan bekal akhirat melalui sudut pandang orang kedua yang mendalam dan realistis.",
-  "disclaimer": "Video ini merupakan narasi perenungan berdasarkan hadis Rasulullah shallallahu 'alaihi wa sallam tentang mengingat kematian dan hak sesama manusia, disajikan dalam bentuk skenario simulasi kontemplatif.",
-  "durationInFrames": 8496,
+  "assetPrefix": "long-video/long-kesiangan-subuh",
+  "title": "POV: Kamu Bisa Bangun untuk Kerja, Tapi Tidak untuk Subuh",
+  "description": "Sebuah refleksi jujur dan mendalam tentang mengapa kita begitu mudah melompat dari tempat tidur demi mengejar urusan kantor, namun terasa begitu berat saat seruan azan Subuh berkumandang.",
+  "disclaimer": "Video ini dibuat sebagai bahan renungan pribadi dan pengingat kebaikan bersama berdasarkan prinsip ajaran Islam sehari-hari.",
+  "durationInFrames": 9706,
   "fps": 30,
   "scenes": [
     {
       "id": "beat-1",
       "fileName": "beat-001.jpg",
       "startFrame": 0,
-      "durationInFrames": 337,
-      "narration": "Bayangkan jam dinding di kamarmu tiba-tiba berdetak mundur, dan ada kepastian mutlak yang menusuk ke dalam hatimu: hidupmu cuma tersisa sampai matahari terbenam petang ini.",
-      "sfxType": "impact"
+      "durationInFrames": 208,
+      "narration": "Bayangkan alarm berbunyi jam empat pagi untuk mengejar penerbangan bisnis bernilai ratusan juta rupiah."
     },
     {
       "id": "beat-2",
       "fileName": "beat-002.jpg",
-      "startFrame": 337,
-      "durationInFrames": 335,
-      "narration": "Apa hal pertama yang langsung terlintas di kepalamu? Bukan rapat kerja, bukan juga saldo tabungan, melainkan satu rasa sesak karena kamu merasa belum siap.",
-      "sfxType": "whoosh"
+      "startFrame": 208,
+      "durationInFrames": 211,
+      "narration": "Kamu pasti langsung melompat dari ranjang, bersiap rapi tanpa sedetik pun tergoda tombol tunda."
     },
     {
       "id": "beat-3",
       "fileName": "beat-003.jpg",
-      "startFrame": 672,
-      "durationInFrames": 261,
-      "narration": "Pikiranmu seketika berputar liar memeriksa hal-hal yang selama ini kamu tunda. Ponsel di genggamanmu terasa luar biasa berat.",
-      "sfxType": "whoosh"
+      "startFrame": 419,
+      "durationInFrames": 356,
+      "narration": "Tapi anehnya, saat azan Subuh berkumandang memanggilmu menghadap Pemilik Semesta, tanganmu justru refleks menekan tombol snooze dan kembali menarik selimut rapat-rapat."
     },
     {
       "id": "beat-4",
       "fileName": "beat-004.jpg",
-      "startFrame": 933,
-      "durationInFrames": 333,
-      "narration": "Ada pesan dari orang tua yang cuma kamu baca tanpa sempat kamu balas dengan hangat, serta obrolan dingin dengan pasangan yang belum sempat kamu luruskan hanya karena gengsi.",
-      "sfxType": "impact"
+      "startFrame": 775,
+      "durationInFrames": 172,
+      "narration": "Pernahkah kamu duduk termenung di sudut kamar dan bertanya jujur pada dirimu sendiri?"
     },
     {
       "id": "beat-5",
       "fileName": "beat-005.jpg",
-      "startFrame": 1266,
-      "durationInFrames": 166,
-      "narration": "Kita sering terjebak hidup dalam ilusi bahwa usia kita masih puluhan tahun lagi.",
-      "sfxType": "whoosh"
+      "startFrame": 947,
+      "durationInFrames": 312,
+      "narration": "Mengapa tubuh yang sama, yang sanggup berdiri tegak berjam-jam menembus macet demi jam kantor, tiba-tiba lumpuh tak berdaya saat diajak bersujud sepuluh menit?"
     },
     {
       "id": "beat-6",
       "fileName": "beat-006.jpg",
-      "startFrame": 1432,
-      "durationInFrames": 441,
-      "narration": "Secara hitungan kasar dan nyata, rata-rata kita menghabiskan empat puluh jam per minggu untuk pekerjaan, puluhan jam menatap layar gawai, tapi sering kali memotong waktu salat menjadi sangat buru-buru hanya lima menit saja.",
-      "sfxType": "whoosh"
+      "startFrame": 1259,
+      "durationInFrames": 228,
+      "narration": "Masalah ini bukan tentang fisik yang kelelahan, melainkan tentang nilai apa yang diam-diam paling kamu tinggikan."
     },
     {
       "id": "beat-7",
       "fileName": "beat-007.jpg",
-      "startFrame": 1873,
-      "durationInFrames": 302,
-      "narration": "Kalau dihitung secara matematika waktu, dalam setahun penuh, ibadah khusyuk kita bahkan tidak sampai lima persen dari total seluruh waktu hidup kita.",
-      "sfxType": "tick"
+      "startFrame": 1487,
+      "durationInFrames": 184,
+      "narration": "Kita sering menghibur diri dengan alasan butuh istirahat ekstra karena beban kerja seharian."
     },
     {
       "id": "beat-8",
       "fileName": "beat-008.jpg",
-      "startFrame": 2175,
-      "durationInFrames": 291,
-      "narration": "Sisanya habis mengejar target yang tidak akan pernah kita bawa masuk ke liang kubur. Sekarang, bayangkan jam menunjukkan pukul sepuluh pagi.",
-      "sfxType": "impact"
+      "startFrame": 1671,
+      "durationInFrames": 283,
+      "narration": "Namun faktanya, jam enam pagi kamu bisa melesat tergesa-gesa karena takut terlambat absen dan dipotong gaji seratus ribu rupiah."
     },
     {
       "id": "beat-9",
       "fileName": "beat-009.jpg",
-      "startFrame": 2466,
-      "durationInFrames": 163,
-      "narration": "Kamu mulai panik memikirkan utang-utang kecil yang dulu kamu anggap sepele.",
-      "sfxType": "whoosh"
+      "startFrame": 1954,
+      "durationInFrames": 304,
+      "narration": "Kamu cemas ditegur pimpinan, panik jika penilaian performa kerja anjlok, dan gelisah kehilangan pengakuan serta mata pencaharian duniamu."
     },
     {
       "id": "beat-10",
       "fileName": "beat-010.jpg",
-      "startFrame": 2629,
-      "durationInFrames": 253,
-      "narration": "Traktiran teman yang belum diganti, janji remeh yang terlupakan, sampai barang pinjaman yang masih tersimpan di lemarimu.",
-      "sfxType": "whoosh"
+      "startFrame": 2258,
+      "durationInFrames": 328,
+      "narration": "Padahal Rasulullah shallallahu 'alaihi wasallam dengan tegas mengabarkan bahwa dua rakaat sebelum Subuh jauh lebih berharga daripada dunia beserta seluruh isinya."
     },
     {
       "id": "beat-11",
       "fileName": "beat-011.jpg",
-      "startFrame": 2882,
-      "durationInFrames": 191,
-      "narration": "Risiko terbesar yang sering luput dari kesadaran kita bukanlah jatuh miskin atau gagal karier.",
-      "sfxType": "whoosh"
+      "startFrame": 2586,
+      "durationInFrames": 349,
+      "narration": "Mengapa janji semegah itu sering gagal menggerakkan kakimu? Jawabannya sederhana tapi menyakitkan: karena pahala Allah tidak langsung cair di mutasi rekening bankmu hari ini."
     },
     {
       "id": "beat-12",
       "fileName": "beat-012.jpg",
-      "startFrame": 3073,
-      "durationInFrames": 443,
-      "narration": "Risiko paling nyata dalam Islam adalah 'Muflis', yaitu orang yang membawa pahala melimpah di akhirat, tapi pahalanya ludes dibagi-bagikan kepada orang-orang yang pernah ia sakiti dan ia zalimi selama di dunia.",
-      "sfxType": "impact"
+      "startFrame": 2935,
+      "durationInFrames": 242,
+      "narration": "Kita terlalu terpikat pada uang yang terlihat. Mari kita tilik hitungan waktu yang sering kamu habiskan setiap malam."
     },
     {
       "id": "beat-13",
       "fileName": "beat-013.jpg",
-      "startFrame": 3516,
-      "durationInFrames": 163,
-      "narration": "Kamu melangkah ke ruang tengah dan menatap saldo rekening tabungan di layar ponselmu.",
-      "sfxType": "whoosh"
+      "startFrame": 3177,
+      "durationInFrames": 247,
+      "narration": "Kamu sudah berbaring sejak jam sepuluh, namun jarimu tak henti menggulir linimasa media sosial hingga lewat tengah malam."
     },
     {
       "id": "beat-14",
       "fileName": "beat-014.jpg",
-      "startFrame": 3679,
-      "durationInFrames": 249,
-      "narration": "Angka-angka yang kamu kumpulkan lewat lembur larut malam dan rasa lelah menahun itu mendadak kehilangan seluruh maknanya.",
-      "sfxType": "tick"
+      "startFrame": 3424,
+      "durationInFrames": 292,
+      "narration": "Dua jam berharga kamu tukar dengan paparan cahaya biru dan tontonan sia-sia, membiarkan otakmu lelah sebelum sempat mengistirahatkan jiwa dengan doa."
     },
     {
       "id": "beat-15",
       "fileName": "beat-015.jpg",
-      "startFrame": 3928,
-      "durationInFrames": 294,
-      "narration": "Uang itu resmi menjadi milik ahli waris, sementara kamu sendiri yang harus mempertanggungjawabkan dari mana setiap rupiahnya kamu dapatkan.",
-      "sfxType": "whoosh"
+      "startFrame": 3716,
+      "durationInFrames": 168,
+      "narration": "Lalu kamu terlelap pada pukul satu dini hari dengan niat yang hanya setengah hati."
     },
     {
       "id": "beat-16",
       "fileName": "beat-016.jpg",
-      "startFrame": 4222,
-      "durationInFrames": 192,
-      "narration": "Masuk waktu Zuhur, kamu mengambil wudu dengan cara yang belum pernah kamu lakukan sebelumnya.",
-      "sfxType": "impact"
+      "startFrame": 3884,
+      "durationInFrames": 284,
+      "narration": "Di balik pikiranmu, terselip kompromi berbahaya: kalau nanti kebangun ya sholat, tapi kalau kebablasan ya wajar karena capek kerja."
     },
     {
       "id": "beat-17",
       "fileName": "beat-017.jpg",
-      "startFrame": 4414,
-      "durationInFrames": 383,
-      "narration": "Setiap basuhan air di wajah terasa begitu berharga, menyadari betapa murahnya ampunan Allah selama napas masih berhembus, dan betapa sombongnya kita saat menunda tobat selama bertahun-tahun.",
-      "sfxType": "whoosh"
+      "startFrame": 4168,
+      "durationInFrames": 219,
+      "narration": "Kepasrahan semu ini adalah tipuan halus yang perlahan melatih jiwamu terbiasa mengabaikan panggilan Tuhan."
     },
     {
       "id": "beat-18",
       "fileName": "beat-018.jpg",
-      "startFrame": 4797,
-      "durationInFrames": 172,
-      "narration": "Kamu bersujud, dan untuk pertama kalinya, kamu tidak terburu-buru berdiri.",
-      "sfxType": "whoosh"
+      "startFrame": 4387,
+      "durationInFrames": 234,
+      "narration": "Bahaya paling mengerikan yang kerap luput dari perhatian bukanlah rasa kantuk pagimu, melainkan matinya kepekaan hati nurani."
     },
     {
       "id": "beat-19",
       "fileName": "beat-019.jpg",
-      "startFrame": 4969,
-      "durationInFrames": 259,
-      "narration": "Tidak ada notifikasi yang lebih penting daripada pengakuan atas dosa-dosa rahasia yang cuma kamu dan Sang Pencipta yang tahu.",
-      "sfxType": "whoosh"
+      "startFrame": 4621,
+      "durationInFrames": 132,
+      "narration": "Awalnya kamu merasa sangat bersalah saat terlambat Subuh."
     },
     {
       "id": "beat-20",
       "fileName": "beat-020.jpg",
-      "startFrame": 5228,
-      "durationInFrames": 233,
-      "narration": "Di titik ini, kamu sadar bahwa ketenangan sejati bukan tentang pencapaian, melainkan kepasrahan total.",
-      "sfxType": "tick"
+      "startFrame": 4753,
+      "durationInFrames": 352,
+      "narration": "Namun jika terus dibiarkan, rasa sesal itu akan memudar, berganti menjadi pemakluman dingin yang membuatmu merasa baik-baik saja meski melewatkan fajar berulang kali."
     },
     {
       "id": "beat-21",
       "fileName": "beat-021.jpg",
-      "startFrame": 5461,
-      "durationInFrames": 177,
-      "narration": "Menjelang asar, kamu mengambil langkah konkret yang paling berat tapi mendesak.",
-      "sfxType": "whoosh"
+      "startFrame": 5105,
+      "durationInFrames": 275,
+      "narration": "Jangan biarkan siklus kelalaian ini terus mengikis keimananmu. Mulai malam ini, buat keputusan nyata dengan langkah yang terukur."
     },
     {
       "id": "beat-22",
       "fileName": "beat-022.jpg",
-      "startFrame": 5638,
-      "durationInFrames": 297,
-      "narration": "Kamu menekan egomu, menelepon orang tua untuk meminta rida, dan mengirim pesan tulus memohon maaf kepada orang-orang yang pernah kamu lukai.",
-      "sfxType": "whoosh"
+      "startFrame": 5380,
+      "durationInFrames": 276,
+      "narration": "Pindahkan ponsel atau jam alarmmu setidaknya lima meter dari tempat tidur, di atas meja yang mengharuskanmu berdiri dan melangkah."
     },
     {
       "id": "beat-23",
       "fileName": "beat-023.jpg",
-      "startFrame": 5935,
-      "durationInFrames": 155,
-      "narration": "Beban di pundakmu perlahan luruh, berganti rasa lega yang luar biasa.",
-      "sfxType": "whoosh"
+      "startFrame": 5656,
+      "durationInFrames": 353,
+      "narration": "Menghilangkan kenyamanan jangkauan tangan adalah kunci pertama untuk mematikan godaan kembali merebahkan badan. Langkah berikutnya, tetapkan jam malam untuk teknologi."
     },
     {
       "id": "beat-24",
       "fileName": "beat-024.jpg",
-      "startFrame": 6090,
-      "durationInFrames": 349,
-      "narration": "Rasulullah shallallahu 'alaihi wa sallam pernah menasihati kita untuk hidup di dunia layaknya orang asing atau musafir yang sekadar berteduh sebentar di bawah pohon.",
-      "sfxType": "impact"
+      "startFrame": 6009,
+      "durationInFrames": 272,
+      "narration": "Matikan notifikasi ponsel satu jam sebelum tidur, basuh badanmu dengan wudhu yang sempurna, dan minum segelas air putih dingin."
     },
     {
       "id": "beat-25",
       "fileName": "beat-025.jpg",
-      "startFrame": 6439,
-      "durationInFrames": 298,
-      "narration": "Seorang musafir yang cerdas tidak akan sibuk membangun istana di bawah pohon itu, melainkan fokus menyiapkan bekal perjalanan panjang yang sesungguhnya.",
-      "sfxType": "whoosh"
+      "startFrame": 6281,
+      "durationInFrames": 375,
+      "narration": "Tubuh yang terhidrasi dan kondisi batin yang bersih dari hiruk-pikuk maya akan mengirimkan sinyal kesiapan alami ke seluruh sel tubuhmu. Ubah sudut pandangmu terhadap fajar."
     },
     {
       "id": "beat-26",
       "fileName": "beat-026.jpg",
-      "startFrame": 6737,
-      "durationInFrames": 245,
-      "narration": "Kini, langit sore mulai berubah jingga keemasan. Kamu duduk menatap matahari yang perlahan turun di ufuk barat.",
-      "sfxType": "whoosh"
+      "startFrame": 6656,
+      "durationInFrames": 305,
+      "narration": "Jangan lagi memandang sholat Subuh sebagai beban penghambat tidur, melainkan sebagai ruang hening eksklusif antara dirimu dan Rabb yang menguasai takdirmu."
     },
     {
       "id": "beat-27",
       "fileName": "beat-027.jpg",
-      "startFrame": 6982,
-      "durationInFrames": 303,
-      "narration": "Ketakutan yang mencekam di pagi hari kini berubah menjadi harapan yang tenang, karena kamu akhirnya menggunakan sisa waktumu untuk memperbaiki apa yang rusak.",
-      "sfxType": "whoosh"
+      "startFrame": 6961,
+      "durationInFrames": 294,
+      "narration": "Sebelum menghadapi kerumitan pekerjaan, adukan segala kecemasanmu kepada Dzat yang memegang rezeki seluruh manusia di telapak tangan-Nya."
     },
     {
       "id": "beat-28",
       "fileName": "beat-028.jpg",
-      "startFrame": 7285,
-      "durationInFrames": 260,
-      "narration": "Tapi inilah kenyataan yang mengubah cara pandangmu: saat ini kamu masih bernapas, dan jantungmu masih berdetak normal.",
-      "sfxType": "impact"
+      "startFrame": 7255,
+      "durationInFrames": 265,
+      "narration": "Sadarilah satu kebenaran mutlak ini: atasan di kantormu tidak pernah menjamin apakah detak jantungmu masih berlanjut esok hari."
     },
     {
       "id": "beat-29",
       "fileName": "beat-029.jpg",
-      "startFrame": 7545,
-      "durationInFrames": 359,
-      "narration": "Hari ini mungkin bukan hari terakhirmu secara pasti, tetapi kematian tidak pernah sekali pun mengirim undangan atau pemberitahuan kalender kepada siapa pun sebelum ia datang menjemput.",
-      "sfxType": "whoosh"
+      "startFrame": 7520,
+      "durationInFrames": 204,
+      "narration": "Perusahaan tempatmu mengabdi tidak akan mengirim doa saat jasadmu terbujur kaku di ruang perawatan."
     },
     {
       "id": "beat-30",
       "fileName": "beat-030.jpg",
-      "startFrame": 7904,
-      "durationInFrames": 263,
-      "narration": "Jangan tunggu sampai alarm kematian berbunyi untuk mulai memaafkan, melunasi hak orang lain, dan menyempurnakan sujudmu.",
-      "sfxType": "whoosh"
+      "startFrame": 7724,
+      "durationInFrames": 213,
+      "narration": "Yang setia menemanimu hanyalah rakaat sholat yang kamu perjuangkan dengan melawan kantuk dan dinginnya air wudhu."
     },
     {
       "id": "beat-31",
       "fileName": "beat-031.jpg",
-      "startFrame": 8167,
-      "durationInFrames": 329,
-      "narration": "Jika hari ini benar-benar hari terakhirmu, penyesalan terbesar apa yang paling ingin kamu perbaiki sekarang? Tulis di kolom komentar, mari kita saling mengingatkan.",
-      "sfxType": "whoosh"
+      "startFrame": 7937,
+      "durationInFrames": 343,
+      "narration": "Fakta pahitnya, jika hari ini kamu mengembuskan napas terakhir, kantormu kemungkinan besar akan mengunggah lowongan kerja penggantimu dalam tempo sepekan saja."
+    },
+    {
+      "id": "beat-32",
+      "fileName": "beat-032.jpg",
+      "startFrame": 8280,
+      "durationInFrames": 358,
+      "narration": "Posisimu di dunia sangat mudah tergantikan oleh orang lain, tetapi sholat Subuh yang kamu tinggalkan akan menjadi utang abadi yang harus kamu pertanggungjawabkan sendirian tanpa pembela."
+    },
+    {
+      "id": "beat-33",
+      "fileName": "beat-033.jpg",
+      "startFrame": 8638,
+      "durationInFrames": 203,
+      "narration": "Jangan menunggu sampai alarm malaikat maut berbunyi untuk menyadarkanmu dari tidur panjang kelalaian."
+    },
+    {
+      "id": "beat-34",
+      "fileName": "beat-034.jpg",
+      "startFrame": 8841,
+      "durationInFrames": 233,
+      "narration": "Bangunlah untuk menjemput ridha-Nya, sebelum tiba suatu pagi di mana kamu dibangunkan oleh dinginnya kain kafan."
+    },
+    {
+      "id": "beat-35",
+      "fileName": "beat-035.jpg",
+      "startFrame": 9074,
+      "durationInFrames": 219,
+      "narration": "Jadikan fajar esok sebagai bukti bahwa cintamu kepada Allah melampaui segala gemerlap duniawi."
+    },
+    {
+      "id": "beat-36",
+      "fileName": "beat-036.jpg",
+      "startFrame": 9293,
+      "durationInFrames": 220,
+      "narration": "Kalau untuk kamu sendiri, apa rintangan terbesar yang paling sering membuatmu sulit bangun Subuh tepat waktu?"
+    },
+    {
+      "id": "beat-37",
+      "fileName": "beat-037.jpg",
+      "startFrame": 9513,
+      "durationInFrames": 193,
+      "narration": "Tuliskan pengalaman dan caramu melawannya di kolom komentar agar kita bisa saling menguatkan."
     }
   ],
   "captions": [
     {
       "start": 0,
-      "end": 2.157,
-      "text": "Bayangkan jam dinding di kamarmu tiba-tiba"
+      "end": 2.156,
+      "text": "Bayangkan alarm berbunyi jam empat pagi"
     },
     {
-      "start": 2.157,
-      "end": 4.315,
-      "text": "berdetak mundur, dan ada kepastian mutlak"
+      "start": 2.156,
+      "end": 4.311,
+      "text": "untuk mengejar penerbangan bisnis bernilai ratusan"
     },
     {
-      "start": 4.315,
-      "end": 6.472,
-      "text": "yang menusuk ke dalam hatimu: hidupmu"
+      "start": 4.311,
+      "end": 6.467,
+      "text": "juta rupiah."
     },
     {
-      "start": 6.472,
-      "end": 8.63,
-      "text": "cuma tersisa sampai matahari terbenam petang"
+      "start": 6.917,
+      "end": 9.115,
+      "text": "Kamu pasti langsung melompat dari ranjang,"
     },
     {
-      "start": 8.63,
-      "end": 10.787,
-      "text": "ini."
+      "start": 9.115,
+      "end": 11.313,
+      "text": "bersiap rapi tanpa sedetik pun tergoda"
     },
     {
-      "start": 11.237,
-      "end": 13.913,
-      "text": "Apa hal pertama yang langsung terlintas"
+      "start": 11.313,
+      "end": 13.511,
+      "text": "tombol tunda."
     },
     {
-      "start": 13.913,
-      "end": 16.588,
-      "text": "di kepalamu? Bukan rapat kerja, bukan"
+      "start": 13.961,
+      "end": 16.82,
+      "text": "Tapi anehnya, saat azan Subuh berkumandang"
     },
     {
-      "start": 16.588,
-      "end": 19.264,
-      "text": "juga saldo tabungan, melainkan satu rasa"
+      "start": 16.82,
+      "end": 19.68,
+      "text": "memanggilmu menghadap Pemilik Semesta, tanganmu justru"
     },
     {
-      "start": 19.264,
-      "end": 21.94,
-      "text": "sesak karena kamu merasa belum siap."
+      "start": 19.68,
+      "end": 22.539,
+      "text": "refleks menekan tombol snooze dan kembali"
     },
     {
-      "start": 22.39,
-      "end": 25.145,
-      "text": "Pikiranmu seketika berputar liar memeriksa hal-hal"
+      "start": 22.539,
+      "end": 25.398,
+      "text": "menarik selimut rapat-rapat."
     },
     {
-      "start": 25.145,
-      "end": 27.9,
-      "text": "yang selama ini kamu tunda. Ponsel"
+      "start": 25.848,
+      "end": 27.609,
+      "text": "Pernahkah kamu duduk termenung di sudut"
     },
     {
-      "start": 27.9,
-      "end": 30.654,
-      "text": "di genggamanmu terasa luar biasa berat."
+      "start": 27.609,
+      "end": 29.37,
+      "text": "kamar dan bertanya jujur pada dirimu"
     },
     {
-      "start": 31.104,
-      "end": 33.233,
-      "text": "Ada pesan dari orang tua yang"
+      "start": 29.37,
+      "end": 31.131,
+      "text": "sendiri?"
     },
     {
-      "start": 33.233,
-      "end": 35.363,
-      "text": "cuma kamu baca tanpa sempat kamu"
+      "start": 31.581,
+      "end": 34.063,
+      "text": "Mengapa tubuh yang sama, yang sanggup"
     },
     {
-      "start": 35.363,
-      "end": 37.492,
-      "text": "balas dengan hangat, serta obrolan dingin"
+      "start": 34.063,
+      "end": 36.545,
+      "text": "berdiri tegak berjam-jam menembus macet demi"
     },
     {
-      "start": 37.492,
-      "end": 39.622,
-      "text": "dengan pasangan yang belum sempat kamu"
+      "start": 36.545,
+      "end": 39.027,
+      "text": "jam kantor, tiba-tiba lumpuh tak berdaya"
     },
     {
-      "start": 39.622,
-      "end": 41.751,
-      "text": "luruskan hanya karena gengsi."
+      "start": 39.027,
+      "end": 41.509,
+      "text": "saat diajak bersujud sepuluh menit?"
     },
     {
-      "start": 42.201,
-      "end": 43.9,
-      "text": "Kita sering terjebak hidup dalam ilusi"
+      "start": 41.959,
+      "end": 44.343,
+      "text": "Masalah ini bukan tentang fisik yang"
     },
     {
-      "start": 43.9,
-      "end": 45.599,
-      "text": "bahwa usia kita masih puluhan tahun"
+      "start": 44.343,
+      "end": 46.727,
+      "text": "kelelahan, melainkan tentang nilai apa yang"
     },
     {
-      "start": 45.599,
-      "end": 47.298,
-      "text": "lagi."
+      "start": 46.727,
+      "end": 49.111,
+      "text": "diam-diam paling kamu tinggikan."
     },
     {
-      "start": 47.748,
-      "end": 50.121,
-      "text": "Secara hitungan kasar dan nyata, rata-rata"
+      "start": 49.561,
+      "end": 51.453,
+      "text": "Kita sering menghibur diri dengan alasan"
     },
     {
-      "start": 50.121,
-      "end": 52.493,
-      "text": "kita menghabiskan empat puluh jam per"
+      "start": 51.453,
+      "end": 53.346,
+      "text": "butuh istirahat ekstra karena beban kerja"
     },
     {
-      "start": 52.493,
-      "end": 54.866,
-      "text": "minggu untuk pekerjaan, puluhan jam menatap"
+      "start": 53.346,
+      "end": 55.238,
+      "text": "seharian."
     },
     {
-      "start": 54.866,
-      "end": 57.239,
-      "text": "layar gawai, tapi sering kali memotong"
+      "start": 55.688,
+      "end": 57.938,
+      "text": "Namun faktanya, jam enam pagi kamu"
     },
     {
-      "start": 57.239,
-      "end": 59.611,
-      "text": "waktu salat menjadi sangat buru-buru hanya"
+      "start": 57.938,
+      "end": 60.187,
+      "text": "bisa melesat tergesa-gesa karena takut terlambat"
     },
     {
-      "start": 59.611,
-      "end": 61.984,
-      "text": "lima menit saja."
+      "start": 60.187,
+      "end": 62.437,
+      "text": "absen dan dipotong gaji seratus ribu"
     },
     {
-      "start": 62.434,
-      "end": 64.836,
-      "text": "Kalau dihitung secara matematika waktu, dalam"
+      "start": 62.437,
+      "end": 64.686,
+      "text": "rupiah."
     },
     {
-      "start": 64.836,
-      "end": 67.238,
-      "text": "setahun penuh, ibadah khusyuk kita bahkan"
+      "start": 65.136,
+      "end": 68.368,
+      "text": "Kamu cemas ditegur pimpinan, panik jika"
     },
     {
-      "start": 67.238,
-      "end": 69.639,
-      "text": "tidak sampai lima persen dari total"
+      "start": 68.368,
+      "end": 71.601,
+      "text": "penilaian performa kerja anjlok, dan gelisah"
     },
     {
-      "start": 69.639,
-      "end": 72.041,
-      "text": "seluruh waktu hidup kita."
+      "start": 71.601,
+      "end": 74.833,
+      "text": "kehilangan pengakuan serta mata pencaharian duniamu."
     },
     {
-      "start": 72.491,
-      "end": 74.804,
-      "text": "Sisanya habis mengejar target yang tidak"
+      "start": 75.283,
+      "end": 77.898,
+      "text": "Padahal Rasulullah shallallahu 'alaihi wasallam dengan"
     },
     {
-      "start": 74.804,
-      "end": 77.117,
-      "text": "akan pernah kita bawa masuk ke"
+      "start": 77.898,
+      "end": 80.514,
+      "text": "tegas mengabarkan bahwa dua rakaat sebelum"
     },
     {
-      "start": 77.117,
-      "end": 79.429,
-      "text": "liang kubur. Sekarang, bayangkan jam menunjukkan"
+      "start": 80.514,
+      "end": 83.129,
+      "text": "Subuh jauh lebih berharga daripada dunia"
     },
     {
-      "start": 79.429,
-      "end": 81.742,
-      "text": "pukul sepuluh pagi."
+      "start": 83.129,
+      "end": 85.744,
+      "text": "beserta seluruh isinya."
     },
     {
-      "start": 82.192,
-      "end": 84.688,
-      "text": "Kamu mulai panik memikirkan utang-utang kecil"
+      "start": 86.194,
+      "end": 88.989,
+      "text": "Mengapa janji semegah itu sering gagal"
     },
     {
-      "start": 84.688,
-      "end": 87.184,
-      "text": "yang dulu kamu anggap sepele."
+      "start": 88.989,
+      "end": 91.783,
+      "text": "menggerakkan kakimu? Jawabannya sederhana tapi menyakitkan:"
     },
     {
-      "start": 87.634,
-      "end": 90.293,
-      "text": "Traktiran teman yang belum diganti, janji"
+      "start": 91.783,
+      "end": 94.578,
+      "text": "karena pahala Allah tidak langsung cair"
     },
     {
-      "start": 90.293,
-      "end": 92.951,
-      "text": "remeh yang terlupakan, sampai barang pinjaman"
+      "start": 94.578,
+      "end": 97.373,
+      "text": "di mutasi rekening bankmu hari ini."
     },
     {
-      "start": 92.951,
-      "end": 95.61,
-      "text": "yang masih tersimpan di lemarimu."
+      "start": 97.823,
+      "end": 100.369,
+      "text": "Kita terlalu terpikat pada uang yang"
     },
     {
-      "start": 96.06,
-      "end": 98.038,
-      "text": "Risiko terbesar yang sering luput dari"
+      "start": 100.369,
+      "end": 102.915,
+      "text": "terlihat. Mari kita tilik hitungan waktu"
     },
     {
-      "start": 98.038,
-      "end": 100.015,
-      "text": "kesadaran kita bukanlah jatuh miskin atau"
+      "start": 102.915,
+      "end": 105.461,
+      "text": "yang sering kamu habiskan setiap malam."
     },
     {
-      "start": 100.015,
-      "end": 101.993,
-      "text": "gagal karier."
+      "start": 105.91,
+      "end": 108.503,
+      "text": "Kamu sudah berbaring sejak jam sepuluh,"
     },
     {
-      "start": 102.442,
-      "end": 104.824,
-      "text": "Risiko paling nyata dalam Islam adalah"
+      "start": 108.503,
+      "end": 111.096,
+      "text": "namun jarimu tak henti menggulir linimasa"
     },
     {
-      "start": 104.824,
-      "end": 107.206,
-      "text": "'Muflis', yaitu orang yang membawa pahala"
+      "start": 111.096,
+      "end": 113.689,
+      "text": "media sosial hingga lewat tengah malam."
     },
     {
-      "start": 107.206,
-      "end": 109.589,
-      "text": "melimpah di akhirat, tapi pahalanya ludes"
+      "start": 114.139,
+      "end": 116.461,
+      "text": "Dua jam berharga kamu tukar dengan"
     },
     {
-      "start": 109.589,
-      "end": 111.971,
-      "text": "dibagi-bagikan kepada orang-orang yang pernah ia"
+      "start": 116.461,
+      "end": 118.783,
+      "text": "paparan cahaya biru dan tontonan sia-sia,"
     },
     {
-      "start": 111.971,
-      "end": 114.353,
-      "text": "sakiti dan ia zalimi selama di"
+      "start": 118.783,
+      "end": 121.105,
+      "text": "membiarkan otakmu lelah sebelum sempat mengistirahatkan"
     },
     {
-      "start": 114.353,
-      "end": 116.735,
-      "text": "dunia."
+      "start": 121.105,
+      "end": 123.428,
+      "text": "jiwa dengan doa."
     },
     {
-      "start": 117.186,
-      "end": 118.854,
-      "text": "Kamu melangkah ke ruang tengah dan"
+      "start": 123.878,
+      "end": 125.592,
+      "text": "Lalu kamu terlelap pada pukul satu"
     },
     {
-      "start": 118.854,
-      "end": 120.522,
-      "text": "menatap saldo rekening tabungan di layar"
+      "start": 125.592,
+      "end": 127.307,
+      "text": "dini hari dengan niat yang hanya"
     },
     {
-      "start": 120.522,
-      "end": 122.19,
-      "text": "ponselmu."
+      "start": 127.307,
+      "end": 129.021,
+      "text": "setengah hati."
     },
     {
-      "start": 122.64,
-      "end": 125.256,
-      "text": "Angka-angka yang kamu kumpulkan lewat lembur"
+      "start": 129.471,
+      "end": 131.723,
+      "text": "Di balik pikiranmu, terselip kompromi berbahaya:"
     },
     {
-      "start": 125.256,
-      "end": 127.872,
-      "text": "larut malam dan rasa lelah menahun"
+      "start": 131.723,
+      "end": 133.974,
+      "text": "kalau nanti kebangun ya sholat, tapi"
     },
     {
-      "start": 127.872,
-      "end": 130.488,
-      "text": "itu mendadak kehilangan seluruh maknanya."
+      "start": 133.974,
+      "end": 136.226,
+      "text": "kalau kebablasan ya wajar karena capek"
     },
     {
-      "start": 130.938,
-      "end": 133.278,
-      "text": "Uang itu resmi menjadi milik ahli"
+      "start": 136.226,
+      "end": 138.477,
+      "text": "kerja."
     },
     {
-      "start": 133.278,
-      "end": 135.617,
-      "text": "waris, sementara kamu sendiri yang harus"
+      "start": 138.927,
+      "end": 141.214,
+      "text": "Kepasrahan semu ini adalah tipuan halus"
     },
     {
-      "start": 135.617,
-      "end": 137.957,
-      "text": "mempertanggungjawabkan dari mana setiap rupiahnya kamu"
+      "start": 141.214,
+      "end": 143.501,
+      "text": "yang perlahan melatih jiwamu terbiasa mengabaikan"
     },
     {
-      "start": 137.957,
-      "end": 140.296,
-      "text": "dapatkan."
+      "start": 143.501,
+      "end": 145.788,
+      "text": "panggilan Tuhan."
     },
     {
-      "start": 140.746,
-      "end": 142.727,
-      "text": "Masuk waktu Zuhur, kamu mengambil wudu"
+      "start": 146.239,
+      "end": 148.693,
+      "text": "Bahaya paling mengerikan yang kerap luput"
     },
     {
-      "start": 142.727,
-      "end": 144.709,
-      "text": "dengan cara yang belum pernah kamu"
+      "start": 148.693,
+      "end": 151.146,
+      "text": "dari perhatian bukanlah rasa kantuk pagimu,"
     },
     {
-      "start": 144.709,
-      "end": 146.69,
-      "text": "lakukan sebelumnya."
+      "start": 151.146,
+      "end": 153.6,
+      "text": "melainkan matinya kepekaan hati nurani."
     },
     {
-      "start": 147.141,
-      "end": 149.603,
-      "text": "Setiap basuhan air di wajah terasa"
+      "start": 154.049,
+      "end": 156.011,
+      "text": "Awalnya kamu merasa sangat bersalah saat"
     },
     {
-      "start": 149.603,
-      "end": 152.064,
-      "text": "begitu berharga, menyadari betapa murahnya ampunan"
+      "start": 156.011,
+      "end": 157.973,
+      "text": "terlambat Subuh."
     },
     {
-      "start": 152.064,
-      "end": 154.526,
-      "text": "Allah selama napas masih berhembus, dan"
+      "start": 158.423,
+      "end": 161.247,
+      "text": "Namun jika terus dibiarkan, rasa sesal"
     },
     {
-      "start": 154.526,
-      "end": 156.987,
-      "text": "betapa sombongnya kita saat menunda tobat"
+      "start": 161.247,
+      "end": 164.072,
+      "text": "itu akan memudar, berganti menjadi pemakluman"
     },
     {
-      "start": 156.987,
-      "end": 159.449,
-      "text": "selama bertahun-tahun."
+      "start": 164.072,
+      "end": 166.896,
+      "text": "dingin yang membuatmu merasa baik-baik saja"
     },
     {
-      "start": 159.898,
-      "end": 162.539,
-      "text": "Kamu bersujud, dan untuk pertama kalinya,"
+      "start": 166.896,
+      "end": 169.721,
+      "text": "meski melewatkan fajar berulang kali."
     },
     {
-      "start": 162.539,
-      "end": 165.181,
-      "text": "kamu tidak terburu-buru berdiri."
+      "start": 170.171,
+      "end": 173.073,
+      "text": "Jangan biarkan siklus kelalaian ini terus"
     },
     {
-      "start": 165.631,
-      "end": 167.675,
-      "text": "Tidak ada notifikasi yang lebih penting"
+      "start": 173.073,
+      "end": 175.975,
+      "text": "mengikis keimananmu. Mulai malam ini, buat"
     },
     {
-      "start": 167.675,
-      "end": 169.718,
-      "text": "daripada pengakuan atas dosa-dosa rahasia yang"
+      "start": 175.975,
+      "end": 178.877,
+      "text": "keputusan nyata dengan langkah yang terukur."
     },
     {
-      "start": 169.718,
-      "end": 171.762,
-      "text": "cuma kamu dan Sang Pencipta yang"
+      "start": 179.327,
+      "end": 181.516,
+      "text": "Pindahkan ponsel atau jam alarmmu setidaknya"
     },
     {
-      "start": 171.762,
-      "end": 173.805,
-      "text": "tahu."
+      "start": 181.516,
+      "end": 183.704,
+      "text": "lima meter dari tempat tidur, di"
     },
     {
-      "start": 174.255,
-      "end": 176.701,
-      "text": "Di titik ini, kamu sadar bahwa"
+      "start": 183.704,
+      "end": 185.893,
+      "text": "atas meja yang mengharuskanmu berdiri dan"
     },
     {
-      "start": 176.701,
-      "end": 179.147,
-      "text": "ketenangan sejati bukan tentang pencapaian, melainkan"
+      "start": 185.893,
+      "end": 188.082,
+      "text": "melangkah."
     },
     {
-      "start": 179.147,
-      "end": 181.593,
-      "text": "kepasrahan total."
+      "start": 188.532,
+      "end": 191.364,
+      "text": "Menghilangkan kenyamanan jangkauan tangan adalah kunci"
     },
     {
-      "start": 182.043,
-      "end": 184.76,
-      "text": "Menjelang asar, kamu mengambil langkah konkret"
+      "start": 191.364,
+      "end": 194.197,
+      "text": "pertama untuk mematikan godaan kembali merebahkan"
     },
     {
-      "start": 184.76,
-      "end": 187.476,
-      "text": "yang paling berat tapi mendesak."
+      "start": 194.197,
+      "end": 197.029,
+      "text": "badan. Langkah berikutnya, tetapkan jam malam"
     },
     {
-      "start": 187.926,
-      "end": 190.292,
-      "text": "Kamu menekan egomu, menelepon orang tua"
+      "start": 197.029,
+      "end": 199.861,
+      "text": "untuk teknologi."
     },
     {
-      "start": 190.292,
-      "end": 192.658,
-      "text": "untuk meminta rida, dan mengirim pesan"
+      "start": 200.311,
+      "end": 202.465,
+      "text": "Matikan notifikasi ponsel satu jam sebelum"
     },
     {
-      "start": 192.658,
-      "end": 195.024,
-      "text": "tulus memohon maaf kepada orang-orang yang"
+      "start": 202.465,
+      "end": 204.619,
+      "text": "tidur, basuh badanmu dengan wudhu yang"
     },
     {
-      "start": 195.024,
-      "end": 197.389,
-      "text": "pernah kamu lukai."
+      "start": 204.619,
+      "end": 206.773,
+      "text": "sempurna, dan minum segelas air putih"
     },
     {
-      "start": 197.84,
-      "end": 200.203,
-      "text": "Beban di pundakmu perlahan luruh, berganti"
+      "start": 206.773,
+      "end": 208.927,
+      "text": "dingin."
     },
     {
-      "start": 200.203,
-      "end": 202.565,
-      "text": "rasa lega yang luar biasa."
+      "start": 209.377,
+      "end": 211.782,
+      "text": "Tubuh yang terhidrasi dan kondisi batin"
     },
     {
-      "start": 203.015,
-      "end": 205.807,
-      "text": "Rasulullah shallallahu 'alaihi wa sallam pernah"
+      "start": 211.782,
+      "end": 214.188,
+      "text": "yang bersih dari hiruk-pikuk maya akan"
     },
     {
-      "start": 205.807,
-      "end": 208.6,
-      "text": "menasihati kita untuk hidup di dunia"
+      "start": 214.188,
+      "end": 216.593,
+      "text": "mengirimkan sinyal kesiapan alami ke seluruh"
     },
     {
-      "start": 208.6,
-      "end": 211.392,
-      "text": "layaknya orang asing atau musafir yang"
+      "start": 216.593,
+      "end": 218.998,
+      "text": "sel tubuhmu. Ubah sudut pandangmu terhadap"
     },
     {
-      "start": 211.392,
-      "end": 214.184,
-      "text": "sekadar berteduh sebentar di bawah pohon."
+      "start": 218.998,
+      "end": 221.404,
+      "text": "fajar."
     },
     {
-      "start": 214.634,
-      "end": 217.006,
-      "text": "Seorang musafir yang cerdas tidak akan"
+      "start": 221.854,
+      "end": 224.284,
+      "text": "Jangan lagi memandang sholat Subuh sebagai"
     },
     {
-      "start": 217.006,
-      "end": 219.377,
-      "text": "sibuk membangun istana di bawah pohon"
+      "start": 224.284,
+      "end": 226.713,
+      "text": "beban penghambat tidur, melainkan sebagai ruang"
     },
     {
-      "start": 219.377,
-      "end": 221.749,
-      "text": "itu, melainkan fokus menyiapkan bekal perjalanan"
+      "start": 226.713,
+      "end": 229.143,
+      "text": "hening eksklusif antara dirimu dan Rabb"
     },
     {
-      "start": 221.749,
-      "end": 224.12,
-      "text": "panjang yang sesungguhnya."
+      "start": 229.143,
+      "end": 231.572,
+      "text": "yang menguasai takdirmu."
     },
     {
-      "start": 224.57,
-      "end": 227.139,
-      "text": "Kini, langit sore mulai berubah jingga"
+      "start": 232.022,
+      "end": 235.137,
+      "text": "Sebelum menghadapi kerumitan pekerjaan, adukan segala"
     },
     {
-      "start": 227.139,
-      "end": 229.708,
-      "text": "keemasan. Kamu duduk menatap matahari yang"
+      "start": 235.137,
+      "end": 238.253,
+      "text": "kecemasanmu kepada Dzat yang memegang rezeki"
     },
     {
-      "start": 229.708,
-      "end": 232.277,
-      "text": "perlahan turun di ufuk barat."
+      "start": 238.253,
+      "end": 241.368,
+      "text": "seluruh manusia di telapak tangan-Nya."
     },
     {
-      "start": 232.728,
-      "end": 235.146,
-      "text": "Ketakutan yang mencekam di pagi hari"
+      "start": 241.818,
+      "end": 244.62,
+      "text": "Sadarilah satu kebenaran mutlak ini: atasan"
     },
     {
-      "start": 235.146,
-      "end": 237.564,
-      "text": "kini berubah menjadi harapan yang tenang,"
+      "start": 244.62,
+      "end": 247.422,
+      "text": "di kantormu tidak pernah menjamin apakah"
     },
     {
-      "start": 237.564,
-      "end": 239.981,
-      "text": "karena kamu akhirnya menggunakan sisa waktumu"
+      "start": 247.422,
+      "end": 250.224,
+      "text": "detak jantungmu masih berlanjut esok hari."
     },
     {
-      "start": 239.981,
-      "end": 242.399,
-      "text": "untuk memperbaiki apa yang rusak."
+      "start": 250.674,
+      "end": 252.787,
+      "text": "Perusahaan tempatmu mengabdi tidak akan mengirim"
     },
     {
-      "start": 242.849,
-      "end": 245.577,
-      "text": "Tapi inilah kenyataan yang mengubah cara"
+      "start": 252.787,
+      "end": 254.9,
+      "text": "doa saat jasadmu terbujur kaku di"
     },
     {
-      "start": 245.577,
-      "end": 248.306,
-      "text": "pandangmu: saat ini kamu masih bernapas,"
+      "start": 254.9,
+      "end": 257.013,
+      "text": "ruang perawatan."
     },
     {
-      "start": 248.306,
-      "end": 251.034,
-      "text": "dan jantungmu masih berdetak normal."
+      "start": 257.463,
+      "end": 259.681,
+      "text": "Yang setia menemanimu hanyalah rakaat sholat"
     },
     {
-      "start": 251.484,
-      "end": 253.79,
-      "text": "Hari ini mungkin bukan hari terakhirmu"
+      "start": 259.681,
+      "end": 261.898,
+      "text": "yang kamu perjuangkan dengan melawan kantuk"
     },
     {
-      "start": 253.79,
-      "end": 256.096,
-      "text": "secara pasti, tetapi kematian tidak pernah"
+      "start": 261.898,
+      "end": 264.116,
+      "text": "dan dinginnya air wudhu."
     },
     {
-      "start": 256.096,
-      "end": 258.402,
-      "text": "sekali pun mengirim undangan atau pemberitahuan"
+      "start": 264.566,
+      "end": 267.309,
+      "text": "Fakta pahitnya, jika hari ini kamu"
     },
     {
-      "start": 258.402,
-      "end": 260.708,
-      "text": "kalender kepada siapa pun sebelum ia"
+      "start": 267.309,
+      "end": 270.052,
+      "text": "mengembuskan napas terakhir, kantormu kemungkinan besar"
     },
     {
-      "start": 260.708,
-      "end": 263.013,
-      "text": "datang menjemput."
+      "start": 270.052,
+      "end": 272.796,
+      "text": "akan mengunggah lowongan kerja penggantimu dalam"
     },
     {
-      "start": 263.463,
-      "end": 266.234,
-      "text": "Jangan tunggu sampai alarm kematian berbunyi"
+      "start": 272.796,
+      "end": 275.539,
+      "text": "tempo sepekan saja."
     },
     {
-      "start": 266.234,
-      "end": 269.005,
-      "text": "untuk mulai memaafkan, melunasi hak orang"
+      "start": 275.988,
+      "end": 278.287,
+      "text": "Posisimu di dunia sangat mudah tergantikan"
     },
     {
-      "start": 269.005,
-      "end": 271.776,
-      "text": "lain, dan menyempurnakan sujudmu."
+      "start": 278.287,
+      "end": 280.586,
+      "text": "oleh orang lain, tetapi sholat Subuh"
     },
     {
-      "start": 272.226,
-      "end": 274.967,
-      "text": "Jika hari ini benar-benar hari terakhirmu,"
+      "start": 280.586,
+      "end": 282.885,
+      "text": "yang kamu tinggalkan akan menjadi utang"
     },
     {
-      "start": 274.967,
-      "end": 277.707,
-      "text": "penyesalan terbesar apa yang paling ingin"
+      "start": 282.885,
+      "end": 285.184,
+      "text": "abadi yang harus kamu pertanggungjawabkan sendirian"
     },
     {
-      "start": 277.707,
-      "end": 280.448,
-      "text": "kamu perbaiki sekarang? Tulis di kolom"
+      "start": 285.184,
+      "end": 287.483,
+      "text": "tanpa pembela."
     },
     {
-      "start": 280.448,
-      "end": 283.188,
-      "text": "komentar, mari kita saling mengingatkan."
+      "start": 287.933,
+      "end": 290.042,
+      "text": "Jangan menunggu sampai alarm malaikat maut"
+    },
+    {
+      "start": 290.042,
+      "end": 292.151,
+      "text": "berbunyi untuk menyadarkanmu dari tidur panjang"
+    },
+    {
+      "start": 292.151,
+      "end": 294.26,
+      "text": "kelalaian."
+    },
+    {
+      "start": 294.711,
+      "end": 297.145,
+      "text": "Bangunlah untuk menjemput ridha-Nya, sebelum tiba"
+    },
+    {
+      "start": 297.145,
+      "end": 299.579,
+      "text": "suatu pagi di mana kamu dibangunkan"
+    },
+    {
+      "start": 299.579,
+      "end": 302.014,
+      "text": "oleh dinginnya kain kafan."
+    },
+    {
+      "start": 302.463,
+      "end": 304.75,
+      "text": "Jadikan fajar esok sebagai bukti bahwa"
+    },
+    {
+      "start": 304.75,
+      "end": 307.037,
+      "text": "cintamu kepada Allah melampaui segala gemerlap"
+    },
+    {
+      "start": 307.037,
+      "end": 309.324,
+      "text": "duniawi."
+    },
+    {
+      "start": 309.775,
+      "end": 312.062,
+      "text": "Kalau untuk kamu sendiri, apa rintangan"
+    },
+    {
+      "start": 312.062,
+      "end": 314.349,
+      "text": "terbesar yang paling sering membuatmu sulit"
+    },
+    {
+      "start": 314.349,
+      "end": 316.636,
+      "text": "bangun Subuh tepat waktu?"
+    },
+    {
+      "start": 317.086,
+      "end": 319.231,
+      "text": "Tuliskan pengalaman dan caramu melawannya di"
+    },
+    {
+      "start": 319.231,
+      "end": 321.376,
+      "text": "kolom komentar agar kita bisa saling"
+    },
+    {
+      "start": 321.376,
+      "end": 323.521,
+      "text": "menguatkan."
+    }
+  ],
+  "sfxPrefix": "long-video/long-kesiangan-subuh/audio/sfx",
+  "musicBed": {
+    "asset": "long-video/long-kesiangan-subuh/audio/music-bed.wav",
+    "volume": 0.19,
+    "style": "emotional-piano-pad"
+  },
+  "soundEffects": [
+    {
+      "asset": "wind-hit.wav",
+      "startFrame": 0,
+      "volume": 0.09
+    },
+    {
+      "asset": "alarm.wav",
+      "startFrame": 8,
+      "volume": 0.16
+    },
+    {
+      "asset": "heartbeat.wav",
+      "startFrame": 1767,
+      "volume": 0.09
+    },
+    {
+      "asset": "heartbeat.wav",
+      "startFrame": 2057,
+      "volume": 0.09
+    },
+    {
+      "asset": "footsteps.wav",
+      "startFrame": 5199,
+      "volume": 0.08
+    },
+    {
+      "asset": "alarm.wav",
+      "startFrame": 5388,
+      "volume": 0.16
+    },
+    {
+      "asset": "footsteps.wav",
+      "startFrame": 5474,
+      "volume": 0.08
+    },
+    {
+      "asset": "footsteps.wav",
+      "startFrame": 5776,
+      "volume": 0.08
+    },
+    {
+      "asset": "notification.wav",
+      "startFrame": 6101,
+      "volume": 0.09
+    },
+    {
+      "asset": "heartbeat.wav",
+      "startFrame": 7061,
+      "volume": 0.09
+    },
+    {
+      "asset": "heartbeat.wav",
+      "startFrame": 7345,
+      "volume": 0.09
+    },
+    {
+      "asset": "alarm.wav",
+      "startFrame": 8646,
+      "volume": 0.16
+    }
+  ],
+  "soundBeds": [
+    {
+      "asset": "birds.wav",
+      "startFrame": 0,
+      "durationInFrames": 208,
+      "volume": 0.05
+    },
+    {
+      "asset": "birds.wav",
+      "startFrame": 419,
+      "durationInFrames": 356,
+      "volume": 0.05
+    },
+    {
+      "asset": "birds.wav",
+      "startFrame": 1671,
+      "durationInFrames": 283,
+      "volume": 0.05
+    },
+    {
+      "asset": "birds.wav",
+      "startFrame": 2258,
+      "durationInFrames": 328,
+      "volume": 0.05
+    },
+    {
+      "asset": "night-wind.wav",
+      "startFrame": 2935,
+      "durationInFrames": 242,
+      "volume": 0.04
+    },
+    {
+      "asset": "night-wind.wav",
+      "startFrame": 3177,
+      "durationInFrames": 247,
+      "volume": 0.04
+    },
+    {
+      "asset": "birds.wav",
+      "startFrame": 4387,
+      "durationInFrames": 234,
+      "volume": 0.05
+    },
+    {
+      "asset": "birds.wav",
+      "startFrame": 4621,
+      "durationInFrames": 132,
+      "volume": 0.05
+    },
+    {
+      "asset": "birds.wav",
+      "startFrame": 4753,
+      "durationInFrames": 352,
+      "volume": 0.05
+    },
+    {
+      "asset": "night-wind.wav",
+      "startFrame": 5105,
+      "durationInFrames": 275,
+      "volume": 0.04
+    },
+    {
+      "asset": "night-wind.wav",
+      "startFrame": 5656,
+      "durationInFrames": 353,
+      "volume": 0.04
+    },
+    {
+      "asset": "birds.wav",
+      "startFrame": 6281,
+      "durationInFrames": 375,
+      "volume": 0.05
+    },
+    {
+      "asset": "birds.wav",
+      "startFrame": 6656,
+      "durationInFrames": 305,
+      "volume": 0.05
+    },
+    {
+      "asset": "night-wind.wav",
+      "startFrame": 6656,
+      "durationInFrames": 305,
+      "volume": 0.04
+    },
+    {
+      "asset": "birds.wav",
+      "startFrame": 8280,
+      "durationInFrames": 358,
+      "volume": 0.05
+    },
+    {
+      "asset": "birds.wav",
+      "startFrame": 8841,
+      "durationInFrames": 233,
+      "volume": 0.05
+    },
+    {
+      "asset": "birds.wav",
+      "startFrame": 9074,
+      "durationInFrames": 219,
+      "volume": 0.05
+    },
+    {
+      "asset": "birds.wav",
+      "startFrame": 9293,
+      "durationInFrames": 220,
+      "volume": 0.05
     }
   ]
 };
