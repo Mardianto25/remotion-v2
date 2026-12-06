@@ -31,7 +31,14 @@ export async function buildLongAudioDesign({ id, scenes, durationSeconds, genre,
     horn: "horn.wav", typing: "typing.wav", impact: "impact.wav",
     "glass-break": "glass-break.wav", heartbeat: "heartbeat.wav",
     breathing: "breathing.wav", clock: "clock.wav", crowd: "crowd.wav",
-    "room-tone": "room-tone.wav", birds: "birds.wav", whoosh: "wind-hit.wav"
+    "room-tone": "room-tone.wav", birds: "birds.wav", whoosh: "wind-hit.wav",
+    doorbell: "doorbell.wav", keys: "keys.wav", "light-switch": "switch.wav",
+    "car-pass": "car-pass.wav", motorcycle: "motorcycle.wav", "dog-bark": "dog-bark.wav",
+    "cat-meow": "cat-meow.wav", rooster: "rooster.wav", crying: "crying.wav",
+    laughter: "laughter.wav", fire: "fire.wav", "water-drip": "water-drip.wav",
+    "paper-rustle": "paper-rustle.wav", "cloth-rustle": "cloth-rustle.wav",
+    "footsteps-gravel": "footsteps-gravel.wav", "footsteps-wood": "footsteps-wood.wav",
+    "wind-whistle": "wind-whistle.wav", "crow-caw": "crow-caw.wav"
   };
   for (let index = 0; index < scenes.length; index++) {
     const scene = scenes[index];
@@ -44,7 +51,7 @@ export async function buildLongAudioDesign({ id, scenes, durationSeconds, genre,
       if (!asset) continue;
       const intensity = String(cue.intensity || "medium").toLowerCase();
       const volume = intensity === "high" ? 0.22 : intensity === "low" ? 0.07 : 0.13;
-      if (asset === "rain.wav" || asset === "night-wind.wav" || asset === "birds.wav" || asset === "crowd.wav" || asset === "room-tone.wav") {
+      if (asset === "rain.wav" || asset === "night-wind.wav" || asset === "birds.wav" || asset === "crowd.wav" || asset === "room-tone.wav" || asset === "fire.wav") {
         addBed(asset, start, scene.durationInFrames, volume);
       } else {
         addSfx(asset, timingFrame(cue.timing), volume);
