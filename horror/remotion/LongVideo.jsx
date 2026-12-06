@@ -18,11 +18,18 @@ const Scene = ({ scene }) => {
   const { durationInFrames } = useVideoConfig();
   const progress = interpolate(frame, [0, Math.max(1, durationInFrames - 1)], [0, 1], { extrapolateRight: "clamp" });
   const fadeIn = interpolate(frame, [0, 10], [0, 1], { extrapolateRight: "clamp" });
-  const scale = interpolate(progress, [0, 1], [1.02, 1.09]);
-  const direction = Number(scene.id || 0) % 2 === 0 ? 1 : -1;
-  const x = interpolate(progress, [0, 1], [0, direction * 24]);
+  const motion = scene.cameraMotion || { movement: "drift", direction: Number(scene.id || 0) % 2 === 0 ? 1 : -1, intensity: 0.025 };
+  const amount = Math.max(0.005, Math.min(0.06, Number(motion.intensity || 0.025)));
+  const direction = Number(motion.direction || 1);
+  const movement = motion.movement || "drift";
+  const scaleFrom = movement === "pull-out" ? 1 + amount * 2 : 1 + amount;
+  const scaleTo = movement === "push-in" ? 1 + amount * 2 : movement === "pull-out" ? 1 : 1 + amount * 1.25;
+  const scale = interpolate(progress, [0, 1], [scaleFrom, scaleTo]);
+  const travel = amount * 900;
+  const x = movement === "pan" || movement === "drift" ? interpolate(progress, [0, 1], [direction * travel * -0.35, direction * travel * 0.35]) : 0;
+  const y = movement === "drift" ? interpolate(progress, [0, 1], [8, -8]) : 0;
   return <AbsoluteFill style={{ backgroundColor: "#080808", overflow: "hidden", opacity: fadeIn }}>
-    <Img src={staticFile(generatedLongStory.assetPrefix + "/assets/" + scene.fileName)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: "scale(" + scale + ") translateX(" + x + "px)" }} />
+    <Img src={staticFile(generatedLongStory.assetPrefix + "/assets/" + scene.fileName)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: "scale(" + scale + ") translate(" + x + "px, " + y + "px)" }} />
     <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,.42), transparent 42%, transparent 70%, rgba(0,0,0,.38))" }} />
   </AbsoluteFill>;
 };
