@@ -15,6 +15,14 @@ function loadStorytellingSkill() {
     .trim();
 }
 
+const AUDIO_PRODUCTION_SKILL_URL = new URL("../../../.agents/skills/audio-production/SKILL.md", import.meta.url);
+
+function loadAudioProductionSkill() {
+  return readFileSync(AUDIO_PRODUCTION_SKILL_URL, "utf8")
+    .replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, "")
+    .trim();
+}
+
 function extractJson(raw) {
   const text = String(raw || "").trim();
   if (!text) throw new Error("Respons Gemini kosong. Periksa model, API key, dan quota.");
@@ -105,7 +113,9 @@ export async function generateStory(topic, options = {}) {
   if (!config.geminiApiKey) throw new Error("GEMINI_API_KEY belum diatur.");
   const ai = new GoogleGenAI({ apiKey: config.geminiApiKey });
   const storytellingSkill = loadStorytellingSkill();
+  const audioProductionSkill = loadAudioProductionSkill();
   const prompt = [
+    "AUDIO PRODUCTION SKILL WAJIB DIIKUTI saat merancang audioCues per scene:\\n" + audioProductionSkill,
     "EDITORIAL SKILL WAJIB DITERAPKAN (gunakan sebagai pedoman kualitas cerita; jangan mengubah schema JSON produksi):\\n" + storytellingSkill,
     "Jika pedoman skill bertentangan dengan kebutuhan format produksi, pertahankan schema JSON dan aturan teknis pada prompt ini. Untuk topik informatif/perbandingan, pertahankan akurasi, asumsi transparan, dan POV imersif tanpa memaksakan twist fiksi.",
     longVideo ? "Buat naskah video YouTube genre " + selectedGenre + " untuk Ruang Cerita Indonesia. Durasi " + durationMinutes + " menit adalah BATAS/PANDUAN MAKSIMUM, bukan target yang wajib dihabiskan. Targetkan durasi final 5–6 menit (kisaran panduan " + minWords + "-" + maxWords + " kata dengan tempo narasi natural). Jangan melewati 6 menit dan jangan menambah filler. Pastikan penonton pulang membawa jawaban praktis: apa masalah/dilema yang sedang dihadapi, faktor apa yang harus dibandingkan, contoh hitungan atau asumsi yang transparan, risiko yang sering luput, dan langkah/keputusan apa yang bisa dilakukan setelah menonton." : "Buat naskah cerita Indonesia untuk YouTube Shorts Ruang Cerita Indonesia dengan target durasi 115-125 detik, 6-8 scene, dan 240-270 kata. Jangan kurang dari 240 kata dan jangan melebihi 270 kata.",
