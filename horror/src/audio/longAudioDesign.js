@@ -27,7 +27,8 @@ export async function buildLongAudioDesign({ id, scenes, durationSeconds, genre,
     const text = [scene.heading, scene.narration, scene.mood].join(" ").toLowerCase();
     const start = scene.startFrame;
     const middle = start + Math.round(scene.durationInFrames * 0.34);
-    if (/alarm|terbangun|bangun tidur|jam berbunyi|ponsel berbunyi/.test(text)) addSfx("alarm.wav", start + Math.round(fps * 0.25), 0.16);
+    if (/alarm|terbangun|bangun tidur|jam berbunyi|alarm berbunyi/.test(text)) addSfx("alarm.wav", start + Math.round(fps * 0.25), 0.16);
+    if (/hp|ponsel|handphone|smartphone|telepon|telepon genggam/.test(text) && /dering|berdering|berbunyi|bunyi|menelpon|menelepon|panggilan|ringtone/.test(text)) addSfx("phone-ringtone.wav", start + Math.round(fps * 0.2), 0.19);
     if (/wudu|air mengalir|membasuh|keran|mencuci/.test(text)) addSfx("water.wav", middle, 0.10);
     if (/burung|fajar|subuh|pagi|ayam berkokok/.test(text)) addBed("birds.wav", start, scene.durationInFrames, 0.05);
     if (/hujan|gerimis|petir/.test(text)) addBed("rain.wav", start, scene.durationInFrames, 0.065);
@@ -36,7 +37,7 @@ export async function buildLongAudioDesign({ id, scenes, durationSeconds, genre,
     if (/detak|jantung|cemas|takut|panik|khawatir/.test(text)) addSfx("heartbeat.wav", middle, 0.09);
     if (/pintu|mengetuk|ketukan/.test(text)) addSfx("knock.wav", middle, 0.12);
     if (/jam dinding|jam menunjukkan|waktu menunjukkan/.test(text)) addSfx("clock.wav", middle, 0.07);
-    if (/telepon|notifikasi|pesan masuk/.test(text)) addSfx("notification.wav", middle, 0.09);
+    if (/notifikasi|pesan masuk|chat masuk|pesan baru|layar menyala|ponsel bergetar|hp bergetar|getaran ponsel/.test(text)) addSfx("notification.wav", middle, 0.11);
     if (suspense && index > 0 && index < scenes.length - 1 && /sosok|bayangan|muncul|terungkap|tiba-tiba|ternyata/.test(text)) addSfx("impact.wav", middle, 0.13);
   }
   if (suspense) addBed("drone.wav", 0, totalFrames, 0.05);
