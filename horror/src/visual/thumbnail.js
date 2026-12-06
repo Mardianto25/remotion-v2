@@ -1,7 +1,16 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
+import { readFileSync } from "node:fs";
 import { config, DATA_DIR, OUT_DIR } from "../config.js";
+
+const THUMBNAIL_CTR_SKILL_URL = new URL("../../../../.agents/skills/thumbnail-ctr/SKILL.md", import.meta.url);
+
+function loadThumbnailCtrSkill() {
+  const markdown = readFileSync(THUMBNAIL_CTR_SKILL_URL, "utf8");
+  const section = markdown.match(/## Runtime prompt rules\\s+([\\s\\S]*?)(?:\\n## |$)/);
+  return section ? section[1].trim() : markdown.replace(/^---\\r?\\n[\\s\\S]*?\\r?\\n---\\r?\\n/, "").trim();
+}
 
 function cleanThumbnailLabel(value, fallback = "") {
   const clean = input => String(input || "")
@@ -171,6 +180,7 @@ function makeOverlay(width, height, text, episodeNumber, labelOverride = "", the
 export async function generateThumbnail(story, seo, topic, metadataPath = path.join(DATA_DIR, "youtube-metadata.json"), options = {}) {
   await fs.mkdir(OUT_DIR, { recursive: true });
   const style = selectedStyle();
+  const thumbnailSkill = loadThumbnailCtrSkill();
   const subject = String(seo.thumbnailPrompt || story.scenes?.[0]?.visualPrompt || story.title + ". " + topic);
   const genre = String(process.env.STORY_GENRE || story.genre || story.category || "mystery").toLowerCase();
   const characterBible = Array.isArray(story.characters) ? story.characters.map(character => character.name + ": " + character.visualBible).join(" | ") : "";
@@ -179,6 +189,7 @@ export async function generateThumbnail(story, seo, topic, metadataPath = path.j
     ? "STRICT " + style.id.toUpperCase() + " CHARACTER CONTINUITY FOR THIS SHORTS SERIES: render every recurring character consistently in " + (is2dStyle ? "premium cinematic 2D illustrated animation with stable linework, face proportions, color palette, hairstyle and signature outfits" : style.visual + " with stable facial identity, consistent proportions, hairstyle and signature outfits") + ". Keep the same face shape, eye shape, skin tone, apparent age, hairstyle, body proportions, signature clothing and color palette in every episode. Do not redesign or reinterpret them. Character reference canon: " + characterBible + ". Keep all recurring characters visually distinct and recognizable."
     : "Create a recurring cast in " + style.visual + " with stable facial identity, consistent proportions and signature wardrobe appropriate to the selected art direction.";
   const common = [
+    "THUMBNAIL CTR SKILL WAJIB DIIKUTI: " + thumbnailSkill,
     style.visual,
     continuityInstruction,
     "One unmistakable focal subject that communicates the selected story genre, dramatic close or medium shot, strong silhouette, expressive emotion, cinematic lighting, rich contrast, detailed setting.",
@@ -235,6 +246,7 @@ export async function generateThumbnail(story, seo, topic, metadataPath = path.j
 export async function generateLongThumbnail(story, seo, topic, outputDir) {
   await fs.mkdir(outputDir, { recursive: true });
   const longStyle = selectedStyle();
+  const thumbnailSkill = loadThumbnailCtrSkill();
   const style = longStyle.visual;
   const videoTitle = String(seo.title || story.title || topic).trim();
   const subject = videoTitle;
@@ -242,6 +254,7 @@ export async function generateLongThumbnail(story, seo, topic, outputDir) {
   const comparisonTopic = /\b(vs\.?|versus|atau|dibandingkan|perbandingan|compare|comparison)\b/i.test(String(topic || "") + " " + String(story.title || ""));
   const options = comparisonTopic ? comparisonLabels(topic, story.title) : [];
   const prompt = [
+    "THUMBNAIL CTR SKILL WAJIB DIIKUTI: " + thumbnailSkill,
     "Create a premium standard YouTube thumbnail, landscape 16:9, 1280x720, composed edge-to-edge for a professional high-CTR YouTube cover.",
     style,
     longStyle.id === "2d-animation" ? "The selected art direction is mandatory: beautiful cinematic 2D animated story illustration, warm Indonesian slice-of-life storybook aesthetic, expressive stylized cartoon characters with natural proportions, clean delicate linework, hand-painted digital backgrounds, soft painterly shading, rich warm golden-hour colors, detailed environments, polished high-quality 2D animation still. It must clearly look illustrated and hand-painted, NOT 3D CGI, NOT photorealistic, NOT live action, NOT human photography." : "The selected art direction is mandatory: clearly stylized 3D animated movie with fictional cartoon-like characters, slightly exaggerated expressive eyes and facial features, softly rounded face shapes, polished 3D character modeling, detailed animated environments and cinematic animation lighting. It must unmistakably look like a high-budget 3D animated film, NOT real people, NOT photorealistic, NOT live action, NOT human photography.",
