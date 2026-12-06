@@ -1,0 +1,59 @@
+name: 00 - RC | Content Strategy Lab (Isolated)
+on:
+  workflow_dispatch:
+    inputs:
+      niche:
+        description: Niche riset
+        required: true
+        default: "horor misteri Indonesia"
+        type: string
+      days:
+        description: Rentang hari data YouTube
+        required: true
+        default: "30"
+        type: choice
+        options: ["14", "30", "60"]
+      queries:
+        description: Kata kunci dipisahkan koma
+        required: false
+        default: "cerita horor indonesia,misteri indonesia,urban legend indonesia,kisah mistis,tempat angker"
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: rc-content-strategy-lab
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate strategy lab script
+        run: node --check horror/strategy-lab/research.js
+      - name: Research YouTube niche and generate strategy report
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODELS: gemini-3.8-flash,gemini-3.5-flash
+          STRATEGY_NICHE: ${{ inputs.niche }}
+          STRATEGY_DAYS: ${{ inputs.days }}
+          STRATEGY_QUERIES: ${{ inputs.queries }}
+        run: node horror/strategy-lab/research.js
+      - name: Persist isolated strategy report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add horror/data/strategy-lab/
+          git diff --cached --quiet || (git commit -m "chore(strategy-lab): save research report" && git push)
+      - name: Publish report summary
+        if: always()
+        run: |
+          echo "## RC Content Strategy Lab" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Workflow ini hanya menulis ke horror/data/strategy-lab/." >> "$GITHUB_STEP_SUMMARY"
+          echo "- Tidak memanggil workflow produksi, render, atau upload." >> "$GITHUB_STEP_SUMMARY"
