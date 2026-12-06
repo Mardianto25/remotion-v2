@@ -179,7 +179,8 @@ if (stage === "story") {
    const startFrame=Math.min(totalFrames-1,Math.max(0,Math.round(Number(timing.start)*fps)));
    const nextStart=index<imageManifest.length-1?Number(audioManifest.beats[index+1].start):duration;
    const endFrame=Math.min(totalFrames,Math.max(startFrame+1,Math.round(nextStart*fps)));
-   return {id:item.id,fileName:item.fileName,startFrame,durationInFrames:endFrame-startFrame,narration:item.narration};
+   const sourceScene=story.scenes[Number(item.sceneIndex)||0]||{};
+   return {id:item.id,fileName:item.fileName,startFrame,durationInFrames:endFrame-startFrame,narration:item.narration,heading:sourceScene.heading||"",mood:sourceScene.mood||"",audioCues:Array.isArray(sourceScene.audioCues)?sourceScene.audioCues:[]};
  });
  const audioDesign=await buildLongAudioDesign({id,scenes,durationSeconds:duration,genre:story.genre||story.category||"",fps,totalFrames});
  const manifest={assetPrefix:"long-video/"+id,title:story.title,description:story.description||"",disclaimer:story.disclaimer||"",durationInFrames:totalFrames,fps,scenes,captions:audioManifest.captions,...audioDesign};
