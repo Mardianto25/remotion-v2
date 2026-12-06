@@ -22,11 +22,34 @@ export async function buildLongAudioDesign({ id, scenes, durationSeconds, genre,
   const addBed = (asset, startFrame, durationInFrames, volume = 0.055) => {
     if (assets.includes(asset) && durationInFrames > 0) soundBeds.push({ asset, startFrame, durationInFrames, volume });
   };
+  const cueAssets = {
+    "phone-ringtone": "phone-ringtone.wav", "phone-vibration": "phone-vibration.wav",
+    notification: "notification.wav", alarm: "alarm.wav", footsteps: "footsteps.wav",
+    running: "running.wav", "door-knock": "knock.wav", "door-open": "creak.wav",
+    "door-close": "door-close.wav", rain: "rain.wav", thunder: "thunder.wav",
+    wind: "night-wind.wav", water: "water.wav", vehicle: "engine.wav",
+    horn: "horn.wav", typing: "typing.wav", impact: "impact.wav",
+    "glass-break": "glass-break.wav", heartbeat: "heartbeat.wav",
+    breathing: "breathing.wav", clock: "clock.wav", crowd: "crowd.wav",
+    "room-tone": "room-tone.wav", birds: "birds.wav", whoosh: "wind-hit.wav"
+  };
   for (let index = 0; index < scenes.length; index++) {
     const scene = scenes[index];
     const text = [scene.heading, scene.narration, scene.mood].join(" ").toLowerCase();
     const start = scene.startFrame;
-    const middle = start + Math.round(scene.durationInFrames * 0.34);
+    const middle = start + Math.round(scene.durationInFrames * 0.5);
+    const timingFrame = timing => timing === "end" ? start + scene.durationInFrames - Math.round(fps * 0.5) : timing === "middle" ? middle : start + Math.round(fps * 0.2);
+    for (const cue of (Array.isArray(scene.audioCues) ? scene.audioCues : [])) {
+      const asset = cueAssets[String(cue.sound || "").toLowerCase()];
+      if (!asset) continue;
+      const intensity = String(cue.intensity || "medium").toLowerCase();
+      const volume = intensity === "high" ? 0.22 : intensity === "low" ? 0.07 : 0.13;
+      if (asset === "rain.wav" || asset === "night-wind.wav" || asset === "birds.wav" || asset === "crowd.wav" || asset === "room-tone.wav") {
+        addBed(asset, start, scene.durationInFrames, volume);
+      } else {
+        addSfx(asset, timingFrame(cue.timing), volume);
+      }
+    }
     if (/alarm|terbangun|bangun tidur|jam berbunyi|alarm berbunyi/.test(text)) addSfx("alarm.wav", start + Math.round(fps * 0.25), 0.16);
     if (/hp|ponsel|handphone|smartphone|telepon|telepon genggam/.test(text) && /dering|berdering|berbunyi|bunyi|menelpon|menelepon|panggilan|ringtone/.test(text)) addSfx("phone-ringtone.wav", start + Math.round(fps * 0.2), 0.19);
     if (/wudu|air mengalir|membasuh|keran|mencuci/.test(text)) addSfx("water.wav", middle, 0.10);
