@@ -27,7 +27,8 @@ const assets = [
   ["water.wav", "anoisesrc=color=white:duration=5", "highpass=f=500,lowpass=f=5000,volume=0.12,tremolo=f=0.35:d=0.25"],
   ["birds.wav", "sine=frequency=2100:duration=10", "volume=0.015,tremolo=f=0.7:d=0.8"],
   ["clock.wav", "aevalsrc=0.35*sin(2*PI*1200*t)*exp(-38*mod(t\\,1)):s=44100:d=10", "highpass=f=500,volume=0.35"],
-  ["notification.wav", "sine=frequency=1046:duration=0.32", "volume=0.3,afade=t=out:st=0.12:d=0.2"]
+  ["notification.wav", "sine=frequency=1046:duration=0.32", "volume=0.3,afade=t=out:st=0.12:d=0.2"],
+  ["phone-ringtone.wav", "aevalsrc=0.20*sin(2*PI*440*t)+0.20*sin(2*PI*480*t):s=44100:d=2.2", "volume=0.75,tremolo=f=2:d=0.25,afade=t=in:st=0:d=0.02,afade=t=out:st=1.75:d=0.4"]
 ];
 
 function run(args) {
