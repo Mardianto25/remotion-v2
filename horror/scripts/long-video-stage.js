@@ -5,6 +5,7 @@ import { spawn } from "node:child_process";
 import { generateStory } from "../src/ai/storyGenerator.js";
 import { generateSeo } from "../src/ai/seoGenerator.js";
 import { getSceneImage } from "../src/visual/providers.js";
+import { createSceneDirection } from "../src/video/videoDirection.js";
 import { generateArboNarration } from "../src/audio/arboTts.js";
 import { buildLongAudioDesign } from "../src/audio/longAudioDesign.js";
 import { generateLongThumbnail } from "../src/visual/thumbnail.js";
@@ -180,7 +181,7 @@ if (stage === "story") {
    const nextStart=index<imageManifest.length-1?Number(audioManifest.beats[index+1].start):duration;
    const endFrame=Math.min(totalFrames,Math.max(startFrame+1,Math.round(nextStart*fps)));
    const sourceScene=story.scenes[Number(item.sceneIndex)||0]||{};
-   return {id:item.id,fileName:item.fileName,startFrame,durationInFrames:endFrame-startFrame,narration:item.narration,heading:sourceScene.heading||"",mood:sourceScene.mood||"",audioCues:Array.isArray(sourceScene.audioCues)?sourceScene.audioCues:[]};
+   return {id:item.id,fileName:item.fileName,startFrame,durationInFrames:endFrame-startFrame,narration:item.narration,heading:sourceScene.heading||"",mood:sourceScene.mood||"",cameraMotion:createSceneDirection({...sourceScene,narration:item.narration},index),audioCues:Array.isArray(sourceScene.audioCues)?sourceScene.audioCues:[]};
  });
  const audioDesign=await buildLongAudioDesign({id,scenes,durationSeconds:duration,genre:story.genre||story.category||"",fps,totalFrames});
  const manifest={assetPrefix:"long-video/"+id,title:story.title,description:story.description||"",disclaimer:story.disclaimer||"",durationInFrames:totalFrames,fps,scenes,captions:audioManifest.captions,...audioDesign};
