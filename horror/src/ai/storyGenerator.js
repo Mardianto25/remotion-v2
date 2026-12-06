@@ -10,8 +10,8 @@ function loadStorytellingSkill() {
   // Frontmatter and the human-facing output checklist are not prompt instructions:
   // the generator must continue returning its strict production JSON schema.
   return markdown
-    .replace(/^---\\r?\\n[\\s\\S]*?\\r?\\n---\\r?\\n/, "")
-    .replace(/\\n## 11\\. Required output when creating a story[\\s\\S]*$/, "")
+    .replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, "")
+    .replace(/\n## 11\. Required output when creating a story[\s\S]*$/, "")
     .trim();
 }
 
