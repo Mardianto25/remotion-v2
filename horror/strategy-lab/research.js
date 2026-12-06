@@ -1,0 +1,154 @@
+import fs from "node:fs/promises";
+import path from "node:path";
+
+const ROOT = process.cwd();
+const OUT_DIR = path.join(ROOT, "horror", "data", "strategy-lab");
+const niche = String(process.env.STRATEGY_NICHE || "horor misteri Indonesia").trim();
+const days = Number(process.env.STRATEGY_DAYS || 30);
+const queries = String(process.env.STRATEGY_QUERIES || "cerita horor indonesia,misteri indonesia,urban legend indonesia,kisah mistis,tempat angker")
+  .split(",").map(x => x.trim()).filter(Boolean).slice(0, 8);
+const apiKey = process.env.YOUTUBE_API_KEY;
+const geminiKey = process.env.GEMINI_API_KEY;
+const models = String(process.env.GEMINI_MODELS || "gemini-3.8-flash,gemini-3.5-flash").split(",").map(x => x.trim()).filter(Boolean);
+
+if (!apiKey) throw new Error("GitHub Secret YOUTUBE_API_KEY belum diatur.");
+if (!geminiKey) throw new Error("GitHub Secret GEMINI_API_KEY belum diatur.");
+if (![14, 30, 60].includes(days)) throw new Error("STRATEGY_DAYS hanya boleh 14, 30, atau 60.");
+if (!niche || !queries.length) throw new Error("Niche dan minimal satu query wajib diisi.");
+
+const now = new Date();
+const publishedAfter = new Date(now.getTime() - days * 86400000).toISOString();
+const dateKey = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Jakarta" }).format(now).replaceAll("-", "");
+const outputDir = path.join(OUT_DIR, dateKey);
+const videoMap = new Map();
+
+async function youtubeRequest(resource, params) {
+  const url = new URL("https://www.googleapis.com/youtube/v3/" + resource);
+  for (const [key, value] of Object.entries({ ...params, key: apiKey })) url.searchParams.set(key, String(value));
+  const response = await fetch(url, { signal: AbortSignal.timeout(30000) });
+  const body = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error("YouTube API " + resource + " HTTP " + response.status + ": " + (body.error?.message || "unknown"));
+  return body;
+}
+
+console.log("[strategy-lab] Mengumpulkan video niche:", niche, "| periode:", days, "hari");
+for (const query of queries) {
+  const result = await youtubeRequest("search", {
+    part: "snippet", type: "video", order: "viewCount", maxResults: 50,
+    q: query, regionCode: "ID", relevanceLanguage: "id", publishedAfter
+  });
+  for (const item of result.items || []) {
+    const id = item.id?.videoId;
+    if (id) videoMap.set(id, { videoId: id, title: item.snippet?.title || "", channelTitle: item.snippet?.channelTitle || "", publishedAt: item.snippet?.publishedAt || "", query });
+  }
+}
+if (!videoMap.size) throw new Error("Tidak ditemukan video untuk query/periode tersebut.");
+
+const ids = [...videoMap.keys()];
+const videos = [];
+for (let i = 0; i < ids.length; i += 50) {
+  const result = await youtubeRequest("videos", { part: "snippet,statistics,contentDetails", id: ids.slice(i, i + 50).join(",") });
+  for (const item of result.items || []) {
+    const base = videoMap.get(item.id) || {};
+    const published = new Date(item.snippet?.publishedAt || base.publishedAt || now);
+    const ageDays = Math.max(1, (now.getTime() - published.getTime()) / 86400000);
+    const stats = item.statistics || {};
+    const views = Number(stats.viewCount || 0);
+    const likes = Number(stats.likeCount || 0);
+    const comments = Number(stats.commentCount || 0);
+    videos.push({
+      videoId: item.id, title: item.snippet?.title || base.title,
+      channelTitle: item.snippet?.channelTitle || base.channelTitle,
+      publishedAt: item.snippet?.publishedAt || base.publishedAt,
+      duration: item.contentDetails?.duration || null,
+      views, likes, comments,
+      viewsPerDay: Math.round(views / ageDays),
+      engagementRate: views ? Number(((likes + comments) / views * 100).toFixed(2)) : 0,
+      url: "https://www.youtube.com/watch?v=" + item.id,
+      matchedQuery: base.query || null
+    });
+  }
+}
+videos.sort((a, b) => b.viewsPerDay - a.viewsPerDay || b.views - a.views);
+const topVideos = videos.slice(0, 40);
+if (!topVideos.length) throw new Error("YouTube API tidak mengembalikan statistik video.");
+
+function parseJson(raw) {
+  const clean = String(raw || "").replace(/^\s*```(?:json)?/i, "").replace(/```\s*$/, "").trim();
+  try { return JSON.parse(clean); } catch {
+    const start = clean.indexOf("{"), end = clean.lastIndexOf("}");
+    if (start < 0 || end <= start) throw new Error("Gemini tidak mengembalikan JSON valid.");
+    return JSON.parse(clean.slice(start, end + 1));
+  }
+}
+const sourceData = { niche, region: "Indonesia", windowDays: days, collectedAt: now.toISOString(), videos: topVideos };
+const prompt = `Anda adalah YouTube strategist untuk channel faceless Indonesia berniche "${niche}".
+Analisis HANYA data video YouTube terlampir. Data berisi video yang ditemukan lewat kata kunci niche dan statistik publik; ini bukan keseluruhan YouTube. ViewsPerDay adalah views dibagi umur video dalam hari, bukan kecepatan real-time. Jangan mengklaim data retention, CTR, traffic source, atau apakah video benar-benar faceless karena metrik itu tidak tersedia.
+Buat laporan dalam Bahasa Indonesia dengan JSON valid dan struktur:
+{
+ "executiveSummary":"...",
+ "dataLimitations":["..."],
+ "winningPatterns":{"themes":["..."],"titlePatterns":["..."],"thumbnailPatterns":["..."],"emotionalTriggers":["..."],"formatObservations":["..."]},
+ "topVideoAnalysis":[{"videoId":"ID dari data","whyItMayWork":"...","titleMechanic":"...","thumbnailHypothesis":"...","caveat":"..."}],
+ "ideas":[{"id":"idea-01","workingTitle":"...","premise":"...","uniqueAngle":"...","openingHook":"...","storyBeats":["..."],"titleOptions":["...","...","...","...","..."],"thumbnailConcept":"...","thumbnailText":"maksimal 4 kata","emotionalTrigger":"...","whyItFits":"...","sourceVideoIds":["ID dari data"]}],
+ "calendar30Days":[{"day":1,"format":"long atau shorts","topic":"...","workingTitle":"...","oneLineDescription":"..."}],
+ "nextActions":["..."]
+}
+Aturan:
+- Tepat 5 ide orisinal, tidak menyalin judul/plot video sumber.
+- Kalender 30 hari realistis dengan 2-3 konten per minggu (8-12 entri), hari diisi 1-30.
+- Judul-thumbnail harus saling melengkapi, bukan mengulang kalimat yang sama.
+- Ide harus cocok untuk channel faceless; jangan menyatakan kompetitor faceless jika tidak ada bukti.
+- Setiap sourceVideoIds wajib berisi videoId valid dari data. Jika bukti lemah, tulis caveat.
+- Jangan mengarang metrik. Jangan menjanjikan viral atau CTR tertentu.
+- Untuk video yang berpotensi kisah nyata, tandai kebutuhan verifikasi fakta.
+DATA:
+${JSON.stringify(sourceData)}`;
+
+let report;
+let lastError;
+for (const model of models) {
+  try {
+    const response = await fetch("https://generativelanguage.googleapis.com/v1beta/models/" + encodeURIComponent(model) + ":generateContent?key=" + encodeURIComponent(geminiKey), {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        contents: [{ role: "user", parts: [{ text: prompt }] }],
+        generationConfig: { temperature: 0.35, responseMimeType: "application/json" }
+      }),
+      signal: AbortSignal.timeout(120000)
+    });
+    const payload = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(model + " HTTP " + response.status + ": " + (payload.error?.message || "unknown"));
+    const raw = (payload.candidates?.[0]?.content?.parts || []).map(x => x.text || "").join("\n");
+    report = parseJson(raw);
+    break;
+  } catch (error) {
+    lastError = error;
+    console.warn("[strategy-lab] Model gagal:", model, error.message);
+  }
+}
+if (!report) throw lastError || new Error("Semua model Gemini gagal.");
+if (!Array.isArray(report.ideas) || report.ideas.length !== 5) throw new Error("Laporan harus memiliki tepat 5 ide.");
+if (!Array.isArray(report.calendar30Days) || report.calendar30Days.length < 8 || report.calendar30Days.length > 12) throw new Error("Kalender harus berisi 8-12 konten dalam 30 hari.");
+
+const validIds = new Set(topVideos.map(x => x.videoId));
+for (const idea of report.ideas) {
+  idea.sourceVideoIds = [...new Set((idea.sourceVideoIds || []).filter(id => validIds.has(id)))];
+  if (!idea.sourceVideoIds.length) throw new Error("Ide " + idea.id + " tidak memiliki bukti video valid.");
+  idea.titleOptions = (idea.titleOptions || []).slice(0, 5);
+}
+const result = {
+  schemaVersion: 1,
+  status: "pending_approval",
+  approvalRequired: true,
+  niche, days, queries, dateKey,
+  generatedAt: now.toISOString(),
+  source: { platform: "YouTube Data API v3", region: "ID", publishedAfter, collectedVideos: videos.length, analyzedTopVideos: topVideos.length },
+  sourceVideos: topVideos,
+  strategy: report
+};
+await fs.mkdir(outputDir, { recursive: true });
+const outputFile = path.join(outputDir, "research-report.json");
+await fs.writeFile(outputFile, JSON.stringify(result, null, 2) + "\n");
+console.log("[strategy-lab] Laporan tersimpan:", outputFile);
+console.log("[strategy-lab] Status pending_approval. Tidak ada workflow produksi atau upload yang dijalankan.");
