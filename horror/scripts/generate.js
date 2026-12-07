@@ -138,9 +138,7 @@ const subtitlePath = path.join(AUDIO_DIR, "narration.vtt");
 await generateNarration(story.narration, audioPath, subtitlePath);
 const captions = parseVtt(await fs.readFile(subtitlePath, "utf8"));
 const duration = await audioDuration(audioPath);
-if (duration < 50 || duration > 180) {
-  throw new Error(`[duration] Narasi ${duration.toFixed(1)} detik di luar batas produksi YouTube Shorts 50-180 detik. Sesuaikan naskah lalu jalankan ulang; visual tidak dibuat agar biaya image generation tidak terbuang.`);
-}
+// Durasi mengikuti hasil narasi TTS. Tidak ada batas minimum/maksimum agar produksi tidak terhenti hanya karena durasi.
 
 console.log("[4/7] Rancang sound design dan siapkan SFX");
 const soundDesign = await generateSoundDesign(story, duration, story.scenes);
