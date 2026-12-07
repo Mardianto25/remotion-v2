@@ -4,8 +4,10 @@ import { fileURLToPath } from 'node:url';
 
 const here=path.dirname(fileURLToPath(import.meta.url));
 const root=path.resolve(here,'../..');
-const input=path.join(root,'data','viral-candidates.json');
-const output=path.join(root,'horror','data','shorts-publish-schedule-3N.json');
+const channel=String(process.env.TARGET_CHANNEL||'3N').toUpperCase();
+if(!['3N','RC'].includes(channel)) throw new Error('TARGET_CHANNEL harus 3N atau RC.');
+const input=path.join(root,'data','viral-shorts',channel,'viral-candidates.json');
+const output=path.join(root,'horror','data','shorts-publish-schedule-'+channel+'.json');
 const timezone='Asia/Jakarta';
 const fallbackSlots=['12:00','19:00'];
 
@@ -74,7 +76,7 @@ function buildSchedule(candidates) {
     confidence,sampleSize:sample.length,scoredSampleSize:strong.length,
     method:'Mengelompokkan jam publikasi video kompetitor dengan timestamp presisi ke jendela dua jam; bobot memakai views dan viralScore dari snapshot riset.',
     windows:chosen.map(({start,slot,count,weight})=>({startHour:start,slot,videoCount:count,weightedScore:Number(weight.toFixed(2))})),
-    explanation:'Rekomendasi berbasis pola publik kompetitor, bukan data YouTube Analytics milik channel 3N.',
+    explanation:'Rekomendasi berbasis pola publik kompetitor, bukan data YouTube Analytics channel '+channel+'.',
     channelAnalyticsIncluded:false
   };
 }
@@ -84,6 +86,7 @@ try { candidates=JSON.parse(fs.readFileSync(input,'utf8')); }
 catch(error) { throw new Error(`Tidak dapat membaca kandidat riset: ${error.message}`); }
 if(!Array.isArray(candidates)) throw new Error('Format viral-candidates.json harus berupa array.');
 const schedule=buildSchedule(candidates);
+schedule.targetChannel=channel;
 fs.mkdirSync(path.dirname(output),{recursive:true});
 fs.writeFileSync(output,JSON.stringify(schedule,null,2)+'\n');
 console.log(JSON.stringify(schedule,null,2));
