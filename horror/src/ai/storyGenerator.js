@@ -155,50 +155,25 @@ export async function generateStory(topic, options = {}) {
     "Topik: " + topic
   ].join("\n");
 
-  let normalized;
-  let lastValidationError;
-  const maxStoryAttempts = longVideo ? 1 : 3;
+  const contents = sourceAudioBase64
+    ? [{ role: "user", parts: [
+        { inlineData: { mimeType: "audio/mp3", data: sourceAudioBase64 } },
+        { text: prompt }
+      ] }]
+    : prompt;
 
-  for (let attempt = 1; attempt <= maxStoryAttempts; attempt++) {
-    const retryInstruction = lastValidationError
-      ? "\n\nPERBAIKAN WAJIB (percobaan " + attempt + "/" + maxStoryAttempts + "): hasil sebelumnya tidak lolos validasi: " + lastValidationError +
-        ". Perbaiki naskah lengkap dan seluruh potongan scene. Targetkan 170-180 kata agar berada aman di rentang wajib 160-190 kata. Jangan menambahkan filler atau mengubah inti audio sumber."
-      : "";
-    const contents = sourceAudioBase64
-      ? [{ role: "user", parts: [
-          { inlineData: { mimeType: "audio/mp3", data: sourceAudioBase64 } },
-          { text: prompt + retryInstruction }
-        ] }]
-      : prompt + retryInstruction;
+  const response = await generateGeminiContent(ai, {
+    contents,
+    config: { responseMimeType: "application/json", maxOutputTokens: longVideo ? 24000 : 12000 }
+  });
 
-    const response = await generateGeminiContent(ai, {
-      contents,
-      config: { responseMimeType: "application/json", maxOutputTokens: longVideo ? 24000 : 12000 }
-    });
+  const parsed = extractJson(response.text);
+  const normalized = normalizeStory(parsed, topic, selectedGenre);
 
-    const parsed = extractJson(response.text);
-    normalized = normalizeStory(parsed, topic, selectedGenre);
-
-    if (!longVideo) {
-      const words = normalized.narration.trim().split(/\s+/).filter(Boolean).length;
-      const sceneCountError = normalized.scenes.length < 6 || normalized.scenes.length > 8
-        ? "jumlah scene " + normalized.scenes.length + " (wajib 6-8)"
-        : "";
-      if (words >= 160 && words <= 190 && !sceneCountError) {
-        console.log("[story] Naskah Shorts lolos: " + words + " kata, " + normalized.scenes.length + " scene.");
-        break;
-      }
-      lastValidationError = [
-        words < 160 ? "naskah hanya " + words + " kata (kurang " + (160 - words) + " kata)" :
-          words > 190 ? "naskah " + words + " kata (kelebihan " + (words - 190) + " kata)" : "",
-        sceneCountError
-      ].filter(Boolean).join("; ");
-      console.warn("[story] " + lastValidationError + ". Meminta AI memperbaiki naskah.");
-      if (attempt === maxStoryAttempts) {
-        throw new Error("Naskah Shorts gagal memenuhi standar setelah " + maxStoryAttempts + " percobaan: " + lastValidationError);
-      }
-    }
+  if (!longVideo) {
+    const words = normalized.narration.trim().split(/\\s+/).filter(Boolean).length;
+    console.log("[story] Naskah Shorts diterima tanpa validasi jumlah kata: " +
+      words + " kata, " + normalized.scenes.length + " scene.");
   }
-
   return normalized;
 }
