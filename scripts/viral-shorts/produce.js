@@ -143,23 +143,46 @@ for (let index = 0; index < candidates.length; index++) {
   const statePath = path.join("data", "viral-shorts", profile.key, id, "upload-state.json");
   console.log("\n[viral-shorts] Produksi " + (index + 1) + "/" + candidates.length + ": " + candidate.title);
   try {
-    const sourceAudioPath = path.join(horrorRoot, ".tmp", id + ".mp3");
-    await fs.mkdir(path.dirname(sourceAudioPath), { recursive: true });
-    console.log("[viral-shorts] Mengunduh audio sumber dari URL YouTube hasil riset: " + candidate.sourceUrl);
-    await runCommand("yt-dlp", [
+    const tempDir = path.join(horrorRoot, ".tmp");
+    const sourceAudioPath = path.join(tempDir, id + ".mp3");
+    const cookiesPath = path.join(tempDir, id + "-youtube-cookies.txt");
+    await fs.mkdir(tempDir, { recursive: true });
+
+    const downloadArgs = [
       "--js-runtimes", "node", "-x", "--audio-format", "mp3",
-      "--no-playlist", "--no-warnings", "-o", sourceAudioPath, candidate.sourceUrl
-    ]);
-    const sourceAudioStat = await fs.stat(sourceAudioPath).catch(() => null);
-    if (!sourceAudioStat?.size) throw new Error("Audio sumber YouTube gagal diunduh atau file kosong: " + candidate.sourceUrl);
-    console.log("[viral-shorts] Audio sumber siap dianalisis (" + (sourceAudioStat.size / 1024 / 1024).toFixed(2) + " MB).");
+      "--no-playlist", "--no-warnings"
+    ];
+    const youtubeCookies = String(process.env.YOUTUBE_COOKIES || "").trim();
+    if (youtubeCookies) {
+      await fs.writeFile(cookiesPath, youtubeCookies + "\\n", { mode: 0o600 });
+      downloadArgs.push("--cookies", cookiesPath);
+      console.log("[viral-shorts] Menggunakan cookies YouTube dari GitHub Secret (isi cookies tidak ditampilkan).");
+    } else {
+      console.warn("[viral-shorts] YOUTUBE_COOKIES belum diatur. Mencoba akses publik tanpa login.");
+    }
 
     try {
+      console.log("[viral-shorts] Mengunduh audio sumber dari URL YouTube hasil riset: " + candidate.sourceUrl);
+      await runCommand("yt-dlp", [...downloadArgs, "-o", sourceAudioPath, candidate.sourceUrl]);
+      const sourceAudioStat = await fs.stat(sourceAudioPath).catch(() => null);
+      if (!sourceAudioStat?.size) throw new Error("Audio sumber YouTube gagal diunduh atau file kosong: " + candidate.sourceUrl);
+      if (sourceAudioStat.size > 20 * 1024 * 1024) throw new Error("Audio sumber melebihi batas 20 MB Gemini. Kandidat dilewati agar analisis audio tidak gagal.");
+      console.log("[viral-shorts] Audio sumber siap dianalisis (" + (sourceAudioStat.size / 1024 / 1024).toFixed(2) + " MB).");
+
       await runNode(["scripts/generate.js"], {
         ...commonEnv, HORROR_TOPIC: topic, SOURCE_AUDIO_PATH: sourceAudioPath
       });
+    } catch (error) {
+      const detail = String(error.message || error);
+      if (/not a bot|sign in to confirm|cookies/i.test(detail)) {
+        throw new Error(
+          "YouTube menolak unduhan otomatis. Tambahkan GitHub Actions Secret YOUTUBE_COOKIES berisi cookies YouTube format Netscape, lalu jalankan ulang. Jangan commit atau kirim cookies ke chat. Detail: " + detail
+        );
+      }
+      throw error;
     } finally {
       await fs.rm(sourceAudioPath, { force: true });
+      await fs.rm(cookiesPath, { force: true });
     }
     await runCommand("npx", ["remotion", "render", "remotion/index.jsx", "HorrorVideo", "out/indonesian-horror.mp4", "--codec=h264", "--crf=22"], commonEnv);
     await fs.mkdir(path.dirname(path.join(horrorRoot, statePath)), { recursive: true });
