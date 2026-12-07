@@ -90,6 +90,7 @@ jobs:
           OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL || 'openai/gpt-4o-mini' }}
           OPENROUTER_FALLBACK_MODELS: ${{ vars.OPENROUTER_FALLBACK_MODELS || 'qwen/qwen3-235b-a22a-2507,deepseek/deepseek-v3.2' }}
           STORY_GENRE: islamic
+          YOUTUBE_CHANNEL_NAME: 3n04
           HORROR_VISUAL_STYLE: cinematic-3d
           HORROR_STRICT_VISUAL_STYLE: "true"
           CF_IMAGE_MODEL: "@cf/black-forest-labs/flux-1-schnell"
