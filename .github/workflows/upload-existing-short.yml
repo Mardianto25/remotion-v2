@@ -1,0 +1,97 @@
+name: Upload Existing Short to YouTube
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_channel:
+        description: "Pilih channel YouTube tujuan"
+        required: true
+        default: "3N"
+        type: choice
+        options: ["3N", "RC"]
+      source_run_id:
+        description: "Run ID dari workflow produksi yang menyimpan video (lihat Actions)"
+        required: true
+        type: string
+      production_folder:
+        description: "Nama folder produksi di dalam artifact (opsional; kosong = otomatis pilih satu-satunya video)"
+        required: false
+        type: string
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  upload-existing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install upload dependencies
+        working-directory: horror
+        run: npm install
+
+      - name: Download video artifact from selected production run
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: ${{ github.repository }}
+          run-id: ${{ inputs.source_run_id }}
+          name: viral-shorts-video-${{ inputs.target_channel }}-${{ inputs.source_run_id }}
+          path: ./selected-video
+
+      - name: Select rendered video and restore upload files
+        shell: bash
+        run: |
+          set -euo pipefail
+          VIDEO_ROOT="./selected-video"
+          REQUESTED="${{ inputs.production_folder }}"
+          if [ -n "$REQUESTED" ]; then
+            SOURCE="$VIDEO_ROOT/$REQUESTED"
+          else
+            mapfile -t VIDEOS < <(find "$VIDEO_ROOT" -type f -name "*.mp4")
+            if [ "${#VIDEOS[@]}" -ne 1 ]; then
+              echo "::error::Artifact berisi ${#VIDEOS[@]} video. Isi production_folder dengan path folder produksi yang benar."
+              find "$VIDEO_ROOT" -maxdepth 4 -type f -print
+              exit 1
+            fi
+            SOURCE="$(dirname "${VIDEOS[0]}")"
+          fi
+          test -f "$SOURCE/indonesian-horror.mp4"
+          test -f "$SOURCE/shorts-cover.jpg"
+          test -f "$SOURCE/youtube-metadata.json"
+          mkdir -p horror/out horror/data
+          cp "$SOURCE/indonesian-horror.mp4" horror/out/indonesian-horror.mp4
+          cp "$SOURCE/shorts-cover.jpg" horror/out/shorts-cover.jpg
+          cp "$SOURCE/youtube-metadata.json" horror/data/youtube-metadata.json
+          echo "## Video siap di-upload" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Folder sumber: $SOURCE" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Channel tujuan: ${{ inputs.target_channel }}" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload existing video (no rendering)
+        working-directory: horror
+        env:
+          YOUTUBE_CLIENT_ID: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_ID_3N || secrets.YOUTUBE_CLIENT_ID_RC }}
+          YOUTUBE_CLIENT_SECRET: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_SECRET_3N || secrets.YOUTUBE_CLIENT_SECRET_RC }}
+          YOUTUBE_REFRESH_TOKEN_V2: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_REFRESH_TOKEN_3N || secrets.YOUTUBE_REFRESH_TOKEN_RC }}
+          YOUTUBE_CHANNEL_NAME: ${{ inputs.target_channel == '3N' && '3n' || 'Ruang Cerita Indonesia' }}
+          EPISODE_UPLOAD_MODE: new_video
+          YOUTUBE_PUBLICATION_MODE: scheduler
+          EPISODE_UPLOAD_STATE: data/viral-shorts-upload-only-state.json
+        run: node scripts/uploadEpisode.js
+
+      - name: Publish upload summary
+        if: always()
+        run: |
+          echo "## Upload Existing Short" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Mode: upload existing video only; discovery, generation, TTS, and rendering were skipped." >> "$GITHUB_STEP_SUMMARY"
+          echo "- Channel: ${{ inputs.target_channel }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Source run: ${{ inputs.source_run_id }}" >> "$GITHUB_STEP_SUMMARY"
