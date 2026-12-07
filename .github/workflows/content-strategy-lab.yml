@@ -27,9 +27,6 @@ jobs:
   research-and-production:
     runs-on: ubuntu-latest
     timeout-minutes: 360
-    defaults:
-      run:
-        working-directory: horror
     steps:
       - uses: actions/checkout@v4
         with:
@@ -41,6 +38,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg espeak-ng
+          cd horror
           npm install
           npm install googleapis
       - name: Install ArboTTS (Indonesian narrator)
@@ -82,7 +80,7 @@ jobs:
           STRATEGY_NICHE: ${{ inputs.niche }}
           STRATEGY_DAYS: ${{ inputs.days }}
           STRATEGY_QUERIES: ${{ inputs.queries }}
-        run: node strategy-lab/research.js
+        run: node horror/strategy-lab/research.js
       - name: Automatically produce, render, and schedule on 3n04
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -107,13 +105,13 @@ jobs:
           LONG_VIDEO_DURATION: "6"
           GITHUB_RUN_ID: ${{ github.run_id }}
           GITHUB_RUN_ATTEMPT: ${{ github.run_attempt }}
-        run: node strategy-lab/produce.js
+        run: node horror/strategy-lab/produce.js
       - name: Persist research and production checkpoints
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/strategy-lab/ data/long-video/ public/long-video/ long-out/ remotion/generatedLongStory.js || true
+          git add horror/data/strategy-lab/ horror/data/long-video/ horror/public/long-video/ horror/long-out/ horror/remotion/generatedLongStory.js || true
           git diff --cached --quiet || (git commit -m "chore(3n04): save automated content production" && git push)
       - name: Publish run summary
         if: always()
