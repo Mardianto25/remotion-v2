@@ -14,9 +14,11 @@ const AUTO_SELECTION_MAX = 5;
 
 function readJson(filename, fallback) {
   const file = path.join(dataDir, filename);
-  if (!fs.existsSync(file)) return fallback;
+  const legacyFile = path.join(repoRoot, 'data', filename);
+  const sourceFile = fs.existsSync(file) ? file : (String(process.env.TARGET_CHANNEL || '3N').toUpperCase() === '3N' && fs.existsSync(legacyFile) ? legacyFile : file);
+  if (!fs.existsSync(sourceFile)) return fallback;
   try {
-    return JSON.parse(fs.readFileSync(file, 'utf8'));
+    return JSON.parse(fs.readFileSync(sourceFile, 'utf8'));
   } catch (error) {
     throw new Error(`Gagal membaca data/${filename}: ${error.message}`);
   }
