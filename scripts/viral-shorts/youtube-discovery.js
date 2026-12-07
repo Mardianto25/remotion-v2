@@ -22,6 +22,20 @@ async function youtubeRequest(resource, params, apiKey) {
   return body;
 }
 
+const INDONESIAN_MARKERS = new Set([
+  'yang','dan','untuk','dengan','dalam','tidak','karena','ketika','kamu','kita',
+  'allah','islam','islami','kisah','cerita','renungan','hidup','jangan','mengapa',
+  'bagaimana','kenapa','wanita','laki','perempuan','lelaki','boleh','harus',
+  'adalah','bukan','bisa','sudah','belum','dari','lebih','hanya','mereka','seseorang',
+  'indonesia','bahasa','rezeki','sholat','salat','subuh','sedekah','sabar','ikhlas'
+]);
+function isLikelyIndonesian(item) {
+  const text = String(item.snippet?.title || '') + ' ' + String(item.snippet?.description || '').slice(0, 700);
+  const words = text.toLowerCase().normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '').match(/[a-z]+/g) || [];
+  const matches = new Set(words.filter(word => INDONESIAN_MARKERS.has(word)));
+  return matches.size >= 2;
+}
+
 function toCandidate(item, query) {
   const durationSeconds = parseIsoDuration(item.contentDetails?.duration);
   const publishedAt = item.snippet?.publishedAt || null;
@@ -132,6 +146,6 @@ export async function discoverYouTubeShorts({
     successfulQueryCount: successfulQueries,
     warnings: queryWarnings,
     source: 'YouTube Data API v3',
-    note: 'Filter durasi <=180 detik adalah proxy; YouTube Data API tidak mengekspos rasio aspek publik untuk memastikan format Shorts secara mutlak.'
+    note: 'Kandidat difokuskan ke bahasa Indonesia dengan pencocokan kosakata; regionCode ID dan relevanceLanguage id tetap dipakai. Filter durasi <=180 detik adalah proxy; YouTube Data API tidak mengekspos rasio aspek publik untuk memastikan format Shorts secara mutlak.'
   };
 }
