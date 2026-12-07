@@ -1,11 +1,11 @@
-name: 00 - RC | Content Strategy Lab (Isolated)
+name: 00 - 3n04 | Content Strategy Lab (Isolated)
 on:
   workflow_dispatch:
     inputs:
       niche:
-        description: Niche riset
+        description: Niche riset channel 3n04
         required: true
-        default: "horor misteri Indonesia"
+        default: "renungan Islam dan motivasi"
         type: string
       days:
         description: Rentang hari data YouTube
@@ -16,12 +16,12 @@ on:
       queries:
         description: Kata kunci dipisahkan koma
         required: false
-        default: "cerita horor indonesia,misteri indonesia,urban legend indonesia,kisah mistis,tempat angker"
+        default: "renungan Islam,motivasi Islami,kisah inspiratif Islam,ceramah singkat Islam,quotes Islami"
         type: string
 permissions:
   contents: write
 concurrency:
-  group: rc-content-strategy-lab
+  group: 3n04-content-strategy-lab
   cancel-in-progress: false
 jobs:
   research:
@@ -50,10 +50,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add horror/data/strategy-lab/
-          git diff --cached --quiet || (git commit -m "chore(strategy-lab): save research report" && git push)
+          git diff --cached --quiet || (git commit -m "chore(3n04-strategy-lab): save research report" && git push)
       - name: Publish report summary
         if: always()
         run: |
-          echo "## RC Content Strategy Lab" >> "$GITHUB_STEP_SUMMARY"
+          echo "## 3n04 Content Strategy Lab" >> "$GITHUB_STEP_SUMMARY"
           echo "- Workflow ini hanya menulis ke horror/data/strategy-lab/." >> "$GITHUB_STEP_SUMMARY"
           echo "- Tidak memanggil workflow produksi, render, atau upload." >> "$GITHUB_STEP_SUMMARY"
