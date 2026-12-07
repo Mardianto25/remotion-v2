@@ -1,0 +1,88 @@
+name: Viral Shorts Research - Discovery
+
+on:
+  workflow_dispatch:
+    inputs:
+      lookback_days:
+        description: "Rentang pencarian (hari)"
+        required: false
+        default: "30"
+        type: string
+      selection_limit:
+        description: "Maksimal kandidat terpilih"
+        required: false
+        default: "3"
+        type: string
+  schedule:
+    - cron: "0 1 * * *" # Setiap hari pukul 08.00 WIB
+
+permissions:
+  contents: write
+
+concurrency:
+  group: viral-shorts-discovery
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install free discovery tool
+        run: |
+          python -m pip install --user yt-dlp
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          yt-dlp --version
+
+      - name: Validate discovery scripts
+        run: |
+          node --check scripts/viral-shorts/youtube-discovery.js
+          node --check scripts/viral-shorts/instagram-discovery.js
+          node --check scripts/viral-shorts/scoring.js
+          node --check scripts/viral-shorts/discover.js
+
+      - name: Run free YouTube discovery
+        env:
+          VIRAL_LOOKBACK_DAYS: ${{ inputs.lookback_days || '30' }}
+          VIRAL_SELECTION_LIMIT: ${{ inputs.selection_limit || '3' }}
+          VIRAL_SCAN_LIMIT: "100"
+          VIRAL_SEARCH_QUERIES: ${{ vars.VIRAL_SEARCH_QUERIES }}
+        run: node scripts/viral-shorts/discover.js
+
+      - name: Upload discovery report
+        uses: actions/upload-artifact@v4
+        with:
+          name: viral-shorts-discovery-report
+          path: |
+            data/viral-candidates.json
+            data/production-queue.json
+            data/viral-history.json
+            data/viral-discovery-report.json
+          retention-days: 14
+
+      - name: Commit discovery data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/viral-candidates.json data/production-queue.json data/viral-history.json data/viral-discovery-report.json
+          if git diff --cached --quiet; then
+            echo "Tidak ada perubahan data discovery."
+          else
+            git commit -m "chore: update viral shorts discovery data"
+            git push
+          fi

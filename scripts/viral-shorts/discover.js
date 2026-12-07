@@ -1,0 +1,121 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { discoverYouTubeShorts } from './youtube-discovery.js';
+import { discoverInstagramReels } from './instagram-discovery.js';
+import { normalizeTopic, scoreCandidates } from './scoring.js';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const repoRoot = path.resolve(__dirname, '../..');
+const dataDir = path.join(repoRoot, 'data');
+
+function readJson(filename, fallback) {
+  const file = path.join(dataDir, filename);
+  if (!fs.existsSync(file)) return fallback;
+  try {
+    return JSON.parse(fs.readFileSync(file, 'utf8'));
+  } catch (error) {
+    throw new Error(`Gagal membaca data/${filename}: ${error.message}`);
+  }
+}
+
+function writeJson(filename, value) {
+  fs.mkdirSync(dataDir, { recursive: true });
+  fs.writeFileSync(path.join(dataDir, filename), JSON.stringify(value, null, 2) + '\n');
+}
+
+function parseQueries() {
+  const raw = process.env.VIRAL_SEARCH_QUERIES ||
+    'shorts viral Indonesia,cerita inspiratif shorts,motivasi kehidupan shorts,kisah islami shorts,cerita kehidupan shorts';
+  return [...new Set(raw.split(',').map(value => value.trim()).filter(Boolean))];
+}
+
+function topicFromTitle(title = '') {
+  return normalizeTopic(title)
+    .split(' ')
+    .filter(word => word.length > 2 && !['shorts', 'viral', 'official', 'video'].includes(word))
+    .slice(0, 8)
+    .join(' ');
+}
+
+function isDuplicate(candidate, knownUrls, knownTopics) {
+  const url = (candidate.sourceUrl || '').replace(/\/$/, '').toLowerCase();
+  const topic = topicFromTitle(candidate.title);
+  return knownUrls.has(url) || (topic.length > 12 && knownTopics.has(topic));
+}
+
+async function main() {
+  const lookbackDays = Math.max(1, Number(process.env.VIRAL_LOOKBACK_DAYS || 30));
+  const selectionLimit = Math.max(1, Number(process.env.VIRAL_SELECTION_LIMIT || 3));
+  const scanLimit = Math.max(1, Number(process.env.VIRAL_SCAN_LIMIT || 100));
+  const queries = parseQueries();
+
+  const [youtubeCandidates, instagramResult] = await Promise.all([
+    discoverYouTubeShorts({ queries, lookbackDays }),
+    discoverInstagramReels()
+  ]);
+
+  const history = readJson('viral-history.json', []);
+  const previousCandidates = readJson('viral-candidates.json', []);
+  const previousQueue = readJson('production-queue.json', []);
+
+  const knownUrls = new Set([
+    ...history, ...previousCandidates, ...previousQueue
+  ].map(item => (item.sourceUrl || '').replace(/\/$/, '').toLowerCase()).filter(Boolean));
+
+  const knownTopics = new Set(
+    [...history, ...previousCandidates, ...previousQueue]
+      .map(item => topicFromTitle(item.title || item.topic || ''))
+      .filter(topic => topic.length > 12)
+  );
+
+  const scored = scoreCandidates(youtubeCandidates)
+    .filter(candidate => !isDuplicate(candidate, knownUrls, knownTopics))
+    .slice(0, scanLimit);
+
+  const selected = scored.slice(0, selectionLimit).map((candidate, index) => ({
+    ...candidate,
+    selectionRank: index + 1,
+    topic: topicFromTitle(candidate.title),
+    selectedAt: new Date().toISOString(),
+    analysisStatus: 'pending',
+    audioStatus: 'rights_check_required',
+    productionStatus: 'queued'
+  }));
+
+  const run = {
+    generatedAt: new Date().toISOString(),
+    lookbackDays,
+    queries,
+    providers: {
+      youtube: { status: 'completed', candidateCount: youtubeCandidates.length },
+      instagram: instagramResult
+    },
+    scannedCount: youtubeCandidates.length,
+    uniqueCount: scored.length,
+    selectedCount: selected.length
+  };
+
+  writeJson('viral-candidates.json', scored);
+  writeJson('production-queue.json', [...previousQueue, ...selected]);
+  writeJson('viral-history.json', [
+    ...history,
+    ...selected.map(({ id, sourceUrl, platform, title, topic, selectedAt }) => ({
+      id, sourceUrl, platform, title, topic, selectedAt, status: 'selected'
+    }))
+  ]);
+  writeJson('viral-discovery-report.json', { ...run, selected });
+
+  console.log(JSON.stringify({
+    ...run,
+    instagramMessage: instagramResult.message,
+    selected: selected.map(({ sourceUrl, title, viralScore, views }) => ({
+      sourceUrl, title, viralScore, views
+    }))
+  }, null, 2));
+}
+
+main().catch(error => {
+  console.error('[Viral Shorts Discovery] Failed:', error);
+  process.exitCode = 1;
+});
