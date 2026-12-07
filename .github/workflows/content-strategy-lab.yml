@@ -1,4 +1,4 @@
-name: 00 - 3n04 | Content Strategy Lab (Isolated)
+name: 00 - 3n04 | Auto Content Strategy & Publish
 on:
   workflow_dispatch:
     inputs:
@@ -21,12 +21,15 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: 3n04-content-strategy-lab
+  group: 3n04-auto-content-production
   cancel-in-progress: false
 jobs:
-  research:
+  research-and-production:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 360
+    defaults:
+      run:
+        working-directory: horror
     steps:
       - uses: actions/checkout@v4
         with:
@@ -34,9 +37,44 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Validate strategy lab script
-        run: node --check horror/strategy-lab/research.js
-      - name: Research YouTube niche and generate strategy report
+      - name: Install project dependencies and system tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg espeak-ng
+          npm install
+          npm install googleapis
+      - name: Install ArboTTS (Indonesian narrator)
+        run: |
+          git clone --depth 1 https://github.com/ARBO-TEAM/arboTTS.git /tmp/arboTTS
+          python -m pip install --upgrade pip
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install fastapi "uvicorn[standard]" python-multipart
+          python -m pip install -e /tmp/arboTTS
+      - name: Start ArboTTS API
+        run: |
+          nohup arbotts serve --port 8000 >/tmp/arbotts.log 2>&1 &
+          for i in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:8000/health >/dev/null 2>&1 || curl -fsS http://127.0.0.1:8000/ >/dev/null 2>&1; then
+              echo "ArboTTS API ready"
+              exit 0
+            fi
+            sleep 2
+          done
+          cat /tmp/arbotts.log
+          exit 1
+      - name: Select Cloudflare image account (V2)
+        env:
+          ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID_V2 }}
+          API_TOKEN: ${{ secrets.CF_API_TOKEN_V2 }}
+        run: |
+          test -n "$ACCOUNT_ID" && test -n "$API_TOKEN" || { echo "Secret CF_ACCOUNT_ID_V2 / CF_API_TOKEN_V2 belum lengkap"; exit 1; }
+          echo "::add-mask::$ACCOUNT_ID"
+          echo "::add-mask::$API_TOKEN"
+          {
+            echo "CF_ACCOUNT_ID=$ACCOUNT_ID"
+            echo "CF_API_TOKEN=$API_TOKEN"
+          } >> "$GITHUB_ENV"
+      - name: Research YouTube trends and create strategy
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -44,16 +82,44 @@ jobs:
           STRATEGY_NICHE: ${{ inputs.niche }}
           STRATEGY_DAYS: ${{ inputs.days }}
           STRATEGY_QUERIES: ${{ inputs.queries }}
-        run: node horror/strategy-lab/research.js
-      - name: Persist isolated strategy report
+        run: node strategy-lab/research.js
+      - name: Automatically produce, render, and schedule on 3n04
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.8-flash
+          GEMINI_FALLBACK_MODELS: gemini-3.5-flash,gemini-2.5-flash
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL || 'openai/gpt-4o-mini' }}
+          OPENROUTER_FALLBACK_MODELS: ${{ vars.OPENROUTER_FALLBACK_MODELS || 'qwen/qwen3-235b-a22a-2507,deepseek/deepseek-v3.2' }}
+          STORY_GENRE: islamic
+          HORROR_VISUAL_STYLE: cinematic-3d
+          HORROR_STRICT_VISUAL_STYLE: "true"
+          CF_IMAGE_MODEL: "@cf/black-forest-labs/flux-1-schnell"
+          ARBOTTS_URL: http://127.0.0.1:8000
+          ARBOTTS_VOICE: nina
+          ARBOTTS_TIER: nina
+          ARBOTTS_SPEED: "0.85"
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID_3N }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET_3N }}
+          YOUTUBE_REFRESH_TOKEN_V2: ${{ secrets.YOUTUBE_REFRESH_TOKEN_3N }}
+          YOUTUBE_CHANNEL_HANDLE: 3n04
+          TARGET_CHANNEL: 3N
+          LONG_VIDEO_DURATION: "6"
+          GITHUB_RUN_ID: ${{ github.run_id }}
+          GITHUB_RUN_ATTEMPT: ${{ github.run_attempt }}
+        run: node strategy-lab/produce.js
+      - name: Persist research and production checkpoints
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add horror/data/strategy-lab/
-          git diff --cached --quiet || (git commit -m "chore(3n04-strategy-lab): save research report" && git push)
-      - name: Publish report summary
+          git add data/strategy-lab/ data/long-video/ public/long-video/ long-out/ remotion/generatedLongStory.js || true
+          git diff --cached --quiet || (git commit -m "chore(3n04): save automated content production" && git push)
+      - name: Publish run summary
         if: always()
         run: |
-          echo "## 3n04 Content Strategy Lab" >> "$GITHUB_STEP_SUMMARY"
-          echo "- Workflow ini hanya menulis ke horror/data/strategy-lab/." >> "$GITHUB_STEP_SUMMARY"
-          echo "- Tidak memanggil workflow produksi, render, atau upload." >> "$GITHUB_STEP_SUMMARY"
+          echo "## 3n04 Auto Content Strategy & Publish" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Research niche: ${{ inputs.niche }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Production and upload run without manual approval." >> "$GITHUB_STEP_SUMMARY"
+          echo "- Upload target: YouTube channel @3n04." >> "$GITHUB_STEP_SUMMARY"
+          echo "- Check job logs and horror/data/long-video for the final publication state." >> "$GITHUB_STEP_SUMMARY"
