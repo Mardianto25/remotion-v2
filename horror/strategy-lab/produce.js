@@ -8,6 +8,9 @@ const strategyRoot = path.join(projectRoot, "data", "strategy-lab");
 const dateKey = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Jakarta" }).format(new Date()).replaceAll("-", "");
 const reportPath = path.join(strategyRoot, dateKey, "research-report.json");
 const report = JSON.parse(await fs.readFile(reportPath, "utf8"));
+if (report.productionHistoryChecked !== true || !Array.isArray(report.productionHistory)) {
+  throw new Error("Riwayat tema belum diperiksa. Produksi dihentikan untuk mencegah konten berulang.");
+}
 if (!Array.isArray(report.strategy?.ideas) || report.strategy.ideas.length !== 5) {
   throw new Error("Laporan riset tidak memiliki tepat lima ide.");
 }
@@ -23,6 +26,8 @@ const reportDir = path.dirname(reportPath);
 const selected = {
   selectedAt: new Date().toISOString(),
   selectionMode: "automatic",
+  productionHistoryChecked: true,
+  productionHistoryCount: report.productionHistoryCount || report.productionHistory.length,
   selectionRule: "Gemini mengurutkan lima ide dari prioritas tertinggi; ide pertama diproduksi otomatis.",
   idea,
   outputId,
