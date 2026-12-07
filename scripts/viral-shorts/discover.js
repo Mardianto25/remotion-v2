@@ -102,15 +102,17 @@ async function main() {
       youtube: {
         status: youtubeResult.status,
         candidateCount: youtubeCandidates.length,
-        blockedQueryCount: youtubeResult.blockedQueryCount,
         queryCount: youtubeResult.queryCount,
+        successfulQueryCount: youtubeResult.successfulQueryCount,
+        source: youtubeResult.source,
+        note: youtubeResult.note,
         warnings: youtubeResult.warnings
       },
       instagram: instagramResult
     },
     scannedCount: youtubeCandidates.length,
-    discoveryWarning: youtubeResult.status === 'blocked'
-      ? 'YouTube memblokir seluruh query pada runner ini. Kandidat kosong bukan berarti tidak ada tren; akses sumber data perlu dipulihkan.'
+    discoveryWarning: youtubeResult.status === 'api_error' || youtubeResult.status === 'no_short_candidates'
+      ? 'YouTube Data API tidak menghasilkan kandidat. Periksa YOUTUBE_API_KEY, kuota API, query, dan rentang tanggal; jadwal fallback bukan hasil riset.'
       : null,
     uniqueCount: scored.length,
     selectedCount: selected.length
