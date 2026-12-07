@@ -1,36 +1,40 @@
 # Viral Shorts Research
 
-Viral Shorts Research is an isolated discovery stage for the existing Remotion v2 Auto-Shorts pipeline.
+Viral Shorts Research is a free discovery stage for the existing Remotion v2 Auto-Shorts pipeline. It uses the open-source `yt-dlp` tool to search public YouTube results and read available video metadata. It does not use YouTube Data API v3, a Google Cloud project, or a paid API key.
 
 ## Current scope
 
-- Search YouTube videos published within the configured lookback window.
-- Request video statistics and duration from YouTube Data API v3.
-- Keep candidates with duration up to 180 seconds and publish them as Shorts URLs.
+- Search public YouTube results using configured keywords.
+- Read metadata exposed by YouTube/yt-dlp without downloading video or audio.
+- Keep candidates up to 180 seconds and within the configured lookback window.
 - Score candidates using views/day, available engagement, recency, and query relevance.
-- Skip previously selected URLs and exact normalized title topics.
+- Skip previously selected URLs and normalized title topics.
 - Select up to the configured daily limit and append them to the production queue.
-- Keep Instagram behind a provider adapter until an approved discovery API is configured.
+- Keep Instagram behind a provider adapter until a reliable free/public discovery method is available.
 
-## GitHub Actions secrets
+## Cost and setup
 
-Required:
-- `YOUTUBE_API_KEY`: YouTube Data API v3 key with YouTube Data API enabled.
+- No YouTube Data API key is required.
+- No Google Cloud project or billing setup is required.
+- GitHub Actions uses its included hosted runner allowance; usage remains subject to the account's GitHub Actions limits.
+- `yt-dlp` is open source and installed during the workflow run.
 
-Optional workflow variables:
-- `VIRAL_SEARCH_QUERIES`: comma-separated Indonesian or other-language search queries.
-- `VIRAL_REGION_CODE`: defaults to `ID`.
+Optional GitHub Actions variables:
+
+- `VIRAL_SEARCH_QUERIES`: comma-separated search queries. Defaults are Indonesian inspiration, motivation, Islamic story, and life-story keywords.
 - `VIRAL_LOOKBACK_DAYS`: defaults to `30`.
 - `VIRAL_SCAN_LIMIT`: defaults to `100`.
 - `VIRAL_SELECTION_LIMIT`: defaults to `3`.
 
 ## Important limitations
 
-- YouTube's `videoDuration=short` search filter is broader than Shorts. The code additionally filters to videos of 180 seconds or less and emits a `/shorts/{id}` URL. This does not guarantee that every returned video is distributed as a Short by YouTube.
-- A single snapshot cannot calculate historical view growth. The current score uses view velocity, available engagement, recency, and query relevance. Growth is deliberately left null.
-- Instagram's general public-Reels discovery is not available through a universal official search endpoint. The adapter currently reports `not_configured`; do not scrape or download media to bypass access controls. Connect an approved provider before enabling Instagram discovery.
-- This stage only discovers and queues source URLs. It does not download audio, extract source media, render, or publish. Audio rights must be checked before any source audio is used in a new video.
-- Candidate JSON files are committed by the workflow so the local Auto-Shorts dashboard and later pipeline stages can read them.
+- This workflow reads public search metadata only. It does not download videos or audio.
+- Search result availability and metadata depend on YouTube and yt-dlp; YouTube may change its website or apply anti-automation restrictions, so discovery is not guaranteed on every run.
+- Search results up to 180 seconds are candidates, not proof that every item is classified or distributed as a YouTube Short.
+- A single metadata snapshot cannot calculate historical view growth. Growth remains null; the score uses available signals only.
+- Instagram's general public-Reels discovery is not available through a stable universal free endpoint. The adapter remains `not_configured`; do not scrape behind login or bypass access controls.
+- Discovery only queues source URLs. It does not reuse source audio or media. Check rights and create original production assets before publishing.
+- Candidate JSON files are committed by GitHub Actions for later pipeline stages and the dashboard.
 
 ## Output files
 
