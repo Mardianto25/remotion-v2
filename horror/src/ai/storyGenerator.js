@@ -161,12 +161,12 @@ export async function generateStory(topic, options = {}) {
 
   for (let attempt = 1; attempt <= maxStoryAttempts; attempt++) {
     const retryInstruction = lastValidationError
-      ? "\\n\\nPERBAIKAN WAJIB (percobaan " + attempt + "/" + maxStoryAttempts + "): hasil sebelumnya tidak lolos validasi: " + lastValidationError +
+      ? "\n\nPERBAIKAN WAJIB (percobaan " + attempt + "/" + maxStoryAttempts + "): hasil sebelumnya tidak lolos validasi: " + lastValidationError +
         ". Perbaiki naskah lengkap dan seluruh potongan scene. Targetkan 170-180 kata agar berada aman di rentang wajib 160-190 kata. Jangan menambahkan filler atau mengubah inti audio sumber."
       : "";
     const contents = sourceAudioBase64
       ? [{ role: "user", parts: [
-          { inlineData: { mimeType: "audio/mpeg", data: sourceAudioBase64 } },
+          { inlineData: { mimeType: "audio/mp3", data: sourceAudioBase64 } },
           { text: prompt + retryInstruction }
         ] }]
       : prompt + retryInstruction;
@@ -180,7 +180,7 @@ export async function generateStory(topic, options = {}) {
     normalized = normalizeStory(parsed, topic, selectedGenre);
 
     if (!longVideo) {
-      const words = normalized.narration.trim().split(/\\s+/).filter(Boolean).length;
+      const words = normalized.narration.trim().split(/\s+/).filter(Boolean).length;
       const sceneCountError = normalized.scenes.length < 6 || normalized.scenes.length > 8
         ? "jumlah scene " + normalized.scenes.length + " (wajib 6-8)"
         : "";
