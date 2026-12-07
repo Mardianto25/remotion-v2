@@ -4,10 +4,11 @@ import { fileURLToPath } from 'node:url';
 import { discoverYouTubeShorts } from './youtube-discovery.js';
 import { discoverInstagramReels } from './instagram-discovery.js';
 import { normalizeTopic, scoreCandidates } from './scoring.js';
+import { resolveChannel } from './channel-config.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, '../..');
-const dataDir = path.join(repoRoot, 'data');
+const dataDir = path.join(repoRoot, 'data', 'viral-shorts', String(process.env.TARGET_CHANNEL || '3N').toUpperCase());
 const AUTO_SELECTION_SCORE_MIN = 50;
 const AUTO_SELECTION_MAX = 5;
 
@@ -26,10 +27,9 @@ function writeJson(filename, value) {
   fs.writeFileSync(path.join(dataDir, filename), JSON.stringify(value, null, 2) + '\n');
 }
 
-function parseQueries() {
-  const raw = process.env.VIRAL_SEARCH_QUERIES ||
-    'shorts islami Indonesia,renungan Islam Indonesia,motivasi islami Indonesia,kisah islami Indonesia,cerita islami bahasa Indonesia,ujian hidup dalam Islam Indonesia,keutamaan amalan Islam Indonesia';
-  return [...new Set(raw.split(',').map(value => value.trim()).filter(Boolean))];
+function parseQueries(profile) {
+  const raw = process.env.VIRAL_SEARCH_QUERIES;
+  return [...new Set((raw ? raw.split(',') : profile.searchQueries).map(value => value.trim()).filter(Boolean))];
 }
 
 function topicFromTitle(title = '') {
@@ -47,9 +47,10 @@ function isDuplicate(candidate, knownUrls, knownTopics) {
 }
 
 async function main() {
+  const profile = resolveChannel(process.env.TARGET_CHANNEL || '3N');
   const lookbackDays = Math.max(1, Number(process.env.VIRAL_LOOKBACK_DAYS || 30));
   const scanLimit = Math.max(1, Number(process.env.VIRAL_SCAN_LIMIT || 100));
-  const queries = parseQueries();
+  const queries = parseQueries(profile);
 
   const [youtubeResult, instagramResult] = await Promise.all([
     discoverYouTubeShorts({ queries, lookbackDays }),
@@ -91,6 +92,9 @@ async function main() {
 
   const run = {
     generatedAt: new Date().toISOString(),
+    targetChannel: profile.key,
+    channelName: profile.channelName,
+    editorialBrief: profile.editorialBrief,
     lookbackDays,
     queries,
     automaticSelection: {
