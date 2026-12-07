@@ -154,7 +154,7 @@ for (let index = 0; index < candidates.length; index++) {
     ];
     const youtubeCookies = String(process.env.YOUTUBE_COOKIES || "").trim();
     if (youtubeCookies) {
-      await fs.writeFile(cookiesPath, youtubeCookies + "\\n", { mode: 0o600 });
+      await fs.writeFile(cookiesPath, youtubeCookies + "\n", { mode: 0o600 });
       downloadArgs.push("--cookies", cookiesPath);
       console.log("[viral-shorts] Menggunakan cookies YouTube dari GitHub Secret (isi cookies tidak ditampilkan).");
     } else {
