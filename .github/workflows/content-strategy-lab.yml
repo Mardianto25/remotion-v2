@@ -107,6 +107,14 @@ jobs:
           GITHUB_RUN_ID: ${{ github.run_id }}
           GITHUB_RUN_ATTEMPT: ${{ github.run_attempt }}
         run: node horror/strategy-lab/produce.js
+      - name: Analyze YouTube Analytics performance for 3n04
+        if: success()
+        env:
+          YOUTUBE_CLIENT_ID_3N: ${{ secrets.YOUTUBE_CLIENT_ID_3N }}
+          YOUTUBE_CLIENT_SECRET_3N: ${{ secrets.YOUTUBE_CLIENT_SECRET_3N }}
+          YOUTUBE_ANALYTICS_REFRESH_TOKEN_3N: ${{ secrets.YOUTUBE_ANALYTICS_REFRESH_TOKEN_3N }}
+          YOUTUBE_CHANNEL_HANDLE: 3n04
+        run: node horror/strategy-lab/performance-analyzer.js
       - name: Persist research and production checkpoints
         if: always()
         run: |
