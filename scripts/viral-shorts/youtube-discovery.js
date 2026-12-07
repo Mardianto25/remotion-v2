@@ -13,8 +13,10 @@ function toCandidate(item, query) {
   if (!id) return null;
 
   const durationSeconds = Number(item.duration || 0);
-  const publishedAt = parseUploadDate(item.upload_date) ||
-    (item.timestamp ? new Date(item.timestamp * 1000).toISOString() : null);
+  const exactTimestamp = Number(item.timestamp || item.release_timestamp || 0);
+  const publishedAt = exactTimestamp > 0
+    ? new Date(exactTimestamp * 1000).toISOString()
+    : parseUploadDate(item.upload_date);
   const views = Number(item.view_count || 0);
 
   if (!durationSeconds || durationSeconds > 180 || !publishedAt) return null;
@@ -29,6 +31,7 @@ function toCandidate(item, query) {
     channelId: item.channel_id || item.uploader_id || '',
     description: (item.description || '').slice(0, 1000),
     publishedAt,
+    publishedAtPrecision: exactTimestamp > 0 ? 'timestamp' : 'date_only',
     durationSeconds,
     views,
     likes: item.like_count == null ? null : Number(item.like_count),
