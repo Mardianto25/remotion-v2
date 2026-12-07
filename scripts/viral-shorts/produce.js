@@ -26,11 +26,19 @@ function runCommand(command, args, env = {}) {
   return new Promise((resolve, reject) => {
     const child = spawn(command, args, {
       cwd: horrorRoot,
-      stdio: "inherit",
+      stdio: ["ignore", "inherit", "pipe"],
       env: { ...process.env, ...env }
     });
+    let stderr = "";
+    child.stderr.on("data", chunk => {
+      const value = chunk.toString();
+      stderr += value;
+      process.stderr.write(chunk);
+    });
     child.on("error", reject);
-    child.on("close", code => code === 0 ? resolve() : reject(new Error(command + " " + args.join(" ") + " gagal (exit " + code + ")")));
+    child.on("close", code => code === 0
+      ? resolve()
+      : reject(new Error(command + " gagal (exit " + code + ")" + (stderr.trim() ? ": " + stderr.trim().slice(-3000) : ""))));
   });
 }
 const runNode = (args, env = {}) => runCommand(process.execPath, args, env);
@@ -149,8 +157,8 @@ for (let index = 0; index < candidates.length; index++) {
     await fs.mkdir(tempDir, { recursive: true });
 
     const downloadArgs = [
-      "--js-runtimes", "node", "-x", "--audio-format", "mp3",
-      "--no-playlist", "--no-warnings"
+      "--js-runtimes", "node", "-f", "bestaudio/best",
+      "-x", "--audio-format", "mp3", "--no-playlist", "--no-warnings"
     ];
     const youtubeCookies = String(process.env.YOUTUBE_COOKIES || "").trim();
     if (youtubeCookies) {
@@ -174,9 +182,14 @@ for (let index = 0; index < candidates.length; index++) {
       });
     } catch (error) {
       const detail = String(error.message || error);
-      if (/not a bot|sign in to confirm|cookies/i.test(detail)) {
+      if (/sign in to confirm|not a bot|authentication required|cookies are required/i.test(detail)) {
         throw new Error(
-          "YouTube menolak unduhan otomatis. Tambahkan GitHub Actions Secret YOUTUBE_COOKIES berisi cookies YouTube format Netscape, lalu jalankan ulang. Jangan commit atau kirim cookies ke chat. Detail: " + detail
+          "YouTube meminta autentikasi. Periksa GitHub Actions Secret YOUTUBE_COOKIES (format Netscape); jangan commit atau kirim cookies ke chat. Detail: " + detail
+        );
+      }
+      if (/requested format is not available|no such format/i.test(detail)) {
+        throw new Error(
+          "Format audio YouTube tidak tersedia untuk video sumber ini. yt-dlp sudah diminta memakai bestaudio/best; coba kandidat sumber lain. Detail: " + detail
         );
       }
       throw error;
