@@ -4,7 +4,7 @@ import { spawn } from "node:child_process";
 
 const root = process.cwd();
 const projectRoot = path.join(root, "horror");
-const strategyRoot = path.join(root, "data", "strategy-lab");
+const strategyRoot = path.join(projectRoot, "data", "strategy-lab");
 const dateKey = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Jakarta" }).format(new Date()).replaceAll("-", "");
 const reportPath = path.join(strategyRoot, dateKey, "research-report.json");
 const report = JSON.parse(await fs.readFile(reportPath, "utf8"));
@@ -40,10 +40,10 @@ report.selectedIdeaId = idea.id || null;
 report.outputId = outputId;
 await fs.writeFile(reportPath, JSON.stringify(report, null, 2) + "\n");
 
-function run(args, label) {
+function run(args, label, extraEnv = {}) {
   return new Promise((resolve, reject) => {
     console.log("\n[3n04-autopilot] " + label);
-    const child = spawn("node", args, { cwd: projectRoot, stdio: "inherit", env: process.env });
+    const child = spawn("node", args, { cwd: projectRoot, stdio: "inherit", env: { ...process.env, ...extraEnv } });
     child.on("error", reject);
     child.on("close", code => code === 0 ? resolve() : reject(new Error(label + " gagal dengan exit code " + code)));
   });
@@ -54,7 +54,7 @@ try {
   await run(["scripts/long-video-stage.js", "audio", "--output-id", outputId, "--duration", duration], "Generate narasi dan subtitle");
   await run(["scripts/long-video-stage.js", "thumbnail", "--output-id", outputId, "--duration", duration], "Generate thumbnail dan SEO");
   await run(["scripts/long-video-stage.js", "render", "--output-id", outputId, "--duration", duration], "Render video");
-  await run(["scripts/uploadLongVideo.js"], "Upload dan jadwalkan ke YouTube 3n04");
+  await run(["scripts/uploadLongVideo.js"], "Upload dan jadwalkan ke YouTube 3n04", { LONG_VIDEO_ID: outputId });
   const uploadStatePath = path.join(projectRoot, "data", "long-video", outputId, "youtube-upload-3N.json");
   const uploadState = JSON.parse(await fs.readFile(uploadStatePath, "utf8"));
   if (uploadState.publicationStatus !== "scheduled_verified" || uploadState.privacyStatus !== "private" || !uploadState.actualPublishAt) {
