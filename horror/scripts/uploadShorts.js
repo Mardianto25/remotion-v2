@@ -50,9 +50,9 @@ function nextShortsSlot(after) {
       ? researchSchedule.slots.map(slot=>{
           const [hour,minute]=String(slot).split(":").map(Number);
           if(!Number.isInteger(hour)||!Number.isInteger(minute)||hour<0||hour>23||minute<0||minute>59) throw new Error("Format slot riset tidak valid: "+slot);
-          return new Date(dayBase+hour*3600000+minute*60000);
+          return new Date(dayBase+hour*3600000+minute*60000-offsetMs);
         })
-      : eligibleDays.has(new Date(dayBase).getUTCDay())?[new Date(dayBase+12*3600000+30*60000)]:[];
+      : eligibleDays.has(new Date(dayBase).getUTCDay())?[new Date(dayBase+12*3600000+30*60000-offsetMs)]:[];
     for(const candidate of candidates.sort((a,b)=>a-b)) {
       if(candidate.getTime()>=after.getTime()+2*60*60*1000) return candidate;
     }
