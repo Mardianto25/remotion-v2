@@ -64,6 +64,9 @@ jobs:
           VIRAL_SEARCH_QUERIES: ${{ vars.VIRAL_SEARCH_QUERIES }}
         run: node scripts/viral-shorts/discover.js
 
+      - name: Recommend two daily 3N publishing slots from research
+        run: node scripts/viral-shorts/recommend-publish-times.js
+
       - name: Upload discovery report
         uses: actions/upload-artifact@v4
         with:
@@ -73,13 +76,14 @@ jobs:
             data/production-queue.json
             data/viral-history.json
             data/viral-discovery-report.json
+            horror/data/shorts-publish-schedule-3N.json
           retention-days: 14
 
       - name: Commit discovery data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/viral-candidates.json data/production-queue.json data/viral-history.json data/viral-discovery-report.json
+          git add data/viral-candidates.json data/production-queue.json data/viral-history.json data/viral-discovery-report.json horror/data/shorts-publish-schedule-3N.json
           if git diff --cached --quiet; then
             echo "Tidak ada perubahan data discovery."
           else
