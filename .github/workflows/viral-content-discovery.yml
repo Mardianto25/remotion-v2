@@ -92,7 +92,7 @@ jobs:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID_3N }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET_3N }}
           YOUTUBE_REFRESH_TOKEN_V2: ${{ secrets.YOUTUBE_REFRESH_TOKEN_3N }}
-          YOUTUBE_CHANNEL_NAME: "Ruang Cerita Indonesia"
+          YOUTUBE_CHANNEL_NAME: "3n"
           TARGET_CHANNEL: "3N"
           VIRAL_DAILY_PRODUCTION_LIMIT: ${{ inputs.production_limit || '2' }}
         run: node scripts/viral-shorts/produce.js
