@@ -1,107 +1,102 @@
-const YOUTUBE_API_BASE = 'https://www.googleapis.com/youtube/v3';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
 
-function parseIsoDuration(value = '') {
-  const match = value.match(/^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/);
-  if (!match) return 0;
-  return Number(match[1] || 0) * 3600 +
-    Number(match[2] || 0) * 60 +
-    Number(match[3] || 0);
+const execFileAsync = promisify(execFile);
+
+function parseUploadDate(value) {
+  if (!/^\d{8}$/.test(String(value || ''))) return null;
+  return `${value.slice(0, 4)}-${value.slice(4, 6)}-${value.slice(6, 8)}T00:00:00.000Z`;
 }
 
-async function youtubeRequest(endpoint, params, apiKey) {
-  const url = new URL(`${YOUTUBE_API_BASE}/${endpoint}`);
-  for (const [key, value] of Object.entries(params)) {
-    if (value !== undefined && value !== null && value !== '') {
-      url.searchParams.set(key, String(value));
-    }
-  }
-  url.searchParams.set('key', apiKey);
+function toCandidate(item, query) {
+  const id = item.id || item.display_id;
+  if (!id) return null;
 
-  const response = await fetch(url, { signal: AbortSignal.timeout(30000) });
-  const payload = await response.json().catch(() => ({}));
-  if (!response.ok) {
-    const message = payload?.error?.message || `YouTube API HTTP ${response.status}`;
-    throw new Error(message);
-  }
-  return payload;
+  const durationSeconds = Number(item.duration || 0);
+  const publishedAt = parseUploadDate(item.upload_date) ||
+    (item.timestamp ? new Date(item.timestamp * 1000).toISOString() : null);
+  const views = Number(item.view_count || 0);
+
+  if (!durationSeconds || durationSeconds > 180 || !publishedAt) return null;
+
+  return {
+    id: `youtube_${id}`,
+    platform: 'youtube',
+    sourceUrl: `https://www.youtube.com/shorts/${id}`,
+    sourceVideoId: id,
+    title: item.title || '',
+    channelTitle: item.channel || item.uploader || '',
+    channelId: item.channel_id || item.uploader_id || '',
+    description: (item.description || '').slice(0, 1000),
+    publishedAt,
+    durationSeconds,
+    views,
+    likes: item.like_count == null ? null : Number(item.like_count),
+    comments: item.comment_count == null ? null : Number(item.comment_count),
+    matchedQueries: [query],
+    discoveredAt: new Date().toISOString(),
+    audioStatus: 'not_checked',
+    analysisStatus: 'pending',
+    productionStatus: 'discovered'
+  };
+}
+
+async function searchYouTube(query, maxResults) {
+  const searchTerm = `ytsearch${maxResults}:${query}`;
+  const { stdout } = await execFileAsync('yt-dlp', [
+    '--dump-json',
+    '--skip-download',
+    '--no-warnings',
+    '--ignore-errors',
+    '--no-progress',
+    '--playlist-end', String(maxResults),
+    searchTerm
+  ], {
+    timeout: 120000,
+    maxBuffer: 20 * 1024 * 1024,
+    env: { ...process.env, PYTHONUNBUFFERED: '1' }
+  });
+
+  return stdout.split('\n')
+    .filter(line => line.trim())
+    .flatMap(line => {
+      try { return [JSON.parse(line)]; } catch { return []; }
+    });
 }
 
 export async function discoverYouTubeShorts({
-  apiKey = process.env.YOUTUBE_API_KEY,
   queries = [],
   lookbackDays = 30,
-  regionCode = process.env.VIRAL_REGION_CODE || 'ID',
-  maxResultsPerQuery = 50
+  maxResultsPerQuery = 30
 } = {}) {
-  if (!apiKey) {
-    throw new Error('YOUTUBE_API_KEY belum dikonfigurasi pada GitHub Actions Secrets.');
-  }
   if (!Array.isArray(queries) || queries.length === 0) {
-    throw new Error('VIRAL_SEARCH_QUERIES belum berisi kata kunci pencarian.');
+    throw new Error('Daftar VIRAL_SEARCH_QUERIES kosong.');
   }
 
-  const publishedAfter = new Date(Date.now() - lookbackDays * 86400000).toISOString();
+  const cutoff = Date.now() - lookbackDays * 86400000;
   const found = new Map();
 
   for (const query of queries) {
-    const search = await youtubeRequest('search', {
-      part: 'snippet',
-      type: 'video',
-      q: query,
-      order: 'viewCount',
-      publishedAfter,
-      videoDuration: 'short',
-      maxResults: Math.min(50, Math.max(1, maxResultsPerQuery)),
-      regionCode,
-      relevanceLanguage: 'id'
-    }, apiKey);
+    console.log(`[YouTube discovery] Searching: ${query}`);
+    try {
+      const entries = await searchYouTube(query, Math.min(50, Math.max(1, maxResultsPerQuery)));
+      for (const entry of entries) {
+        const candidate = toCandidate(entry, query);
+        if (!candidate || Date.parse(candidate.publishedAt) < cutoff) continue;
 
-    const ids = (search.items || [])
-      .map(item => item.id?.videoId)
-      .filter(Boolean);
-
-    if (!ids.length) continue;
-
-    const details = await youtubeRequest('videos', {
-      part: 'snippet,contentDetails,statistics',
-      id: ids.join(',')
-    }, apiKey);
-
-    for (const item of details.items || []) {
-      const durationSeconds = parseIsoDuration(item.contentDetails?.duration);
-      const publishedAt = item.snippet?.publishedAt;
-      const publishedTime = Date.parse(publishedAt || '');
-      const cutoff = Date.now() - lookbackDays * 86400000;
-
-      // Shorts can be up to three minutes. Exclude long-form videos returned
-      // by YouTube's broader "short" duration filter.
-      if (!durationSeconds || durationSeconds > 180) continue;
-      if (!Number.isFinite(publishedTime) || publishedTime < cutoff) continue;
-
-      const id = item.id;
-      const previous = found.get(id);
-      const candidate = {
-        id: `youtube_${id}`,
-        platform: 'youtube',
-        sourceUrl: `https://www.youtube.com/shorts/${id}`,
-        sourceVideoId: id,
-        title: item.snippet?.title || '',
-        channelTitle: item.snippet?.channelTitle || '',
-        channelId: item.snippet?.channelId || '',
-        description: (item.snippet?.description || '').slice(0, 1000),
-        publishedAt,
-        durationSeconds,
-        views: Number(item.statistics?.viewCount || 0),
-        likes: item.statistics?.likeCount == null ? null : Number(item.statistics.likeCount),
-        comments: item.statistics?.commentCount == null ? null : Number(item.statistics.commentCount),
-        matchedQueries: [...new Set([...(previous?.matchedQueries || []), query])],
-        discoveredAt: new Date().toISOString(),
-        audioStatus: 'not_checked',
-        analysisStatus: 'pending',
-        productionStatus: 'discovered'
-      };
-      found.set(id, candidate);
+        const previous = found.get(candidate.sourceVideoId);
+        if (previous) {
+          candidate.matchedQueries = [...new Set([...previous.matchedQueries, query])];
+        }
+        found.set(candidate.sourceVideoId, candidate);
+      }
+    } catch (error) {
+      console.warn(`[YouTube discovery] Query gagal "${query}": ${error.message}`);
     }
+  }
+
+  if (found.size === 0) {
+    throw new Error('Tidak ada kandidat ditemukan. Periksa koneksi GitHub Actions atau perubahan proteksi YouTube.');
   }
 
   return [...found.values()];
