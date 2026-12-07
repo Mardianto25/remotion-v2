@@ -8,6 +8,8 @@ import { normalizeTopic, scoreCandidates } from './scoring.js';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, '../..');
 const dataDir = path.join(repoRoot, 'data');
+const AUTO_SELECTION_SCORE_MIN = 50;
+const AUTO_SELECTION_MAX = 5;
 
 function readJson(filename, fallback) {
   const file = path.join(dataDir, filename);
@@ -46,7 +48,6 @@ function isDuplicate(candidate, knownUrls, knownTopics) {
 
 async function main() {
   const lookbackDays = Math.max(1, Number(process.env.VIRAL_LOOKBACK_DAYS || 30));
-  const selectionLimit = Math.max(1, Number(process.env.VIRAL_SELECTION_LIMIT || 3));
   const scanLimit = Math.max(1, Number(process.env.VIRAL_SCAN_LIMIT || 100));
   const queries = parseQueries();
 
@@ -73,20 +74,29 @@ async function main() {
     .filter(candidate => !isDuplicate(candidate, knownUrls, knownTopics))
     .slice(0, scanLimit);
 
-  const selected = scored.slice(0, selectionLimit).map((candidate, index) => ({
-    ...candidate,
-    selectionRank: index + 1,
-    topic: topicFromTitle(candidate.title),
-    selectedAt: new Date().toISOString(),
-    analysisStatus: 'pending',
-    audioStatus: 'rights_check_required',
-    productionStatus: 'queued'
-  }));
+  // Sistem memilih kandidat otomatis: skor minimal 50, maksimal 5 kandidat terbaik.
+  const selected = scored
+    .filter(candidate => candidate.viralScore >= AUTO_SELECTION_SCORE_MIN)
+    .slice(0, AUTO_SELECTION_MAX)
+    .map((candidate, index) => ({
+      ...candidate,
+      selectionRank: index + 1,
+      topic: topicFromTitle(candidate.title),
+      selectedAt: new Date().toISOString(),
+      analysisStatus: 'pending',
+      audioStatus: 'rights_check_required',
+      productionStatus: 'queued'
+    }));
 
   const run = {
     generatedAt: new Date().toISOString(),
     lookbackDays,
     queries,
+    automaticSelection: {
+      enabled: true,
+      minimumViralScore: AUTO_SELECTION_SCORE_MIN,
+      maximumCandidates: AUTO_SELECTION_MAX
+    },
     providers: {
       youtube: { status: 'completed', candidateCount: youtubeCandidates.length },
       instagram: instagramResult
