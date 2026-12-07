@@ -27,7 +27,10 @@ const INDONESIAN_MARKERS = new Set([
   'allah','islam','islami','kisah','cerita','renungan','hidup','jangan','mengapa',
   'bagaimana','kenapa','wanita','laki','perempuan','lelaki','boleh','harus',
   'adalah','bukan','bisa','sudah','belum','dari','lebih','hanya','mereka','seseorang',
-  'indonesia','bahasa','rezeki','sholat','salat','subuh','sedekah','sabar','ikhlas'
+  'indonesia','bahasa','rezeki','sholat','salat','subuh','sedekah','sabar','ikhlas',
+  'ini','itu','ada','akan','saat','pada','orang','rumah','malam','saya','kami','dia',
+  'horor','horror','misteri','mystery','angker','hantu','seram','kuntilanak','pocong',
+  'genderuwo','legenda','urban','kisah','cerita','penampakan','kejadian','aneh'
 ]);
 function isLikelyIndonesian(item) {
   const text = String(item.snippet?.title || '') + ' ' + String(item.snippet?.description || '').slice(0, 700);
