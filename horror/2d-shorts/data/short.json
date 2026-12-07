@@ -5,8 +5,8 @@
   "height": 1920,
   "durationInSeconds": 30,
   "background": "/2d-shorts/backgrounds/desa-malam.svg",
-  "audio": "/2d-shorts/audio/voiceover.mp3",
-  "music": "/2d-shorts/audio/music.mp3",
+  "audio": null,
+  "music": null,
   "scenes": [
     {
       "start": 0,
