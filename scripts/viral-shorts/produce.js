@@ -169,35 +169,30 @@ for (let index = 0; index < candidates.length; index++) {
       console.warn("[viral-shorts] YOUTUBE_COOKIES belum diatur. Mencoba akses publik tanpa login.");
     }
 
+    let sourceAudioReady = false;
     try {
-      console.log("[viral-shorts] Mengunduh audio sumber dari URL YouTube hasil riset: " + candidate.sourceUrl);
-      await runCommand("yt-dlp", [...downloadArgs, "-o", sourceAudioPath, candidate.sourceUrl]);
+      console.log("[viral-shorts] Mengunduh audio sumber (opsional): " + candidate.sourceUrl);
+      await runCommand("yt-dlp", [...downloadArgs, "-f", "bestaudio[ext=m4a]/bestaudio/best", "-o", sourceAudioPath, candidate.sourceUrl]);
       const sourceAudioStat = await fs.stat(sourceAudioPath).catch(() => null);
-      if (!sourceAudioStat?.size) throw new Error("Audio sumber YouTube gagal diunduh atau file kosong: " + candidate.sourceUrl);
-      if (sourceAudioStat.size > 20 * 1024 * 1024) throw new Error("Audio sumber melebihi batas 20 MB Gemini. Kandidat dilewati agar analisis audio tidak gagal.");
+      if (!sourceAudioStat?.size) throw new Error("Audio sumber kosong atau tidak tersedia.");
+      if (sourceAudioStat.size > 20 * 1024 * 1024) throw new Error("Audio sumber melebihi batas 20 MB Gemini.");
+      sourceAudioReady = true;
       console.log("[viral-shorts] Audio sumber siap dianalisis (" + (sourceAudioStat.size / 1024 / 1024).toFixed(2) + " MB).");
-
-      await runNode(["scripts/generate.js"], {
-        ...commonEnv, HORROR_TOPIC: topic, SOURCE_AUDIO_PATH: sourceAudioPath
-      });
     } catch (error) {
-      const detail = String(error.message || error);
-      if (/sign in to confirm|not a bot|authentication required|cookies are required/i.test(detail)) {
-        throw new Error(
-          "YouTube meminta autentikasi. Periksa GitHub Actions Secret YOUTUBE_COOKIES (format Netscape); jangan commit atau kirim cookies ke chat. Detail: " + detail
-        );
-      }
-      if (/requested format is not available|no such format/i.test(detail)) {
-        throw new Error(
-          "Format audio YouTube tidak tersedia untuk video sumber ini. yt-dlp sudah diminta memakai bestaudio/best; coba kandidat sumber lain. Detail: " + detail
-        );
-      }
-      throw error;
+      console.warn("[viral-shorts] Audio sumber tidak tersedia; lanjut membuat naskah original dari topik riset tanpa audio. Detail: " + String(error.message || error).slice(-1200));
     } finally {
-      await fs.rm(sourceAudioPath, { force: true });
+      if (!sourceAudioReady) await fs.rm(sourceAudioPath, { force: true });
       await fs.rm(cookiesPath, { force: true });
     }
+
+    await runNode(["scripts/generate.js"], sourceAudioReady
+      ? { ...commonEnv, HORROR_TOPIC: topic, SOURCE_AUDIO_PATH: sourceAudioPath }
+      : { ...commonEnv, HORROR_TOPIC: topic, SOURCE_AUDIO_PATH: "" });
+    if (sourceAudioReady) await fs.rm(sourceAudioPath, { force: true });
+
     await runCommand("npx", ["remotion", "render", "remotion/index.jsx", "HorrorVideo", "out/indonesian-horror.mp4", "--codec=h264", "--crf=22"], commonEnv);
+    // Simpan video dan seluruh bahan upload sebelum mencoba YouTube API.
+    await archiveProduction(id, candidate, publishAt);
     await fs.mkdir(path.dirname(path.join(horrorRoot, statePath)), { recursive: true });
     await runNode(["scripts/uploadEpisode.js"], {
       ...commonEnv,
@@ -205,7 +200,6 @@ for (let index = 0; index < candidates.length; index++) {
       YOUTUBE_PUBLISH_AT: publishAt.toISOString(),
       YOUTUBE_PUBLICATION_MODE: "manual"
     });
-    await archiveProduction(id, candidate, publishAt);
     const uploadState = await readJson(path.join(horrorRoot, statePath), null);
     const item = {
       candidateId: candidate.id, sourceTitle: candidate.title,
