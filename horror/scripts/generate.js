@@ -124,7 +124,7 @@ if (storyFile) {
 console.log("[1/6] " + (storyFile ? "Menggunakan naskah episode yang disetujui" : "Generate cerita"));
 const story = storyFile
   ? JSON.parse(await fs.readFile(path.join(DATA_DIR, "story.json"), "utf8"))
-  : await generateStory(topic);
+  : await generateStory(topic, { sourceAudioPath: process.env.SOURCE_AUDIO_PATH || undefined });
 process.env.STORY_GENRE = String(story.genre || process.env.STORY_GENRE || "mystery");
 await fs.writeFile(path.join(DATA_DIR, "story.json"), JSON.stringify(story, null, 2));
 
