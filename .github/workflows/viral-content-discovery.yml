@@ -70,6 +70,8 @@ jobs:
           node --check scripts/viral-shorts/discover.js
           node --check scripts/viral-shorts/recommend-publish-times.js
           node --check scripts/viral-shorts/produce.js
+          node --check scripts/viral-shorts/channel-config.js
+          node --check horror/src/ai/storyGenerator.js
 
       - name: Discover trending Shorts using YouTube Data API v3
         env:
@@ -79,10 +81,12 @@ jobs:
           TARGET_CHANNEL: ${{ inputs.target_channel || '3N' }}
         run: node scripts/viral-shorts/discover.js
 
-      - name: Recommend two daily 3N publishing slots
+      - name: Recommend publishing slots for selected channel
+        env:
+          TARGET_CHANNEL: ${{ inputs.target_channel || '3N' }}
         run: node scripts/viral-shorts/recommend-publish-times.js
 
-      - name: Produce original 3D Islamic Shorts and schedule YouTube uploads
+      - name: Produce channel-specific Shorts and schedule YouTube uploads
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3.8-flash
@@ -125,7 +129,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "Tidak ada perubahan data discovery/production."
           else
-            git commit -m "chore(3n): save automated Shorts production"
+            git commit -m "chore(shorts): save channel-specific production state"
             git push
           fi
 
