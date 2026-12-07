@@ -126,7 +126,7 @@ const commonEnv = {
   STORY_GENRE: "islamic",
   HORROR_VISUAL_STYLE: "3d-cinematic-animation",
   HORROR_STRICT_VISUAL_STYLE: "true",
-  YOUTUBE_CHANNEL_NAME: process.env.YOUTUBE_CHANNEL_NAME || "Ruang Cerita Indonesia",
+  YOUTUBE_CHANNEL_NAME: process.env.YOUTUBE_CHANNEL_NAME || "3n04",
   TARGET_CHANNEL: "3N",
   EPISODE_UPLOAD_MODE: "new_video",
   YOUTUBE_PUBLICATION_MODE: "manual"
