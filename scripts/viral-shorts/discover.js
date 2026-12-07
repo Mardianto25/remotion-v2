@@ -98,10 +98,19 @@ async function main() {
       maximumCandidates: AUTO_SELECTION_MAX
     },
     providers: {
-      youtube: { status: 'completed', candidateCount: youtubeCandidates.length },
+      youtube: {
+        status: youtubeResult.status,
+        candidateCount: youtubeCandidates.length,
+        blockedQueryCount: youtubeResult.blockedQueryCount,
+        queryCount: youtubeResult.queryCount,
+        warnings: youtubeResult.warnings
+      },
       instagram: instagramResult
     },
     scannedCount: youtubeCandidates.length,
+    discoveryWarning: youtubeResult.status === 'blocked'
+      ? 'YouTube memblokir seluruh query pada runner ini. Kandidat kosong bukan berarti tidak ada tren; akses sumber data perlu dipulihkan.'
+      : null,
     uniqueCount: scored.length,
     selectedCount: selected.length
   };
@@ -119,6 +128,8 @@ async function main() {
   console.log(JSON.stringify({
     ...run,
     instagramMessage: instagramResult.message,
+    youtubeStatus: youtubeResult.status,
+    youtubeWarnings: youtubeResult.warnings,
     selected: selected.map(({ sourceUrl, title, viralScore, views }) => ({
       sourceUrl, title, viralScore, views
     }))
