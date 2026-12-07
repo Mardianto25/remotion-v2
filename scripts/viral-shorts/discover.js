@@ -51,10 +51,11 @@ async function main() {
   const scanLimit = Math.max(1, Number(process.env.VIRAL_SCAN_LIMIT || 100));
   const queries = parseQueries();
 
-  const [youtubeCandidates, instagramResult] = await Promise.all([
+  const [youtubeResult, instagramResult] = await Promise.all([
     discoverYouTubeShorts({ queries, lookbackDays }),
     discoverInstagramReels()
   ]);
+  const youtubeCandidates = youtubeResult.candidates;
 
   const history = readJson('viral-history.json', []);
   const previousCandidates = readJson('viral-candidates.json', []);
