@@ -116,7 +116,20 @@ export async function generateStory(topic, options = {}) {
   const ai = new GoogleGenAI({ apiKey: config.geminiApiKey });
   const storytellingSkill = loadStorytellingSkill();
   const audioProductionSkill = loadAudioProductionSkill();
+  const sourceAudioPath = String(options.sourceAudioPath || process.env.SOURCE_AUDIO_PATH || "").trim();
+  let sourceAudioBase64 = "";
+  if (sourceAudioPath) {
+    const audioBuffer = readFileSync(sourceAudioPath);
+    if (!audioBuffer.length) throw new Error("Audio sumber YouTube kosong.");
+    if (audioBuffer.length > 20 * 1024 * 1024) throw new Error("Audio sumber melebihi batas 20 MB untuk analisis inline Gemini.");
+    sourceAudioBase64 = audioBuffer.toString("base64");
+    console.log("[story] Audio sumber tersedia untuk dianalisis Gemini: " + (audioBuffer.length / 1024 / 1024).toFixed(2) + " MB");
+  }
+
   const prompt = [
+    ...(sourceAudioBase64 ? [
+      "SUMBER AUDIO YOUTUBE WAJIB DIANALISIS: dengarkan audio terlampir sebagai referensi utama untuk memahami topik, urutan gagasan, konteks, dan poin penting. Buat naskah Shorts BARU dan orisinal dalam bahasa Indonesia berdasarkan inti pembahasannya. Jangan menyalin transkrip, kalimat khas, atau susunan kata sumber. Jangan menambahkan fakta yang tidak didukung audio. Jika audio berisi dalil agama, jangan mengarang atau mengubah ayat/hadis; bila tidak jelas, jangan atribusikan. Audio sumber hanya untuk riset dan tidak boleh dipakai sebagai audio final; narasi final tetap dibuat melalui TTS project."
+    ] : []),
     "AUDIO PRODUCTION SKILL WAJIB DIIKUTI saat merancang audioCues per scene:\\n" + audioProductionSkill,
     "EDITORIAL SKILL WAJIB DITERAPKAN (gunakan sebagai pedoman kualitas cerita; jangan mengubah schema JSON produksi):\\n" + storytellingSkill,
     "Jika pedoman skill bertentangan dengan kebutuhan format produksi, pertahankan schema JSON dan aturan teknis pada prompt ini. Untuk topik informatif/perbandingan, pertahankan akurasi, asumsi transparan, dan POV imersif tanpa memaksakan twist fiksi.",
@@ -142,17 +155,50 @@ export async function generateStory(topic, options = {}) {
     "Topik: " + topic
   ].join("\n");
 
-  const response = await generateGeminiContent(ai, {
-    contents: prompt,
-    config: { responseMimeType: "application/json", ...(longVideo ? { maxOutputTokens: 24000 } : {}) }
-  });
+  let normalized;
+  let lastValidationError;
+  const maxStoryAttempts = longVideo ? 1 : 3;
 
-  const parsed = extractJson(response.text);
-  const normalized = normalizeStory(parsed, topic, selectedGenre);
-  if (!longVideo) {
-    const words = normalized.narration.trim().split(/\s+/).filter(Boolean).length;
-    if (words < 160 || words > 190) throw new Error("Naskah Shorts memiliki " + words + " kata; standar wajib 160-190 kata.");
-    if (normalized.scenes.length < 6 || normalized.scenes.length > 8) throw new Error("Naskah Shorts wajib memiliki 6-8 scene; ditemukan " + normalized.scenes.length + ".");
+  for (let attempt = 1; attempt <= maxStoryAttempts; attempt++) {
+    const retryInstruction = lastValidationError
+      ? "\\n\\nPERBAIKAN WAJIB (percobaan " + attempt + "/" + maxStoryAttempts + "): hasil sebelumnya tidak lolos validasi: " + lastValidationError +
+        ". Perbaiki naskah lengkap dan seluruh potongan scene. Targetkan 170-180 kata agar berada aman di rentang wajib 160-190 kata. Jangan menambahkan filler atau mengubah inti audio sumber."
+      : "";
+    const contents = sourceAudioBase64
+      ? [{ role: "user", parts: [
+          { inlineData: { mimeType: "audio/mpeg", data: sourceAudioBase64 } },
+          { text: prompt + retryInstruction }
+        ] }]
+      : prompt + retryInstruction;
+
+    const response = await generateGeminiContent(ai, {
+      contents,
+      config: { responseMimeType: "application/json", maxOutputTokens: longVideo ? 24000 : 12000 }
+    });
+
+    const parsed = extractJson(response.text);
+    normalized = normalizeStory(parsed, topic, selectedGenre);
+
+    if (!longVideo) {
+      const words = normalized.narration.trim().split(/\\s+/).filter(Boolean).length;
+      const sceneCountError = normalized.scenes.length < 6 || normalized.scenes.length > 8
+        ? "jumlah scene " + normalized.scenes.length + " (wajib 6-8)"
+        : "";
+      if (words >= 160 && words <= 190 && !sceneCountError) {
+        console.log("[story] Naskah Shorts lolos: " + words + " kata, " + normalized.scenes.length + " scene.");
+        break;
+      }
+      lastValidationError = [
+        words < 160 ? "naskah hanya " + words + " kata (kurang " + (160 - words) + " kata)" :
+          words > 190 ? "naskah " + words + " kata (kelebihan " + (words - 190) + " kata)" : "",
+        sceneCountError
+      ].filter(Boolean).join("; ");
+      console.warn("[story] " + lastValidationError + ". Meminta AI memperbaiki naskah.");
+      if (attempt === maxStoryAttempts) {
+        throw new Error("Naskah Shorts gagal memenuhi standar setelah " + maxStoryAttempts + " percobaan: " + lastValidationError);
+      }
+    }
   }
+
   return normalized;
 }
