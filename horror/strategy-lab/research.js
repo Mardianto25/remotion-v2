@@ -218,6 +218,9 @@ for (const idea of report.ideas) {
 }
 const result = {
   schemaVersion: 1,
+  productionHistoryChecked: true,
+  productionHistoryCount: productionHistory.length,
+  productionHistory,
   status: "research_completed",
   approvalRequired: false,
   niche, days, queries, dateKey,
