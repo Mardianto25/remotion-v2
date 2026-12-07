@@ -12,13 +12,15 @@ Input yang bisa diubah:
 
 ## Alur otomatis
 1. Mengumpulkan sampel video YouTube dan statistik publik sesuai query/periode.
-2. Gemini menganalisis pola dan menyusun lima ide; ide pertama diurutkan sebagai prioritas tertinggi.
-3. Ide pertama otomatis dipilih tanpa approval manual.
-4. Pipeline Long Video yang sudah ada dipakai untuk membuat naskah, visual, audio/subtitle, thumbnail/SEO, dan render.
-5. Video diunggah ke channel 3N (@3n04) menggunakan OAuth secret channel 3N.
-6. Uploader memverifikasi status video dan jadwal publikasi dari YouTube sebelum menandai proses berhasil.
+2. Sistem membaca riwayat tema dari Strategy Lab dan seluruh folder data Long Video (judul, premis, sudut pandang, deskripsi/narasi).
+3. Gemini membandingkan konflik, pesan utama, premis, dan sudut pandang ide baru dengan riwayat produksi; tema yang sama atau terlalu mirip wajib diganti.
+4. Gemini menganalisis pola dan menyusun lima ide yang lolos pemeriksaan; ide pertama diurutkan sebagai prioritas tertinggi.
+5. Ide pertama otomatis dipilih tanpa approval manual; tahap produksi akan berhenti jika laporan tidak menyertakan hasil pemeriksaan riwayat.
+6. Pipeline Long Video yang sudah ada dipakai untuk membuat naskah, visual, audio/subtitle, thumbnail/SEO, dan render.
+7. Video diunggah ke channel 3N (@3n04) menggunakan OAuth secret channel 3N.
+8. Uploader memverifikasi status video dan jadwal publikasi dari YouTube sebelum menandai proses berhasil.
 
-## GitHub Secrets yang dibutuhkan
+## Anti-duplikasi tema\nSebelum ide dipilih, riset membaca hingga 250 entri riwayat dari `horror/data/strategy-lab/` dan `horror/data/long-video/`, termasuk `selected-for-production.json`, `story.json`, dan `youtube-metadata.json`. Gemini diminta menolak pengulangan substansial pada tema, konflik, pesan, premis, maupun sudut pandang—bukan hanya judul. Jika pemeriksaan riwayat tidak tersedia, produksi diblokir. Riwayat yang ditemukan ikut disimpan pada laporan riset harian.\n\n## GitHub Secrets yang dibutuhkan
 - `YOUTUBE_API_KEY`
 - `GEMINI_API_KEY`
 - `CF_ACCOUNT_ID_V2`
