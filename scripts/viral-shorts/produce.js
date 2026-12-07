@@ -82,6 +82,8 @@ async function archiveProduction(id, candidate, publishAt) {
   for (const [source, target] of [
     [path.join(horrorData, "story.json"), "story.json"],
     [path.join(horrorData, "youtube-metadata.json"), "youtube-metadata.json"],
+    [path.join(horrorRoot, "out", "indonesian-horror.mp4"), "indonesian-horror.mp4"],
+    [path.join(horrorRoot, "out", "shorts-cover.jpg"), "shorts-cover.jpg"],
   ]) {
     try { await fs.copyFile(source, path.join(archive, target)); } catch (error) {
       if (error.code !== "ENOENT") throw error;
