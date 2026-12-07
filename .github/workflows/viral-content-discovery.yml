@@ -3,6 +3,12 @@ name: Viral Shorts Research, Produce & Publish - 3N
 on:
   workflow_dispatch:
     inputs:
+      target_channel:
+        description: "Pilih channel tujuan sekaligus niche riset"
+        required: true
+        default: "3N"
+        type: choice
+        options: ["3N", "RC"]
       lookback_days:
         description: "Rentang riset kompetitor (hari)"
         required: false
@@ -21,7 +27,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: viral-shorts-discovery-production-3n
+  group: viral-shorts-discovery-production-${{ inputs.target_channel || '3N' }}
   cancel-in-progress: false
 
 jobs:
@@ -70,7 +76,7 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           VIRAL_LOOKBACK_DAYS: ${{ inputs.lookback_days || '30' }}
           VIRAL_SCAN_LIMIT: "100"
-          VIRAL_SEARCH_QUERIES: ${{ vars.VIRAL_SEARCH_QUERIES }}
+          TARGET_CHANNEL: ${{ inputs.target_channel || '3N' }}
         run: node scripts/viral-shorts/discover.js
 
       - name: Recommend two daily 3N publishing slots
@@ -89,11 +95,11 @@ jobs:
           HORROR_STRICT_VISUAL_STYLE: "true"
           EDGE_TTS_VOICE: id-ID-GadisNeural
           EDGE_TTS_RATE: "-5%"
-          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID_3N }}
-          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET_3N }}
-          YOUTUBE_REFRESH_TOKEN_V2: ${{ secrets.YOUTUBE_REFRESH_TOKEN_3N }}
-          YOUTUBE_CHANNEL_NAME: "3n"
-          TARGET_CHANNEL: "3N"
+          TARGET_CHANNEL: ${{ inputs.target_channel || '3N' }}
+          YOUTUBE_CLIENT_ID: ${{ (inputs.target_channel || '3N') == '3N' && secrets.YOUTUBE_CLIENT_ID_3N || secrets.YOUTUBE_CLIENT_ID_RC }}
+          YOUTUBE_CLIENT_SECRET: ${{ (inputs.target_channel || '3N') == '3N' && secrets.YOUTUBE_CLIENT_SECRET_3N || secrets.YOUTUBE_CLIENT_SECRET_RC }}
+          YOUTUBE_REFRESH_TOKEN_V2: ${{ (inputs.target_channel || '3N') == '3N' && secrets.YOUTUBE_REFRESH_TOKEN_3N || secrets.YOUTUBE_REFRESH_TOKEN_RC }}
+          YOUTUBE_CHANNEL_NAME: ${{ (inputs.target_channel || '3N') == '3N' && '3n' || 'Ruang Cerita Indonesia' }}
           VIRAL_DAILY_PRODUCTION_LIMIT: ${{ inputs.production_limit || '2' }}
         run: node scripts/viral-shorts/produce.js
 
@@ -101,15 +107,11 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: viral-shorts-production-${{ github.run_id }}
+          name: viral-shorts-production-${{ inputs.target_channel || '3N' }}-${{ github.run_id }}
           path: |
-            data/viral-candidates.json
-            data/production-queue.json
-            data/viral-history.json
-            data/viral-discovery-report.json
-            data/viral-shorts-production-report.json
-            horror/data/shorts-publish-schedule-3N.json
-            horror/data/viral-shorts/
+            data/viral-shorts/${{ inputs.target_channel || '3N' }}/
+            horror/data/shorts-publish-schedule-${{ inputs.target_channel || '3N' }}.json
+            horror/data/viral-shorts/${{ inputs.target_channel || '3N' }}/
           retention-days: 30
           if-no-files-found: warn
 
@@ -118,7 +120,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/viral-candidates.json data/production-queue.json data/viral-history.json data/viral-discovery-report.json data/viral-shorts-production-report.json horror/data/shorts-publish-schedule-3N.json horror/data/viral-shorts/ || true
+          CHANNEL="${{ inputs.target_channel || '3N' }}"
+          git add "data/viral-shorts/$CHANNEL/" "horror/data/shorts-publish-schedule-$CHANNEL.json" "horror/data/viral-shorts/$CHANNEL/" || true
           if git diff --cached --quiet; then
             echo "Tidak ada perubahan data discovery/production."
           else
@@ -129,7 +132,9 @@ jobs:
       - name: Publish workflow summary
         if: always()
         run: |
-          echo "## 3N Viral Shorts Auto Production" >> "$GITHUB_STEP_SUMMARY"
+          echo "## ${{ inputs.target_channel || '3N' }} Viral Shorts Auto Production" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Target channel: ${{ inputs.target_channel || '3N' }}." >> "$GITHUB_STEP_SUMMARY"
+          echo "- Research keywords, genre, and editorial direction are selected automatically from the channel profile." >> "$GITHUB_STEP_SUMMARY"
           echo "- Target: maksimal ${{ inputs.production_limit || '2' }} Shorts." >> "$GITHUB_STEP_SUMMARY"
           echo "- Pipeline: discovery, anti-duplicate topic prompt, original script, 3D visuals, Edge TTS, Remotion render, YouTube scheduling." >> "$GITHUB_STEP_SUMMARY"
           echo "- Check viral-shorts-production-report.json and the production logs for actual upload status." >> "$GITHUB_STEP_SUMMARY"
