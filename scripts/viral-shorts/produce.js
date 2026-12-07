@@ -70,15 +70,9 @@ async function collectPreviousTopics(currentIds = new Set()) {
   };
   const viralHistory = await readJson(historyPath, []);
   for (const item of viralHistory) if (!currentIds.has(item.id)) add(item.topic || item.title);
-  const longRoot = path.join(horrorData, "long-video");
-  for (const id of await fs.readdir(longRoot).catch(() => [])) {
-    const story = await readJson(path.join(longRoot, id, "story.json"), null);
+  for (const id of await fs.readdir(outputDir).catch(() => [])) {
+    const story = await readJson(path.join(outputDir, id, "story.json"), null);
     if (story) add(story.title);
-  }
-  const strategyRoot = path.join(horrorData, "strategy-lab");
-  for (const day of await fs.readdir(strategyRoot).catch(() => [])) {
-    const selected = await readJson(path.join(strategyRoot, day, "selected-for-production.json"), null);
-    if (selected) add(selected.topic || selected.idea?.workingTitle || selected.idea?.titleOptions?.[0]);
   }
   return [...topics].slice(-80);
 }
@@ -116,7 +110,7 @@ if (!candidates.length) {
   console.log("[viral-shorts] Tidak ada kandidat baru yang memenuhi quality gate. Tidak ada video yang diunggah.");
   process.exit(0);
 }
-const schedule = await readJson(path.join(horrorData, "shorts-publish-schedule-3N.json"), { slots: ["12:00", "19:00"], source: "fallback" });
+const schedule = await readJson(path.join(horrorData, "shorts-publish-schedule-" + profile.key + ".json"), { slots: ["12:00", "19:00"], source: "fallback" });
 const publishSlots = nextPublishSlots(schedule, candidates.length);
 const currentIds = new Set(candidates.map(item => item.id));
 const previousTopics = await collectPreviousTopics(currentIds);
