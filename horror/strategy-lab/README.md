@@ -20,7 +20,10 @@ Input yang bisa diubah:
 7. Video diunggah ke channel 3N (@3n04) menggunakan OAuth secret channel 3N.
 8. Uploader memverifikasi status video dan jadwal publikasi dari YouTube sebelum menandai proses berhasil.
 
-## Anti-duplikasi tema\nSebelum ide dipilih, riset membaca hingga 250 entri riwayat dari `horror/data/strategy-lab/` dan `horror/data/long-video/`, termasuk `selected-for-production.json`, `story.json`, dan `youtube-metadata.json`. Gemini diminta menolak pengulangan substansial pada tema, konflik, pesan, premis, maupun sudut pandang—bukan hanya judul. Jika pemeriksaan riwayat tidak tersedia, produksi diblokir. Riwayat yang ditemukan ikut disimpan pada laporan riset harian.\n\n## GitHub Secrets yang dibutuhkan
+## Anti-duplikasi tema
+Sebelum ide dipilih, riset membaca hingga 250 entri riwayat dari `horror/data/strategy-lab/` dan `horror/data/long-video/`, termasuk `selected-for-production.json`, `story.json`, dan `youtube-metadata.json`. Gemini diminta menolak pengulangan substansial pada tema, konflik, pesan, premis, maupun sudut pandang—bukan hanya judul. Jika pemeriksaan riwayat tidak tersedia, produksi diblokir. Riwayat yang ditemukan ikut disimpan pada laporan riset harian.
+
+## GitHub Secrets yang dibutuhkan
 - `YOUTUBE_API_KEY`
 - `GEMINI_API_KEY`
 - `CF_ACCOUNT_ID_V2`
