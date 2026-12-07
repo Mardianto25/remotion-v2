@@ -145,7 +145,7 @@ for (let index = 0; index < candidates.length; index++) {
   const statePath = path.join("data", "viral-shorts", id, "upload-state.json");
   console.log("\n[viral-shorts] Produksi " + (index + 1) + "/" + candidates.length + ": " + candidate.title);
   try {
-    await runNode(["scripts/generate.js", topic], commonEnv);
+    await runNode(["scripts/generate.js"], { ...commonEnv, HORROR_TOPIC: topic });
     await runCommand("npx", ["remotion", "render", "remotion/index.jsx", "HorrorVideo", "out/indonesian-horror.mp4", "--codec=h264", "--crf=22"], commonEnv);
     await fs.mkdir(path.dirname(path.join(horrorRoot, statePath)), { recursive: true });
     await runNode(["scripts/uploadEpisode.js"], {
