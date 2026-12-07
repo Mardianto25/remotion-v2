@@ -20,17 +20,18 @@ const writeJson = async (file, value) => {
   await fs.mkdir(path.dirname(file), { recursive: true });
   await fs.writeFile(file, JSON.stringify(value, null, 2) + "\n");
 };
-function runNode(args, env = {}) {
+function runCommand(command, args, env = {}) {
   return new Promise((resolve, reject) => {
-    const child = spawn(process.execPath, args, {
+    const child = spawn(command, args, {
       cwd: horrorRoot,
       stdio: "inherit",
       env: { ...process.env, ...env }
     });
     child.on("error", reject);
-    child.on("close", code => code === 0 ? resolve() : reject(new Error(args.join(" ") + " gagal (exit " + code + ")")));
+    child.on("close", code => code === 0 ? resolve() : reject(new Error(command + " " + args.join(" ") + " gagal (exit " + code + ")")));
   });
 }
+const runNode = (args, env = {}) => runCommand(process.execPath, args, env);
 function safeId(value) {
   return String(value || "candidate").toLowerCase().replace(/[^a-z0-9_-]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 48) || "candidate";
 }
@@ -59,14 +60,14 @@ function nextPublishSlots(schedule, count) {
   if (results.length < count) throw new Error("Tidak ditemukan slot publikasi yang cukup.");
   return results.sort((a, b) => a - b).slice(0, count);
 }
-async function collectPreviousTopics() {
+async function collectPreviousTopics(currentIds = new Set()) {
   const topics = new Set();
   const add = value => {
     const text = String(value || "").trim();
     if (text.length > 5) topics.add(text.slice(0, 180));
   };
   const viralHistory = await readJson(historyPath, []);
-  for (const item of viralHistory) add(item.topic || item.title);
+  for (const item of viralHistory) if (!currentIds.has(item.id)) add(item.topic || item.title);
   const longRoot = path.join(horrorData, "long-video");
   for (const id of await fs.readdir(longRoot).catch(() => [])) {
     const story = await readJson(path.join(longRoot, id, "story.json"), null);
@@ -85,7 +86,6 @@ async function archiveProduction(id, candidate, publishAt) {
   for (const [source, target] of [
     [path.join(horrorData, "story.json"), "story.json"],
     [path.join(horrorData, "youtube-metadata.json"), "youtube-metadata.json"],
-    [path.join(horrorData, "episode-youtube-upload.json"), "upload-state.json"]
   ]) {
     try { await fs.copyFile(source, path.join(archive, target)); } catch (error) {
       if (error.code !== "ENOENT") throw error;
@@ -116,7 +116,8 @@ if (!candidates.length) {
 }
 const schedule = await readJson(path.join(horrorData, "shorts-publish-schedule-3N.json"), { slots: ["12:00", "19:00"], source: "fallback" });
 const publishSlots = nextPublishSlots(schedule, candidates.length);
-const previousTopics = await collectPreviousTopics();
+const currentIds = new Set(candidates.map(item => item.id));
+const previousTopics = await collectPreviousTopics(currentIds);
 const videos = [];
 const commonEnv = {
   GEMINI_API_KEY: process.env.GEMINI_API_KEY,
@@ -145,7 +146,8 @@ for (let index = 0; index < candidates.length; index++) {
   console.log("\n[viral-shorts] Produksi " + (index + 1) + "/" + candidates.length + ": " + candidate.title);
   try {
     await runNode(["scripts/generate.js", topic], commonEnv);
-    await runNode(["node_modules/@remotion/cli/remotion-cli.js", "render", "remotion/index.jsx", "HorrorVideo", "out/indonesian-horror.mp4", "--codec=h264", "--crf=22"], commonEnv);
+    await runCommand("npx", ["remotion", "render", "remotion/index.jsx", "HorrorVideo", "out/indonesian-horror.mp4", "--codec=h264", "--crf=22"], commonEnv);
+    await fs.mkdir(path.dirname(path.join(horrorRoot, statePath)), { recursive: true });
     await runNode(["scripts/uploadEpisode.js"], {
       ...commonEnv,
       EPISODE_UPLOAD_STATE: statePath,
