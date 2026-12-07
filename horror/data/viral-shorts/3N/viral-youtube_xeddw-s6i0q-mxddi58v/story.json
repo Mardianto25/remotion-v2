@@ -1,0 +1,111 @@
+{
+  "title": "POV: Kamu Terlalu Lelah Mengejar Dunia, Sampai Lupa Waktu Sholat",
+  "description": "Renungan singkat tentang kesibukan dunia yang melalaikan kewajiban kepada Allah.",
+  "category": "Islamic Reflection",
+  "genre": "islamic",
+  "disclaimer": "Cereta fiksi renungan Islami sebagai pengingat diri.",
+  "narration": "Ponsel di tanganmu bergetar tanpa henti. Layar penuh dengan tenggat waktu pekerjaan yang menumpuk. Kamu menatap jam dinding yang berputar cepat, lalu menghela napas panjang karena lelah. Di sudut ruangan, sajadah terlipat rapi sejak pagi, seolah menunggu langkah kakimu yang tak kunjung tiba. Sering kali kita merasa waktu begitu sempit hanya untuk mengejar urusan dunia. Padahal, Allah lah yang memegang seluruh waktu dan rezeki. Ketika penat ini menderu, bukan tambahan kerjaan yang menenangkan jiwa, melainkan sujud panjang di atas sajadah. Mengambil jeda sejenak untuk mengingat-Nya. Karena pada akhirnya, apa pun yang kamu kumpulkan di dunia ini akan ditinggal mati, kecuali amal yang dibawa menghadap Sang Ilahi. Tarik napas, tenangkan hatiku dan hatimu, lalu mulailah melangkah kembali pada jalan-Nya.",
+  "finalReveal": "Ketenangan jiwa bukan didapat saat dunia tergenggam, tapi saat sujud kepada Sang Pencipta.",
+  "endingType": "Reflective",
+  "endingHook": "Ponsel terus berdering menagih pekerjaan, sementara panggilan adzan telah lama berkumandang.",
+  "endingQuestion": "Apa yang akan kamu pilih saat dunia dan akhirat memanggilmu bersamaan?",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "heading": "Ponsel Bergetar dan Pekerjaan",
+      "narration": "Ponsel di tanganmu bergetar tanpa henti. Layar penuh dengan tenggat waktu pekerjaan yang menumpuk.",
+      "visualPrompt": "premium cinematic 3D animated feature-film style, fully modeled expressive 3D young adult male character sitting at a wooden desk with a glowing smartphone, late afternoon warm cinematic lighting, depth of field, polished Unreal Engine animation quality, vertical portrait 9:16, no text, no logo, no watermark",
+      "searchQuery": "3d man working late smartphone desk warm lighting",
+      "mood": "Tense and busy",
+      "audioCues": [
+        {
+          "sound": "phone-vibration",
+          "action": "Ponsel bergetar di atas meja kerja",
+          "timing": "start",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "scene_2",
+      "heading": "Lelah Menatap Jam",
+      "narration": "Kamu menatap jam dinding yang berputar cepat, lalu menghela napas panjang karena lelah.",
+      "visualPrompt": "premium cinematic 3D animated feature-film style, medium close-up of a tired young adult male character looking up at a wall clock, expressive facial features, soft indoor lighting, depth of field, polished Unreal Engine animation quality, vertical portrait 9:16, no text, no logo, no watermark",
+      "searchQuery": "3d tired man looking at clock indoor",
+      "mood": "Exhausted",
+      "audioCues": [
+        {
+          "sound": "clock",
+          "action": "Detik jam dinding berbunyi pelan",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "breathing",
+          "action": "Helaan napas lelah dari karakter",
+          "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_3",
+      "heading": "Sajadah Terlipat",
+      "narration": "Di sudut ruangan, sajadah terlipat rapi sejak pagi, seolah menunggu langkah kakimu yang tak kunjung tiba.",
+      "visualPrompt": "premium cinematic 3D animated feature-film style, over-the-shoulder shot of a folded prayer mat on the wooden floor in a quiet cozy bedroom, warm sunset rays through the window, depth of field, polished Unreal Engine animation quality, vertical portrait 9:16, no text, no logo, no watermark",
+      "searchQuery": "3d prayer mat on floor cozy room sunset",
+      "mood": "Melancholic",
+      "audioCues": [
+        {
+          "sound": "room-tone",
+          "action": "Suasana senyap kamar yang tenang",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_4",
+      "heading": "Renungan Kesibukan Dunia",
+      "narration": "Sering kali kita merasa waktu begitu sempit hanya untuk mengejar urusan dunia. Padahal, Allah lah yang memegang seluruh waktu dan rezeki.",
+      "visualPrompt": "premium cinematic 3D animated feature-film style, young adult male character standing by the window looking out at the city lights at dusk, thoughtful expression, warm volumetric lighting, depth of field, polished Unreal Engine animation quality, vertical portrait 9:16, no text, no logo, no watermark",
+      "searchQuery": "3d man looking out window city lights dusk",
+      "mood": "Reflective",
+      "audioCues": []
+    },
+    {
+      "id": "scene_5",
+      "heading": "Pentingnya Sujud",
+      "narration": "Ketika penat ini menderu, bukan tambahan kerjaan yang menenangkan jiwa, melainkan sujud panjang di atas sajadah.",
+      "visualPrompt": "premium cinematic 3D animated feature-film style, close-up shot of hands resting on a prayer mat in a peaceful room, warm gentle lighting, depth of field, polished Unreal Engine animation quality, vertical portrait 9:16, no text, no logo, no watermark",
+      "searchQuery": "3d hands on prayer mat peaceful lighting",
+      "mood": "Calm and spiritual",
+      "audioCues": []
+    },
+    {
+      "id": "scene_6",
+      "heading": "Bekal Akhirat",
+      "narration": "Mengambil jeda sejenak untuk mengingat-Nya. Karena pada akhirnya, apa pun yang kamu kumpulkan di dunia ini akan ditinggal mati, kecuali amal yang dibawa menghadap Sang Ilahi.",
+      "visualPrompt": "premium cinematic 3D animated feature-film style, young adult male character sitting quietly on a prayer mat in soft contemplative posture, warm glowing light from above, depth of field, polished Unreal Engine animation quality, vertical portrait 9:16, no text, no logo, no watermark",
+      "searchQuery": "3d man sitting on prayer mat thoughtful warm light",
+      "mood": "Peaceful",
+      "audioCues": []
+    },
+    {
+      "id": "scene_7",
+      "heading": "Langkah Kembali",
+      "narration": "Tarik napas, tenangkan hatiku dan hatimu, lalu mulailah melangkah kembali pada jalan-Nya.",
+      "visualPrompt": "premium cinematic 3D animated feature-film style, beautiful wide shot of a serene room with gentle morning light illuminating a prayer space, inspiring and hopeful atmosphere, depth of field, polished Unreal Engine animation quality, vertical portrait 9:16, no text, no logo, no watermark",
+      "searchQuery": "3d serene room morning light prayer space",
+      "mood": "Serene and hopeful",
+      "audioCues": [
+        {
+          "sound": "breathing",
+          "action": "Tarik napas tenang dan lega",
+          "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    }
+  ]
+}
