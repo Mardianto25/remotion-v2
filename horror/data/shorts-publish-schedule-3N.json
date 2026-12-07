@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-07T09:12:38.312Z",
+  "generatedAt": "2026-12-07T09:48:12.306Z",
   "timezone": "Asia/Jakarta",
   "slots": [
-    "16:00",
-    "08:00"
+    "07:00",
+    "18:00"
   ],
   "source": "timestamped_public_competitor_shorts_proxy",
   "confidence": "medium",
-  "sampleSize": 100,
-  "scoredSampleSize": 41,
+  "sampleSize": 60,
+  "scoredSampleSize": 25,
   "method": "Mengelompokkan jam publikasi video kompetitor dengan timestamp presisi ke jendela dua jam; bobot memakai views dan viralScore dari snapshot riset.",
   "windows": [
     {
-      "startHour": 15,
-      "slot": "16:00",
-      "videoCount": 11,
-      "weightedScore": 162.54
+      "startHour": 6,
+      "slot": "07:00",
+      "videoCount": 5,
+      "weightedScore": 75.22
     },
     {
-      "startHour": 7,
-      "slot": "08:00",
-      "videoCount": 7,
-      "weightedScore": 110.46
+      "startHour": 17,
+      "slot": "18:00",
+      "videoCount": 4,
+      "weightedScore": 54.89
     }
   ],
   "explanation": "Rekomendasi berbasis pola publik kompetitor, bukan data YouTube Analytics milik channel 3N.",
