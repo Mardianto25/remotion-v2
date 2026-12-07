@@ -20,7 +20,8 @@
     "stage:thumbnail": "node scripts/episode-stage.js thumbnail",
     "generate:long": "node scripts/long-video.js",
     "generate:long-season": "node scripts/series.js plan --format long",
-    "generate:long-episode": "node scripts/series.js episode --format long"
+    "generate:long-episode": "node scripts/series.js episode --format long",
+    "render:2d-shorts": "node scripts/render2DShorts.js"
   },
   "dependencies": {
     "@google/genai": "^2.32.0",
