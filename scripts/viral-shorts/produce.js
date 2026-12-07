@@ -1,15 +1,17 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { spawn } from "node:child_process";
+import { resolveChannel } from "./channel-config.js";
 
 const root = process.cwd();
 const horrorRoot = path.join(root, "horror");
-const dataDir = path.join(root, "data");
+const profile = resolveChannel(process.env.TARGET_CHANNEL || "3N");
+const dataDir = path.join(root, "data", "viral-shorts", profile.key);
 const horrorData = path.join(horrorRoot, "data");
 const reportPath = path.join(dataDir, "viral-discovery-report.json");
 const queuePath = path.join(dataDir, "production-queue.json");
 const historyPath = path.join(dataDir, "viral-history.json");
-const outputDir = path.join(horrorData, "viral-shorts");
+const outputDir = path.join(horrorData, "viral-shorts", profile.key);
 const MAX_DAILY = Math.max(1, Math.min(2, Number(process.env.VIRAL_DAILY_PRODUCTION_LIMIT || 2)));
 
 const readJson = async (file, fallback) => {
@@ -120,14 +122,14 @@ const currentIds = new Set(candidates.map(item => item.id));
 const previousTopics = await collectPreviousTopics(currentIds);
 const videos = [];
 const commonEnv = {
+  TARGET_CHANNEL: profile.key,
+  YOUTUBE_CHANNEL_NAME: profile.channelName,
   GEMINI_API_KEY: process.env.GEMINI_API_KEY,
   GEMINI_MODEL: process.env.GEMINI_MODEL || "gemini-3.8-flash",
   GEMINI_FALLBACK_MODELS: process.env.GEMINI_FALLBACK_MODELS || "gemini-3.5-flash,gemini-2.5-flash",
-  STORY_GENRE: "islamic",
-  HORROR_VISUAL_STYLE: "3d-cinematic-animation",
-  HORROR_STRICT_VISUAL_STYLE: "true",
-  YOUTUBE_CHANNEL_NAME: process.env.YOUTUBE_CHANNEL_NAME || "3n04",
-  TARGET_CHANNEL: "3N",
+  STORY_GENRE: profile.genre,
+  HORROR_VISUAL_STYLE: profile.visualStyle,
+  HORROR_STRICT_VISUAL_STYLE: profile.strictVisualStyle,
   EPISODE_UPLOAD_MODE: "new_video",
   YOUTUBE_PUBLICATION_MODE: "manual"
 };
@@ -136,13 +138,13 @@ for (let index = 0; index < candidates.length; index++) {
   const publishAt = publishSlots[index];
   const id = "viral-" + safeId(candidate.id || candidate.sourceVideoId || String(index + 1)) + "-" + Date.now().toString(36);
   const topic = [
-    "Buat satu cerita renungan Islam original untuk channel 3N.",
+    "Buat konten original untuk channel " + profile.channelName + " dengan fokus editorial: " + profile.editorialBrief,
     "Inspirasi tren (jangan menyalin judul, naskah, struktur, atau ekspresi video sumber): " + candidate.title,
-    "Kembangkan menjadi sudut pandang, konflik, contoh kehidupan, dan penutup yang benar-benar baru.",
-    "Jangan mengulang tema, konflik, pesan, premis, atau sudut pandang dari konten terdahulu berikut: " + previousTopics.join(" | "),
-    "Fokus akurasi nilai Islam; jangan mengarang ayat, hadis, kutipan ulama, atau klaim agama. Jika tidak yakin, gunakan renungan umum tanpa atribusi."
+    "Kembangkan menjadi sudut pandang, konflik, contoh kehidupan, dan penutup yang benar-benar baru sesuai genre channel.",
+    "Jangan mengulang tema, konflik, pesan, premis, atau sudut pandang dari konten terdahulu channel ini berikut: " + previousTopics.join(" | "),
+    profile.key === "3N" ? "Fokus akurasi nilai Islam; jangan mengarang ayat, hadis, kutipan ulama, atau klaim agama. Jika tidak yakin, gunakan renungan umum tanpa atribusi." : "Untuk cerita misteri, bedakan fakta, legenda, kesaksian, dan dramatisasi. Jangan mengklaim cerita fiksi sebagai kejadian nyata."
   ].join("\n");
-  const statePath = path.join("data", "viral-shorts", id, "upload-state.json");
+  const statePath = path.join("data", "viral-shorts", profile.key, id, "upload-state.json");
   console.log("\n[viral-shorts] Produksi " + (index + 1) + "/" + candidates.length + ": " + candidate.title);
   try {
     await runNode(["scripts/generate.js"], { ...commonEnv, HORROR_TOPIC: topic });
