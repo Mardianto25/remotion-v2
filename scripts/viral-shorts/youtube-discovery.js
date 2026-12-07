@@ -46,7 +46,7 @@ function toCandidate(item, query) {
 
 async function searchYouTube(query, maxResults) {
   const searchTerm = `ytsearch${maxResults}:${query}`;
-  const { stdout } = await execFileAsync('yt-dlp', [
+  const { stdout, stderr } = await execFileAsync('yt-dlp', [
     '--dump-json',
     '--skip-download',
     '--no-warnings',
@@ -60,11 +60,13 @@ async function searchYouTube(query, maxResults) {
     env: { ...process.env, PYTHONUNBUFFERED: '1' }
   });
 
-  return stdout.split('\n')
+  const entries = stdout.split('\n')
     .filter(line => line.trim())
     .flatMap(line => {
       try { return [JSON.parse(line)]; } catch { return []; }
     });
+  const blocked = /sign in to confirm you.?re not a bot|confirm you.?re not a bot|http error 429|too many requests/i.test(stderr || '');
+  return { entries, blocked, warning: blocked ? 'YouTube meminta autentikasi atau membatasi request dari runner GitHub Actions.' : null };
 }
 
 export async function discoverYouTubeShorts({
@@ -78,12 +80,18 @@ export async function discoverYouTubeShorts({
 
   const cutoff = Date.now() - lookbackDays * 86400000;
   const found = new Map();
+  const queryWarnings = [];
+  let blockedQueries = 0;
 
   for (const query of queries) {
     console.log(`[YouTube discovery] Searching: ${query}`);
     try {
-      const entries = await searchYouTube(query, Math.min(50, Math.max(1, maxResultsPerQuery)));
-      for (const entry of entries) {
+      const result = await searchYouTube(query, Math.min(50, Math.max(1, maxResultsPerQuery)));
+      if (result.blocked) {
+        blockedQueries += 1;
+        queryWarnings.push({ query, warning: result.warning });
+      }
+      for (const entry of result.entries) {
         const candidate = toCandidate(entry, query);
         if (!candidate || Date.parse(candidate.publishedAt) < cutoff) continue;
 
@@ -94,13 +102,19 @@ export async function discoverYouTubeShorts({
         found.set(candidate.sourceVideoId, candidate);
       }
     } catch (error) {
+      const blocked = /sign in to confirm|not a bot|429|too many requests/i.test(error.message);
+      if (blocked) blockedQueries += 1;
+      queryWarnings.push({ query, warning: error.message });
       console.warn(`[YouTube discovery] Query gagal "${query}": ${error.message}`);
     }
   }
 
-  if (found.size === 0) {
-    throw new Error('Tidak ada kandidat ditemukan. Periksa koneksi GitHub Actions atau perubahan proteksi YouTube.');
-  }
-
-  return [...found.values()];
+  const candidates = [...found.values()];
+  return {
+    candidates,
+    status: candidates.length > 0 ? 'partial_or_completed' : (blockedQueries > 0 ? 'blocked' : 'no_results'),
+    blockedQueryCount: blockedQueries,
+    queryCount: queries.length,
+    warnings: queryWarnings
+  };
 }
