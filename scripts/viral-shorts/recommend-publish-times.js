@@ -85,5 +85,5 @@ catch(error) { throw new Error(`Tidak dapat membaca kandidat riset: ${error.mess
 if(!Array.isArray(candidates)) throw new Error('Format viral-candidates.json harus berupa array.');
 const schedule=buildSchedule(candidates);
 fs.mkdirSync(path.dirname(output),{recursive:true});
-fs.writeFileSync(output,JSON.stringify(schedule,null,2)+'\\n');
+fs.writeFileSync(output,JSON.stringify(schedule,null,2)+'\n');
 console.log(JSON.stringify(schedule,null,2));
