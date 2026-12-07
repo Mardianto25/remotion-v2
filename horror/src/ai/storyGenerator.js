@@ -103,10 +103,10 @@ export async function generateStory(topic, options = {}) {
   const durationMinutes = Math.max(5, Math.min(6, Number(options.durationMinutes || 6)));
   const longVideo = options.longVideo === true;
   const selectedGenre = String(options.genre || process.env.STORY_GENRE || "mystery");
-  const targetWords = longVideo ? Math.round(durationMinutes * 130) : 250;
+  const targetWords = longVideo ? Math.round(durationMinutes * 130) : 175;
   // Duration is a ceiling/guide, not a word-count quota. Never pad a useful 5–6 minute script to fill 10 minutes.
-  const minWords = longVideo ? Math.round(durationMinutes * 105) : 240;
-  const maxWords = longVideo ? Math.round(durationMinutes * 130) : 270;
+  const minWords = longVideo ? Math.round(durationMinutes * 105) : 160;
+  const maxWords = longVideo ? Math.round(durationMinutes * 130) : 190;
   const sceneCount = longVideo ? Math.max(6, Math.min(60, Math.round(durationMinutes * 2.2))) : 7;
   const selectedStyle = String(process.env.HORROR_VISUAL_STYLE || "cinematic-3d").toLowerCase();
   const visualStylePrompt = longVideo && (selectedStyle === "2d" || selectedStyle === "2d-animation") ? "premium cinematic 2D animation, semi-realistic illustrated characters, detailed linework, hand-painted environment, textured painterly shading" : selectedStyle === "3d-cinematic-animation" ? "premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environments, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality" : "high-end cinematic 3D CGI, realistic 3D characters and environments, physically based materials, detailed textures, volumetric lighting, cinematic depth, Unreal Engine quality render";
@@ -118,7 +118,7 @@ export async function generateStory(topic, options = {}) {
     "AUDIO PRODUCTION SKILL WAJIB DIIKUTI saat merancang audioCues per scene:\\n" + audioProductionSkill,
     "EDITORIAL SKILL WAJIB DITERAPKAN (gunakan sebagai pedoman kualitas cerita; jangan mengubah schema JSON produksi):\\n" + storytellingSkill,
     "Jika pedoman skill bertentangan dengan kebutuhan format produksi, pertahankan schema JSON dan aturan teknis pada prompt ini. Untuk topik informatif/perbandingan, pertahankan akurasi, asumsi transparan, dan POV imersif tanpa memaksakan twist fiksi.",
-    longVideo ? "Buat naskah video YouTube panjang genre " + selectedGenre + " untuk " + String(process.env.YOUTUBE_CHANNEL_NAME || "Ruang Cerita Indonesia") + ". Durasi " + durationMinutes + " menit adalah batas produksi (panduan " + minWords + "-" + maxWords + " kata), bukan alasan untuk menambah filler. Sesuaikan hasil dengan jenis topik: untuk mystery/horror bangun pertanyaan, petunjuk, eskalasi, dan payoff yang masuk akal; untuk drama/inspirational/islamic bangun konflik manusia, pilihan, konsekuensi, dan penutup yang terasa alami tanpa memaksakan ceramah; untuk history/education jelaskan fakta secara akurat dan menarik; untuk perbandingan/keputusan berikan kriteria, asumsi, risiko, dan kesimpulan yang bisa diterapkan. Jangan memaksakan twist, pesan moral, atau format perbandingan jika tidak sesuai topik." : "Buat naskah cerita Indonesia untuk YouTube Shorts Ruang Cerita Indonesia dengan target durasi 115-125 detik, 6-8 scene, dan 240-270 kata. Jangan kurang dari 240 kata dan jangan melebihi 270 kata.",
+    longVideo ? "Buat naskah video YouTube panjang genre " + selectedGenre + " untuk " + String(process.env.YOUTUBE_CHANNEL_NAME || "Ruang Cerita Indonesia") + ". Durasi " + durationMinutes + " menit adalah batas produksi (panduan " + minWords + "-" + maxWords + " kata), bukan alasan untuk menambah filler. Sesuaikan hasil dengan jenis topik: untuk mystery/horror bangun pertanyaan, petunjuk, eskalasi, dan payoff yang masuk akal; untuk drama/inspirational/islamic bangun konflik manusia, pilihan, konsekuensi, dan penutup yang terasa alami tanpa memaksakan ceramah; untuk history/education jelaskan fakta secara akurat dan menarik; untuk perbandingan/keputusan berikan kriteria, asumsi, risiko, dan kesimpulan yang bisa diterapkan. Jangan memaksakan twist, pesan moral, atau format perbandingan jika tidak sesuai topik." : "Buat naskah cerita Indonesia untuk YouTube Shorts Ruang Cerita Indonesia dengan target durasi 80-110 detik, 6-8 scene, dan 160-190 kata. Jangan kurang dari 160 kata dan jangan melebihi 190 kata.",
     "Prioritaskan cerita yang padat, mengalir, sinematik, dan membuat penonton ingin terus menonton. Jangan memperpanjang cerita dengan pengulangan, basa-basi, atau deskripsi suasana yang tidak menambah ketegangan.",
     longVideo ? "GAYA BAHASA WAJIB: gunakan bahasa Indonesia sehari-hari yang sederhana, sopan, hangat, dan mudah dipahami berbagai kalangan. Jangan terlalu formal, kaku, atau memakai istilah yang terdengar tinggi/rumit. Pilih kata yang biasa dipakai saat ngobrol dengan sopan, bukan bahasa gaul berlebihan. Buat kalimat pendek dan jelas, seperti sedang menjelaskan kepada teman atau keluarga. Jika terpaksa memakai istilah teknis atau keuangan, langsung jelaskan artinya dengan contoh sederhana. Hindari jargon, kalimat berbelit, istilah asing yang tidak perlu, dan gaya menggurui. Tetap jaga kesopanan, ketepatan informasi, dan kedalaman pembahasan." : "Gunakan bahasa Indonesia yang sederhana, alami, sopan, dan mudah dipahami. Hindari kalimat kaku, istilah rumit, serta bahasa gaul yang berlebihan.",
 
@@ -149,7 +149,7 @@ export async function generateStory(topic, options = {}) {
   const normalized = normalizeStory(parsed, topic, selectedGenre);
   if (!longVideo) {
     const words = normalized.narration.trim().split(/\s+/).filter(Boolean).length;
-    if (words < 240 || words > 270) throw new Error("Naskah Shorts memiliki " + words + " kata; standar wajib 240-270 kata.");
+    if (words < 160 || words > 190) throw new Error("Naskah Shorts memiliki " + words + " kata; standar wajib 160-190 kata.");
     if (normalized.scenes.length < 6 || normalized.scenes.length > 8) throw new Error("Naskah Shorts wajib memiliki 6-8 scene; ditemukan " + normalized.scenes.length + ".");
   }
   return normalized;
