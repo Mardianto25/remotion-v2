@@ -1,0 +1,870 @@
+{
+  "schemaVersion": 1,
+  "status": "pending_approval",
+  "approvalRequired": true,
+  "niche": "renungan Islam dan motivasi",
+  "days": 30,
+  "queries": [
+    "renungan Islam",
+    "motivasi Islami",
+    "kisah inspiratif Islam",
+    "ceramah singkat Islam",
+    "quotes Islami"
+  ],
+  "dateKey": "20261207",
+  "generatedAt": "2026-12-07T01:44:43.653Z",
+  "source": {
+    "platform": "YouTube Data API v3",
+    "region": "ID",
+    "publishedAfter": "2026-11-07T01:44:43.653Z",
+    "collectedVideos": 237,
+    "analyzedTopVideos": 40
+  },
+  "sourceVideos": [
+    {
+      "videoId": "GwKrkdbrD6E",
+      "title": "Bangga Indonesia#dakwah #trending #motivasi #shortvideo #fyp #shorts #viralvideo #islam #qoutes",
+      "channelTitle": "MOTIVASI KEHIDUPAN",
+      "publishedAt": "2026-12-05T01:00:14Z",
+      "duration": "PT5S",
+      "views": 1754155,
+      "likes": 1257,
+      "comments": 464,
+      "viewsPerDay": 863733,
+      "engagementRate": 0.1,
+      "url": "https://www.youtube.com/watch?v=GwKrkdbrD6E",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "_T3b3m7g72A",
+      "title": "motivasihidup#dakwahX#trending#motivasi#shortvideo# fyp#short#viralvidio#islam#quotes",
+      "channelTitle": "GOSIP TANAH AIR ",
+      "publishedAt": "2026-12-02T05:00:03Z",
+      "duration": "PT4S",
+      "views": 3596908,
+      "likes": 2765,
+      "comments": 107,
+      "viewsPerDay": 739441,
+      "engagementRate": 0.08,
+      "url": "https://www.youtube.com/watch?v=_T3b3m7g72A",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "U6SxbHXoswQ",
+      "title": "i am Muslim, Alhamdulillah Iran 😱🫀🥹 #motivation​ #eidmubarak​ #allahuakbar​ #mashallahﷺ​  #eid​",
+      "channelTitle": "Game Challenge Hub YT",
+      "publishedAt": "2026-12-02T13:43:03Z",
+      "duration": "PT14S",
+      "views": 3175493,
+      "likes": 76860,
+      "comments": 169,
+      "viewsPerDay": 705482,
+      "engagementRate": 2.43,
+      "url": "https://www.youtube.com/watch?v=U6SxbHXoswQ",
+      "matchedQuery": "quotes Islami"
+    },
+    {
+      "videoId": "kYDG-tmN-do",
+      "title": "Bangga Indonesia#dakwah#trending#motivasi#shortvideo#fyp#short#viralvidio#islam#quotes",
+      "channelTitle": "DRAMA POLITIK",
+      "publishedAt": "2026-12-01T09:03:34Z",
+      "duration": "PT5S",
+      "views": 3636477,
+      "likes": 9727,
+      "comments": 149,
+      "viewsPerDay": 638510,
+      "engagementRate": 0.27,
+      "url": "https://www.youtube.com/watch?v=kYDG-tmN-do",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "o8NuzIx_kD0",
+      "title": "Bangga Indonesia#dakwah #trending #motivasi #shortvideo #fyp #shorts #viralvideo #islam #qoutes",
+      "channelTitle": "MOTIVASI KEHIDUPAN",
+      "publishedAt": "2026-12-06T07:00:36Z",
+      "duration": "PT5S",
+      "views": 631920,
+      "likes": 345,
+      "comments": 35,
+      "viewsPerDay": 631920,
+      "engagementRate": 0.06,
+      "url": "https://www.youtube.com/watch?v=o8NuzIx_kD0",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "LSvg3oFZXfs",
+      "title": "Bangga Indonesia#dakwah #trending #motivasi #shortvideo #fyp #shorts #viralvideo #islam #qoutes",
+      "channelTitle": "MOTIVASI KEHIDUPAN",
+      "publishedAt": "2026-12-03T05:00:37Z",
+      "duration": "PT5S",
+      "views": 1546964,
+      "likes": 1034,
+      "comments": 267,
+      "viewsPerDay": 400357,
+      "engagementRate": 0.08,
+      "url": "https://www.youtube.com/watch?v=LSvg3oFZXfs",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "brKYfagEAjQ",
+      "title": "Semoga bermanfaat#dakwah#trending#motivasi#shortvidio#fyp#short#viralvidio#islam#quotes",
+      "channelTitle": "Clarissa Mustika",
+      "publishedAt": "2026-12-05T05:00:29Z",
+      "duration": "PT6S",
+      "views": 676484,
+      "likes": 854,
+      "comments": 6,
+      "viewsPerDay": 362909,
+      "engagementRate": 0.13,
+      "url": "https://www.youtube.com/watch?v=brKYfagEAjQ",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "UI9iRfu1eYc",
+      "title": "total usia para nabi #dakwah #motivasiislam #renungan #shortindonesia",
+      "channelTitle": "Balad Kuring",
+      "publishedAt": "2026-12-05T12:07:31Z",
+      "duration": "PT5S",
+      "views": 560536,
+      "likes": 2029,
+      "comments": 102,
+      "viewsPerDay": 357597,
+      "engagementRate": 0.38,
+      "url": "https://www.youtube.com/watch?v=UI9iRfu1eYc",
+      "matchedQuery": "renungan Islam"
+    },
+    {
+      "videoId": "NHdiw_85ltk",
+      "title": "Semoga bermanfaat#dakwah#trending#motivasi#shortvideo#fyp#short#viralvidio#islam#quotes",
+      "channelTitle": "apel news",
+      "publishedAt": "2026-12-04T01:00:03Z",
+      "duration": "PT6S",
+      "views": 1051438,
+      "likes": 879,
+      "comments": 905,
+      "viewsPerDay": 346892,
+      "engagementRate": 0.17,
+      "url": "https://www.youtube.com/watch?v=NHdiw_85ltk",
+      "matchedQuery": "quotes Islami"
+    },
+    {
+      "videoId": "r8yOowU3dmw",
+      "title": "Semogabermanfaat#dakwah#trending #motivasi#shortvidio#fyp#sh ort#viralvidio#islam#quotes",
+      "channelTitle": "Rizkia News",
+      "publishedAt": "2026-12-04T12:13:52Z",
+      "duration": "PT7S",
+      "views": 878335,
+      "likes": 713,
+      "comments": 5,
+      "viewsPerDay": 342685,
+      "engagementRate": 0.08,
+      "url": "https://www.youtube.com/watch?v=r8yOowU3dmw",
+      "matchedQuery": "quotes Islami"
+    },
+    {
+      "videoId": "9wbk4RJuUOw",
+      "title": "Semoga bermanfaat#dakwah#trending#motivasi#shortvideo#fyp#short#viralvidio#islam#quotes",
+      "channelTitle": "apel news",
+      "publishedAt": "2026-12-05T11:00:38Z",
+      "duration": "PT6S",
+      "views": 543774,
+      "likes": 302,
+      "comments": 53,
+      "viewsPerDay": 336920,
+      "engagementRate": 0.07,
+      "url": "https://www.youtube.com/watch?v=9wbk4RJuUOw",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "H5tvl6LfJX8",
+      "title": "Choose Your Friends Carefully! 👥🥀 #allah #islam #friends #viral @BloomByIslam",
+      "channelTitle": "Bloom By Islam ☆",
+      "publishedAt": "2026-11-29T15:58:00Z",
+      "duration": "PT10S",
+      "views": 2254767,
+      "likes": 5049,
+      "comments": 22,
+      "viewsPerDay": 304392,
+      "engagementRate": 0.22,
+      "url": "https://www.youtube.com/watch?v=H5tvl6LfJX8",
+      "matchedQuery": "quotes Islami"
+    },
+    {
+      "videoId": "lHZcMNI3PkI",
+      "title": "Semoga bermanfaat #dakwah #trending #motivasi #shortvideo #fyp #shorts #viralvidio #islam #quotes",
+      "channelTitle": "Riska news",
+      "publishedAt": "2026-12-04T08:00:34Z",
+      "duration": "PT5S",
+      "views": 820227,
+      "likes": 803,
+      "comments": 1063,
+      "viewsPerDay": 299462,
+      "engagementRate": 0.23,
+      "url": "https://www.youtube.com/watch?v=lHZcMNI3PkI",
+      "matchedQuery": "quotes Islami"
+    },
+    {
+      "videoId": "IeKvuZB2vrg",
+      "title": "motivasihidup#dakwahX#trending#motivasi#shortvideo# fyp#short#viralvidio#islam#quotes",
+      "channelTitle": "GOSIP TANAH AIR ",
+      "publishedAt": "2026-12-04T20:00:08Z",
+      "duration": "PT4S",
+      "views": 641094,
+      "likes": 711,
+      "comments": 12,
+      "viewsPerDay": 286292,
+      "engagementRate": 0.11,
+      "url": "https://www.youtube.com/watch?v=IeKvuZB2vrg",
+      "matchedQuery": "quotes Islami"
+    },
+    {
+      "videoId": "UJ6S5Bw7l0A",
+      "title": "Semoga bermanfaat #dakwah #trending #motivasi #shortvidio #fyp #short #viralvidio #islam #quotes",
+      "channelTitle": "Ciara News",
+      "publishedAt": "2026-12-02T09:45:17Z",
+      "duration": "PT6S",
+      "views": 1307643,
+      "likes": 1652,
+      "comments": 501,
+      "viewsPerDay": 280232,
+      "engagementRate": 0.16,
+      "url": "https://www.youtube.com/watch?v=UJ6S5Bw7l0A",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "yfOKWKYLhNA",
+      "title": "Bangga Indonesia#dakwah #trending #motivasi #shortvideo #fyp #shorts #viralvideo #islam #qoutes",
+      "channelTitle": "MOTIVASI KEHIDUPAN",
+      "publishedAt": "2026-11-30T05:00:33Z",
+      "duration": "PT5S",
+      "views": 1881798,
+      "likes": 1394,
+      "comments": 349,
+      "viewsPerDay": 274154,
+      "engagementRate": 0.09,
+      "url": "https://www.youtube.com/watch?v=yfOKWKYLhNA",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "m4QTVSy1Q28",
+      "title": "Ingat Ya Guys Inilah Rumah Abadi Kita #dakwah #motivasiislami #renungan #shortindonesia",
+      "channelTitle": "Catatan Harian",
+      "publishedAt": "2026-12-05T03:00:09Z",
+      "duration": "PT6S",
+      "views": 455566,
+      "likes": 2269,
+      "comments": 28,
+      "viewsPerDay": 233909,
+      "engagementRate": 0.5,
+      "url": "https://www.youtube.com/watch?v=m4QTVSy1Q28",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "5Qq7KBtfbJA",
+      "title": "Semoga bermanfaat#dakwahX#trending#motivasi#shortvideo#fyp#short#viralvidio#islam#quotes",
+      "channelTitle": "Sus News",
+      "publishedAt": "2026-12-03T00:00:22Z",
+      "duration": "PT6S",
+      "views": 834797,
+      "likes": 711,
+      "comments": 315,
+      "viewsPerDay": 204985,
+      "engagementRate": 0.12,
+      "url": "https://www.youtube.com/watch?v=5Qq7KBtfbJA",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "K1nwE8GT4zk",
+      "title": "Semogabermanfaat#dakwah#trending #motivasi#shortvidio#fyp#sh ort#viralvidio#islam#quotes",
+      "channelTitle": "Rizkia News",
+      "publishedAt": "2026-12-01T23:27:44Z",
+      "duration": "PT7S",
+      "views": 1040310,
+      "likes": 1074,
+      "comments": 84,
+      "viewsPerDay": 204177,
+      "engagementRate": 0.11,
+      "url": "https://www.youtube.com/watch?v=K1nwE8GT4zk",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "UisHANztXvk",
+      "title": "Semogabermanfaat#dakwah#trending #motivasi#shortvidio#fyp#sh ort#viralvidio#islam#quotes",
+      "channelTitle": "Rizkia News",
+      "publishedAt": "2026-11-30T08:55:21Z",
+      "duration": "PT7S",
+      "views": 1253258,
+      "likes": 1417,
+      "comments": 78,
+      "viewsPerDay": 187027,
+      "engagementRate": 0.12,
+      "url": "https://www.youtube.com/watch?v=UisHANztXvk",
+      "matchedQuery": "quotes Islami"
+    },
+    {
+      "videoId": "NslmMjas_aw",
+      "title": "Semoga bermanfaat‼️#motivasi #hardgumay#ramalan #quranquotes #feedshorts#viralvideo #fypシ",
+      "channelTitle": "Vivi Amalia",
+      "publishedAt": "2026-12-04T09:40:11Z",
+      "duration": "PT6S",
+      "views": 490603,
+      "likes": 962,
+      "comments": 171,
+      "viewsPerDay": 183759,
+      "engagementRate": 0.23,
+      "url": "https://www.youtube.com/watch?v=NslmMjas_aw",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "KtS-llPr7_Y",
+      "title": "Semoga bermanfaat#dakwahX#trending#motivasi#shortvideo#fyp#short#viralvidio#islam#quotes",
+      "channelTitle": "POWER NEW",
+      "publishedAt": "2026-12-04T02:00:08Z",
+      "duration": "PT6S",
+      "views": 546062,
+      "likes": 598,
+      "comments": 317,
+      "viewsPerDay": 182672,
+      "engagementRate": 0.17,
+      "url": "https://www.youtube.com/watch?v=KtS-llPr7_Y",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "rblGwoBqL-E",
+      "title": "semoga bermanfaat#dakwah#trending#motivasi#fyp#short#viralvideo#islam#quotes",
+      "channelTitle": "Abdul",
+      "publishedAt": "2026-11-28T07:00:26Z",
+      "duration": "PT6S",
+      "views": 1544848,
+      "likes": 1154,
+      "comments": 44,
+      "viewsPerDay": 175936,
+      "engagementRate": 0.08,
+      "url": "https://www.youtube.com/watch?v=rblGwoBqL-E",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "ucM6Czu1oPo",
+      "title": "Semoga bermanfaat#dakwah#trending#motivasi#shortvideo#fyp#short#viralvidio#islam#quotes",
+      "channelTitle": "apel news",
+      "publishedAt": "2026-12-03T09:00:09Z",
+      "duration": "PT6S",
+      "views": 634280,
+      "likes": 624,
+      "comments": 67,
+      "viewsPerDay": 171537,
+      "engagementRate": 0.11,
+      "url": "https://www.youtube.com/watch?v=ucM6Czu1oPo",
+      "matchedQuery": "quotes Islami"
+    },
+    {
+      "videoId": "87GV1JN2o5E",
+      "title": "motivasihidup#dakwahX#trending#motivasi#shortvideo# fyp#short#viralvidio#islam#quotes",
+      "channelTitle": "GOSIP TANAH AIR ",
+      "publishedAt": "2026-11-30T23:00:05Z",
+      "duration": "PT4S",
+      "views": 1019728,
+      "likes": 2058,
+      "comments": 213,
+      "viewsPerDay": 166777,
+      "engagementRate": 0.22,
+      "url": "https://www.youtube.com/watch?v=87GV1JN2o5E",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "cBAQK7P09i8",
+      "title": "Kisah Inspiratif | Bukti Bahwa Ketika Kita Bersyukur dan Tidak Mengeluh, Rezeki kita Akan Bertambah",
+      "channelTitle": "Jejak Pemuda Kampung",
+      "publishedAt": "2026-12-05T11:00:28Z",
+      "duration": "PT2M59S",
+      "views": 265627,
+      "likes": 2755,
+      "comments": 41,
+      "viewsPerDay": 164570,
+      "engagementRate": 1.05,
+      "url": "https://www.youtube.com/watch?v=cBAQK7P09i8",
+      "matchedQuery": "kisah inspiratif Islam"
+    },
+    {
+      "videoId": "YFTZlQiIABc",
+      "title": "Ini Baru Jawaban Yang Perfect Ya Guys #dakwah #motivasiislami #renungan #shortindonesia",
+      "channelTitle": "Catatan Harian",
+      "publishedAt": "2026-12-01T03:00:30Z",
+      "duration": "PT6S",
+      "views": 957326,
+      "likes": 4349,
+      "comments": 324,
+      "viewsPerDay": 160966,
+      "engagementRate": 0.49,
+      "url": "https://www.youtube.com/watch?v=YFTZlQiIABc",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "uwyJcrU9Lik",
+      "title": "Semoga bermanfaat#dakwah#trending#motivasi#shortvidio#fyp#short#viralvidio#islam#quotes",
+      "channelTitle": "Putri Cantika",
+      "publishedAt": "2026-12-04T00:30:00Z",
+      "duration": "PT7S",
+      "views": 491083,
+      "likes": 305,
+      "comments": 0,
+      "viewsPerDay": 160911,
+      "engagementRate": 0.06,
+      "url": "https://www.youtube.com/watch?v=uwyJcrU9Lik",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "JNhlFL5AJbE",
+      "title": "semoga bermanfaat#dakwah#trending#motivasi#fyp#short#viralvideo#islam#quotes",
+      "channelTitle": "Cak Burrr",
+      "publishedAt": "2026-11-30T00:00:28Z",
+      "duration": "PT6S",
+      "views": 1026090,
+      "likes": 729,
+      "comments": 102,
+      "viewsPerDay": 145084,
+      "engagementRate": 0.08,
+      "url": "https://www.youtube.com/watch?v=JNhlFL5AJbE",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "PxwVBHVFuLI",
+      "title": "Is it haram #muslim #desi #islam #islamic #islamicquotes #islamicquote #islamicpost",
+      "channelTitle": "Browniesaadi",
+      "publishedAt": "2026-11-26T17:09:36Z",
+      "duration": "PT15S",
+      "views": 1458591,
+      "likes": 12921,
+      "comments": 1538,
+      "viewsPerDay": 140822,
+      "engagementRate": 0.99,
+      "url": "https://www.youtube.com/watch?v=PxwVBHVFuLI",
+      "matchedQuery": "quotes Islami"
+    },
+    {
+      "videoId": "Yyi72d1pzqg",
+      "title": "Setidaknya Shalat Ya Guys Jangan Tidak Shalat #dakwah #motivasiislami #renungan #shortindonesia",
+      "channelTitle": "Catatan Harian",
+      "publishedAt": "2026-12-06T03:00:01Z",
+      "duration": "PT5S",
+      "views": 139570,
+      "likes": 824,
+      "comments": 17,
+      "viewsPerDay": 139570,
+      "engagementRate": 0.6,
+      "url": "https://www.youtube.com/watch?v=Yyi72d1pzqg",
+      "matchedQuery": "renungan Islam"
+    },
+    {
+      "videoId": "fh8o-Bm83go",
+      "title": "Jika Ada Tanda Ini Maka Waspada Ya Guys #dakwah #motivasiislami #renungan #shortindonesia",
+      "channelTitle": "Catatan Harian",
+      "publishedAt": "2026-11-29T07:00:16Z",
+      "duration": "PT6S",
+      "views": 1064331,
+      "likes": 2703,
+      "comments": 119,
+      "viewsPerDay": 136788,
+      "engagementRate": 0.27,
+      "url": "https://www.youtube.com/watch?v=fh8o-Bm83go",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "gmoeLJ1NuqA",
+      "title": "Kebaikan sepiring nasi goreng #islam #motivasi #selfreminder #viralshorts",
+      "channelTitle": "bekal akhirat",
+      "publishedAt": "2026-11-13T05:09:05Z",
+      "duration": "PT1M31S",
+      "views": 3028909,
+      "likes": 23353,
+      "comments": 351,
+      "viewsPerDay": 126955,
+      "engagementRate": 0.78,
+      "url": "https://www.youtube.com/watch?v=gmoeLJ1NuqA",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "d5O4ppRLxas",
+      "title": "Qs. Arrahman ayat 1-6.. #kajianislam #ceramah #quotes #motivasi",
+      "channelTitle": "Dezaky Family",
+      "publishedAt": "2026-11-30T02:45:43Z",
+      "duration": "PT21S",
+      "views": 879671,
+      "likes": 8174,
+      "comments": 24,
+      "viewsPerDay": 126432,
+      "engagementRate": 0.93,
+      "url": "https://www.youtube.com/watch?v=d5O4ppRLxas",
+      "matchedQuery": "quotes Islami"
+    },
+    {
+      "videoId": "K_U7ZVWuQxw",
+      "title": "Semoga bermanfaat#dakwahX#trending#motivasi#shortvideo#fyp#short#viralvidio#islam#quotes",
+      "channelTitle": "Sus News",
+      "publishedAt": "2026-12-04T05:00:33Z",
+      "duration": "PT6S",
+      "views": 320519,
+      "likes": 240,
+      "comments": 13,
+      "viewsPerDay": 111913,
+      "engagementRate": 0.08,
+      "url": "https://www.youtube.com/watch?v=K_U7ZVWuQxw",
+      "matchedQuery": "quotes Islami"
+    },
+    {
+      "videoId": "Y7Z2s2OQ0P8",
+      "title": "asagfiruloh semoga di jauhkan dari siksa kubur. #pengingatdiri #sad #renunganislam #siksakubur",
+      "channelTitle": "Lentera Hati Islami",
+      "publishedAt": "2026-11-08T10:05:22Z",
+      "duration": "PT16S",
+      "views": 3134894,
+      "likes": 5629,
+      "comments": 306,
+      "viewsPerDay": 109411,
+      "engagementRate": 0.19,
+      "url": "https://www.youtube.com/watch?v=Y7Z2s2OQ0P8",
+      "matchedQuery": "renungan Islam"
+    },
+    {
+      "videoId": "T-S5ltuua70",
+      "title": "Semogabermanfaat#dakwah#trending #motivasi#shortvidio#fyp#sh ort#viralvidio#islam#quotes",
+      "channelTitle": "Rizkia News",
+      "publishedAt": "2026-11-29T13:08:23Z",
+      "duration": "PT7S",
+      "views": 819789,
+      "likes": 953,
+      "comments": 35,
+      "viewsPerDay": 108939,
+      "engagementRate": 0.12,
+      "url": "https://www.youtube.com/watch?v=T-S5ltuua70",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "wnMZKZkkUjo",
+      "title": "KUBUR TANPA NAMA⁉️ #kisahinspirasiid #CeritaHaru #Islami #Hikmah #Doa #Pemakaman #Viral #shorts",
+      "channelTitle": "KISAH INSPIRASI ID",
+      "publishedAt": "2026-12-01T12:23:25Z",
+      "duration": "PT1M1S",
+      "views": 577619,
+      "likes": 5603,
+      "comments": 3,
+      "viewsPerDay": 103954,
+      "engagementRate": 0.97,
+      "url": "https://www.youtube.com/watch?v=wnMZKZkkUjo",
+      "matchedQuery": "quotes Islami"
+    },
+    {
+      "videoId": "CZZPHEbJ9JE",
+      "title": "cahaya islam #fishing #motivasi #update #stitch #duet #motivation #motivasihidup #quotes #storytime",
+      "channelTitle": "@Budakbengal455",
+      "publishedAt": "2026-12-01T06:52:49Z",
+      "duration": "PT2M21S",
+      "views": 575573,
+      "likes": 12407,
+      "comments": 376,
+      "viewsPerDay": 99476,
+      "engagementRate": 2.22,
+      "url": "https://www.youtube.com/watch?v=CZZPHEbJ9JE",
+      "matchedQuery": "quotes Islami"
+    },
+    {
+      "videoId": "oj5llJYRA5Y",
+      "title": "Semoga bermanfaat#dakwah#trending#motivasi#shortvidio#fyp#short#viralvidio#islam#quotes",
+      "channelTitle": "Putri Cantika",
+      "publishedAt": "2026-11-30T00:30:38Z",
+      "duration": "PT7S",
+      "views": 692837,
+      "likes": 350,
+      "comments": 19,
+      "viewsPerDay": 98254,
+      "engagementRate": 0.05,
+      "url": "https://www.youtube.com/watch?v=oj5llJYRA5Y",
+      "matchedQuery": "motivasi Islami"
+    }
+  ],
+  "strategy": {
+    "executiveSummary": "Analisis terhadap 40 video teratas pada niche renungan Islam dan motivasi menunjukkan dominasi format YouTube Shorts (durasi 4-15 detik) dengan volume tayang per hari (ViewsPerDay) yang tinggi. Namun, video dengan judul generik berbasis tagar berulang cenderung memiliki engagement rate sangat rendah (di bawah 0,2%). Sebaliknya, video yang menyajikan tema spesifik seperti pengingat kematian/alam kubur, kisah kebaikan sederhana, adab berteman, dan trivia kenabian berhasil mencatatkan engagement rate yang jauh lebih sehat (0,5% hingga 2,4%). Untuk channel faceless, peluang terbesar terletak pada narasi audio visual yang menggugah emosi (empati, refleksi diri, dan rasa takut akan akhirat) dengan hook visual berbasis teks dan footage atmosferik tanpa wajah.",
+    "dataLimitations": [
+      "Data hanya mencakup 40 video dari kueri penelusuran tertentu dalam jendela 30 hari, bukan cerminan menyeluruh ekosistem YouTube.",
+      "Metrik internal seperti Audience Retention, CTR, dan Traffic Source tidak tersedia dalam data publik.",
+      "Tidak dapat dipastikan apakah video kompetitor berformat faceless murni karena metadata hanya menyediakan teks, durasi, dan statistik publik.",
+      "Metrik ViewsPerDay merupakan hasil bagi total views dengan umur video sejak terbit, bukan kecepatan penayangan real-time saat ini."
+    ],
+    "winningPatterns": {
+      "themes": [
+        "Pengingat kematian, alam kubur, dan kehidupan abadi setelah duniawi.",
+        "Kisah keajaiban bersyukur, sedekah tersembunyi, dan balasan rezeki.",
+        "Teguran halus terkait kewajiban ibadah harian seperti shalat.",
+        "Trivia sejarah Islam dan perbandingan umur para nabi.",
+        "Peringatan selektif dalam memilih teman dan pengaruh lingkungan."
+      ],
+      "titlePatterns": [
+        "Peringatan persuasif informal menggunakan sapaan akrab (contoh: 'Ingat Ya Guys Inilah...', 'Jika Ada Tanda Ini Maka Waspada...').",
+        "Format studi kasus moral naratif (contoh: 'Kisah Inspiratif | Bukti Bahwa Ketika Kita...', 'Kebaikan sepiring...').",
+        "Fakta dan angka ringkas (contoh: 'total usia para nabi...')."
+      ],
+      "thumbnailPatterns": [
+        "Berdasarkan topik yang bekerja baik, visual diduga kuat menggunakan kontras gelap-terang (tema makam/akhirat) atau ilustrasi situasi kehidupan sehari-hari.",
+        "Teks thumbnail singkat yang berfungsi sebagai pelengkap rasa ingin tahu, bukan sekadar menyalin judul video."
+      ],
+      "emotionalTriggers": [
+        "Khauf (rasa takut dan cemas akan pertanggungjawaban akhirat dan siksa kubur).",
+        "Harapan dan kelegaan hati (rahasia rezeki bertambah melalui rasa syukur).",
+        "Rasa bersalah konstruktif (muhasabah atas kelalaian shalat dan salah pergaulan).",
+        "Rasa ingin tahu intelektual (pengetahuan usia nabi dan hikmah di baliknya)."
+      ],
+      "formatObservations": [
+        "Shorts ultra-singkat (4-7 detik) mengumpulkan view harian tinggi namun minim interaksi mendalam jika kontennya miskin konteks.",
+        "Durasi 1 hingga 3 menit (seperti pada kisah inspiratif) mampu mempertahankan keterlibatan penonton lebih tinggi dengan komentar substantif."
+      ]
+    },
+    "topVideoAnalysis": [
+      {
+        "videoId": "cBAQK7P09i8",
+        "whyItMayWork": "Membahas hukum sebab-akibat spiritual antara bersyukur dan rezeki dengan format narasi kisah berdurasi 2 menit 59 detik, menghasilkan engagement rate sehat (1,05%).",
+        "titleMechanic": "Pernyataan tesis yang jelas ('Kisah Inspiratif | Bukti Bahwa...') yang langsung menjanjikan bukti nyata dan resolusi moral.",
+        "thumbnailHypothesis": "Kemungkinan menampilkan ilustrasi kesederhanaan hidup di desa atau tipografi kontras tentang pertambahan rezeki.",
+        "caveat": "Data tidak menyertakan visual thumbnail asli; keberhasilan retensi durasi 3 menit tidak dapat dipastikan tanpa grafik retensi."
+      },
+      {
+        "videoId": "m4QTVSy1Q28",
+        "whyItMayWork": "Memanfaatkan pengingat kematian (memento mori Islami) yang memicu perenungan seketika dalam format sangat padat, menghasilkan rasio like dan komentar di atas rata-rata video serupa.",
+        "titleMechanic": "Gaya bertutur langsung dengan pengingat ramah ('Ingat Ya Guys Inilah Rumah Abadi Kita') yang mereduksi kesan menggurui.",
+        "thumbnailHypothesis": "Tampilan visual liang lahat atau nisan dengan teks pelengkap bernada peringatan.",
+        "caveat": "Durasi 6 detik sangat rentan auto-loop di Shorts feed, yang bisa mendistorsi impresi views tanpa menjamin pemirsa menyimak pesan secara utuh."
+      },
+      {
+        "videoId": "gmoeLJ1NuqA",
+        "whyItMayWork": "Mengambil metafora benda konkret yang membumi ('sepiring nasi goreng') untuk membicarakan nilai sedekah/kebaikan, meraih engagement 0,78% pada durasi 1 menit 31 detik.",
+        "titleMechanic": "Objek sederhana bernilai emosional tinggi yang membangkitkan empati instan.",
+        "thumbnailHypothesis": "Fokus pada makanan sederhana dengan tone visual hangat atau sinematik melankolis.",
+        "caveat": "Kisah nyata berpotensi memerlukan verifikasi fakta agar tidak memicu misinformasi naratif."
+      },
+      {
+        "videoId": "UI9iRfu1eYc",
+        "whyItMayWork": "Menyajikan data komparatif yang memicu rasa penasaran historis tanpa debat teologis rumit, mendorong interaksi penonton di kolom komentar.",
+        "titleMechanic": "Langsung ke inti informasi ('total usia para nabi') tanpa basa-basi clickbait.",
+        "thumbnailHypothesis": "Teks angka atau daftar nama nabi dengan visual gurun atau kaligrafi bernuansa sejarah.",
+        "caveat": "Riwayat umur sebagian nabi memiliki perbedaan pendapat di kalangan ulama sehingga memerlukan rujukan literatur yang hati-hati."
+      }
+    ],
+    "ideas": [
+      {
+        "id": "idea-01",
+        "workingTitle": "Malam Pertama di Alam Barzakh: Apa yang Terjadi Saat Pelayat Pulang?",
+        "premise": "Renungan faceless tentang kesendirian manusia di alam kubur setelah langkah kaki orang terdekat menjauh, diiringi audio narasi tenang dan visual B-roll makam temaram berlisensi bebas.",
+        "uniqueAngle": "Menyorot momen psikologis hening ketika pujian dan jabatan duniawi resmi tidak bernilai lagi di bawah tanah.",
+        "openingHook": "Tujuh langkah pelayat meninggalkan makammu, saat itulah pertanyaan sesungguhnya dimulai.",
+        "storyBeats": [
+          "Gambaran langkah kaki yang menjauh dan tanah yang ditutup rapat.",
+          "Runtuhnya keterikatan pada harta, pakaian mewah, dan validasi manusia.",
+          "Hadirnya amal ibadah sebagai satu-satunya pendamping yang tersisa.",
+          "Panggilan muhasabah: apa bekal yang disiapkan sebelum hari itu tiba?"
+        ],
+        "titleOptions": [
+          "Malam Pertama di Alam Barzakh: Saat Langkah Pelayat Menjauh",
+          "Ketika Tanah Ditutup Rapat, Siapa yang Menemanimu?",
+          "Renungan Kubur: Apa yang Tersisa Saat Dunia Meninggalkanmu?",
+          "Di Balik Liang Lahat: Hari Ketika Gelar dan Hartamu Tak Berguna",
+          "Detik-Detik Sendirian di Bawah Tanah yang Pasti Kita Hadapi"
+        ],
+        "thumbnailConcept": "Visual siluet liang lahat dari sudut pandang dalam tanah menghadap cahaya luar yang mulai tertutup, tanpa menampakkan wajah manusia.",
+        "thumbnailText": "Saat Semua Pergi",
+        "emotionalTrigger": "Khauf (rasa gentar dan kesadaran mendalam akan kematian)",
+        "whyItFits": "Tema kubur terbukti menghasilkan interaksi stabil pada dataset (seperti pada m4QTVSy1Q28 dan Y7Z2s2OQ0P8) dan sangat adaptif untuk produksi faceless.",
+        "sourceVideoIds": [
+          "m4QTVSy1Q28",
+          "Y7Z2s2OQ0P8"
+        ]
+      },
+      {
+        "id": "idea-02",
+        "workingTitle": "Keajaiban Uang Sepuluh Ribu Terakhir: Kisah Ikhlas yang Dibalas Tunai",
+        "premise": "Narasi kisah inspiratif tentang seseorang yang mendahulukan kebutuhan orang lain menggunakan uang terakhir di dompetnya, diikuti pembuktian janji Allah tentang kelipatan rezeki.",
+        "uniqueAngle": "Fokus pada dinamika perang batin antara rasa cemas kehabisan uang dengan dorongan keyakinan iman kepada Sang Pemberi Rezeki. (Catatan: Narasi diadaptasi dari hikmah umum; wajib verifikasi fakta atau dinyatakan sebagai kisah hikmah fiktif perumpamaan).",
+        "openingHook": "Tanganmu gemetar saat memberi, tapi langit mencatat setiap rupiah yang kamu relakan.",
+        "storyBeats": [
+          "Dilema memegang uang terakhir di situasi mendesak.",
+          "Pertemuan dengan sosok yang jauh lebih membutuhkan.",
+          "Keputusan melepas keraguan demi mencari ridha Ilahi.",
+          "Datangnya jalan keluar rezeki dari arah tak terduga sebagai refleksi QS At-Talaq."
+        ],
+        "titleOptions": [
+          "Uang Terakhir di Dompet: Bukti Nyata Janji Rezeki Tak Terduga",
+          "Ikhlas Melepas yang Terakhir, Lihat Bagaimana Allah Membalasnya",
+          "Kisah Sedekah Paling Berat yang Mengubah Takdir Kesulitan",
+          "Bukan Soal Jumlahnya: Rahasia Sedekah di Saat Paling Sempit",
+          "Ketika Kamu Takut Miskin, Di Situlah Imanmu Diuji"
+        ],
+        "thumbnailConcept": "Tangan memegang selembar uang lusuh di atas meja kayu usang dengan pencahayaan sinematik temaram.",
+        "thumbnailText": "Uang Terakhir Disedekahkan",
+        "emotionalTrigger": "Harapan, kelegaan spiritual, dan penguatan tawakal",
+        "whyItFits": "Menjawab tingginya minat pemirsa terhadap hikmah rezeki dan kebaikan nyata seperti pada video cBAQK7P09i8 dan gmoeLJ1NuqA.",
+        "sourceVideoIds": [
+          "cBAQK7P09i8",
+          "gmoeLJ1NuqA"
+        ]
+      },
+      {
+        "id": "idea-03",
+        "workingTitle": "Banding Usia Umat Akhir Zaman vs Generasi Terdahulu: Kenapa Waktu Kita Begitu Singkat?",
+        "premise": "Eksplorasi data historis Islam mengenai rata-rata umur nabi terdahulu dibanding umur umat Nabi Muhammad SAW (60-70 tahun), serta keistimewaan amal pelipat ganda pahala.",
+        "uniqueAngle": "Menghubungkan fakta usia singkat dengan kompensasi spiritual istimewa seperti Lailatul Qadar dan shalat berjamaah. (Wajib verifikasi hadits mengenai batasan umur 60-70 tahun).",
+        "openingHook": "Umat nabi terdahulu hidup ratusan tahun. Lalu bagaimana kita bisa mengejar pahala mereka dengan jatah 60 tahun?",
+        "storyBeats": [
+          "Pemaparan fakta ringkas usia nabi-nabi terdahulu berdasarkan riwayat terpercaya.",
+          "Kenyataan singkatnya rentang usia umat akhir zaman.",
+          "Hikmah di balik usia pendek: perlindungan dari beban dosa berkepanjangan.",
+          "Peluang amalan pelipat ganda pahala yang hanya diberikan pada umat ini."
+        ],
+        "titleOptions": [
+          "Usia Kita Hanya 60 Tahun: Bagaimana Mengejar Pahala Umat Terdahulu?",
+          "Fakta Umur Para Nabi vs Kita: Mengapa Umur Kita Lebih Singkat?",
+          "Rahasia Umur Pendek Umat Akhir Zaman yang Jarang Disadari",
+          "Hanya Punya Waktu Singkat di Dunia: Berapa Banyak Bekal yang Siap?",
+          "Bukan Angka Umurnya, Tapi Berkah di Dalam Setiap Detiknya"
+        ],
+        "thumbnailConcept": "Grafik infografis minimalis membandingkan siluet jam pasir besar kuno dengan jam pasir kecil modern di atas latar gurun pasir gelap.",
+        "thumbnailText": "Jatah Usia Kita",
+        "emotionalTrigger": "Urgensi waktu, introspeksi diri terhadap pemborosan usia",
+        "whyItFits": "Melanjutkan pola ketertarikan penonton pada fakta kenabian seperti pada video UI9iRfu1eYc namun dengan kedalaman muhasabah.",
+        "sourceVideoIds": [
+          "UI9iRfu1eYc"
+        ]
+      },
+      {
+        "id": "idea-04",
+        "workingTitle": "Bukan Menolak Adzan, Tapi Menunda Sujud: Bahaya Diam-Diam Menunda Shalat",
+        "premise": "Teguran reflektif ramah tentang jebakan 'lima menit lagi' saat adzan berkumandang, dampaknya pada kegelisahan batin, serta ancaman kelalaian waktu shalat.",
+        "uniqueAngle": "Membongkar alasan psikologis pekerjaan yang terasa tidak pernah selesai saat waktu shalat sengaja diabaikan.",
+        "openingHook": "Pernahkah kamu merasa harimu sangat sempit, padahal semua tugas selesai tepat waktu?",
+        "storyBeats": [
+          "Momen ketika panggilan adzan bersaing dengan notifikasi layar ponsel atau deadline.",
+          "Ilusi 'menyelesaikan pekerjaan dulu' yang justru menghilangkan keberkahan fokus.",
+          "Penjelasan mengenai makna shalat di awal waktu sebagai bukti prioritas penghambaan.",
+          "Ajakan praktis untuk segera berwudhu tanpa menunggu sisa waktu habis."
+        ],
+        "titleOptions": [
+          "Jangan Biasakan Nanti: Apa yang Hilang Saat Kamu Menunda Shalat?",
+          "Kenapa Hidup Terasa Gelisah? Cek Kembali Caramu Memperlakukan Shalat",
+          "Panggilan Allah Diabaikan, Pantas Urusan Duniamu Berantakan",
+          "Menunda Sujud, Menunda Datangnya Pertolongan Allah",
+          "Hati-Hati, Shalat yang Dilalaikan Menjadi Saksi Berat di Akhirat"
+        ],
+        "thumbnailConcept": "Visual jam dinding analog klasik berdampingan dengan sajadah yang terbentang sunyi, bernuansa sinematik lembut.",
+        "thumbnailText": "Jangan Tunda Sujud",
+        "emotionalTrigger": "Rasa bersalah konstruktif dan dorongan memperbaiki disiplin ibadah",
+        "whyItFits": "Konten bertema shalat terbukti memicu perhatian penonton dengan engagement stabil pada data (seperti Yyi72d1pzqg).",
+        "sourceVideoIds": [
+          "Yyi72d1pzqg",
+          "fh8o-Bm83go"
+        ]
+      },
+      {
+        "id": "idea-05",
+        "workingTitle": "Tanda Teman yang Diam-Diam Menjauhkanmu dari Surga",
+        "premise": "Panduan renungan memilih lingkaran pertemanan berdasarkan hadits perumpamaan penjual minyak wangi dan pandai besi, dikemas untuk penonton muda Muslim.",
+        "uniqueAngle": "Bukan mengkritik keburukan orang lain, melainkan mengevaluasi apakah pertemanan saat ini membuat kita lebih mudah berbuat maksiat atau justru istiqomah.",
+        "openingHook": "Teman yang paling berbahaya bukanlah musuh terang-terangan, melainkan sahabat yang membuatmu menertawakan dosa.",
+        "storyBeats": [
+          "Kenyataan bahwa watak dan kebiasaan manusia menular secara tak kasat mata.",
+          "Tiga ciri sirkel pertemanan yang membuat hati mengeras dan malas beribadah.",
+          "Kriteria sahabat sejati: yang mengingatkan ketika salah, bukan yang menutupi kesalahan.",
+          "Langkah bijak menyaring lingkungan pergaulan tanpa harus memutuskan silaturahmi."
+        ],
+        "titleOptions": [
+          "3 Tanda Sirkel Pertemanan yang Membuat Hatimu Mati Perlahan",
+          "Pilih Temanmu Baik-Baik: Di Akhirat Nanti Mereka Menjadi Saksimu",
+          "Sahabat Sejati Menuntun ke Jannah, Bukan Menertawakan Dosa",
+          "Koreksi Lingkaran Dekatmu Sebelum Terlambat Menyesal",
+          "Bukan Menjauhi Orang, Tapi Menjaga Hatimu Tetap Hidup"
+        ],
+        "thumbnailConcept": "Dua kursi kayu kosong dengan satu kursi bermandikan cahaya putih hangat dan kursi lainnya terbungkus bayangan abu-abu dingin.",
+        "thumbnailText": "Pilih Sahabat Akhirat",
+        "emotionalTrigger": "Waspada diri dan dorongan perbaikan lingkungan sosial",
+        "whyItFits": "Terinspirasi dari tema pertemanan Islami yang memiliki penonton potensial besar seperti pada video H5tvl6LfJX8.",
+        "sourceVideoIds": [
+          "H5tvl6LfJX8"
+        ]
+      }
+    ],
+    "calendar30Days": [
+      {
+        "day": 2,
+        "format": "shorts",
+        "topic": "Pengingat Liang Lahat",
+        "workingTitle": "Rumah Asli Kita Bukan di Dunia",
+        "oneLineDescription": "Shorts 30 detik menyoroti kontras rumah megah duniawi dengan ruang sempit liang kubur menggunakan narasi lembut."
+      },
+      {
+        "day": 5,
+        "format": "long",
+        "topic": "Kisah Keajaiban Syukur",
+        "workingTitle": "Ketika Syukur Mengubah Kemustahilan Rezeki",
+        "oneLineDescription": "Video 3 menit mengulas kisah inspiratif hikmah melepaskan keluhan dan bagaimana ketenangan hati mendatangkan jalan keluar rezeki."
+      },
+      {
+        "day": 8,
+        "format": "shorts",
+        "topic": "Urgensi Shalat Awal Waktu",
+        "workingTitle": "Satu Alasan Urusanmu Selalu Macet",
+        "oneLineDescription": "Shorts 25 detik tentang korelasi antara kebiasaan menunda adzan dengan rasa gelisah dalam menyelesaikan urusan duniawi."
+      },
+      {
+        "day": 12,
+        "format": "shorts",
+        "topic": "Trivia Kenabian dan Umur",
+        "workingTitle": "Berapa Rata-Rata Usia Para Nabi?",
+        "oneLineDescription": "Shorts data komparatif 20 detik memaparkan usia para anbiya dan pesan muhasabah memanfaatkan sisa umur kita."
+      },
+      {
+        "day": 15,
+        "format": "long",
+        "topic": "Kematian dan Alam Barzakh",
+        "workingTitle": "Malam Pertama di Alam Barzakh: Saat Semua Orang Pulang",
+        "oneLineDescription": "Video renungan malam 3 menit tentang suasana psikologis alam kubur dan amalan penolong tanpa visual wajah manusia."
+      },
+      {
+        "day": 18,
+        "format": "shorts",
+        "topic": "Adab dan Lingkungan Pertemanan",
+        "workingTitle": "Ciri Teman yang Menarikmu ke Neraka",
+        "oneLineDescription": "Shorts 30 detik refleksi hadits penjual minyak wangi dan pandai besi terkait evaluasi sirkel pertemanan harian."
+      },
+      {
+        "day": 21,
+        "format": "shorts",
+        "topic": "Refleksi Sedekah Tersembunyi",
+        "workingTitle": "Kebaikan Kecil yang Menggetarkan Langit",
+        "oneLineDescription": "Shorts naratif 35 detik tentang sedekah sepele yang dilakukan tanpa pamrih dan pengaruhnya terhadap penolak bala."
+      },
+      {
+        "day": 24,
+        "format": "long",
+        "topic": "Evaluasi Waktu dan Umur Akhir Zaman",
+        "workingTitle": "Jatah Usia 60 Tahun: Cukupkah untuk Masuk Surga?",
+        "oneLineDescription": "Video 3-4 menit mendiskusikan strategi ibadah berkualitas tinggi untuk mengimbangi pendeknya usia umat Nabi Muhammad SAW."
+      },
+      {
+        "day": 27,
+        "format": "shorts",
+        "topic": "Muhasabah Istighfar",
+        "workingTitle": "Satu Dosa yang Sering Kita Sepelekan",
+        "oneLineDescription": "Shorts 25 detik mengenai dosa lisan atau gosip di media sosial dan pentingnya memperbanyak istighfar setiap petang."
+      },
+      {
+        "day": 29,
+        "format": "long",
+        "topic": "Kisah Penyesalan dan Taubat",
+        "workingTitle": "Sebelum Terlambat: Pintu Taubat yang Selalu Terbuka",
+        "oneLineDescription": "Video penutup bulan 3 menit bertema harapan akan luasnya ampunan Allah bagi hamba yang merasa penuh noda dan dosa."
+      }
+    ],
+    "nextActions": [
+      "Lakukan verifikasi sanad hadits dan akurasi riwayat sejarah kenabian yang digunakan dalam naskah agar terhindar dari riwayat dhaif/maudhu.",
+      "Kompilasi pustaka aset B-roll faceless bertema alam, masjid, kaligrafi, dan jam pasir berlisensi komersial bebas royalti.",
+      "Uji coba voiceover sintetis berkualitas tinggi atau rekaman vokal manusia dengan nada tenang, berwibawa, dan minim distorsi emosi berlebihan.",
+      "Hindari penggunaan judul 'tagar berulang' seperti pada video berspam views tinggi dalam dataset demi menjaga reputasi jangka panjang dan interaksi penonton yang berkualitas."
+    ]
+  }
+}
