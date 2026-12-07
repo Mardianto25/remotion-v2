@@ -8,11 +8,6 @@ on:
         required: false
         default: "30"
         type: string
-      selection_limit:
-        description: "Maksimal kandidat terpilih"
-        required: false
-        default: "3"
-        type: string
   schedule:
     - cron: "0 1 * * *" # Setiap hari pukul 08.00 WIB
 
@@ -60,7 +55,6 @@ jobs:
       - name: Run free YouTube discovery
         env:
           VIRAL_LOOKBACK_DAYS: ${{ inputs.lookback_days || '30' }}
-          VIRAL_SELECTION_LIMIT: ${{ inputs.selection_limit || '3' }}
           VIRAL_SCAN_LIMIT: "100"
           VIRAL_SEARCH_QUERIES: ${{ vars.VIRAL_SEARCH_QUERIES }}
         run: node scripts/viral-shorts/discover.js
