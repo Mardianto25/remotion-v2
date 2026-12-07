@@ -26,7 +26,7 @@ function writeJson(filename, value) {
 
 function parseQueries() {
   const raw = process.env.VIRAL_SEARCH_QUERIES ||
-    'shorts viral Indonesia,cerita inspiratif shorts,motivasi kehidupan shorts,kisah islami shorts,cerita kehidupan shorts';
+    'shorts islami viral,renungan islam shorts,motivasi islami shorts,kisah islami menyentuh hati shorts,ujian hidup dalam islam shorts,keutamaan amalan islam shorts';
   return [...new Set(raw.split(',').map(value => value.trim()).filter(Boolean))];
 }
 

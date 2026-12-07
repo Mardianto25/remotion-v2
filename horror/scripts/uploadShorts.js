@@ -29,14 +29,33 @@ if(state.channelId!==channel.id) throw new Error("State upload berasal dari chan
 
 const offsetMs=7*60*60*1000;
 const jakartaNow=new Date(Date.now()+offsetMs);
-const eligibleDays=new Set([2,4,6]); // Selasa, Kamis, Sabtu
+const eligibleDays=new Set([2,4,6]); // Jadwal lama RC: Selasa, Kamis, Sabtu
+let researchSchedule={slots:["12:00","19:00"],source:"fallback",confidence:"low"};
+if(targetChannel==="3N") {
+  const schedulePath=path.join(DATA_DIR,"shorts-publish-schedule-3N.json");
+  try {
+    const loaded=JSON.parse(await fs.readFile(schedulePath,"utf8"));
+    if(Array.isArray(loaded.slots)&&loaded.slots.length>=2) researchSchedule=loaded;
+  } catch(error) {
+    if(error.code!=="ENOENT") throw error;
+    console.warn("Jadwal riset 3N belum tersedia; memakai fallback sementara 12:00 dan 19:00 WIB.");
+  }
+  console.log("Jadwal 3N:",JSON.stringify({slots:researchSchedule.slots,source:researchSchedule.source,confidence:researchSchedule.confidence,sampleSize:researchSchedule.sampleSize}));
+}
 function nextShortsSlot(after) {
   const local=new Date(after.getTime()+offsetMs);
   for(let dayOffset=0;dayOffset<15;dayOffset++) {
-    const candidate=new Date(Date.UTC(local.getUTCFullYear(),local.getUTCMonth(),local.getUTCDate()+dayOffset,12,30,0));
-    if(!eligibleDays.has(candidate.getUTCDay())) continue;
-    const utc=new Date(candidate.getTime());
-    if(utc.getTime()>=after.getTime()+2*60*60*1000) return utc;
+    const dayBase=Date.UTC(local.getUTCFullYear(),local.getUTCMonth(),local.getUTCDate()+dayOffset);
+    const candidates=targetChannel==="3N"
+      ? researchSchedule.slots.map(slot=>{
+          const [hour,minute]=String(slot).split(":").map(Number);
+          if(!Number.isInteger(hour)||!Number.isInteger(minute)||hour<0||hour>23||minute<0||minute>59) throw new Error("Format slot riset tidak valid: "+slot);
+          return new Date(dayBase+hour*3600000+minute*60000-offsetMs);
+        })
+      : eligibleDays.has(new Date(dayBase).getUTCDay())?[new Date(dayBase+12*3600000+30*60000-offsetMs)]:[];
+    for(const candidate of candidates.sort((a,b)=>a-b)) {
+      if(candidate.getTime()>=after.getTime()+2*60*60*1000) return candidate;
+    }
   }
   throw new Error("Tidak menemukan slot Shorts dalam 15 hari.");
 }
