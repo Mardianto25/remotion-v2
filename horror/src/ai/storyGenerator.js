@@ -89,7 +89,7 @@ function normalizeStory(input, topic, selectedGenre = "mystery") {
     description: value.description || value.summary || "",
     category: value.category || (selectedGenre === "mystery" ? "Horror & Mystery" : selectedGenre),
     genre: value.genre || selectedGenre,
-    disclaimer: value.disclaimer || "Kisah ini memuat legenda dan dramatisasi. Bagian yang belum terverifikasi tidak disajikan sebagai fakta.",
+    disclaimer: value.disclaimer || (selectedGenre === "mystery" ? "Kisah ini memuat legenda dan dramatisasi. Bagian yang belum terverifikasi tidak disajikan sebagai fakta." : ""),
     narration,
     finalReveal: value.finalReveal || value.revelation || "",
     endingType: value.endingType || "twist_with_open_loop",
