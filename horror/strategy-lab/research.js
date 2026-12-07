@@ -179,7 +179,9 @@ Aturan:
 - Setiap sourceVideoIds wajib berisi videoId valid dari data. Jika bukti lemah, tulis caveat.
 - Jangan mengarang metrik. Jangan menjanjikan viral atau CTR tertentu.
 - Untuk video yang berpotensi kisah nyata, tandai kebutuhan verifikasi fakta.
-DATA:
+RIWAYAT PRODUKSI TERDAHULU (WAJIB DIPERIKSA, jangan diulang):
+${JSON.stringify(productionHistory)}
+DATA RISET YOUTUBE:
 ${JSON.stringify(sourceData)}`;
 
 let report;
