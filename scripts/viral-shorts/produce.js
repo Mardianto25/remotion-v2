@@ -1,0 +1,197 @@
+import fs from "node:fs/promises";
+import path from "node:path";
+import { spawn } from "node:child_process";
+
+const root = process.cwd();
+const horrorRoot = path.join(root, "horror");
+const dataDir = path.join(root, "data");
+const horrorData = path.join(horrorRoot, "data");
+const reportPath = path.join(dataDir, "viral-discovery-report.json");
+const queuePath = path.join(dataDir, "production-queue.json");
+const historyPath = path.join(dataDir, "viral-history.json");
+const outputDir = path.join(horrorData, "viral-shorts");
+const MAX_DAILY = Math.max(1, Math.min(2, Number(process.env.VIRAL_DAILY_PRODUCTION_LIMIT || 2)));
+
+const readJson = async (file, fallback) => {
+  try { return JSON.parse(await fs.readFile(file, "utf8")); }
+  catch (error) { if (error.code === "ENOENT") return fallback; throw error; }
+};
+const writeJson = async (file, value) => {
+  await fs.mkdir(path.dirname(file), { recursive: true });
+  await fs.writeFile(file, JSON.stringify(value, null, 2) + "\n");
+};
+function runNode(args, env = {}) {
+  return new Promise((resolve, reject) => {
+    const child = spawn(process.execPath, args, {
+      cwd: horrorRoot,
+      stdio: "inherit",
+      env: { ...process.env, ...env }
+    });
+    child.on("error", reject);
+    child.on("close", code => code === 0 ? resolve() : reject(new Error(args.join(" ") + " gagal (exit " + code + ")")));
+  });
+}
+function safeId(value) {
+  return String(value || "candidate").toLowerCase().replace(/[^a-z0-9_-]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 48) || "candidate";
+}
+function nextPublishSlots(schedule, count) {
+  const slots = Array.isArray(schedule?.slots) && schedule.slots.length
+    ? schedule.slots
+    : ["12:00", "19:00"];
+  const offset = 7 * 60 * 60 * 1000;
+  const now = Date.now();
+  const localNow = new Date(now + offset);
+  const results = [];
+  for (let day = 0; day < 15 && results.length < count; day++) {
+    const dayBase = Date.UTC(localNow.getUTCFullYear(), localNow.getUTCMonth(), localNow.getUTCDate() + day);
+    for (const slot of slots) {
+      const match = /^(\d{1,2}):(\d{2})$/.exec(String(slot));
+      if (!match) throw new Error("Slot publikasi tidak valid: " + slot);
+      const hour = Number(match[1]), minute = Number(match[2]);
+      if (hour > 23 || minute > 59) throw new Error("Slot publikasi di luar rentang: " + slot);
+      const publishAt = new Date(dayBase + hour * 3600000 + minute * 60000 - offset);
+      if (publishAt.getTime() >= now + 30 * 60 * 1000 && !results.some(x => x.getTime() === publishAt.getTime())) {
+        results.push(publishAt);
+        if (results.length >= count) break;
+      }
+    }
+  }
+  if (results.length < count) throw new Error("Tidak ditemukan slot publikasi yang cukup.");
+  return results.sort((a, b) => a - b).slice(0, count);
+}
+async function collectPreviousTopics() {
+  const topics = new Set();
+  const add = value => {
+    const text = String(value || "").trim();
+    if (text.length > 5) topics.add(text.slice(0, 180));
+  };
+  const viralHistory = await readJson(historyPath, []);
+  for (const item of viralHistory) add(item.topic || item.title);
+  const longRoot = path.join(horrorData, "long-video");
+  for (const id of await fs.readdir(longRoot).catch(() => [])) {
+    const story = await readJson(path.join(longRoot, id, "story.json"), null);
+    if (story) add(story.title);
+  }
+  const strategyRoot = path.join(horrorData, "strategy-lab");
+  for (const day of await fs.readdir(strategyRoot).catch(() => [])) {
+    const selected = await readJson(path.join(strategyRoot, day, "selected-for-production.json"), null);
+    if (selected) add(selected.topic || selected.idea?.workingTitle || selected.idea?.titleOptions?.[0]);
+  }
+  return [...topics].slice(-80);
+}
+async function archiveProduction(id, candidate, publishAt) {
+  const archive = path.join(outputDir, id);
+  await fs.mkdir(archive, { recursive: true });
+  for (const [source, target] of [
+    [path.join(horrorData, "story.json"), "story.json"],
+    [path.join(horrorData, "youtube-metadata.json"), "youtube-metadata.json"],
+    [path.join(horrorData, "episode-youtube-upload.json"), "upload-state.json"]
+  ]) {
+    try { await fs.copyFile(source, path.join(archive, target)); } catch (error) {
+      if (error.code !== "ENOENT") throw error;
+    }
+  }
+  await writeJson(path.join(archive, "source-candidate.json"), {
+    id: candidate.id, title: candidate.title, sourceUrl: candidate.sourceUrl,
+    viralScore: candidate.viralScore, views: candidate.views,
+    selectedAt: candidate.selectedAt, publishAt: publishAt.toISOString()
+  });
+}
+const report = await readJson(reportPath, null);
+if (!report) throw new Error("viral-discovery-report.json belum tersedia. Jalankan discovery terlebih dahulu.");
+const selected = Array.isArray(report.selected) ? report.selected : [];
+const queue = await readJson(queuePath, []);
+const history = await readJson(historyPath, []);
+const candidates = selected
+  .filter(item => item.productionStatus === "queued" && item.viralScore >= 50)
+  .slice(0, MAX_DAILY);
+if (!candidates.length) {
+  await writeJson(path.join(dataDir, "viral-shorts-production-report.json"), {
+    generatedAt: new Date().toISOString(), status: "no_eligible_candidates",
+    message: "Tidak ada kandidat baru yang lolos skor minimum dan belum diproses.",
+    producedCount: 0, requestedCount: MAX_DAILY, videos: []
+  });
+  console.log("[viral-shorts] Tidak ada kandidat baru yang memenuhi quality gate. Tidak ada video yang diunggah.");
+  process.exit(0);
+}
+const schedule = await readJson(path.join(horrorData, "shorts-publish-schedule-3N.json"), { slots: ["12:00", "19:00"], source: "fallback" });
+const publishSlots = nextPublishSlots(schedule, candidates.length);
+const previousTopics = await collectPreviousTopics();
+const videos = [];
+const commonEnv = {
+  GEMINI_API_KEY: process.env.GEMINI_API_KEY,
+  GEMINI_MODEL: process.env.GEMINI_MODEL || "gemini-3.8-flash",
+  GEMINI_FALLBACK_MODELS: process.env.GEMINI_FALLBACK_MODELS || "gemini-3.5-flash,gemini-2.5-flash",
+  STORY_GENRE: "islamic",
+  HORROR_VISUAL_STYLE: "3d-cinematic-animation",
+  HORROR_STRICT_VISUAL_STYLE: "true",
+  YOUTUBE_CHANNEL_NAME: process.env.YOUTUBE_CHANNEL_NAME || "Ruang Cerita Indonesia",
+  TARGET_CHANNEL: "3N",
+  EPISODE_UPLOAD_MODE: "new_video",
+  YOUTUBE_PUBLICATION_MODE: "manual"
+};
+for (let index = 0; index < candidates.length; index++) {
+  const candidate = candidates[index];
+  const publishAt = publishSlots[index];
+  const id = "viral-" + safeId(candidate.id || candidate.sourceVideoId || String(index + 1)) + "-" + Date.now().toString(36);
+  const topic = [
+    "Buat satu cerita renungan Islam original untuk channel 3N.",
+    "Inspirasi tren (jangan menyalin judul, naskah, struktur, atau ekspresi video sumber): " + candidate.title,
+    "Kembangkan menjadi sudut pandang, konflik, contoh kehidupan, dan penutup yang benar-benar baru.",
+    "Jangan mengulang tema, konflik, pesan, premis, atau sudut pandang dari konten terdahulu berikut: " + previousTopics.join(" | "),
+    "Fokus akurasi nilai Islam; jangan mengarang ayat, hadis, kutipan ulama, atau klaim agama. Jika tidak yakin, gunakan renungan umum tanpa atribusi."
+  ].join("\n");
+  const statePath = path.join("data", "viral-shorts", id, "upload-state.json");
+  console.log("\n[viral-shorts] Produksi " + (index + 1) + "/" + candidates.length + ": " + candidate.title);
+  try {
+    await runNode(["scripts/generate.js", topic], commonEnv);
+    await runNode(["node_modules/@remotion/cli/remotion-cli.js", "render", "remotion/index.jsx", "HorrorVideo", "out/indonesian-horror.mp4", "--codec=h264", "--crf=22"], commonEnv);
+    await runNode(["scripts/uploadEpisode.js"], {
+      ...commonEnv,
+      EPISODE_UPLOAD_STATE: statePath,
+      YOUTUBE_PUBLISH_AT: publishAt.toISOString(),
+      YOUTUBE_PUBLICATION_MODE: "manual"
+    });
+    await archiveProduction(id, candidate, publishAt);
+    const uploadState = await readJson(path.join(horrorRoot, statePath), null);
+    const item = {
+      candidateId: candidate.id, sourceTitle: candidate.title,
+      topic, status: "scheduled_verified", videoId: uploadState?.videoId || null,
+      url: uploadState?.url || null, publishAt: publishAt.toISOString(),
+      archive: path.relative(root, path.join(outputDir, id))
+    };
+    videos.push(item);
+    candidate.productionStatus = "scheduled_verified";
+    candidate.producedAt = new Date().toISOString();
+    candidate.videoId = item.videoId;
+    candidate.videoUrl = item.url;
+    candidate.publishAt = item.publishAt;
+    const queueItem = queue.find(value => value.id === candidate.id);
+    if (queueItem) Object.assign(queueItem, candidate);
+    const historyItem = history.find(value => value.id === candidate.id);
+    if (historyItem) Object.assign(historyItem, { status: "scheduled_verified", videoId: item.videoId, videoUrl: item.url, publishAt: item.publishAt });
+    console.log("[viral-shorts] Terjadwal:", item.url, item.publishAt);
+  } catch (error) {
+    candidate.productionStatus = "failed";
+    candidate.productionError = error.message;
+    const queueItem = queue.find(value => value.id === candidate.id);
+    if (queueItem) Object.assign(queueItem, candidate);
+    videos.push({ candidateId: candidate.id, sourceTitle: candidate.title, status: "failed", error: error.message });
+    await writeJson(path.join(dataDir, "production-queue.json"), queue);
+    await writeJson(path.join(dataDir, "viral-history.json"), history);
+    await writeJson(path.join(dataDir, "viral-shorts-production-report.json"), {
+      generatedAt: new Date().toISOString(), status: "partial_or_failed",
+      requestedCount: MAX_DAILY, producedCount: videos.filter(x => x.status === "scheduled_verified").length, videos
+    });
+    throw error;
+  }
+}
+await writeJson(queuePath, queue);
+await writeJson(historyPath, history);
+await writeJson(path.join(dataDir, "viral-shorts-production-report.json"), {
+  generatedAt: new Date().toISOString(), status: videos.length === MAX_DAILY ? "completed" : "partial",
+  requestedCount: MAX_DAILY, producedCount: videos.filter(x => x.status === "scheduled_verified").length,
+  scheduleSource: schedule.source || "fallback", scheduleConfidence: schedule.confidence || "low",
+  videos
+});
+console.log("[viral-shorts] Production selesai:", videos.length, "video dijadwalkan.");
