@@ -55,6 +55,7 @@ jobs:
           node --check scripts/viral-shorts/instagram-discovery.js
           node --check scripts/viral-shorts/scoring.js
           node --check scripts/viral-shorts/discover.js
+          node --check scripts/viral-shorts/recommend-publish-times.js
 
       - name: Run free YouTube discovery
         env:
