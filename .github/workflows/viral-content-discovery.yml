@@ -91,6 +91,7 @@ jobs:
       - name: Produce channel-specific Shorts and schedule YouTube uploads
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YOUTUBE_COOKIES: ${{ secrets.YOUTUBE_COOKIES }}
           GEMINI_MODEL: gemini-3.8-flash
           GEMINI_FALLBACK_MODELS: gemini-3.5-flash,gemini-2.5-flash
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
