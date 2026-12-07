@@ -29,7 +29,7 @@ Input yang bisa diubah:
 - `YOUTUBE_ANALYTICS_REFRESH_TOKEN_3N` (OAuth token dengan scope `https://www.googleapis.com/auth/yt-analytics.readonly` dan akses channel 3n04)
 - `OPENROUTER_API_KEY` (opsional, fallback SEO)
 
-Workflow memasang ArboTTS di runner GitHub Actions. Visual menggunakan Cloudflare FLUX.1-schnell dengan akun V2. Durasi produksi default 6 menit dan gaya visual cinematic 3D.
+Workflow memasang ArboTTS di runner GitHub Actions. Visual seluruh scene video dan thumbnail menggunakan Cloudflare FLUX.1-schnell dengan akun V2, dengan style terkunci 3d-cinematic-animation. Foto stok fallback dinonaktifkan agar identitas visual tetap konsisten. Durasi produksi default 6 menit dan gaya visual 3D cinematic animation (stylized 3D animated feature-film).
 
 ## Jadwal publikasi
 Uploader menggunakan mekanisme jadwal WIB yang sudah ada (slot 06.00 atau 19.00 berikutnya). Video diunggah sebagai private dan status/jadwal diverifikasi sebelum thumbnail dipasang. Jika verifikasi gagal, workflow berhenti dan video tidak dianggap berhasil terjadwal.
