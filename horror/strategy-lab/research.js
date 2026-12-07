@@ -29,7 +29,7 @@ async function readJson(file) {
 }
 
 function cleanText(value) {
-  return String(value || "").replace(/\\s+/g, " ").trim();
+  return String(value || "").replace(/\s+/g, " ").trim();
 }
 
 async function collectProductionHistory() {
