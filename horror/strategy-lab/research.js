@@ -84,7 +84,7 @@ function parseJson(raw) {
 const sourceData = { niche, region: "Indonesia", windowDays: days, collectedAt: now.toISOString(), videos: topVideos };
 const prompt = `Anda adalah YouTube strategist untuk channel faceless Indonesia berniche "${niche}".
 Analisis HANYA data video YouTube terlampir. Data berisi video yang ditemukan lewat kata kunci niche dan statistik publik; ini bukan keseluruhan YouTube. ViewsPerDay adalah views dibagi umur video dalam hari, bukan kecepatan real-time. Jangan mengklaim data retention, CTR, traffic source, atau apakah video benar-benar faceless karena metrik itu tidak tersedia.
-Buat laporan dalam Bahasa Indonesia dengan JSON valid dan struktur:
+Buat laporan dalam Bahasa Indonesia dengan JSON valid dan struktur. Urutkan tepat 5 ide dari prioritas produksi tertinggi ke terendah; ide pertama adalah pilihan otomatis untuk diproduksi tanpa approval manual:
 {
  "executiveSummary":"...",
  "dataLimitations":["..."],
@@ -139,8 +139,8 @@ for (const idea of report.ideas) {
 }
 const result = {
   schemaVersion: 1,
-  status: "pending_approval",
-  approvalRequired: true,
+  status: "research_completed",
+  approvalRequired: false,
   niche, days, queries, dateKey,
   generatedAt: now.toISOString(),
   source: { platform: "YouTube Data API v3", region: "ID", publishedAfter, collectedVideos: videos.length, analyzedTopVideos: topVideos.length },
@@ -151,4 +151,4 @@ await fs.mkdir(outputDir, { recursive: true });
 const outputFile = path.join(outputDir, "research-report.json");
 await fs.writeFile(outputFile, JSON.stringify(result, null, 2) + "\n");
 console.log("[strategy-lab] Laporan tersimpan:", outputFile);
-console.log("[strategy-lab] Status pending_approval. Tidak ada workflow produksi atau upload yang dijalankan.");
+console.log("[strategy-lab] Riset selesai. Ide prioritas pertama akan otomatis diproduksi oleh workflow autopilot.");
