@@ -1,13 +1,19 @@
-name: Viral Shorts Research - Discovery
+name: Viral Shorts Research, Produce & Publish - 3N
 
 on:
   workflow_dispatch:
     inputs:
       lookback_days:
-        description: "Rentang pencarian (hari)"
+        description: "Rentang riset kompetitor (hari)"
         required: false
         default: "30"
         type: string
+      production_limit:
+        description: "Maksimal Shorts yang diproduksi (1-2)"
+        required: false
+        default: "2"
+        type: choice
+        options: ["1", "2"]
   schedule:
     - cron: "0 1 * * *" # Setiap hari pukul 08.00 WIB
 
@@ -15,13 +21,13 @@ permissions:
   contents: write
 
 concurrency:
-  group: viral-shorts-discovery
+  group: viral-shorts-discovery-production-3n
   cancel-in-progress: false
 
 jobs:
-  discover:
+  discover-produce-publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 360
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -33,15 +39,33 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Validate discovery scripts
+      - name: Setup Python for Edge TTS
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install system tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Install horror production dependencies
+        working-directory: horror
+        run: |
+          npm install
+          python -m pip install --upgrade pip
+          python -m pip install edge-tts
+
+      - name: Validate viral Shorts scripts
         run: |
           node --check scripts/viral-shorts/youtube-discovery.js
           node --check scripts/viral-shorts/instagram-discovery.js
           node --check scripts/viral-shorts/scoring.js
           node --check scripts/viral-shorts/discover.js
           node --check scripts/viral-shorts/recommend-publish-times.js
+          node --check scripts/viral-shorts/produce.js
 
-      - name: Run YouTube Data API v3 discovery
+      - name: Discover trending Shorts using YouTube Data API v3
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           VIRAL_LOOKBACK_DAYS: ${{ inputs.lookback_days || '30' }}
@@ -49,29 +73,64 @@ jobs:
           VIRAL_SEARCH_QUERIES: ${{ vars.VIRAL_SEARCH_QUERIES }}
         run: node scripts/viral-shorts/discover.js
 
-      - name: Recommend two daily 3N publishing slots from research
+      - name: Recommend two daily 3N publishing slots
         run: node scripts/viral-shorts/recommend-publish-times.js
 
-      - name: Upload discovery report
+      - name: Produce original 3D Islamic Shorts and schedule YouTube uploads
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.8-flash
+          GEMINI_FALLBACK_MODELS: gemini-3.5-flash,gemini-2.5-flash
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID_V2 }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN_V2 }}
+          CF_IMAGE_MODEL: "@cf/black-forest-labs/flux-1-schnell"
+          STORY_GENRE: islamic
+          HORROR_VISUAL_STYLE: 3d-cinematic-animation
+          HORROR_STRICT_VISUAL_STYLE: "true"
+          EDGE_TTS_VOICE: id-ID-GadisNeural
+          EDGE_TTS_RATE: "-5%"
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID_3N }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET_3N }}
+          YOUTUBE_REFRESH_TOKEN_V2: ${{ secrets.YOUTUBE_REFRESH_TOKEN_3N }}
+          YOUTUBE_CHANNEL_NAME: "Ruang Cerita Indonesia"
+          TARGET_CHANNEL: "3N"
+          VIRAL_DAILY_PRODUCTION_LIMIT: ${{ inputs.production_limit || '2' }}
+        run: node scripts/viral-shorts/produce.js
+
+      - name: Upload discovery and production reports
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: viral-shorts-discovery-report
+          name: viral-shorts-production-${{ github.run_id }}
           path: |
             data/viral-candidates.json
             data/production-queue.json
             data/viral-history.json
             data/viral-discovery-report.json
+            data/viral-shorts-production-report.json
             horror/data/shorts-publish-schedule-3N.json
-          retention-days: 14
+            horror/data/viral-shorts/
+          retention-days: 30
+          if-no-files-found: warn
 
-      - name: Commit discovery data
+      - name: Commit discovery and production state
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/viral-candidates.json data/production-queue.json data/viral-history.json data/viral-discovery-report.json horror/data/shorts-publish-schedule-3N.json
+          git add data/viral-candidates.json data/production-queue.json data/viral-history.json data/viral-discovery-report.json data/viral-shorts-production-report.json horror/data/shorts-publish-schedule-3N.json horror/data/viral-shorts/ || true
           if git diff --cached --quiet; then
-            echo "Tidak ada perubahan data discovery."
+            echo "Tidak ada perubahan data discovery/production."
           else
-            git commit -m "chore: update viral shorts discovery data"
+            git commit -m "chore(3n): save automated Shorts production"
             git push
           fi
+
+      - name: Publish workflow summary
+        if: always()
+        run: |
+          echo "## 3N Viral Shorts Auto Production" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Target: maksimal ${{ inputs.production_limit || '2' }} Shorts." >> "$GITHUB_STEP_SUMMARY"
+          echo "- Pipeline: discovery, anti-duplicate topic prompt, original script, 3D visuals, Edge TTS, Remotion render, YouTube scheduling." >> "$GITHUB_STEP_SUMMARY"
+          echo "- Check viral-shorts-production-report.json and the production logs for actual upload status." >> "$GITHUB_STEP_SUMMARY"
+          echo "- Long-form workflow was not modified." >> "$GITHUB_STEP_SUMMARY"
