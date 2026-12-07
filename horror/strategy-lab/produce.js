@@ -30,7 +30,7 @@ const selected = {
   targetChannel: "3N",
   targetHandle: "@3n04",
   durationMinutes: Number(duration),
-  visualStyle: process.env.HORROR_VISUAL_STYLE || "cinematic-3d",
+  visualStyle: process.env.HORROR_VISUAL_STYLE || "3d-cinematic-animation",
   genre
 };
 await fs.writeFile(path.join(reportDir, "selected-for-production.json"), JSON.stringify(selected, null, 2) + "\n");
