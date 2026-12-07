@@ -143,7 +143,24 @@ for (let index = 0; index < candidates.length; index++) {
   const statePath = path.join("data", "viral-shorts", profile.key, id, "upload-state.json");
   console.log("\n[viral-shorts] Produksi " + (index + 1) + "/" + candidates.length + ": " + candidate.title);
   try {
-    await runNode(["scripts/generate.js"], { ...commonEnv, HORROR_TOPIC: topic });
+    const sourceAudioPath = path.join(horrorRoot, ".tmp", id + ".mp3");
+    await fs.mkdir(path.dirname(sourceAudioPath), { recursive: true });
+    console.log("[viral-shorts] Mengunduh audio sumber dari URL YouTube hasil riset: " + candidate.sourceUrl);
+    await runCommand("yt-dlp", [
+      "--js-runtimes", "node", "-x", "--audio-format", "mp3",
+      "--no-playlist", "--no-warnings", "-o", sourceAudioPath, candidate.sourceUrl
+    ]);
+    const sourceAudioStat = await fs.stat(sourceAudioPath).catch(() => null);
+    if (!sourceAudioStat?.size) throw new Error("Audio sumber YouTube gagal diunduh atau file kosong: " + candidate.sourceUrl);
+    console.log("[viral-shorts] Audio sumber siap dianalisis (" + (sourceAudioStat.size / 1024 / 1024).toFixed(2) + " MB).");
+
+    try {
+      await runNode(["scripts/generate.js"], {
+        ...commonEnv, HORROR_TOPIC: topic, SOURCE_AUDIO_PATH: sourceAudioPath
+      });
+    } finally {
+      await fs.rm(sourceAudioPath, { force: true });
+    }
     await runCommand("npx", ["remotion", "render", "remotion/index.jsx", "HorrorVideo", "out/indonesian-horror.mp4", "--codec=h264", "--crf=22"], commonEnv);
     await fs.mkdir(path.dirname(path.join(horrorRoot, statePath)), { recursive: true });
     await runNode(["scripts/uploadEpisode.js"], {
