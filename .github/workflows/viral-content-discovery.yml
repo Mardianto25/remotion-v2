@@ -38,6 +38,13 @@ jobs:
         with:
           node-version: "20"
 
+      - name: Validate discovery scripts
+        run: |
+          node --check scripts/viral-shorts/youtube-discovery.js
+          node --check scripts/viral-shorts/instagram-discovery.js
+          node --check scripts/viral-shorts/scoring.js
+          node --check scripts/viral-shorts/discover.js
+
       - name: Run YouTube and Instagram discovery adapters
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
