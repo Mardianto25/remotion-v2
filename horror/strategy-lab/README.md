@@ -26,12 +26,20 @@ Input yang bisa diubah:
 - `YOUTUBE_CLIENT_ID_3N`
 - `YOUTUBE_CLIENT_SECRET_3N`
 - `YOUTUBE_REFRESH_TOKEN_3N`
+- `YOUTUBE_ANALYTICS_REFRESH_TOKEN_3N` (OAuth token dengan scope `https://www.googleapis.com/auth/yt-analytics.readonly` dan akses channel 3n04)
 - `OPENROUTER_API_KEY` (opsional, fallback SEO)
 
 Workflow memasang ArboTTS di runner GitHub Actions. Visual menggunakan Cloudflare FLUX.1-schnell dengan akun V2. Durasi produksi default 6 menit dan gaya visual cinematic 3D.
 
 ## Jadwal publikasi
 Uploader menggunakan mekanisme jadwal WIB yang sudah ada (slot 06.00 atau 19.00 berikutnya). Video diunggah sebagai private dan status/jadwal diverifikasi sebelum thumbnail dipasang. Jika verifikasi gagal, workflow berhenti dan video tidak dianggap berhasil terjadwal.
+
+## Performance Analyzer
+Setelah produksi dan upload berhasil, workflow membaca YouTube Analytics API untuk 28 hari terakhir (hingga kemarin, zona waktu Jakarta). Laporan meliputi views, watch time, average view duration, average view percentage, likes, comments, shares, subscriber gains/losses, serta impressions/CTR jika API mengembalikannya. Viewed-vs-swiped Shorts dan kurva retensi per detik tidak diasumsikan tersedia.
+
+Output:
+- `horror/data/long-video/performance/YYYYMMDD/channel-performance.json`
+- `horror/data/long-video/performance/YYYYMMDD/channel-performance.md`
 
 ## Output dan isolasi
 - Riset: `horror/data/strategy-lab/YYYYMMDD/research-report.json`
