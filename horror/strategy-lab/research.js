@@ -22,6 +22,83 @@ const dateKey = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Jakarta" }).f
 const outputDir = path.join(OUT_DIR, dateKey);
 const videoMap = new Map();
 
+
+async function readJson(file) {
+  try { return JSON.parse(await fs.readFile(file, "utf8")); }
+  catch { return null; }
+}
+
+function cleanText(value) {
+  return String(value || "").replace(/\\s+/g, " ").trim();
+}
+
+async function collectProductionHistory() {
+  const entries = [];
+  const seen = new Set();
+  const add = (entry) => {
+    const title = cleanText(entry.title || entry.topic || entry.workingTitle);
+    const premise = cleanText(entry.premise || entry.summary || entry.description);
+    const angle = cleanText(entry.uniqueAngle || entry.angle);
+    if (!title && !premise && !angle) return;
+    const key = [title, premise, angle].join("|").toLowerCase();
+    if (seen.has(key)) return;
+    seen.add(key);
+    entries.push({
+      title: title || "(tanpa judul)",
+      premise,
+      uniqueAngle: angle,
+      genre: cleanText(entry.genre || entry.category),
+      source: entry.source || "production-history"
+    });
+  };
+
+  const walk = async (dir, depth = 0) => {
+    if (depth > 4) return;
+    let items = [];
+    try { items = await fs.readdir(dir, { withFileTypes: true }); } catch { return; }
+    for (const item of items) {
+      const file = path.join(dir, item.name);
+      if (item.isDirectory()) {
+        await walk(file, depth + 1);
+        continue;
+      }
+      if (item.name === "selected-for-production.json") {
+        const data = await readJson(file);
+        if (data) add({
+          title: data.topic || data.idea?.workingTitle || data.idea?.titleOptions?.[0],
+          premise: data.idea?.premise,
+          uniqueAngle: data.idea?.uniqueAngle,
+          genre: data.genre,
+          source: "strategy-lab"
+        });
+      } else if (item.name === "story.json") {
+        const data = await readJson(file);
+        if (data) add({
+          title: data.title,
+          premise: data.description || data.narration?.slice(0, 700),
+          uniqueAngle: data.finalReveal || data.endingHook,
+          genre: data.genre || data.category,
+          source: "long-video-story"
+        });
+      } else if (item.name === "youtube-metadata.json") {
+        const data = await readJson(file);
+        if (data) add({
+          title: data.title || data.videoTitle,
+          premise: data.description,
+          source: "long-video-metadata"
+        });
+      }
+    }
+  };
+
+  await walk(path.join(ROOT, "horror", "data", "strategy-lab"));
+  await walk(path.join(ROOT, "horror", "data", "long-video"));
+  return entries.slice(-250);
+}
+
+const productionHistory = await collectProductionHistory();
+console.log("[strategy-lab] Riwayat tema produksi ditemukan:", productionHistory.length);
+
 async function youtubeRequest(resource, params) {
   const url = new URL("https://www.googleapis.com/youtube/v3/" + resource);
   for (const [key, value] of Object.entries({ ...params, key: apiKey })) url.searchParams.set(key, String(value));
@@ -83,8 +160,8 @@ function parseJson(raw) {
 }
 const sourceData = { niche, region: "Indonesia", windowDays: days, collectedAt: now.toISOString(), videos: topVideos };
 const prompt = `Anda adalah YouTube strategist untuk channel faceless Indonesia berniche "${niche}".
-Analisis HANYA data video YouTube terlampir. Data berisi video yang ditemukan lewat kata kunci niche dan statistik publik; ini bukan keseluruhan YouTube. ViewsPerDay adalah views dibagi umur video dalam hari, bukan kecepatan real-time. Jangan mengklaim data retention, CTR, traffic source, atau apakah video benar-benar faceless karena metrik itu tidak tersedia.
-Buat laporan dalam Bahasa Indonesia dengan JSON valid dan struktur. Urutkan tepat 5 ide dari prioritas produksi tertinggi ke terendah; ide pertama adalah pilihan otomatis untuk diproduksi tanpa approval manual:
+Analisis data video YouTube dan RIWAYAT PRODUKSI CHANNEL yang terlampir. Riwayat produksi adalah sumber utama untuk mencegah pengulangan tema; data video YouTube dipakai untuk membaca tren. Data video berisi video yang ditemukan lewat kata kunci niche dan statistik publik; ini bukan keseluruhan YouTube. ViewsPerDay adalah views dibagi umur video dalam hari, bukan kecepatan real-time. Jangan mengklaim data retention, CTR, traffic source, atau apakah video benar-benar faceless karena metrik itu tidak tersedia.
+Buat laporan dalam Bahasa Indonesia dengan JSON valid dan struktur. Sebelum menulis ide, bandingkan tema, konflik, pesan utama, premis, dan sudut pandang dengan setiap entri RIWAYAT PRODUKSI. Jangan mengulang ide yang sudah pernah diproduksi meskipun judul, tokoh, atau latarnya berbeda. Jika ada kemiripan substansial, buang dan ganti dengan konsep yang benar-benar berbeda. Riwayat produksi bukan inspirasi untuk didaur ulang. Urutkan tepat 5 ide dari prioritas produksi tertinggi ke terendah; ide pertama adalah pilihan otomatis untuk diproduksi tanpa approval manual:
 {
  "executiveSummary":"...",
  "dataLimitations":["..."],
