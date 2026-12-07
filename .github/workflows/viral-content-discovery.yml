@@ -100,9 +100,9 @@ jobs:
           EDGE_TTS_VOICE: id-ID-GadisNeural
           EDGE_TTS_RATE: "-5%"
           TARGET_CHANNEL: ${{ inputs.target_channel || '3N' }}
-          YOUTUBE_CLIENT_ID: ${{ (inputs.target_channel || '3N') == '3N' && secrets.YOUTUBE_CLIENT_ID_3N || secrets.YOUTUBE_CLIENT_ID_RC }}
-          YOUTUBE_CLIENT_SECRET: ${{ (inputs.target_channel || '3N') == '3N' && secrets.YOUTUBE_CLIENT_SECRET_3N || secrets.YOUTUBE_CLIENT_SECRET_RC }}
-          YOUTUBE_REFRESH_TOKEN_V2: ${{ (inputs.target_channel || '3N') == '3N' && secrets.YOUTUBE_REFRESH_TOKEN_3N || secrets.YOUTUBE_REFRESH_TOKEN_RC }}
+          YOUTUBE_CLIENT_ID: ${{ (inputs.target_channel || '3N') == '3N' && secrets.YOUTUBE_CLIENT_ID_3N || ((inputs.target_channel || '3N') == 'RC' && secrets.YOUTUBE_CLIENT_ID_RC || '') }}
+          YOUTUBE_CLIENT_SECRET: ${{ (inputs.target_channel || '3N') == '3N' && secrets.YOUTUBE_CLIENT_SECRET_3N || ((inputs.target_channel || '3N') == 'RC' && secrets.YOUTUBE_CLIENT_SECRET_RC || '') }}
+          YOUTUBE_REFRESH_TOKEN_V2: ${{ (inputs.target_channel || '3N') == '3N' && secrets.YOUTUBE_REFRESH_TOKEN_3N || ((inputs.target_channel || '3N') == 'RC' && secrets.YOUTUBE_REFRESH_TOKEN_RC || '') }}
           YOUTUBE_CHANNEL_NAME: ${{ (inputs.target_channel || '3N') == '3N' && '3n' || 'Ruang Cerita Indonesia' }}
           VIRAL_DAILY_PRODUCTION_LIMIT: ${{ inputs.production_limit || '2' }}
         run: node scripts/viral-shorts/produce.js
