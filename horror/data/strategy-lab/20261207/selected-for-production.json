@@ -1,0 +1,45 @@
+{
+  "selectedAt": "2026-12-07T02:16:29.470Z",
+  "selectionMode": "automatic",
+  "selectionRule": "Gemini mengurutkan lima ide dari prioritas tertinggi; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "workingTitle": "Rahasia Uang Rp 5.000 Terakhir yang Menyelamatkan Seorang Penjual Kerupuk",
+    "premise": "Sebuah kisah renungan tentang keajaiban sedekah di saat kritis. *Catatan: Cerita ini adalah ilustrasi hikmah/fabel moral Islami, bukan klaim berita nyata.",
+    "uniqueAngle": "Penceritaan faceless dengan sudut pandang barang yang disedekahkan dan riwayat hadis tentang keutamaan sedekah tersembunyi.",
+    "openingHook": "Bagaimana bisa uang lima ribu rupiah di dompet yang hampir kosong justru membuka pintu rezeki yang tak disangka besok harinya?",
+    "storyBeats": [
+      "Kondisi sulit seorang pedagang tua yang hanya tersisa uang kecil.",
+      "Dilema saat melihat orang lain yang lebih membutuhkan di tepi jalan.",
+      "Keputusan ikhlas memberikan uang tersebut tanpa berharap balasan manusia.",
+      "Pertolongan Allah yang datang lewat jalan yang tak terduga.",
+      "Penutup berupa pengingat hadis tentang keutamaan sedekah yang memadamkan murka Allah."
+    ],
+    "titleOptions": [
+      "Uang 5 Ribu Terakhir yang Mengubah Jalan Hidupnya",
+      "Ketika Sedekah Terakhir Menjemput Pertolongan Tak Terduga",
+      "Jangan Takut Miskin Karena Bersedekah: Sebuah Renungan",
+      "Keajaiban Ikhlas: Saat Lembar Terakhir Berbalas Keberkahan",
+      "Rahasia Rezeki Datang Tepat Saat Kita Membutuhkan"
+    ],
+    "thumbnailConcept": "Tangan tua memegang lembaran uang kusam dengan latar jalanan temaram bernuansa hangat.",
+    "thumbnailText": "SEDEKAH TERAKHIR BERBALAS KEAJAIBAN",
+    "emotionalTrigger": "Haru dan keyakinan akan pertolongan Allah",
+    "whyItFits": "Format kisah kebaikan 2 menit memiliki engagement rate terbukti tinggi di data (seperti gmoeLJ1NuqA & cBAQK7P09i8) dan sangat cocok diproduksi faceless memakai stok video & voiceover.",
+    "sourceVideoIds": [
+      "cBAQK7P09i8",
+      "gmoeLJ1NuqA"
+    ]
+  },
+  "outputId": "long-3n04-47734046243-1",
+  "topic": "Rahasia Uang Rp 5.000 Terakhir yang Menyelamatkan Seorang Penjual Kerupuk",
+  "targetChannel": "3N",
+  "targetHandle": "@3n04",
+  "durationMinutes": 6,
+  "visualStyle": "cinematic-3d",
+  "genre": "islamic",
+  "status": "scheduled_verified",
+  "videoId": "kiDM2xI3DR4",
+  "videoUrl": "https://www.youtube.com/watch?v=kiDM2xI3DR4",
+  "publishAt": "2026-12-07T12:00:00Z"
+}
