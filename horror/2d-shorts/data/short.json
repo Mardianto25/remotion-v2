@@ -1,0 +1,48 @@
+{
+  "title": "Misteri di Jalan Desa",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInSeconds": 30,
+  "background": "/2d-shorts/backgrounds/desa-malam.jpg",
+  "audio": "/2d-shorts/audio/voiceover.mp3",
+  "music": "/2d-shorts/audio/music.mp3",
+  "scenes": [
+    {
+      "start": 0,
+      "duration": 8,
+      "background": "/2d-shorts/backgrounds/jalan-desa-malam.jpg",
+      "character": "/2d-shorts/characters/protagonis.png",
+      "caption": "Malam itu, jalan desa terasa berbeda...",
+      "position": "center",
+      "motion": "enter"
+    },
+    {
+      "start": 8,
+      "duration": 8,
+      "background": "/2d-shorts/backgrounds/hutan-bambu.jpg",
+      "character": "/2d-shorts/characters/protagonis-takut.png",
+      "caption": "Ada suara langkah dari belakangnya.",
+      "position": "left",
+      "motion": "shake"
+    },
+    {
+      "start": 16,
+      "duration": 7,
+      "background": "/2d-shorts/backgrounds/rumah-kosong.jpg",
+      "character": "/2d-shorts/characters/hantu-wanita.png",
+      "caption": "Saat menoleh, seseorang sudah berdiri di sana.",
+      "position": "right",
+      "motion": "pop"
+    },
+    {
+      "start": 23,
+      "duration": 7,
+      "background": "/2d-shorts/backgrounds/jalan-desa-malam.jpg",
+      "character": "/2d-shorts/characters/protagonis.png",
+      "caption": "Ia berlari. Tapi suara itu semakin dekat!",
+      "position": "center",
+      "motion": "shake"
+    }
+  ]
+}
