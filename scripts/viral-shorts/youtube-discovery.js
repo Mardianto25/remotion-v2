@@ -1,72 +1,56 @@
-import { execFile } from 'node:child_process';
-import { promisify } from 'node:util';
+const API_BASE = 'https://www.googleapis.com/youtube/v3';
 
-const execFileAsync = promisify(execFile);
+function parseIsoDuration(value = '') {
+  const match = String(value).match(/^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+(?:\.\d+)?)S)?$/);
+  if (!match) return 0;
+  return Number(match[1] || 0) * 3600 +
+    Number(match[2] || 0) * 60 +
+    Number(match[3] || 0);
+}
 
-function parseUploadDate(value) {
-  if (!/^\d{8}$/.test(String(value || ''))) return null;
-  return `${value.slice(0, 4)}-${value.slice(4, 6)}-${value.slice(6, 8)}T00:00:00.000Z`;
+async function youtubeRequest(resource, params, apiKey) {
+  const url = new URL(`${API_BASE}/${resource}`);
+  for (const [key, value] of Object.entries({ ...params, key: apiKey })) {
+    if (value !== undefined && value !== null && value !== '') url.searchParams.set(key, String(value));
+  }
+  const response = await fetch(url, { signal: AbortSignal.timeout(30000) });
+  const body = await response.json().catch(() => ({}));
+  if (!response.ok) {
+    const reason = body.error?.errors?.[0]?.reason || body.error?.status || 'unknown';
+    throw new Error(`YouTube API ${resource} HTTP ${response.status} (${reason}): ${body.error?.message || 'unknown error'}`);
+  }
+  return body;
 }
 
 function toCandidate(item, query) {
-  const id = item.id || item.display_id;
-  if (!id) return null;
+  const durationSeconds = parseIsoDuration(item.contentDetails?.duration);
+  const publishedAt = item.snippet?.publishedAt || null;
+  if (!item.id || !publishedAt || durationSeconds <= 0 || durationSeconds > 180) return null;
 
-  const durationSeconds = Number(item.duration || 0);
-  const exactTimestamp = Number(item.timestamp || item.release_timestamp || 0);
-  const publishedAt = exactTimestamp > 0
-    ? new Date(exactTimestamp * 1000).toISOString()
-    : parseUploadDate(item.upload_date);
-  const views = Number(item.view_count || 0);
-
-  if (!durationSeconds || durationSeconds > 180 || !publishedAt) return null;
-
+  const stats = item.statistics || {};
   return {
-    id: `youtube_${id}`,
+    id: `youtube_${item.id}`,
     platform: 'youtube',
-    sourceUrl: `https://www.youtube.com/shorts/${id}`,
-    sourceVideoId: id,
-    title: item.title || '',
-    channelTitle: item.channel || item.uploader || '',
-    channelId: item.channel_id || item.uploader_id || '',
-    description: (item.description || '').slice(0, 1000),
+    sourceUrl: `https://www.youtube.com/shorts/${item.id}`,
+    sourceVideoId: item.id,
+    title: item.snippet?.title || '',
+    channelTitle: item.snippet?.channelTitle || '',
+    channelId: item.snippet?.channelId || '',
+    description: String(item.snippet?.description || '').slice(0, 1000),
     publishedAt,
-    publishedAtPrecision: exactTimestamp > 0 ? 'timestamp' : 'date_only',
+    publishedAtPrecision: 'timestamp',
     durationSeconds,
-    views,
-    likes: item.like_count == null ? null : Number(item.like_count),
-    comments: item.comment_count == null ? null : Number(item.comment_count),
+    views: Number(stats.viewCount || 0),
+    likes: stats.likeCount == null ? null : Number(stats.likeCount),
+    comments: stats.commentCount == null ? null : Number(stats.commentCount),
     matchedQueries: [query],
     discoveredAt: new Date().toISOString(),
     audioStatus: 'not_checked',
     analysisStatus: 'pending',
-    productionStatus: 'discovered'
+    productionStatus: 'discovered',
+    discoverySource: 'youtube_data_api_v3',
+    shortFormatCheck: 'duration_under_180_seconds_only'
   };
-}
-
-async function searchYouTube(query, maxResults) {
-  const searchTerm = `ytsearch${maxResults}:${query}`;
-  const { stdout, stderr } = await execFileAsync('yt-dlp', [
-    '--dump-json',
-    '--skip-download',
-    '--no-warnings',
-    '--ignore-errors',
-    '--no-progress',
-    '--playlist-end', String(maxResults),
-    searchTerm
-  ], {
-    timeout: 120000,
-    maxBuffer: 20 * 1024 * 1024,
-    env: { ...process.env, PYTHONUNBUFFERED: '1' }
-  });
-
-  const entries = stdout.split('\n')
-    .filter(line => line.trim())
-    .flatMap(line => {
-      try { return [JSON.parse(line)]; } catch { return []; }
-    });
-  const blocked = /sign in to confirm you.?re not a bot|confirm you.?re not a bot|http error 429|too many requests/i.test(stderr || '');
-  return { entries, blocked, warning: blocked ? 'YouTube meminta autentikasi atau membatasi request dari runner GitHub Actions.' : null };
 }
 
 export async function discoverYouTubeShorts({
@@ -74,47 +58,80 @@ export async function discoverYouTubeShorts({
   lookbackDays = 30,
   maxResultsPerQuery = 30
 } = {}) {
+  const apiKey = process.env.YOUTUBE_API_KEY;
+  if (!apiKey) throw new Error('GitHub Secret YOUTUBE_API_KEY belum diatur.');
   if (!Array.isArray(queries) || queries.length === 0) {
     throw new Error('Daftar VIRAL_SEARCH_QUERIES kosong.');
   }
 
-  const cutoff = Date.now() - lookbackDays * 86400000;
-  const found = new Map();
+  const publishedAfter = new Date(Date.now() - lookbackDays * 86400000).toISOString();
   const queryWarnings = [];
-  let blockedQueries = 0;
+  const videoQueries = new Map();
+  let successfulQueries = 0;
 
   for (const query of queries) {
-    console.log(`[YouTube discovery] Searching: ${query}`);
+    console.log(`[YouTube Data API] Searching: ${query}`);
     try {
-      const result = await searchYouTube(query, Math.min(50, Math.max(1, maxResultsPerQuery)));
-      if (result.blocked) {
-        blockedQueries += 1;
-        queryWarnings.push({ query, warning: result.warning });
-      }
-      for (const entry of result.entries) {
-        const candidate = toCandidate(entry, query);
-        if (!candidate || Date.parse(candidate.publishedAt) < cutoff) continue;
-
-        const previous = found.get(candidate.sourceVideoId);
-        if (previous) {
-          candidate.matchedQueries = [...new Set([...previous.matchedQueries, query])];
-        }
-        found.set(candidate.sourceVideoId, candidate);
+      const result = await youtubeRequest('search', {
+        part: 'snippet',
+        type: 'video',
+        order: 'viewCount',
+        maxResults: Math.min(50, Math.max(1, maxResultsPerQuery)),
+        q: query,
+        regionCode: 'ID',
+        relevanceLanguage: 'id',
+        publishedAfter
+      }, apiKey);
+      successfulQueries += 1;
+      for (const item of result.items || []) {
+        const id = item.id?.videoId;
+        if (!id) continue;
+        const previous = videoQueries.get(id);
+        videoQueries.set(id, {
+          snippet: item.snippet,
+          matchedQueries: [...new Set([...(previous?.matchedQueries || []), query])]
+        });
       }
     } catch (error) {
-      const blocked = /sign in to confirm|not a bot|429|too many requests/i.test(error.message);
-      if (blocked) blockedQueries += 1;
       queryWarnings.push({ query, warning: error.message });
-      console.warn(`[YouTube discovery] Query gagal "${query}": ${error.message}`);
+      console.warn(`[YouTube Data API] Query gagal "${query}": ${error.message}`);
     }
   }
 
-  const candidates = [...found.values()];
+  const ids = [...videoQueries.keys()];
+  const details = [];
+  for (let index = 0; index < ids.length; index += 50) {
+    try {
+      const result = await youtubeRequest('videos', {
+        part: 'snippet,statistics,contentDetails',
+        id: ids.slice(index, index + 50).join(',')
+      }, apiKey);
+      details.push(...(result.items || []));
+    } catch (error) {
+      queryWarnings.push({ query: 'videos.list', warning: error.message });
+      console.warn(`[YouTube Data API] Gagal mengambil statistik video: ${error.message}`);
+    }
+  }
+
+  const candidates = [];
+  for (const item of details) {
+    const queryInfo = videoQueries.get(item.id);
+    const candidate = toCandidate(item, queryInfo?.matchedQueries?.[0] || 'unknown');
+    if (!candidate) continue;
+    candidate.matchedQueries = queryInfo?.matchedQueries || [];
+    candidates.push(candidate);
+  }
+
   return {
     candidates,
-    status: candidates.length > 0 ? 'partial_or_completed' : (blockedQueries > 0 ? 'blocked' : 'no_results'),
-    blockedQueryCount: blockedQueries,
+    status: candidates.length > 0
+      ? (queryWarnings.length ? 'partial' : 'completed')
+      : (successfulQueries > 0 ? 'no_short_candidates' : 'api_error'),
+    blockedQueryCount: 0,
     queryCount: queries.length,
-    warnings: queryWarnings
+    successfulQueryCount: successfulQueries,
+    warnings: queryWarnings,
+    source: 'YouTube Data API v3',
+    note: 'Filter durasi <=180 detik adalah proxy; YouTube Data API tidak mengekspos rasio aspek publik untuk memastikan format Shorts secara mutlak.'
   };
 }
