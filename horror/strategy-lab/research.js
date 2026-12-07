@@ -3,9 +3,9 @@ import path from "node:path";
 
 const ROOT = process.cwd();
 const OUT_DIR = path.join(ROOT, "horror", "data", "strategy-lab");
-const niche = String(process.env.STRATEGY_NICHE || "horor misteri Indonesia").trim();
+const niche = String(process.env.STRATEGY_NICHE || "renungan Islam dan motivasi").trim();
 const days = Number(process.env.STRATEGY_DAYS || 30);
-const queries = String(process.env.STRATEGY_QUERIES || "cerita horor indonesia,misteri indonesia,urban legend indonesia,kisah mistis,tempat angker")
+const queries = String(process.env.STRATEGY_QUERIES || "renungan Islam,motivasi Islami,kisah inspiratif Islam,ceramah singkat Islam,quotes Islami")
   .split(",").map(x => x.trim()).filter(Boolean).slice(0, 8);
 const apiKey = process.env.YOUTUBE_API_KEY;
 const geminiKey = process.env.GEMINI_API_KEY;
