@@ -1,0 +1,168 @@
+{
+  "title": "POV: Kamu Memajaki Air Sungai, Sampai Ditegur Oleh Seteguk Air",
+  "description": "Sebuah renungan mendalam tentang kesombongan harta dan kekuasaan. Ketika kamu merasa memiliki segala kenikmatan di bumi, satu tegukan air sanggup menyadarkan betapa lemahnya manusia di hadapan Allah SWT.",
+  "category": "Renungan Islam",
+  "genre": "islamic",
+  "disclaimer": "Kisah ini merupakan fabel hikmah dan renungan edukatif Islami yang terinspirasi dari dialog kebaikan klasik untuk mengambil hikmah tentang kerendahan hati dan pertanggungjawaban nikmat Allah SWT.",
+  "narration": "Bayangkan kamu adalah penguasa kaya yang menggenggam kekuasaan megah, hingga merasa setiap tetes air sungai di negerimu adalah milikmu pribadi. Suatu sore, kamu melihat seorang lelaki tua sederhana sedang menimba air sungai jernih di tepi padang rumput tanpa meminta izin. Dengan rasa sombong membakar dada, kamu melangkah mendekatinya lalu berteriak keras, \"Air ini milik kerajaan! Bayar pajak atau kamu tidak boleh minum!\" Lelaki tua itu tersenyum tenang, menuangkan segelas air, lalu bertanya lembut, \"Wahai penguasa, jika kamu tersedak di padang pasir dan hampir mati, berapa harga segelas air ini bagimu?\" Kamu menjawab penuh percaya diri, \"Aku rela memberikan setengah kekayaanku.\" Lelaki itu bertanya lagi, \"Bagaimana jika air tersebut tersumbat di dalam tubuhmu dan tidak bisa keluar?\" Kamu tertegun gemetar dan berbisik, \"Kuberikan seluruh sisa kekayaanku.\" Lelaki tua itu meneteskan air mata lalu berkata, \"Lantas mengapa kamu sombong atas harta yang harganya tak lebih dari seteguk air?\" Seketika hatimu terguncang hebat. Seluruh kemewahan dunia yang kamu banggakan mendadak sirna, menyisakan kesadaran mendalam bahwa setiap nikmat Allah adalah titipan yang kelak harus kamu pertanggungjawabkan.",
+  "finalReveal": "Kekuasaan dan seluruh harta duniawi manusia ternyata nilainya tidak lebih mahal dari proses meminum dan mengeluarkan seteguk air.",
+  "endingType": "Reflection",
+  "endingHook": "Apakah kamu masih berani menyombongkan harta yang nilainya tak sebanding dengan seteguk air?",
+  "endingQuestion": "Nikmat sederhana apa yang paling sering lupa kamu syukuri hari ini?",
+  "scenes": [
+    {
+      "id": 1,
+      "heading": "Penguasa dan Sungai Kerajaan",
+      "narration": "Bayangkan kamu adalah penguasa kaya yang menggenggam kekuasaan megah, hingga merasa setiap tetes air sungai di negerimu adalah milikmu pribadi.",
+      "visualPrompt": "Premium stylized 3D cinematic animation, vertical portrait 9:16. Wide establishing shot of a grand ancient Middle Eastern kingdom riverside at sunset. A wealthy middle-aged ruler with a golden turban and luxurious purple silk robes stands proudly on a marble balcony overlooking a flowing river. Rich textures, warm sunset lighting, depth of field, Unreal Engine render style, no text, no logo.",
+      "searchQuery": "rich ruler ancient kingdom river 3d render",
+      "mood": "arrogant",
+      "audioCues": [
+        {
+          "sound": "water",
+          "action": "Suara gemericik aliran air sungai yang jernih dan tenang",
+          "timing": "start",
+          "intensity": "medium"
+        },
+        {
+          "sound": "wind",
+          "action": "Hembusan angin sore berhembus pelan di tepi sungai",
+          "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "heading": "Lelaki Tua Menimba Air",
+      "narration": "Suatu sore, kamu melihat seorang lelaki tua sederhana sedang menimba air sungai jernih di tepi padang rumput tanpa meminta izin.",
+      "visualPrompt": "Premium stylized 3D cinematic animation, vertical portrait 9:16. Medium shot of a humble elderly man with a long gray beard and simple brown linen robe kneeling by a sparkling riverbank. He carefully dips a wooden cup into the crystal clear water under warm golden sunlight. Expressive 3D characters, polished smooth shading, depth of field, no text, no logo.",
+      "searchQuery": "wise old man scooping water river 3d render",
+      "mood": "peaceful",
+      "audioCues": [
+        {
+          "sound": "water-drip",
+          "action": "Percikan air saat gayung kayu dicelupkan ke sungai",
+          "timing": "start",
+          "intensity": "medium"
+        },
+        {
+          "sound": "footsteps-gravel",
+          "action": "Langkah kaki perlahan mendekati tepi sungai berkrikil",
+          "timing": "end",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "heading": "Tuntutan Pajak Sombong",
+      "narration": "Dengan rasa sombong membakar dada, kamu melangkah mendekatinya lalu berteriak keras, \"Air ini milik kerajaan! Bayar pajak atau kamu tidak boleh minum!\"",
+      "visualPrompt": "Premium stylized 3D cinematic animation, vertical portrait 9:16. Low angle shot of the arrogant middle-aged ruler in gold turban pointing sternly down at the old man. The ruler wears purple silk robes and heavy gold rings. Expressive tense facial expressions, dynamic camera angle, cinematic volumetric shadows, no text, no logo.",
+      "searchQuery": "king shouting at old sage 3d render",
+      "mood": "tense",
+      "audioCues": [
+        {
+          "sound": "footsteps-gravel",
+          "action": "Langkah sepatu megah menapak tegas di tanah keras",
+          "timing": "start",
+          "intensity": "high"
+        },
+        {
+          "sound": "cloth-rustle",
+          "action": "Kibar jubah sutra saat penguasa menunjuk ke arah lelaki tua",
+          "timing": "middle",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "heading": "Pertanyaan Segelas Air",
+      "narration": "Lelaki tua itu tersenyum tenang, menuangkan segelas air, lalu bertanya lembut, \"Wahai penguasa, jika kamu tersedak di padang pasir dan hampir mati, berapa harga segelas air ini bagimu?\"",
+      "visualPrompt": "Premium stylized 3D cinematic animation, vertical portrait 9:16. Close-up shot of the elderly sage with gentle eyes smiling calmly as he holds up a wooden glass filled with glistening water. Sunlight reflects softly off the water drops. Highly detailed character modeling, soft lighting focus, depth of field, no text, no logo.",
+      "searchQuery": "wise old man offering water glass 3d animation",
+      "mood": "calm",
+      "audioCues": [
+        {
+          "sound": "water-drip",
+          "action": "Suara air dituangkan secara perlahan ke dalam cangkir kayu",
+          "timing": "start",
+          "intensity": "medium"
+        },
+        {
+          "sound": "wind-whistle",
+          "action": "Angin padang pasir bertiup tipis membawa kesan sunyi",
+          "timing": "end",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "heading": "Dilema Kerajaan dan Tubuh",
+      "narration": "Kamu menjawab penuh percaya diri, \"Aku rela memberikan setengah kekayaanku.\" Lelaki itu bertanya lagi, \"Bagaimana jika air tersebut tersumbat di dalam tubuhmu dan tidak bisa keluar?\"",
+      "visualPrompt": "Premium stylized 3D cinematic animation, vertical portrait 9:16. Over-the-shoulder shot from behind the wise sage showing the middle-aged ruler looking confused and slightly hesitant. The ruler's confident demeanor starts to crack. Rich lighting, cinematic atmospheric depth, 3D animated feature film standard, no text, no logo.",
+      "searchQuery": "king looking hesitant conversation 3d render",
+      "mood": "reflective",
+      "audioCues": [
+        {
+          "sound": "breathing",
+          "action": "Napas berat penguasa saat mulai menyadari arah pertanyaan",
+          "timing": "middle",
+          "intensity": "medium"
+        },
+        {
+          "sound": "heartbeat",
+          "action": "Detak jantung lembut yang menandakan ketegangan batin",
+          "timing": "end",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "heading": "Air Mata Kesadaran",
+      "narration": "Kamu tertegun gemetar dan berbisik, \"Kuberikan seluruh sisa kekayaanku.\" Lelaki tua itu meneteskan air mata lalu berkata, \"Lantas mengapa kamu sombong atas harta yang harganya tak lebih dari seteguk air?\"",
+      "visualPrompt": "Premium stylized 3D cinematic animation, vertical portrait 9:16. Close-up shot of the wise old man with a single tear rolling down his weathered cheek, looking at the ruler with deep compassion and sadness. Warm golden lighting, highly emotional character facial performance, soft background blur, no text, no logo.",
+      "searchQuery": "crying wise old sage emotional 3d feature film",
+      "mood": "emotional",
+      "audioCues": [
+        {
+          "sound": "heartbeat",
+          "action": "Detak jantung mengencang seiring kesadaran yang memukul dada",
+          "timing": "start",
+          "intensity": "medium"
+        },
+        {
+          "sound": "wind",
+          "action": "Angin sore berhembus lembut bersama tetesan air mata",
+          "timing": "end",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "heading": "Pertanggungjawaban Nikmat",
+      "narration": "Seketika hatimu terguncang hebat. Seluruh kemewahan dunia yang kamu banggakan mendadak sirna, menyisakan kesadaran mendalam bahwa setiap nikmat Allah adalah titipan yang kelak harus kamu pertanggungjawabkan.",
+      "visualPrompt": "Premium stylized 3D cinematic animation, vertical portrait 9:16. Medium shot of the ruler looking down at his hands in shock and deep humility, standing beside the glowing river under twilight sky. His turban and rings look dull compared to the radiant natural beauty around him. Emotional storytelling lighting, atmospheric fog, unreal engine render quality, no text, no logo.",
+      "searchQuery": "humbled king looking down reflection 3d animation",
+      "mood": "profound",
+      "audioCues": [
+        {
+          "sound": "heartbeat",
+          "action": "Satu detak jantung dalam sebagai penutup renungan yang membekas",
+          "timing": "start",
+          "intensity": "high"
+        },
+        {
+          "sound": "room-tone",
+          "action": "Suasana hening diiringi bisikan angin malam yang tenang",
+          "timing": "end",
+          "intensity": "low"
+        }
+      ]
+    }
+  ]
+}
