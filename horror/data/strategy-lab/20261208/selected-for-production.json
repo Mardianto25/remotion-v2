@@ -1,0 +1,47 @@
+{
+  "selectedAt": "2026-12-08T01:59:42.409Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 23,
+  "selectionRule": "Gemini mengurutkan lima ide dari prioritas tertinggi; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "workingTitle": "Rahasia Mendoakan Orang yang Membencimu di Sepertiga Malam",
+    "premise": "Kisah kontemplatif tentang seorang pekerja yang dizalimi rekan kerjanya, namun memilih tidak membalas dendam melainkan mendoakan kebaikan bagi perusak nama baiknya di dalam sujud malam.",
+    "uniqueAngle": "Mendoakan musuh bukan dibuat untuk menyucikan lawan, melainkan cara tercepat menyembuhkan racun kebencian di dalam hati kita sendiri agar tidak ikut membusuk.",
+    "openingHook": "Saat nama baikmu dihancurkan dan kamu punya kuasa untuk membalas, rasa ingin menang sering kali membuat hatimu sama kotornya dengan orang yang menzalimimu.",
+    "storyBeats": [
+      "Dizalimi di tempat kerja dan godaan besar untuk membalas dendam atau menyebarkan aib lawan.",
+      "Perasaan hampa dan dada yang makin sesak ketika memelihara dendam di dalam pikiran.",
+      "Titik balik saat terbangun di sepertiga malam dan menyadari hadis tentang keutamaan mendoakan saudara tanpa sepengetahuannya.",
+      "Keputusan membisikkan nama orang yang membenci di dalam sujud, meminta Allah melembutkan hatinya.",
+      "Transformasi jiwa: masalah mungkin belum selesai seketika, namun ketenangan luar biasa merasuk karena hati telah dibebaskan dari kebencian."
+    ],
+    "titleOptions": [
+      "Saat Namamu Dirusak, Coba Bisikkan Nama Ini di Sujud Malam",
+      "Cara Paling Elegan Membalas Orang yang Membenci dan Menzalimimu",
+      "Kenapa Mendoakan Musuh Justru Menyelamatkan Kesehatan Mentalmu?",
+      "Rahasia Ketenangan Jiwa Saat Difitnah: Balas di Sepertiga Malam",
+      "Bukan Membalas Dendam, Ini Senjata Terkuat Saat Hati Disakiti"
+    ],
+    "thumbnailConcept": "Siluet seseorang sedang bersujud di dalam ruangan gelap dengan seberkas cahaya lembut turun dari atas.",
+    "thumbnailText": "BALAS DI SUJUD MALAM",
+    "emotionalTrigger": "Pelepasan beban emosional (catharsis) dan kedamaian batin.",
+    "whyItFits": "Sangat cocok untuk format faceless dengan voiceover tenang, footage sinematik lanskap malam/kamar redup, dan bebas dari pengulangan tema riwayat terdahulu.",
+    "sourceVideoIds": [
+      "H5tvl6LfJX8",
+      "cBAQK7P09i8"
+    ]
+  },
+  "outputId": "long-3n04-47966769395-1",
+  "topic": "Rahasia Mendoakan Orang yang Membencimu di Sepertiga Malam",
+  "targetChannel": "3N",
+  "targetHandle": "@3n04",
+  "durationMinutes": 6,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "islamic",
+  "status": "scheduled_verified",
+  "videoId": "CkRdOJbyy-U",
+  "videoUrl": "https://www.youtube.com/watch?v=CkRdOJbyy-U",
+  "publishAt": "2026-12-08T12:00:00Z"
+}

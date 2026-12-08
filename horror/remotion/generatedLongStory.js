@@ -1,9 +1,9 @@
 export const generatedLongStory = {
-  "assetPrefix": "long-video/long-3n04-47734046243-1",
-  "title": "POV: Uang Rp 5.000 Terakhir yang Menyelamatkan Seorang Penjual Kerupuk",
-  "description": "Kisah inspiratif Islami tentang rahasia keajaiban sedekah di saat sempit. Mengisahkan tentang bagaimana keikhlasan melepaskan uang 5.000 rupiah terakhir justru membuka pintu rezeki yang tak terduga.",
-  "disclaimer": "Kisah ini dirancang berdasarkan konsep pertolongan Allah dan keutamaan sedekah dalam ajaran Islam, disampaikan melalui sudut pandang kedua (POV) untuk memberikan pengalaman emosional yang imersif.",
-  "durationInFrames": 7622,
+  "assetPrefix": "long-video/long-3n04-47966769395-1",
+  "title": "POV: Rahasia Mendoakan Orang yang Membencimu di Sepertiga Malam",
+  "description": "Ketika hati terluka akibat kebencian dan kejahatan orang lain, sepertiga malam menyimpan rahasia penyembuhan terbaik: mendoakan mereka dalam diam.",
+  "disclaimer": "Video ini berisi perenungan spiritual dan ajaran kebaikan dalam Islam. Tidak menggantikan konsultasi psikologis medis atau hukum profesional.",
+  "durationInFrames": 9498,
   "fps": 30,
   "videoDirectionGuidance": "Use gentle varied Ken Burns motion per image: slow push-in for emotional close-ups, subtle pull-out for establishing shots, crop-safe horizontal drift for wide compositions, near-static motion for reflective moments, and controlled push-in for important reveals. Vary direction across consecutive beats. Add short, clean fades only where they do not create black gaps. Preserve exact image/audio beat timing, caption safe areas, character continuity, and target aspect ratio. Never use aggressive zoom, shake, random transitions, or decorative motion without story purpose.",
   "scenes": [
@@ -11,66 +11,66 @@ export const generatedLongStory = {
       "id": "beat-1",
       "fileName": "beat-001.jpg",
       "startFrame": 0,
-      "durationInFrames": 309,
-      "narration": "Pernahkah kamu memegang uang lima ribu rupiah terakhir di dompetmu, lalu harus memilih antara membelikan dirimu makanan atau memberikannya pada orang lain?",
-      "heading": "EXT. URBAN STREET CORNER - LATE AFTERNOON",
-      "mood": "Thoughtful / Dramatic",
+      "durationInFrames": 338,
+      "narration": "Jam dinding kamar menunjukkan pukul tiga dini hari. Suasana di sekelilingmu terasa sangat hening, tapi di dalam dadamu, ada kekacauan yang tak kunjung padam.",
+      "heading": "Terbangun di Sepertiga Malam dengan Hati Terluka",
+      "mood": "melancholic",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "static",
         "direction": 1,
-        "intensity": 0.03
+        "intensity": 0.008
       },
       "audioCues": [
         {
-          "sound": "wind-whistle",
-          "action": "Cool gust of wind blows through city street",
+          "sound": "clock",
+          "action": "wall clock ticking continuously in dark room",
           "timing": "start",
-          "intensity": "medium"
+          "intensity": "low"
         },
         {
-          "sound": "rain",
-          "action": "Light raindrops begin to fall on pavement",
+          "sound": "breathing",
+          "action": "heavy sigh upon waking up",
           "timing": "middle",
-          "intensity": "low"
+          "intensity": "medium"
         }
       ]
     },
     {
       "id": "beat-2",
       "fileName": "beat-002.jpg",
-      "startFrame": 309,
-      "durationInFrames": 324,
-      "narration": "Hari ini, cerita tentang lembaran uang lusuh ini akan membuka matamu tentang rahasia besar rezeki. Sore itu, langit di atas kota mendung kelabu.",
-      "heading": "EXT. URBAN STREET CORNER - LATE AFTERNOON",
-      "mood": "Thoughtful / Dramatic",
+      "startFrame": 338,
+      "durationInFrames": 364,
+      "narration": "Kamu terbangun bukan hanya karena dentang jam atau hawa dingin malam, melainkan karena bayangan wajah seseorang yang menyakitimu tiba-tiba melintas begitu saja di pikiranmu.",
+      "heading": "Terbangun di Sepertiga Malam dengan Hati Terluka",
+      "mood": "melancholic",
       "cameraMotion": {
         "movement": "push-in",
         "direction": -1,
-        "intensity": 0.055
+        "intensity": 0.045
       },
       "audioCues": [
         {
-          "sound": "wind-whistle",
-          "action": "Cool gust of wind blows through city street",
+          "sound": "clock",
+          "action": "wall clock ticking continuously in dark room",
           "timing": "start",
-          "intensity": "medium"
+          "intensity": "low"
         },
         {
-          "sound": "rain",
-          "action": "Light raindrops begin to fall on pavement",
+          "sound": "breathing",
+          "action": "heavy sigh upon waking up",
           "timing": "middle",
-          "intensity": "low"
+          "intensity": "medium"
         }
       ]
     },
     {
       "id": "beat-3",
       "fileName": "beat-003.jpg",
-      "startFrame": 633,
-      "durationInFrames": 148,
-      "narration": "Angin dingin berembus kencang, menandakan hujan deras akan segera turun.",
-      "heading": "EXT. CITY SIDEWALK - EVENING",
-      "mood": "Somber / Melancholic",
+      "startFrame": 702,
+      "durationInFrames": 303,
+      "narration": "Kata-kata tajam yang pernah dia ucapkan, sindiran halus di depan banyak orang, atau rasa dikhianati yang masih berbekas kembali terngiang sangat jelas.",
+      "heading": "Terbayang Luka dan Keinginan Membalas",
+      "mood": "tense",
       "cameraMotion": {
         "movement": "pan",
         "direction": 1,
@@ -78,14 +78,14 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "footsteps",
-          "action": "Slow weary footsteps walking on sidewalk",
+          "sound": "room-tone",
+          "action": "silent night bedroom room tone",
           "timing": "start",
-          "intensity": "medium"
+          "intensity": "low"
         },
         {
-          "sound": "wind",
-          "action": "Wind rustling tree leaves along the street",
+          "sound": "heartbeat",
+          "action": "subtle pounding heartbeat",
           "timing": "middle",
           "intensity": "medium"
         }
@@ -94,11 +94,11 @@ export const generatedLongStory = {
     {
       "id": "beat-4",
       "fileName": "beat-004.jpg",
-      "startFrame": 781,
-      "durationInFrames": 265,
-      "narration": "Kamu berjalan menyusuri trotoar yang mulai sepi, merasakan perut yang semakin perih karena seharian belum terisi makanan yang layak.",
-      "heading": "EXT. CITY SIDEWALK - EVENING",
-      "mood": "Somber / Melancholic",
+      "startFrame": 1005,
+      "durationInFrames": 344,
+      "narration": "Dada rasanya sesak, napasmu menjadi berat, dan ada dorongan kuat di dalam diri untuk membalas, atau setidaknya berharap dia merasakan penderitaan yang sama.",
+      "heading": "Terbayang Luka dan Keinginan Membalas",
+      "mood": "tense",
       "cameraMotion": {
         "movement": "push-in",
         "direction": -1,
@@ -106,14 +106,14 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "footsteps",
-          "action": "Slow weary footsteps walking on sidewalk",
+          "sound": "room-tone",
+          "action": "silent night bedroom room tone",
           "timing": "start",
-          "intensity": "medium"
+          "intensity": "low"
         },
         {
-          "sound": "wind",
-          "action": "Wind rustling tree leaves along the street",
+          "sound": "heartbeat",
+          "action": "subtle pounding heartbeat",
           "timing": "middle",
           "intensity": "medium"
         }
@@ -122,21 +122,27 @@ export const generatedLongStory = {
     {
       "id": "beat-5",
       "fileName": "beat-005.jpg",
-      "startFrame": 1046,
-      "durationInFrames": 302,
-      "narration": "Di dalam saku celanamu, jemarimu meraba selembar uang lima ribu rupiah. Uang itu sudah agak lusuh, kusut, dan terlipat dua.",
-      "heading": "MCU. PROTAGONIST'S HAND AND POCKET",
-      "mood": "Tense / Anxious",
+      "startFrame": 1349,
+      "durationInFrames": 147,
+      "narration": "Kamu duduk di tepi tempat tidur, menatap layar ponsel yang redup.",
+      "heading": "Dilema Menatap Ponsel",
+      "mood": "conflicted",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "push-in",
         "direction": 1,
-        "intensity": 0.03
+        "intensity": 0.045
       },
       "audioCues": [
         {
-          "sound": "paper-rustle",
-          "action": "Fingers crinkling paper bill inside pocket",
+          "sound": "phone-vibration",
+          "action": "phone softly vibrating on bed sheet",
           "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "cloth-rustle",
+          "action": "moving slightly on mattress",
+          "timing": "middle",
           "intensity": "low"
         }
       ]
@@ -144,21 +150,27 @@ export const generatedLongStory = {
     {
       "id": "beat-6",
       "fileName": "beat-006.jpg",
-      "startFrame": 1348,
-      "durationInFrames": 196,
-      "narration": "Uang inilah satu-satunya harta yang tersisa di dompetmu untuk menyambung hidup hingga esok hari.",
-      "heading": "MCU. PROTAGONIST'S HAND AND POCKET",
-      "mood": "Tense / Anxious",
+      "startFrame": 1496,
+      "durationInFrames": 302,
+      "narration": "Terpikir di benakmu untuk mengetik balasan yang sengit, mengunggah sindiran di media sosial, atau menyusun rencana membuktikan siapa yang benar.",
+      "heading": "Dilema Menatap Ponsel",
+      "mood": "conflicted",
       "cameraMotion": {
         "movement": "push-in",
         "direction": -1,
-        "intensity": 0.03
+        "intensity": 0.055
       },
       "audioCues": [
         {
-          "sound": "paper-rustle",
-          "action": "Fingers crinkling paper bill inside pocket",
+          "sound": "phone-vibration",
+          "action": "phone softly vibrating on bed sheet",
           "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "cloth-rustle",
+          "action": "moving slightly on mattress",
+          "timing": "middle",
           "intensity": "low"
         }
       ]
@@ -166,39 +178,95 @@ export const generatedLongStory = {
     {
       "id": "beat-7",
       "fileName": "beat-007.jpg",
-      "startFrame": 1544,
-      "durationInFrames": 200,
-      "narration": "Langkah kaki yang lelah membawamu berhenti tepat di depan sebuah warung makan kecil di pinggir jalan.",
-      "heading": "EXT. SMALL FOOD STALL (WARUNG) - NIGHT",
-      "mood": "Tempting / Yearning",
+      "startFrame": 1798,
+      "durationInFrames": 380,
+      "narration": "Rasa ingin menang dan memuaskan amarah terasa begitu membakar hatimu. Tapi di sepertiga malam yang sepi ini, ada bisikan halus di dalam jiwa yang mengajakmu memilih jalan berbeda.",
+      "heading": "Membasuh Wajah dengan Wudu",
+      "mood": "calming",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "push-in",
         "direction": 1,
-        "intensity": 0.03
+        "intensity": 0.045
       },
       "audioCues": [
         {
           "sound": "footsteps",
-          "action": "Footsteps stopping in front of food stall",
+          "action": "barefoot walking quietly on tile floor",
           "timing": "start",
           "intensity": "low"
         },
         {
-          "sound": "crowd",
-          "action": "Soft murmurs from food stall interior",
+          "sound": "water",
+          "action": "water running from faucet during wudu",
           "timing": "middle",
-          "intensity": "low"
+          "intensity": "medium"
         }
       ]
     },
     {
       "id": "beat-8",
       "fileName": "beat-008.jpg",
-      "startFrame": 1744,
-      "durationInFrames": 295,
-      "narration": "Bau harum nasi hangat, sambal goreng, dan tempe mendoan menguar tajam, membuat air liurmu menetes dan perutmu makin bergejolak.",
-      "heading": "EXT. SMALL FOOD STALL (WARUNG) - NIGHT",
-      "mood": "Tempting / Yearning",
+      "startFrame": 2178,
+      "durationInFrames": 147,
+      "narration": "Dengan langkah kaki yang perlahan, kamu berjalan menuju kamar mandi.",
+      "heading": "Membasuh Wajah dengan Wudu",
+      "mood": "calming",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.045
+      },
+      "audioCues": [
+        {
+          "sound": "footsteps",
+          "action": "barefoot walking quietly on tile floor",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "water",
+          "action": "water running from faucet during wudu",
+          "timing": "middle",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-9",
+      "fileName": "beat-009.jpg",
+      "startFrame": 2325,
+      "durationInFrames": 284,
+      "narration": "Saat kran dibuka, gemericik air wudu yang dingin menyentuh wajah dan tanganmu, perlahan meredakan suhu amarah yang tadinya mendidih.",
+      "heading": "Membasuh Wajah dengan Wudu",
+      "mood": "calming",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": 1,
+        "intensity": 0.045
+      },
+      "audioCues": [
+        {
+          "sound": "footsteps",
+          "action": "barefoot walking quietly on tile floor",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "water",
+          "action": "water running from faucet during wudu",
+          "timing": "middle",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-10",
+      "fileName": "beat-010.jpg",
+      "startFrame": 2609,
+      "durationInFrames": 113,
+      "narration": "Kain sajadah kamu bentangkan di sudut kamar yang tenang.",
+      "heading": "Membentangkan Sajadah dalam Keheningan",
+      "mood": "serene",
       "cameraMotion": {
         "movement": "static",
         "direction": -1,
@@ -206,59 +274,15 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "footsteps",
-          "action": "Footsteps stopping in front of food stall",
+          "sound": "cloth-rustle",
+          "action": "unfolding velvet prayer mat on floor",
           "timing": "start",
-          "intensity": "low"
+          "intensity": "medium"
         },
         {
-          "sound": "crowd",
-          "action": "Soft murmurs from food stall interior",
+          "sound": "room-tone",
+          "action": "tranquil nighttime room tone",
           "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-9",
-      "fileName": "beat-009.jpg",
-      "startFrame": 2039,
-      "durationInFrames": 225,
-      "narration": "Uang lima ribu rupiah itu sebenarnya cukup untuk membeli sepiring nasi polos dengan sedikit kuah hangat dan gorengan.",
-      "heading": "CU. PROTAGONIST'S REFLECTIVE FACE",
-      "mood": "Reflective / Dilemma",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "room-tone",
-          "action": "Hum of street and warm food stall background",
-          "timing": "start",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-10",
-      "fileName": "beat-010.jpg",
-      "startFrame": 2264,
-      "durationInFrames": 317,
-      "narration": "Cukuplah untuk mengganjal perutmu yang keroncongan malam ini agar bisa tidur dengan tenang. Namun, perhatianmu teralih ke tiang listrik di sebelah warung.",
-      "heading": "CU. PROTAGONIST'S REFLECTIVE FACE",
-      "mood": "Reflective / Dilemma",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "room-tone",
-          "action": "Hum of street and warm food stall background",
-          "timing": "start",
           "intensity": "low"
         }
       ]
@@ -266,20 +290,26 @@ export const generatedLongStory = {
     {
       "id": "beat-11",
       "fileName": "beat-011.jpg",
-      "startFrame": 2581,
-      "durationInFrames": 369,
-      "narration": "Di sana, seorang kakek tua bersandar lemas. Di sampingnya tergeletak dua keranjang pikulan kerupuk yang masih penuh utuh, tanda belum ada satu pun yang laku dijual sejak pagi.",
-      "heading": "EXT. STREET LIGHT NEAR FOOD STALL - NIGHT",
-      "mood": "Compassionate / Heartbreaking",
+      "startFrame": 2722,
+      "durationInFrames": 362,
+      "narration": "Keheningan malam seolah menjadi ruang yang sangat pribadi antara kamu dan Sang Pencipta, tanpa penonton, tanpa kepura-puraan, dan tanpa perlu menyembunyikan rasa lelahmu.",
+      "heading": "Membentangkan Sajadah dalam Keheningan",
+      "mood": "serene",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "static",
         "direction": 1,
-        "intensity": 0.03
+        "intensity": 0.008
       },
       "audioCues": [
         {
-          "sound": "wind",
-          "action": "Wind blowing against plastic wrapper bags of crackers",
+          "sound": "cloth-rustle",
+          "action": "unfolding velvet prayer mat on floor",
+          "timing": "start",
+          "intensity": "medium"
+        },
+        {
+          "sound": "room-tone",
+          "action": "tranquil nighttime room tone",
           "timing": "middle",
           "intensity": "low"
         }
@@ -288,11 +318,11 @@ export const generatedLongStory = {
     {
       "id": "beat-12",
       "fileName": "beat-012.jpg",
-      "startFrame": 2950,
-      "durationInFrames": 284,
-      "narration": "Kakek itu tampak begitu kelelahan. Wajahnya yang keriput dipenuhi keringat dingin, tangannya gemetar memegang perutnya yang kosong.",
-      "heading": "MCU. ELDERLY VENDOR",
-      "mood": "Heartbreaking / Poignant",
+      "startFrame": 3084,
+      "durationInFrames": 345,
+      "narration": "Di atas sajadah, kamu mulai menunaikan salat dua rakaat. Namun saat berdiri dan melipat tangan di dada, bayangan orang yang membencimu itu masih enggan pergi.",
+      "heading": "Salat Malam dengan Hati Masih Terbeban",
+      "mood": "reverent",
       "cameraMotion": {
         "movement": "push-in",
         "direction": -1,
@@ -300,21 +330,27 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "breathing",
-          "action": "Heavy tired sigh from the old vendor",
+          "sound": "cloth-rustle",
+          "action": "adjusting posture in prayer standing",
           "timing": "start",
-          "intensity": "medium"
+          "intensity": "low"
+        },
+        {
+          "sound": "wind-whistle",
+          "action": "soft wind outside window",
+          "timing": "middle",
+          "intensity": "low"
         }
       ]
     },
     {
       "id": "beat-13",
       "fileName": "beat-013.jpg",
-      "startFrame": 3234,
-      "durationInFrames": 241,
-      "narration": "Sesekali ia menatap ke arah aroma makanan warung dengan pandangan sayu, lalu tertunduk lesu saat sadar tak punya uang.",
-      "heading": "MCU. ELDERLY VENDOR",
-      "mood": "Heartbreaking / Poignant",
+      "startFrame": 3429,
+      "durationInFrames": 252,
+      "narration": "Rasa sakit akibat perbuatannya seakan terus menagih keadilan, membisu di antara bacaan ayat-ayat yang kamu lafalkan.",
+      "heading": "Salat Malam dengan Hati Masih Terbeban",
+      "mood": "reverent",
       "cameraMotion": {
         "movement": "pan",
         "direction": 1,
@@ -322,87 +358,49 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "breathing",
-          "action": "Heavy tired sigh from the old vendor",
+          "sound": "cloth-rustle",
+          "action": "adjusting posture in prayer standing",
           "timing": "start",
-          "intensity": "medium"
+          "intensity": "low"
+        },
+        {
+          "sound": "wind-whistle",
+          "action": "soft wind outside window",
+          "timing": "middle",
+          "intensity": "low"
         }
       ]
     },
     {
       "id": "beat-14",
       "fileName": "beat-014.jpg",
-      "startFrame": 3475,
-      "durationInFrames": 172,
-      "narration": "Di momen itulah pertempuran batin yang sangat hebat terjadi di dalam kepalamu.",
-      "heading": "CU. PROTAGONIST INTERNAL STRUGGLE",
-      "mood": "Internal Conflict / Tense",
+      "startFrame": 3681,
+      "durationInFrames": 292,
+      "narration": "Secara alami, saat disakiti, insting pertama kita adalah mendoakan keburukan atau menunggu musibah menimpa orang tersebut.",
+      "heading": "Insting Manusiawi Saat Disakiti",
+      "mood": "introspective",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "static",
         "direction": -1,
-        "intensity": 0.03
+        "intensity": 0.008
       },
       "audioCues": [
         {
-          "sound": "heartbeat",
-          "action": "Slow dramatic heartbeat sound effect",
+          "sound": "wind",
+          "action": "gentle night wind blowing past blinds",
           "timing": "start",
-          "intensity": "medium"
+          "intensity": "low"
         }
       ]
     },
     {
       "id": "beat-15",
       "fileName": "beat-015.jpg",
-      "startFrame": 3647,
-      "durationInFrames": 377,
-      "narration": "Logikamu berteriak, \"Simpan uang itu untuk dirimu sendiri, kamu juga sedang butuh!\" Namun hati nuranimu berbisik keras bahwa sang kakek jauh lebih membutuhkan pertolongan saat ini.",
-      "heading": "CU. PROTAGONIST INTERNAL STRUGGLE",
-      "mood": "Internal Conflict / Tense",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": 1,
-        "intensity": 0.045
-      },
-      "audioCues": [
-        {
-          "sound": "heartbeat",
-          "action": "Slow dramatic heartbeat sound effect",
-          "timing": "start",
-          "intensity": "medium"
-        }
-      ]
-    },
-    {
-      "id": "beat-16",
-      "fileName": "beat-016.jpg",
-      "startFrame": 4024,
-      "durationInFrames": 356,
-      "narration": "Kamu teringat sebuah pesan mendalam dalam ajaran Islam: barangsiapa yang melapangkan kesusahan seorang mukmin di dunia, niscaya Allah akan melapangkan kesusahannya di hari kiamat.",
-      "heading": "POV / CLOSE-UP. HAND HOLDING THE MONEY",
-      "mood": "Spiritual / Determined",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.045
-      },
-      "audioCues": [
-        {
-          "sound": "wind-whistle",
-          "action": "Subtle uplifting air sweep",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-17",
-      "fileName": "beat-017.jpg",
-      "startFrame": 4380,
-      "durationInFrames": 248,
-      "narration": "Keyakinan itu mendadak menghapus segala keraguan di hatimu. Dengan mantap, kamu berjalan mendekati kakek tersebut.",
-      "heading": "POV / CLOSE-UP. HAND HOLDING THE MONEY",
-      "mood": "Spiritual / Determined",
+      "startFrame": 3973,
+      "durationInFrames": 309,
+      "narration": "Kita sering berpikir bahwa melihat kehancuran atau penderitaan mereka adalah satu-satunya hal yang bisa mengobati rasa terluka di dalam diri kita.",
+      "heading": "Insting Manusiawi Saat Disakiti",
+      "mood": "introspective",
       "cameraMotion": {
         "movement": "pan",
         "direction": 1,
@@ -410,49 +408,49 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "wind-whistle",
-          "action": "Subtle uplifting air sweep",
-          "timing": "middle",
+          "sound": "wind",
+          "action": "gentle night wind blowing past blinds",
+          "timing": "start",
           "intensity": "low"
         }
       ]
     },
     {
-      "id": "beat-18",
-      "fileName": "beat-018.jpg",
-      "startFrame": 4628,
-      "durationInFrames": 344,
-      "narration": "Kamu berlutut di hadapannya, lalu menyodorkan lembaran uang lima ribu rupiah terakhir itu sambil tersenyum tulus dan memintanya membeli makanan hangat di warung sebelah.",
-      "heading": "EXT. STREET LIGHT - INTERACTION - NIGHT",
-      "mood": "Touching / Heartwarming",
+      "id": "beat-16",
+      "fileName": "beat-016.jpg",
+      "startFrame": 4282,
+      "durationInFrames": 190,
+      "narration": "Namun, sepertiga malam menyimpan sebuah rahasia spiritual yang sangat dahsyat.",
+      "heading": "Pertarungan Batin Saat Menengadahkan Tangan",
+      "mood": "vulnerable",
       "cameraMotion": {
         "movement": "push-in",
         "direction": -1,
-        "intensity": 0.03
+        "intensity": 0.055
       },
       "audioCues": [
         {
-          "sound": "footsteps",
-          "action": "Footsteps approaching the old vendor",
+          "sound": "cloth-rustle",
+          "action": "raising hands in prayer posture",
           "timing": "start",
           "intensity": "low"
         },
         {
-          "sound": "cloth-rustle",
-          "action": "Kneeling down interaction sound",
+          "sound": "breathing",
+          "action": "shaky breath intake before praying",
           "timing": "middle",
-          "intensity": "low"
+          "intensity": "medium"
         }
       ]
     },
     {
-      "id": "beat-19",
-      "fileName": "beat-019.jpg",
-      "startFrame": 4972,
-      "durationInFrames": 228,
-      "narration": "Kakek itu mendongak terkejut. Matanya berkaca-kaca, lalu air mata menetes di pipinya yang renta.",
-      "heading": "CU. ELDERLY VENDOR BLESSING",
-      "mood": "Emotional / Spiritual",
+      "id": "beat-17",
+      "fileName": "beat-017.jpg",
+      "startFrame": 4472,
+      "durationInFrames": 305,
+      "narration": "Ketika kamu selesai menyalamkan wajah ke kanan dan ke kiri, lalu menengadahkan kedua telapak tanganmu di kegelapan malam, lidahmu terasa berat.",
+      "heading": "Pertarungan Batin Saat Menengadahkan Tangan",
+      "mood": "vulnerable",
       "cameraMotion": {
         "movement": "push-in",
         "direction": 1,
@@ -460,9 +458,71 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "crying",
-          "action": "Soft emotional sniffle of gratitude from old man",
+          "sound": "cloth-rustle",
+          "action": "raising hands in prayer posture",
           "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "breathing",
+          "action": "shaky breath intake before praying",
+          "timing": "middle",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-18",
+      "fileName": "beat-018.jpg",
+      "startFrame": 4777,
+      "durationInFrames": 244,
+      "narration": "Ada pertarungan hebat di dalam batinmu: Haruskah kamu mengutuk orang itu, atau mengambil keputusan yang paling berani?",
+      "heading": "Pertarungan Batin Saat Menengadahkan Tangan",
+      "mood": "vulnerable",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.045
+      },
+      "audioCues": [
+        {
+          "sound": "cloth-rustle",
+          "action": "raising hands in prayer posture",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "breathing",
+          "action": "shaky breath intake before praying",
+          "timing": "middle",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-19",
+      "fileName": "beat-019.jpg",
+      "startFrame": 5021,
+      "durationInFrames": 233,
+      "narration": "Dengan napas yang bergetar dan air mata yang menetes pelan, kamu akhirnya memberanikan diri menyebut namanya.",
+      "heading": "Membisikkan Nama Musuh dalam Doa Kebaikan",
+      "mood": "touching",
+      "cameraMotion": {
+        "movement": "static",
+        "direction": 1,
+        "intensity": 0.008
+      },
+      "audioCues": [
+        {
+          "sound": "crying",
+          "action": "soft emotional tear drop and quiet exhale",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "room-tone",
+          "action": "deep peaceful quiet in room",
+          "timing": "middle",
           "intensity": "low"
         }
       ]
@@ -470,11 +530,11 @@ export const generatedLongStory = {
     {
       "id": "beat-20",
       "fileName": "beat-020.jpg",
-      "startFrame": 5200,
-      "durationInFrames": 323,
-      "narration": "Ia menerima uang itu dengan kedua tangan gemetar, lalu mengangkat tangannya ke atas melantunkan doa yang begitu tulus untuk keselamatan dan kelancaran rezekimu.",
-      "heading": "CU. ELDERLY VENDOR BLESSING",
-      "mood": "Emotional / Spiritual",
+      "startFrame": 5254,
+      "durationInFrames": 284,
+      "narration": "Bukan untuk meminta giliran dia yang hancur, melainkan mendoakan agar hatinya dilimpahi hidayah, kedamaian, dan keberkahan.",
+      "heading": "Membisikkan Nama Musuh dalam Doa Kebaikan",
+      "mood": "touching",
       "cameraMotion": {
         "movement": "static",
         "direction": -1,
@@ -483,8 +543,14 @@ export const generatedLongStory = {
       "audioCues": [
         {
           "sound": "crying",
-          "action": "Soft emotional sniffle of gratitude from old man",
+          "action": "soft emotional tear drop and quiet exhale",
           "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "room-tone",
+          "action": "deep peaceful quiet in room",
+          "timing": "middle",
           "intensity": "low"
         }
       ]
@@ -492,111 +558,61 @@ export const generatedLongStory = {
     {
       "id": "beat-21",
       "fileName": "beat-021.jpg",
-      "startFrame": 5523,
-      "durationInFrames": 231,
-      "narration": "Kamu berjalan pulang menembus rintik hujan dengan kantong kosong. Anehnya, perutmu tak lagi terasa perih.",
-      "heading": "EXT. STREET UNDER RAIN - NIGHT",
-      "mood": "Peaceful / Content",
+      "startFrame": 5538,
+      "durationInFrames": 325,
+      "narration": "Kamu memohon agar Allah menyembuhkan penyakit dengki yang ada di dalam hatinya. Mengapa mendoakan orang yang membenci kita memiliki kekuatan rahasia yang luar biasa?",
+      "heading": "Membisikkan Nama Musuh dalam Doa Kebaikan",
+      "mood": "touching",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "static",
         "direction": 1,
-        "intensity": 0.03
+        "intensity": 0.008
       },
       "audioCues": [
         {
-          "sound": "rain",
-          "action": "Rhythmic rain sound on pavement",
+          "sound": "crying",
+          "action": "soft emotional tear drop and quiet exhale",
           "timing": "start",
-          "intensity": "medium"
+          "intensity": "low"
         },
         {
-          "sound": "footsteps",
-          "action": "Walking peacefully through light rain",
+          "sound": "room-tone",
+          "action": "deep peaceful quiet in room",
           "timing": "middle",
-          "intensity": "medium"
+          "intensity": "low"
         }
       ]
     },
     {
       "id": "beat-22",
       "fileName": "beat-022.jpg",
-      "startFrame": 5754,
-      "durationInFrames": 356,
-      "narration": "Ada rasa hangat dan kedamaian luar biasa yang mengalir di dadamu, sebuah kebahagiaan yang tak bisa dibeli dengan uang berapa pun. Keajaiban itu terjadi tidak lama kemudian.",
-      "heading": "EXT. STREET UNDER RAIN - NIGHT",
-      "mood": "Peaceful / Content",
+      "startFrame": 5863,
+      "durationInFrames": 999,
+      "narration": "Sebab Rasulullah SAW pernah mengajarkan rahasia langit ini: ketika seorang muslim mendoakan saudaranya secara diam-diam tanpa sepengetahuan orang itu, ada malaikat yang khusus diutus berdiri di dekatnya sambil berseru, \"Aamiin, dan semoga kamu mendapatkan hal yang serupa.\" Ini artinya, setiap kalimat kebaikan, ampunan, dan keberkahan yang kamu bisikkan untuk orang yang menyakitimu, secara otomatis sedang memanggil kebaikan yang sama persis untuk melimpahi hidupmu sendiri.",
+      "heading": "Rahasia Malaikat Mendoakan Kembali",
+      "mood": "wondrous",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "static",
         "direction": -1,
-        "intensity": 0.03
+        "intensity": 0.008
       },
       "audioCues": [
         {
-          "sound": "rain",
-          "action": "Rhythmic rain sound on pavement",
+          "sound": "wind-whistle",
+          "action": "ethereal soft breeze floating through space",
           "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "footsteps",
-          "action": "Walking peacefully through light rain",
-          "timing": "middle",
-          "intensity": "medium"
+          "intensity": "low"
         }
       ]
     },
     {
       "id": "beat-23",
       "fileName": "beat-023.jpg",
-      "startFrame": 6110,
-      "durationInFrames": 99,
-      "narration": "Keesokan harinya, ponselmu berdering.",
-      "heading": "INT. PROTAGONIST'S ROOM - NEXT MORNING",
-      "mood": "Joyful / Miraculous",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": 1,
-        "intensity": 0.045
-      },
-      "audioCues": [
-        {
-          "sound": "phone-ringtone",
-          "action": "Phone ringing loudly on wooden table",
-          "timing": "start",
-          "intensity": "high"
-        }
-      ]
-    },
-    {
-      "id": "beat-24",
-      "fileName": "beat-024.jpg",
-      "startFrame": 6209,
-      "durationInFrames": 382,
-      "narration": "Sebuah perusahaan tempatmu melamar pekerjaan beberapa bulan lalu tiba-tiba menelepon, memberitahukan bahwa kamu diterima bekerja dengan posisi dan gaji yang jauh melebihi harapanmu.",
-      "heading": "INT. PROTAGONIST'S ROOM - NEXT MORNING",
-      "mood": "Joyful / Miraculous",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "phone-ringtone",
-          "action": "Phone ringing loudly on wooden table",
-          "timing": "start",
-          "intensity": "high"
-        }
-      ]
-    },
-    {
-      "id": "beat-25",
-      "fileName": "beat-025.jpg",
-      "startFrame": 6591,
-      "durationInFrames": 354,
-      "narration": "Rahasia uang lima ribu rupiah itu bukanlah tentang nilainya yang kecil, melainkan tentang pengorbanan dan keikhlasanmu saat melepaskan apa yang paling kamu butuhkan demi orang lain.",
-      "heading": "INT. MODERN OFFICE BUILDING - DAY",
-      "mood": "Inspirational / Gratitude",
+      "startFrame": 6862,
+      "durationInFrames": 218,
+      "narration": "Api kebencian tidak akan pernah bisa dipadamkan dengan api, melainkan dengan sejuta kesabaran dan keikhlasan.",
+      "heading": "Memadamkan Api Kebencian dengan Kebaikan",
+      "mood": "hopeful",
       "cameraMotion": {
         "movement": "static",
         "direction": 1,
@@ -605,42 +621,48 @@ export const generatedLongStory = {
       "audioCues": [
         {
           "sound": "room-tone",
-          "action": "Warm corporate office ambient tone",
+          "action": "calm, expanding room ambience",
           "timing": "start",
           "intensity": "low"
         }
       ]
     },
     {
-      "id": "beat-26",
-      "fileName": "beat-026.jpg",
-      "startFrame": 6945,
-      "durationInFrames": 120,
-      "narration": "Di situlah pertolongan Allah bekerja secara tak terduga.",
-      "heading": "INT. MODERN OFFICE BUILDING - DAY",
-      "mood": "Inspirational / Gratitude",
+      "id": "beat-24",
+      "fileName": "beat-024.jpg",
+      "startFrame": 7080,
+      "durationInFrames": 248,
+      "narration": "Mendoakan orang yang membencimu sama sekali bukan tanda bahwa kamu lemah, menyerah, atau membenarkan kesalahannya.",
+      "heading": "Melepaskan Racun Dendam",
+      "mood": "liberating",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "static",
         "direction": -1,
-        "intensity": 0.03
+        "intensity": 0.008
       },
       "audioCues": [
         {
-          "sound": "room-tone",
-          "action": "Warm corporate office ambient tone",
+          "sound": "cloth-rustle",
+          "action": "wiping tears gently from face",
           "timing": "start",
           "intensity": "low"
+        },
+        {
+          "sound": "breathing",
+          "action": "deep relieved exhale",
+          "timing": "middle",
+          "intensity": "medium"
         }
       ]
     },
     {
-      "id": "beat-27",
-      "fileName": "beat-027.jpg",
-      "startFrame": 7065,
-      "durationInFrames": 276,
-      "narration": "Saat kamu berani memberi dalam kondisi sempit, Allah akan membalasnya dengan melipatgandakan rezeki dari pintu yang tak pernah kamu duga.",
-      "heading": "EXT. SUNSET CITY SKYLINE - EVENING (PAYOFF & CTA)",
-      "mood": "Uplifting / Reflection",
+      "id": "beat-25",
+      "fileName": "beat-025.jpg",
+      "startFrame": 7328,
+      "durationInFrames": 219,
+      "narration": "Itu adalah bentuk keberanian tertinggi untuk membuang racun dendam yang selama ini merusak kedamaian jiwamu.",
+      "heading": "Melepaskan Racun Dendam",
+      "mood": "liberating",
       "cameraMotion": {
         "movement": "pan",
         "direction": 1,
@@ -648,21 +670,27 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "wind-whistle",
-          "action": "Gentle evening breeze sweep",
+          "sound": "cloth-rustle",
+          "action": "wiping tears gently from face",
           "timing": "start",
           "intensity": "low"
+        },
+        {
+          "sound": "breathing",
+          "action": "deep relieved exhale",
+          "timing": "middle",
+          "intensity": "medium"
         }
       ]
     },
     {
-      "id": "beat-28",
-      "fileName": "beat-028.jpg",
-      "startFrame": 7341,
-      "durationInFrames": 280,
-      "narration": "Nah, kalau kamu berada di posisi sulit itu hari ini, apakah kamu berani mengambil keputusan yang sama? Tulis pendapatmu di kolom komentar ya!",
-      "heading": "EXT. SUNSET CITY SKYLINE - EVENING (PAYOFF & CTA)",
-      "mood": "Uplifting / Reflection",
+      "id": "beat-26",
+      "fileName": "beat-026.jpg",
+      "startFrame": 7547,
+      "durationInFrames": 268,
+      "narration": "Kamu memilih untuk menyerahkan urusan keadilan sepenuhnya kepada Allah, Sang Maha Adil, tanpa perlu mengotori hatimu sendiri.",
+      "heading": "Melepaskan Racun Dendam",
+      "mood": "liberating",
       "cameraMotion": {
         "movement": "push-in",
         "direction": -1,
@@ -670,8 +698,170 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "wind-whistle",
-          "action": "Gentle evening breeze sweep",
+          "sound": "cloth-rustle",
+          "action": "wiping tears gently from face",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "breathing",
+          "action": "deep relieved exhale",
+          "timing": "middle",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-27",
+      "fileName": "beat-027.jpg",
+      "startFrame": 7815,
+      "durationInFrames": 264,
+      "narration": "Begitu doa itu selesai kamu panjatkan dan tanganmu mengusap wajah, rasakan perubahan nyata yang terjadi di dalam dadamu.",
+      "heading": "Perubahan Nyata di Dalam Dada",
+      "mood": "peaceful",
+      "cameraMotion": {
+        "movement": "static",
+        "direction": 1,
+        "intensity": 0.008
+      },
+      "audioCues": [
+        {
+          "sound": "cloth-rustle",
+          "action": "wiping face with palms after prayer",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "room-tone",
+          "action": "tranquil quiet bedroom ambience",
+          "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-28",
+      "fileName": "beat-028.jpg",
+      "startFrame": 8079,
+      "durationInFrames": 360,
+      "narration": "Beban sesak yang tadinya menghimpit perlahan-lahan terangkat. Suasana kamar mungkin masih sama, namun hatimu kini terasa jauh lebih lapang, tenang, dan merdeka.",
+      "heading": "Perubahan Nyata di Dalam Dada",
+      "mood": "peaceful",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.03
+      },
+      "audioCues": [
+        {
+          "sound": "cloth-rustle",
+          "action": "wiping face with palms after prayer",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "room-tone",
+          "action": "tranquil quiet bedroom ambience",
+          "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-29",
+      "fileName": "beat-029.jpg",
+      "startFrame": 8439,
+      "durationInFrames": 122,
+      "narration": "Cahaya fajar perlahan mulai menyingsing dari balik tirai jendela.",
+      "heading": "Fajar yang Menyembuhkan Hati",
+      "mood": "uplifting",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": 1,
+        "intensity": 0.03
+      },
+      "audioCues": [
+        {
+          "sound": "birds",
+          "action": "soft early morning bird chirping outside window",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "wind",
+          "action": "gentle dawn breeze rustling curtains",
+          "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-30",
+      "fileName": "beat-030.jpg",
+      "startFrame": 8561,
+      "durationInFrames": 452,
+      "narration": "Kamu menyadari satu hal penting: malam ini, doa tulusmu mungkin belum tentu langsung mengubah sikap orang yang membencimu, tetapi doa itu telah berhasil mengubah dan menyembuhkan hatimu sendiri dari belenggu kebencian.",
+      "heading": "Fajar yang Menyembuhkan Hati",
+      "mood": "uplifting",
+      "cameraMotion": {
+        "movement": "static",
+        "direction": -1,
+        "intensity": 0.008
+      },
+      "audioCues": [
+        {
+          "sound": "birds",
+          "action": "soft early morning bird chirping outside window",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "wind",
+          "action": "gentle dawn breeze rustling curtains",
+          "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-31",
+      "fileName": "beat-031.jpg",
+      "startFrame": 9013,
+      "durationInFrames": 318,
+      "narration": "Jika saat ini ada nama seseorang yang masih membuat hatimu terasa perih dan sesak, cobalah bisikkan namanya dengan penuh keikhlasan di sepertiga malam nanti.",
+      "heading": "Bisikkan Nama Itu Nanti Malam",
+      "mood": "inspiring",
+      "cameraMotion": {
+        "movement": "static",
+        "direction": 1,
+        "intensity": 0.008
+      },
+      "audioCues": [
+        {
+          "sound": "birds",
+          "action": "birds chirping clearly in warm morning glow",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-32",
+      "fileName": "beat-032.jpg",
+      "startFrame": 9331,
+      "durationInFrames": 167,
+      "narration": "Mari kita belajar melepaskan beban dendam dan melapangkan hati bersama di kolom komentar.",
+      "heading": "Bisikkan Nama Itu Nanti Malam",
+      "mood": "inspiring",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.03
+      },
+      "audioCues": [
+        {
+          "sound": "birds",
+          "action": "birds chirping clearly in warm morning glow",
           "timing": "start",
           "intensity": "low"
         }
@@ -681,721 +871,915 @@ export const generatedLongStory = {
   "captions": [
     {
       "start": 0,
-      "end": 2.464,
-      "text": "Pernahkah kamu memegang uang lima ribu"
+      "end": 2.705,
+      "text": "Jam dinding kamar menunjukkan pukul tiga"
     },
     {
-      "start": 2.464,
-      "end": 4.929,
-      "text": "rupiah terakhir di dompetmu, lalu harus"
+      "start": 2.705,
+      "end": 5.409,
+      "text": "dini hari. Suasana di sekelilingmu terasa"
     },
     {
-      "start": 4.929,
-      "end": 7.393,
-      "text": "memilih antara membelikan dirimu makanan atau"
+      "start": 5.409,
+      "end": 8.114,
+      "text": "sangat hening, tapi di dalam dadamu,"
     },
     {
-      "start": 7.393,
-      "end": 9.858,
-      "text": "memberikannya pada orang lain?"
+      "start": 8.114,
+      "end": 10.819,
+      "text": "ada kekacauan yang tak kunjung padam."
     },
     {
-      "start": 10.308,
-      "end": 12.894,
-      "text": "Hari ini, cerita tentang lembaran uang"
+      "start": 11.269,
+      "end": 14.189,
+      "text": "Kamu terbangun bukan hanya karena dentang"
     },
     {
-      "start": 12.894,
-      "end": 15.479,
-      "text": "lusuh ini akan membuka matamu tentang"
+      "start": 14.189,
+      "end": 17.108,
+      "text": "jam atau hawa dingin malam, melainkan"
     },
     {
-      "start": 15.479,
-      "end": 18.065,
-      "text": "rahasia besar rezeki. Sore itu, langit"
+      "start": 17.108,
+      "end": 20.028,
+      "text": "karena bayangan wajah seseorang yang menyakitimu"
     },
     {
-      "start": 18.065,
-      "end": 20.651,
-      "text": "di atas kota mendung kelabu."
+      "start": 20.028,
+      "end": 22.947,
+      "text": "tiba-tiba melintas begitu saja di pikiranmu."
     },
     {
-      "start": 21.1,
-      "end": 23.341,
-      "text": "Angin dingin berembus kencang, menandakan hujan"
+      "start": 23.397,
+      "end": 25.812,
+      "text": "Kata-kata tajam yang pernah dia ucapkan,"
     },
     {
-      "start": 23.341,
-      "end": 25.581,
-      "text": "deras akan segera turun."
+      "start": 25.812,
+      "end": 28.227,
+      "text": "sindiran halus di depan banyak orang,"
     },
     {
-      "start": 26.032,
-      "end": 28.125,
-      "text": "Kamu berjalan menyusuri trotoar yang mulai"
+      "start": 28.227,
+      "end": 30.643,
+      "text": "atau rasa dikhianati yang masih berbekas"
     },
     {
-      "start": 28.125,
-      "end": 30.218,
-      "text": "sepi, merasakan perut yang semakin perih"
+      "start": 30.643,
+      "end": 33.058,
+      "text": "kembali terngiang sangat jelas."
     },
     {
-      "start": 30.218,
-      "end": 32.311,
-      "text": "karena seharian belum terisi makanan yang"
+      "start": 33.508,
+      "end": 36.26,
+      "text": "Dada rasanya sesak, napasmu menjadi berat,"
     },
     {
-      "start": 32.311,
-      "end": 34.403,
-      "text": "layak."
+      "start": 36.26,
+      "end": 39.012,
+      "text": "dan ada dorongan kuat di dalam"
     },
     {
-      "start": 34.853,
-      "end": 37.258,
-      "text": "Di dalam saku celanamu, jemarimu meraba"
+      "start": 39.012,
+      "end": 41.764,
+      "text": "diri untuk membalas, atau setidaknya berharap"
     },
     {
-      "start": 37.258,
-      "end": 39.663,
-      "text": "selembar uang lima ribu rupiah. Uang"
+      "start": 41.764,
+      "end": 44.516,
+      "text": "dia merasakan penderitaan yang sama."
     },
     {
-      "start": 39.663,
-      "end": 42.068,
-      "text": "itu sudah agak lusuh, kusut, dan"
+      "start": 44.966,
+      "end": 47.194,
+      "text": "Kamu duduk di tepi tempat tidur,"
     },
     {
-      "start": 42.068,
-      "end": 44.472,
-      "text": "terlipat dua."
+      "start": 47.194,
+      "end": 49.423,
+      "text": "menatap layar ponsel yang redup."
     },
     {
-      "start": 44.923,
-      "end": 46.951,
-      "text": "Uang inilah satu-satunya harta yang tersisa"
+      "start": 49.873,
+      "end": 52.274,
+      "text": "Terpikir di benakmu untuk mengetik balasan"
     },
     {
-      "start": 46.951,
-      "end": 48.979,
-      "text": "di dompetmu untuk menyambung hidup hingga"
+      "start": 52.274,
+      "end": 54.674,
+      "text": "yang sengit, mengunggah sindiran di media"
     },
     {
-      "start": 48.979,
-      "end": 51.007,
-      "text": "esok hari."
+      "start": 54.674,
+      "end": 57.075,
+      "text": "sosial, atau menyusun rencana membuktikan siapa"
     },
     {
-      "start": 51.456,
-      "end": 53.534,
-      "text": "Langkah kaki yang lelah membawamu berhenti"
+      "start": 57.075,
+      "end": 59.476,
+      "text": "yang benar."
     },
     {
-      "start": 53.534,
-      "end": 55.612,
-      "text": "tepat di depan sebuah warung makan"
+      "start": 59.925,
+      "end": 62.367,
+      "text": "Rasa ingin menang dan memuaskan amarah"
     },
     {
-      "start": 55.612,
-      "end": 57.691,
-      "text": "kecil di pinggir jalan."
+      "start": 62.367,
+      "end": 64.81,
+      "text": "terasa begitu membakar hatimu. Tapi di"
     },
     {
-      "start": 58.141,
-      "end": 60.484,
-      "text": "Bau harum nasi hangat, sambal goreng,"
+      "start": 64.81,
+      "end": 67.252,
+      "text": "sepertiga malam yang sepi ini, ada"
     },
     {
-      "start": 60.484,
-      "end": 62.827,
-      "text": "dan tempe mendoan menguar tajam, membuat"
+      "start": 67.252,
+      "end": 69.694,
+      "text": "bisikan halus di dalam jiwa yang"
     },
     {
-      "start": 62.827,
-      "end": 65.169,
-      "text": "air liurmu menetes dan perutmu makin"
+      "start": 69.694,
+      "end": 72.136,
+      "text": "mengajakmu memilih jalan berbeda."
     },
     {
-      "start": 65.169,
-      "end": 67.512,
-      "text": "bergejolak."
+      "start": 72.587,
+      "end": 74.81,
+      "text": "Dengan langkah kaki yang perlahan, kamu"
     },
     {
-      "start": 67.962,
-      "end": 70.311,
-      "text": "Uang lima ribu rupiah itu sebenarnya"
+      "start": 74.81,
+      "end": 77.034,
+      "text": "berjalan menuju kamar mandi."
     },
     {
-      "start": 70.311,
-      "end": 72.659,
-      "text": "cukup untuk membeli sepiring nasi polos"
+      "start": 77.483,
+      "end": 79.744,
+      "text": "Saat kran dibuka, gemericik air wudu"
     },
     {
-      "start": 72.659,
-      "end": 75.008,
-      "text": "dengan sedikit kuah hangat dan gorengan."
+      "start": 79.744,
+      "end": 82.006,
+      "text": "yang dingin menyentuh wajah dan tanganmu,"
     },
     {
-      "start": 75.458,
-      "end": 77.986,
-      "text": "Cukuplah untuk mengganjal perutmu yang keroncongan"
+      "start": 82.006,
+      "end": 84.267,
+      "text": "perlahan meredakan suhu amarah yang tadinya"
     },
     {
-      "start": 77.986,
-      "end": 80.513,
-      "text": "malam ini agar bisa tidur dengan"
+      "start": 84.267,
+      "end": 86.529,
+      "text": "mendidih."
     },
     {
-      "start": 80.513,
-      "end": 83.041,
-      "text": "tenang. Namun, perhatianmu teralih ke tiang"
+      "start": 86.979,
+      "end": 88.639,
+      "text": "Kain sajadah kamu bentangkan di sudut"
     },
     {
-      "start": 83.041,
-      "end": 85.568,
-      "text": "listrik di sebelah warung."
+      "start": 88.639,
+      "end": 90.299,
+      "text": "kamar yang tenang."
     },
     {
-      "start": 86.018,
-      "end": 88.393,
-      "text": "Di sana, seorang kakek tua bersandar"
+      "start": 90.749,
+      "end": 93.647,
+      "text": "Keheningan malam seolah menjadi ruang yang"
     },
     {
-      "start": 88.393,
-      "end": 90.768,
-      "text": "lemas. Di sampingnya tergeletak dua keranjang"
+      "start": 93.647,
+      "end": 96.544,
+      "text": "sangat pribadi antara kamu dan Sang"
     },
     {
-      "start": 90.768,
-      "end": 93.143,
-      "text": "pikulan kerupuk yang masih penuh utuh,"
+      "start": 96.544,
+      "end": 99.442,
+      "text": "Pencipta, tanpa penonton, tanpa kepura-puraan, dan"
     },
     {
-      "start": 93.143,
-      "end": 95.519,
-      "text": "tanda belum ada satu pun yang"
+      "start": 99.442,
+      "end": 102.339,
+      "text": "tanpa perlu menyembunyikan rasa lelahmu."
     },
     {
-      "start": 95.519,
-      "end": 97.894,
-      "text": "laku dijual sejak pagi."
+      "start": 102.789,
+      "end": 105.004,
+      "text": "Di atas sajadah, kamu mulai menunaikan"
     },
     {
-      "start": 98.344,
-      "end": 101.343,
-      "text": "Kakek itu tampak begitu kelelahan. Wajahnya"
+      "start": 105.004,
+      "end": 107.219,
+      "text": "salat dua rakaat. Namun saat berdiri"
     },
     {
-      "start": 101.343,
-      "end": 104.341,
-      "text": "yang keriput dipenuhi keringat dingin, tangannya"
+      "start": 107.219,
+      "end": 109.433,
+      "text": "dan melipat tangan di dada, bayangan"
     },
     {
-      "start": 104.341,
-      "end": 107.34,
-      "text": "gemetar memegang perutnya yang kosong."
+      "start": 109.433,
+      "end": 111.648,
+      "text": "orang yang membencimu itu masih enggan"
     },
     {
-      "start": 107.79,
-      "end": 109.688,
-      "text": "Sesekali ia menatap ke arah aroma"
+      "start": 111.648,
+      "end": 113.863,
+      "text": "pergi."
     },
     {
-      "start": 109.688,
-      "end": 111.587,
-      "text": "makanan warung dengan pandangan sayu, lalu"
+      "start": 114.313,
+      "end": 116.956,
+      "text": "Rasa sakit akibat perbuatannya seakan terus"
     },
     {
-      "start": 111.587,
-      "end": 113.485,
-      "text": "tertunduk lesu saat sadar tak punya"
+      "start": 116.956,
+      "end": 119.599,
+      "text": "menagih keadilan, membisu di antara bacaan"
     },
     {
-      "start": 113.485,
-      "end": 115.384,
-      "text": "uang."
+      "start": 119.599,
+      "end": 122.243,
+      "text": "ayat-ayat yang kamu lafalkan."
     },
     {
-      "start": 115.833,
-      "end": 118.474,
-      "text": "Di momen itulah pertempuran batin yang"
+      "start": 122.693,
+      "end": 125.785,
+      "text": "Secara alami, saat disakiti, insting pertama"
     },
     {
-      "start": 118.474,
-      "end": 121.116,
-      "text": "sangat hebat terjadi di dalam kepalamu."
+      "start": 125.785,
+      "end": 128.877,
+      "text": "kita adalah mendoakan keburukan atau menunggu"
     },
     {
-      "start": 121.566,
-      "end": 123.992,
-      "text": "Logikamu berteriak, \"Simpan uang itu untuk"
+      "start": 128.877,
+      "end": 131.969,
+      "text": "musibah menimpa orang tersebut."
     },
     {
-      "start": 123.992,
-      "end": 126.419,
-      "text": "dirimu sendiri, kamu juga sedang butuh!\""
+      "start": 132.419,
+      "end": 134.883,
+      "text": "Kita sering berpikir bahwa melihat kehancuran"
     },
     {
-      "start": 126.419,
-      "end": 128.845,
-      "text": "Namun hati nuranimu berbisik keras bahwa"
+      "start": 134.883,
+      "end": 137.348,
+      "text": "atau penderitaan mereka adalah satu-satunya hal"
     },
     {
-      "start": 128.845,
-      "end": 131.271,
-      "text": "sang kakek jauh lebih membutuhkan pertolongan"
+      "start": 137.348,
+      "end": 139.812,
+      "text": "yang bisa mengobati rasa terluka di"
     },
     {
-      "start": 131.271,
-      "end": 133.698,
-      "text": "saat ini."
+      "start": 139.812,
+      "end": 142.277,
+      "text": "dalam diri kita."
     },
     {
-      "start": 134.148,
-      "end": 136.996,
-      "text": "Kamu teringat sebuah pesan mendalam dalam"
+      "start": 142.727,
+      "end": 145.676,
+      "text": "Namun, sepertiga malam menyimpan sebuah rahasia"
     },
     {
-      "start": 136.996,
-      "end": 139.843,
-      "text": "ajaran Islam: barangsiapa yang melapangkan kesusahan"
+      "start": 145.676,
+      "end": 148.625,
+      "text": "spiritual yang sangat dahsyat."
     },
     {
-      "start": 139.843,
-      "end": 142.691,
-      "text": "seorang mukmin di dunia, niscaya Allah"
+      "start": 149.075,
+      "end": 151.499,
+      "text": "Ketika kamu selesai menyalamkan wajah ke"
     },
     {
-      "start": 142.691,
-      "end": 145.539,
-      "text": "akan melapangkan kesusahannya di hari kiamat."
+      "start": 151.499,
+      "end": 153.923,
+      "text": "kanan dan ke kiri, lalu menengadahkan"
     },
     {
-      "start": 145.989,
-      "end": 148.593,
-      "text": "Keyakinan itu mendadak menghapus segala keraguan"
+      "start": 153.923,
+      "end": 156.347,
+      "text": "kedua telapak tanganmu di kegelapan malam,"
     },
     {
-      "start": 148.593,
-      "end": 151.197,
-      "text": "di hatimu. Dengan mantap, kamu berjalan"
+      "start": 156.347,
+      "end": 158.771,
+      "text": "lidahmu terasa berat."
     },
     {
-      "start": 151.197,
-      "end": 153.801,
-      "text": "mendekati kakek tersebut."
+      "start": 159.22,
+      "end": 161.782,
+      "text": "Ada pertarungan hebat di dalam batinmu:"
     },
     {
-      "start": 154.25,
-      "end": 157.008,
-      "text": "Kamu berlutut di hadapannya, lalu menyodorkan"
+      "start": 161.782,
+      "end": 164.344,
+      "text": "Haruskah kamu mengutuk orang itu, atau"
     },
     {
-      "start": 157.008,
-      "end": 159.765,
-      "text": "lembaran uang lima ribu rupiah terakhir"
+      "start": 164.344,
+      "end": 166.906,
+      "text": "mengambil keputusan yang paling berani?"
     },
     {
-      "start": 159.765,
-      "end": 162.523,
-      "text": "itu sambil tersenyum tulus dan memintanya"
+      "start": 167.356,
+      "end": 169.802,
+      "text": "Dengan napas yang bergetar dan air"
     },
     {
-      "start": 162.523,
-      "end": 165.281,
-      "text": "membeli makanan hangat di warung sebelah."
+      "start": 169.802,
+      "end": 172.248,
+      "text": "mata yang menetes pelan, kamu akhirnya"
     },
     {
-      "start": 165.731,
-      "end": 168.11,
-      "text": "Kakek itu mendongak terkejut. Matanya berkaca-kaca,"
+      "start": 172.248,
+      "end": 174.694,
+      "text": "memberanikan diri menyebut namanya."
     },
     {
-      "start": 168.11,
-      "end": 170.49,
-      "text": "lalu air mata menetes di pipinya"
+      "start": 175.144,
+      "end": 178.141,
+      "text": "Bukan untuk meminta giliran dia yang"
     },
     {
-      "start": 170.49,
-      "end": 172.869,
-      "text": "yang renta."
+      "start": 178.141,
+      "end": 181.139,
+      "text": "hancur, melainkan mendoakan agar hatinya dilimpahi"
     },
     {
-      "start": 173.319,
-      "end": 175.902,
-      "text": "Ia menerima uang itu dengan kedua"
+      "start": 181.139,
+      "end": 184.136,
+      "text": "hidayah, kedamaian, dan keberkahan."
     },
     {
-      "start": 175.902,
-      "end": 178.484,
-      "text": "tangan gemetar, lalu mengangkat tangannya ke"
+      "start": 184.586,
+      "end": 187.183,
+      "text": "Kamu memohon agar Allah menyembuhkan penyakit"
     },
     {
-      "start": 178.484,
-      "end": 181.067,
-      "text": "atas melantunkan doa yang begitu tulus"
+      "start": 187.183,
+      "end": 189.781,
+      "text": "dengki yang ada di dalam hatinya."
     },
     {
-      "start": 181.067,
-      "end": 183.65,
-      "text": "untuk keselamatan dan kelancaran rezekimu."
+      "start": 189.781,
+      "end": 192.378,
+      "text": "Mengapa mendoakan orang yang membenci kita"
     },
     {
-      "start": 184.1,
-      "end": 186.522,
-      "text": "Kamu berjalan pulang menembus rintik hujan"
+      "start": 192.378,
+      "end": 194.975,
+      "text": "memiliki kekuatan rahasia yang luar biasa?"
     },
     {
-      "start": 186.522,
-      "end": 188.944,
-      "text": "dengan kantong kosong. Anehnya, perutmu tak"
+      "start": 195.425,
+      "end": 198.412,
+      "text": "Sebab Rasulullah SAW pernah mengajarkan rahasia"
     },
     {
-      "start": 188.944,
-      "end": 191.366,
-      "text": "lagi terasa perih."
+      "start": 198.412,
+      "end": 201.4,
+      "text": "langit ini: ketika seorang muslim mendoakan"
     },
     {
-      "start": 191.816,
-      "end": 194.096,
-      "text": "Ada rasa hangat dan kedamaian luar"
+      "start": 201.4,
+      "end": 204.387,
+      "text": "saudaranya secara diam-diam tanpa sepengetahuan orang"
     },
     {
-      "start": 194.096,
-      "end": 196.376,
-      "text": "biasa yang mengalir di dadamu, sebuah"
+      "start": 204.387,
+      "end": 207.374,
+      "text": "itu, ada malaikat yang khusus diutus"
     },
     {
-      "start": 196.376,
-      "end": 198.656,
-      "text": "kebahagiaan yang tak bisa dibeli dengan"
+      "start": 207.374,
+      "end": 210.362,
+      "text": "berdiri di dekatnya sambil berseru, \"Aamiin,"
     },
     {
-      "start": 198.656,
-      "end": 200.936,
-      "text": "uang berapa pun. Keajaiban itu terjadi"
+      "start": 210.362,
+      "end": 213.349,
+      "text": "dan semoga kamu mendapatkan hal yang"
     },
     {
-      "start": 200.936,
-      "end": 203.216,
-      "text": "tidak lama kemudian."
+      "start": 213.349,
+      "end": 216.336,
+      "text": "serupa.\" Ini artinya, setiap kalimat kebaikan,"
     },
     {
-      "start": 203.666,
-      "end": 206.51,
-      "text": "Keesokan harinya, ponselmu berdering."
+      "start": 216.336,
+      "end": 219.323,
+      "text": "ampunan, dan keberkahan yang kamu bisikkan"
     },
     {
-      "start": 206.96,
-      "end": 210.031,
-      "text": "Sebuah perusahaan tempatmu melamar pekerjaan beberapa"
+      "start": 219.323,
+      "end": 222.311,
+      "text": "untuk orang yang menyakitimu, secara otomatis"
     },
     {
-      "start": 210.031,
-      "end": 213.102,
-      "text": "bulan lalu tiba-tiba menelepon, memberitahukan bahwa"
+      "start": 222.311,
+      "end": 225.298,
+      "text": "sedang memanggil kebaikan yang sama persis"
     },
     {
-      "start": 213.102,
-      "end": 216.173,
-      "text": "kamu diterima bekerja dengan posisi dan"
+      "start": 225.298,
+      "end": 228.285,
+      "text": "untuk melimpahi hidupmu sendiri."
     },
     {
-      "start": 216.173,
-      "end": 219.244,
-      "text": "gaji yang jauh melebihi harapanmu."
+      "start": 228.735,
+      "end": 231.007,
+      "text": "Api kebencian tidak akan pernah bisa"
     },
     {
-      "start": 219.694,
-      "end": 221.963,
-      "text": "Rahasia uang lima ribu rupiah itu"
+      "start": 231.007,
+      "end": 233.278,
+      "text": "dipadamkan dengan api, melainkan dengan sejuta"
     },
     {
-      "start": 221.963,
-      "end": 224.231,
-      "text": "bukanlah tentang nilainya yang kecil, melainkan"
+      "start": 233.278,
+      "end": 235.55,
+      "text": "kesabaran dan keikhlasan."
     },
     {
-      "start": 224.231,
-      "end": 226.5,
-      "text": "tentang pengorbanan dan keikhlasanmu saat melepaskan"
+      "start": 236,
+      "end": 238.608,
+      "text": "Mendoakan orang yang membencimu sama sekali"
     },
     {
-      "start": 226.5,
-      "end": 228.769,
-      "text": "apa yang paling kamu butuhkan demi"
+      "start": 238.608,
+      "end": 241.217,
+      "text": "bukan tanda bahwa kamu lemah, menyerah,"
     },
     {
-      "start": 228.769,
-      "end": 231.038,
-      "text": "orang lain."
+      "start": 241.217,
+      "end": 243.825,
+      "text": "atau membenarkan kesalahannya."
     },
     {
-      "start": 231.488,
-      "end": 233.27,
-      "text": "Di situlah pertolongan Allah bekerja secara"
+      "start": 244.276,
+      "end": 246.552,
+      "text": "Itu adalah bentuk keberanian tertinggi untuk"
     },
     {
-      "start": 233.27,
-      "end": 235.052,
-      "text": "tak terduga."
+      "start": 246.552,
+      "end": 248.827,
+      "text": "membuang racun dendam yang selama ini"
     },
     {
-      "start": 235.502,
-      "end": 237.693,
-      "text": "Saat kamu berani memberi dalam kondisi"
+      "start": 248.827,
+      "end": 251.103,
+      "text": "merusak kedamaian jiwamu."
     },
     {
-      "start": 237.693,
-      "end": 239.884,
-      "text": "sempit, Allah akan membalasnya dengan melipatgandakan"
+      "start": 251.552,
+      "end": 254.389,
+      "text": "Kamu memilih untuk menyerahkan urusan keadilan"
     },
     {
-      "start": 239.884,
-      "end": 242.075,
-      "text": "rezeki dari pintu yang tak pernah"
+      "start": 254.389,
+      "end": 257.225,
+      "text": "sepenuhnya kepada Allah, Sang Maha Adil,"
     },
     {
-      "start": 242.075,
-      "end": 244.265,
-      "text": "kamu duga."
+      "start": 257.225,
+      "end": 260.062,
+      "text": "tanpa perlu mengotori hatimu sendiri."
     },
     {
-      "start": 244.716,
-      "end": 247.046,
-      "text": "Nah, kalau kamu berada di posisi"
+      "start": 260.512,
+      "end": 263.287,
+      "text": "Begitu doa itu selesai kamu panjatkan"
     },
     {
-      "start": 247.046,
-      "end": 249.376,
-      "text": "sulit itu hari ini, apakah kamu"
+      "start": 263.287,
+      "end": 266.062,
+      "text": "dan tanganmu mengusap wajah, rasakan perubahan"
     },
     {
-      "start": 249.376,
-      "end": 251.707,
-      "text": "berani mengambil keputusan yang sama? Tulis"
+      "start": 266.062,
+      "end": 268.836,
+      "text": "nyata yang terjadi di dalam dadamu."
     },
     {
-      "start": 251.707,
-      "end": 254.037,
-      "text": "pendapatmu di kolom komentar ya!"
+      "start": 269.287,
+      "end": 272.175,
+      "text": "Beban sesak yang tadinya menghimpit perlahan-lahan"
+    },
+    {
+      "start": 272.175,
+      "end": 275.062,
+      "text": "terangkat. Suasana kamar mungkin masih sama,"
+    },
+    {
+      "start": 275.062,
+      "end": 277.95,
+      "text": "namun hatimu kini terasa jauh lebih"
+    },
+    {
+      "start": 277.95,
+      "end": 280.837,
+      "text": "lapang, tenang, dan merdeka."
+    },
+    {
+      "start": 281.287,
+      "end": 283.098,
+      "text": "Cahaya fajar perlahan mulai menyingsing dari"
+    },
+    {
+      "start": 283.098,
+      "end": 284.909,
+      "text": "balik tirai jendela."
+    },
+    {
+      "start": 285.359,
+      "end": 287.797,
+      "text": "Kamu menyadari satu hal penting: malam"
+    },
+    {
+      "start": 287.797,
+      "end": 290.236,
+      "text": "ini, doa tulusmu mungkin belum tentu"
+    },
+    {
+      "start": 290.236,
+      "end": 292.674,
+      "text": "langsung mengubah sikap orang yang membencimu,"
+    },
+    {
+      "start": 292.674,
+      "end": 295.113,
+      "text": "tetapi doa itu telah berhasil mengubah"
+    },
+    {
+      "start": 295.113,
+      "end": 297.551,
+      "text": "dan menyembuhkan hatimu sendiri dari belenggu"
+    },
+    {
+      "start": 297.551,
+      "end": 299.99,
+      "text": "kebencian."
+    },
+    {
+      "start": 300.44,
+      "end": 302.98,
+      "text": "Jika saat ini ada nama seseorang"
+    },
+    {
+      "start": 302.98,
+      "end": 305.52,
+      "text": "yang masih membuat hatimu terasa perih"
+    },
+    {
+      "start": 305.52,
+      "end": 308.06,
+      "text": "dan sesak, cobalah bisikkan namanya dengan"
+    },
+    {
+      "start": 308.06,
+      "end": 310.599,
+      "text": "penuh keikhlasan di sepertiga malam nanti."
+    },
+    {
+      "start": 311.049,
+      "end": 312.899,
+      "text": "Mari kita belajar melepaskan beban dendam"
+    },
+    {
+      "start": 312.899,
+      "end": 314.749,
+      "text": "dan melapangkan hati bersama di kolom"
+    },
+    {
+      "start": 314.749,
+      "end": 316.599,
+      "text": "komentar."
     }
   ],
-  "sfxPrefix": "long-video/long-3n04-47734046243-1/audio/sfx",
+  "sfxPrefix": "long-video/long-3n04-47966769395-1/audio/sfx",
   "musicBed": {
-    "asset": "long-video/long-3n04-47734046243-1/audio/music-bed.wav",
+    "asset": "long-video/long-3n04-47966769395-1/audio/music-bed.wav",
     "volume": 0.19,
     "style": "emotional-piano-pad"
   },
   "soundEffects": [
     {
-      "asset": "wind-whistle.wav",
+      "asset": "clock.wav",
       "startFrame": 6,
-      "volume": 0.13
-    },
-    {
-      "asset": "wind-whistle.wav",
-      "startFrame": 315,
-      "volume": 0.13
-    },
-    {
-      "asset": "footsteps.wav",
-      "startFrame": 639,
-      "volume": 0.13
-    },
-    {
-      "asset": "footsteps.wav",
-      "startFrame": 787,
-      "volume": 0.13
-    },
-    {
-      "asset": "paper-rustle.wav",
-      "startFrame": 1052,
-      "volume": 0.07
-    },
-    {
-      "asset": "paper-rustle.wav",
-      "startFrame": 1354,
-      "volume": 0.07
-    },
-    {
-      "asset": "footsteps.wav",
-      "startFrame": 1550,
-      "volume": 0.07
-    },
-    {
-      "asset": "footsteps.wav",
-      "startFrame": 1750,
       "volume": 0.07
     },
     {
       "asset": "breathing.wav",
-      "startFrame": 2956,
+      "startFrame": 169,
       "volume": 0.13
+    },
+    {
+      "asset": "clock.wav",
+      "startFrame": 344,
+      "volume": 0.07
     },
     {
       "asset": "breathing.wav",
-      "startFrame": 3240,
+      "startFrame": 520,
       "volume": 0.13
     },
     {
       "asset": "heartbeat.wav",
-      "startFrame": 3481,
+      "startFrame": 854,
       "volume": 0.13
     },
     {
       "asset": "heartbeat.wav",
-      "startFrame": 3653,
+      "startFrame": 1177,
       "volume": 0.13
     },
     {
-      "asset": "wind-whistle.wav",
-      "startFrame": 4202,
-      "volume": 0.07
-    },
-    {
-      "asset": "wind-whistle.wav",
-      "startFrame": 4504,
-      "volume": 0.07
-    },
-    {
-      "asset": "footsteps.wav",
-      "startFrame": 4504,
-      "volume": 0.09
-    },
-    {
-      "asset": "footsteps.wav",
-      "startFrame": 4634,
+      "asset": "phone-vibration.wav",
+      "startFrame": 1355,
       "volume": 0.07
     },
     {
       "asset": "cloth-rustle.wav",
-      "startFrame": 4800,
+      "startFrame": 1423,
       "volume": 0.07
     },
     {
-      "asset": "crying.wav",
-      "startFrame": 4978,
+      "asset": "phone-vibration.wav",
+      "startFrame": 1502,
       "volume": 0.07
     },
     {
-      "asset": "crying.wav",
-      "startFrame": 5206,
+      "asset": "cloth-rustle.wav",
+      "startFrame": 1647,
       "volume": 0.07
+    },
+    {
+      "asset": "typing.wav",
+      "startFrame": 1647,
+      "volume": 0.08
     },
     {
       "asset": "footsteps.wav",
-      "startFrame": 5639,
+      "startFrame": 1804,
+      "volume": 0.07
+    },
+    {
+      "asset": "water.wav",
+      "startFrame": 1988,
       "volume": 0.13
     },
     {
       "asset": "footsteps.wav",
-      "startFrame": 5932,
+      "startFrame": 2184,
+      "volume": 0.07
+    },
+    {
+      "asset": "water.wav",
+      "startFrame": 2252,
       "volume": 0.13
     },
     {
-      "asset": "phone-ringtone.wav",
-      "startFrame": 6116,
-      "volume": 0.22
+      "asset": "footsteps.wav",
+      "startFrame": 2331,
+      "volume": 0.07
     },
     {
-      "asset": "phone-ringtone.wav",
-      "startFrame": 6215,
-      "volume": 0.22
+      "asset": "water.wav",
+      "startFrame": 2467,
+      "volume": 0.13
     },
     {
-      "asset": "wind-whistle.wav",
-      "startFrame": 7071,
+      "asset": "cloth-rustle.wav",
+      "startFrame": 2615,
+      "volume": 0.13
+    },
+    {
+      "asset": "cloth-rustle.wav",
+      "startFrame": 2728,
+      "volume": 0.13
+    },
+    {
+      "asset": "cloth-rustle.wav",
+      "startFrame": 3090,
       "volume": 0.07
     },
     {
       "asset": "wind-whistle.wav",
-      "startFrame": 7347,
+      "startFrame": 3257,
+      "volume": 0.07
+    },
+    {
+      "asset": "cloth-rustle.wav",
+      "startFrame": 3435,
+      "volume": 0.07
+    },
+    {
+      "asset": "wind-whistle.wav",
+      "startFrame": 3555,
+      "volume": 0.07
+    },
+    {
+      "asset": "cloth-rustle.wav",
+      "startFrame": 4288,
+      "volume": 0.07
+    },
+    {
+      "asset": "breathing.wav",
+      "startFrame": 4377,
+      "volume": 0.13
+    },
+    {
+      "asset": "cloth-rustle.wav",
+      "startFrame": 4478,
+      "volume": 0.07
+    },
+    {
+      "asset": "breathing.wav",
+      "startFrame": 4625,
+      "volume": 0.13
+    },
+    {
+      "asset": "cloth-rustle.wav",
+      "startFrame": 4783,
+      "volume": 0.07
+    },
+    {
+      "asset": "breathing.wav",
+      "startFrame": 4899,
+      "volume": 0.13
+    },
+    {
+      "asset": "crying.wav",
+      "startFrame": 5027,
+      "volume": 0.07
+    },
+    {
+      "asset": "crying.wav",
+      "startFrame": 5260,
+      "volume": 0.07
+    },
+    {
+      "asset": "crying.wav",
+      "startFrame": 5544,
+      "volume": 0.07
+    },
+    {
+      "asset": "wind-whistle.wav",
+      "startFrame": 5869,
+      "volume": 0.07
+    },
+    {
+      "asset": "cloth-rustle.wav",
+      "startFrame": 7086,
+      "volume": 0.07
+    },
+    {
+      "asset": "breathing.wav",
+      "startFrame": 7204,
+      "volume": 0.13
+    },
+    {
+      "asset": "cloth-rustle.wav",
+      "startFrame": 7334,
+      "volume": 0.07
+    },
+    {
+      "asset": "breathing.wav",
+      "startFrame": 7438,
+      "volume": 0.13
+    },
+    {
+      "asset": "cloth-rustle.wav",
+      "startFrame": 7553,
+      "volume": 0.07
+    },
+    {
+      "asset": "breathing.wav",
+      "startFrame": 7681,
+      "volume": 0.13
+    },
+    {
+      "asset": "cloth-rustle.wav",
+      "startFrame": 7821,
+      "volume": 0.07
+    },
+    {
+      "asset": "cloth-rustle.wav",
+      "startFrame": 8085,
       "volume": 0.07
     }
   ],
   "soundBeds": [
     {
-      "asset": "rain.wav",
-      "startFrame": 0,
+      "asset": "room-tone.wav",
+      "startFrame": 702,
+      "durationInFrames": 303,
+      "volume": 0.07
+    },
+    {
+      "asset": "room-tone.wav",
+      "startFrame": 1005,
+      "durationInFrames": 344,
+      "volume": 0.07
+    },
+    {
+      "asset": "room-tone.wav",
+      "startFrame": 2609,
+      "durationInFrames": 113,
+      "volume": 0.07
+    },
+    {
+      "asset": "room-tone.wav",
+      "startFrame": 2722,
+      "durationInFrames": 362,
+      "volume": 0.07
+    },
+    {
+      "asset": "night-wind.wav",
+      "startFrame": 3681,
+      "durationInFrames": 292,
+      "volume": 0.07
+    },
+    {
+      "asset": "night-wind.wav",
+      "startFrame": 3973,
       "durationInFrames": 309,
       "volume": 0.07
     },
     {
-      "asset": "rain.wav",
-      "startFrame": 309,
-      "durationInFrames": 324,
+      "asset": "room-tone.wav",
+      "startFrame": 5021,
+      "durationInFrames": 233,
+      "volume": 0.07
+    },
+    {
+      "asset": "room-tone.wav",
+      "startFrame": 5254,
+      "durationInFrames": 284,
+      "volume": 0.07
+    },
+    {
+      "asset": "room-tone.wav",
+      "startFrame": 5538,
+      "durationInFrames": 325,
+      "volume": 0.07
+    },
+    {
+      "asset": "room-tone.wav",
+      "startFrame": 6862,
+      "durationInFrames": 218,
+      "volume": 0.07
+    },
+    {
+      "asset": "room-tone.wav",
+      "startFrame": 7815,
+      "durationInFrames": 264,
+      "volume": 0.07
+    },
+    {
+      "asset": "room-tone.wav",
+      "startFrame": 8079,
+      "durationInFrames": 360,
+      "volume": 0.07
+    },
+    {
+      "asset": "birds.wav",
+      "startFrame": 8439,
+      "durationInFrames": 122,
       "volume": 0.07
     },
     {
       "asset": "night-wind.wav",
-      "startFrame": 633,
-      "durationInFrames": 148,
-      "volume": 0.13
-    },
-    {
-      "asset": "rain.wav",
-      "startFrame": 633,
-      "durationInFrames": 148,
-      "volume": 0.065
-    },
-    {
-      "asset": "night-wind.wav",
-      "startFrame": 781,
-      "durationInFrames": 265,
-      "volume": 0.13
-    },
-    {
-      "asset": "crowd.wav",
-      "startFrame": 1544,
-      "durationInFrames": 200,
+      "startFrame": 8439,
+      "durationInFrames": 122,
       "volume": 0.07
     },
     {
-      "asset": "crowd.wav",
-      "startFrame": 1744,
-      "durationInFrames": 295,
-      "volume": 0.07
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 2039,
-      "durationInFrames": 225,
-      "volume": 0.07
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 2264,
-      "durationInFrames": 317,
+      "asset": "birds.wav",
+      "startFrame": 8561,
+      "durationInFrames": 452,
       "volume": 0.07
     },
     {
       "asset": "night-wind.wav",
-      "startFrame": 2581,
-      "durationInFrames": 369,
+      "startFrame": 8561,
+      "durationInFrames": 452,
       "volume": 0.07
     },
     {
-      "asset": "rain.wav",
-      "startFrame": 5523,
-      "durationInFrames": 231,
-      "volume": 0.13
-    },
-    {
-      "asset": "rain.wav",
-      "startFrame": 5754,
-      "durationInFrames": 356,
-      "volume": 0.13
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 6591,
-      "durationInFrames": 354,
+      "asset": "birds.wav",
+      "startFrame": 9013,
+      "durationInFrames": 318,
       "volume": 0.07
     },
     {
-      "asset": "room-tone.wav",
-      "startFrame": 6945,
-      "durationInFrames": 120,
+      "asset": "birds.wav",
+      "startFrame": 9331,
+      "durationInFrames": 167,
       "volume": 0.07
     }
   ]
