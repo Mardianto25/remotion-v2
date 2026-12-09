@@ -4,6 +4,7 @@ import { generateNarration as generateGeminiNarration } from "./narrationTts.js"
 import { generateF5Narration } from "./f5Tts.js";
 
 const PROVIDERS = new Set(["arbo", "edge", "gemini", "f5"]);
+const withCacheKey = profile => ({ ...profile, cacheKey: JSON.stringify(profile) });
 
 export function resolveTtsProvider(defaultProvider = "edge") {
   const provider = String(process.env.TTS_PROVIDER || defaultProvider).trim().toLowerCase();
@@ -15,25 +16,26 @@ export function resolveTtsProvider(defaultProvider = "edge") {
 
 export function getTtsProfile(defaultProvider = "edge") {
   const provider = resolveTtsProvider(defaultProvider);
-  if (provider === "arbo") return {
+  if (provider === "arbo") return withCacheKey({
     provider, voice: process.env.ARBOTTS_VOICE || "nina",
     tier: process.env.ARBOTTS_TIER || "nina",
     speed: Number(process.env.ARBOTTS_SPEED || "0.85")
-  };
-  if (provider === "edge") return {
+  });
+  if (provider === "edge") return withCacheKey({
     provider, voice: process.env.EDGE_TTS_VOICE || "id-ID-ArdiNeural",
     rate: process.env.EDGE_TTS_RATE || "-8%",
     pitch: process.env.EDGE_TTS_PITCH || "-5Hz"
-  };
-  if (provider === "gemini") return {
+  });
+  if (provider === "gemini") return withCacheKey({
     provider, model: process.env.GEMINI_TTS_MODEL || "gemini-3.8-flash-lite-tts",
     voice: process.env.GEMINI_TTS_VOICE || "Fenrir"
-  };
-  return {
+  });
+  return withCacheKey({
     provider, model: process.env.F5_TTS_MODEL || "F5TTS",
     voice: process.env.F5_TTS_VOICE || "default",
+    speed: Number(process.env.F5_TTS_SPEED || "1"),
     endpoint: process.env.F5_TTS_URL || "http://127.0.0.1:8001"
-  };
+  });
 }
 
 export async function generateTts(text, audioPath, subtitlePath, options = {}) {
