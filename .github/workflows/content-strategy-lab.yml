@@ -94,6 +94,7 @@ jobs:
           HORROR_VISUAL_STYLE: 3d-cinematic-animation
           HORROR_STRICT_VISUAL_STYLE: "true"
           CF_IMAGE_MODEL: "@cf/black-forest-labs/flux-1-schnell"
+          TTS_PROVIDER: ${{ vars.TTS_PROVIDER }}
           ARBOTTS_URL: http://127.0.0.1:8000
           ARBOTTS_VOICE: nina
           ARBOTTS_TIER: nina
