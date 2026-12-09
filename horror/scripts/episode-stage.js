@@ -5,7 +5,7 @@ import { createHash } from "node:crypto";
 import { spawn } from "node:child_process";
 import { DATA_DIR, ROOT, OUT_DIR, AUDIO_DIR, ASSETS_DIR } from "../src/config.js";
 import { getSceneImage } from "../src/visual/providers.js";
-import { generateNarration } from "../src/audio/narrationTts.js";
+import { generateTts, getTtsProfile } from "../src/audio/ttsService.js";
 import { generateMusicBed } from "../src/audio/musicBed.js";
 import { generateSoundAssets } from "../src/audio/soundAssets.js";
 import { generateSeo } from "../src/ai/seoGenerator.js";
@@ -147,7 +147,8 @@ if (stage === "images") {
   const subtitlePath = path.join(audioDir, "narration.vtt");
   const forceRegenerateAudio = String(process.env.FORCE_REGENERATE_AUDIO || "no").toLowerCase() === "yes";
   let audioFilesReady = false;
-  let ttsResult = { provider: "cached" };
+  const ttsProfile = getTtsProfile("gemini");
+  let ttsResult = { ...ttsProfile, provider: "cached" };
   const narrationHash = createHash("sha256").update(String(story.narration || "").replace(/\s+/g, " ").trim()).digest("hex");
   try {
     const [audioStat, subtitleStat, manifest] = await Promise.all([
@@ -156,14 +157,16 @@ if (stage === "images") {
       readJson(path.join(episodeDir, "audio-manifest.json"))
     ]);
     // Never reuse cached audio after the episode narration has changed.
-    audioFilesReady = audioStat.size > 1024 && subtitleStat.size > 0 && manifest.narrationHash === narrationHash;
+    audioFilesReady = audioStat.size > 1024 && subtitleStat.size > 0 && manifest.narrationHash === narrationHash && manifest.ttsProvider === ttsProfile.provider;
     if (!audioFilesReady) console.log("[audio] Cache tidak cocok dengan naskah episode; audio dan subtitle akan dibuat ulang.");
   } catch {}
   if (audioFilesReady && !forceRegenerateAudio) {
     console.log("[audio] Audio dan subtitle sudah ada; tidak dibuat ulang.");
+    const cachedManifest = await readJson(path.join(episodeDir, "audio-manifest.json"));
+    ttsResult = { ...ttsResult, provider: cachedManifest.ttsProvider || "cached", model: cachedManifest.ttsModel, voice: cachedManifest.ttsVoice, fallbackReason: cachedManifest.fallbackReason, captionsTiming: cachedManifest.captionsTiming };
   } else {
     if (forceRegenerateAudio) console.log("[audio] Regenerate dipaksa oleh input workflow.");
-    ttsResult = await generateNarration(story.narration, audioPath, subtitlePath);
+    ttsResult = await generateTts(story.narration, audioPath, subtitlePath, { defaultProvider: "gemini" });
   }
   const duration = await durationOf(audioPath);
   if (duration < SHORTS_STANDARD.minDurationSeconds) throw new Error("Audio " + duration.toFixed(1) + " detik kurang dari standar minimum Shorts 60 detik. Perbaiki narasi atau generate ulang audio.");
