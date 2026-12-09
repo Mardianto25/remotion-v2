@@ -65,6 +65,7 @@ jobs:
       - run: python -m pip install --upgrade edge-tts
       - name: Generate narration and subtitles (reuse existing valid files)
         env:
+          TTS_PROVIDER: ${{ vars.TTS_PROVIDER }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_TTS_MODEL: gemini-3.8-flash-lite-tts
           GEMINI_TTS_VOICE: Fenrir
