@@ -7,7 +7,7 @@ import { generateSeo } from "../src/ai/seoGenerator.js";
 import { researchTrendingTopic } from "../src/ai/trendResearcher.js";
 import { generateThumbnail } from "../src/visual/thumbnail.js";
 import { getSceneImage } from "../src/visual/providers.js";
-import { generateNarration } from "../src/audio/edgeTts.js";
+import { generateTts } from "../src/audio/ttsService.js";
 import { generateSoundDesign } from "../src/ai/soundDesigner.js";
 import { generateSoundAssets } from "../src/audio/soundAssets.js";
 import { ROOT, ASSETS_DIR, AUDIO_DIR, DATA_DIR, OUT_DIR } from "../src/config.js";
@@ -132,10 +132,10 @@ console.log("[2/6] Generate metadata SEO dari isi cerita");
 const seo = await generateSeo(story, topic);
 await fs.writeFile(path.join(DATA_DIR, "youtube-metadata.json"), JSON.stringify(seo, null, 2));
 
-console.log("[3/6] Generate narasi Edge-TTS");
+console.log("[3/6] Generate narasi melalui Unified TTS Service");
 const audioPath = path.join(AUDIO_DIR, "narration.mp3");
 const subtitlePath = path.join(AUDIO_DIR, "narration.vtt");
-await generateNarration(story.narration, audioPath, subtitlePath);
+await generateTts(story.narration, audioPath, subtitlePath, { defaultProvider: "edge" });
 const captions = parseVtt(await fs.readFile(subtitlePath, "utf8"));
 const duration = await audioDuration(audioPath);
 // Durasi mengikuti hasil narasi TTS. Tidak ada batas minimum/maksimum agar produksi tidak terhenti hanya karena durasi.
