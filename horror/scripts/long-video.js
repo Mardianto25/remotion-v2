@@ -5,7 +5,7 @@ import { spawn } from "node:child_process";
 import { generateStory } from "../src/ai/storyGenerator.js";
 import { generateSeo } from "../src/ai/seoGenerator.js";
 import { getSceneImage } from "../src/visual/providers.js";
-import { generateNarration } from "../src/audio/edgeTts.js";
+import { generateTts } from "../src/audio/ttsService.js";
 import { generateLongThumbnail } from "../src/visual/thumbnail.js";
 import { ROOT, LONG_PUBLIC_DIR, LONG_DATA_DIR, LONG_OUT_DIR } from "../src/config.js";
 
@@ -79,7 +79,7 @@ await writeJson(path.join(dataDir, "youtube-metadata.json"), seo);
 
 const audioPath = path.join(audioDir, "narration.mp3");
 const subtitlePath = path.join(audioDir, "narration.vtt");
-await generateNarration(story.narration, audioPath, subtitlePath);
+await generateTts(story.narration, audioPath, subtitlePath, { defaultProvider: "edge" });
 const duration = await durationOf(audioPath);
 if (duration > 930) {
   throw new Error("Durasi audio " + duration.toFixed(1) + " detik melebihi batas Long Video 15 menit 30 detik. Audio tidak dipotong otomatis.");
