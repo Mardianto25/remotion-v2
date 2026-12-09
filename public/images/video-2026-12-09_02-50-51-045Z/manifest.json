@@ -1,0 +1,85 @@
+{
+  "videoFolder": "video-2026-12-09_02-50-51-045Z",
+  "generatedAt": "2026-12-09T02:51:22.615Z",
+  "audioFile": "audio.mp3",
+  "sceneCount": 11,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 3.2,
+      "text": "Hidup mengajarkan kita bahwa tidak semua orang",
+      "keyword": "empty bench autumn",
+      "image": "images/video-2026-12-09_02-50-51-045Z/scene-001-1796784651061-2942.png"
+    },
+    {
+      "start": 3.4,
+      "end": 5.5,
+      "text": "akan tetap bersama kita dalam setiap keadaan.",
+      "keyword": "forked misty path",
+      "image": "images/video-2026-12-09_02-50-51-045Z/scene-002-1796784653807-6936.png"
+    },
+    {
+      "start": 6.1,
+      "end": 9,
+      "text": "Ada yang hadir saat kita punya sesuatu untuk dibagikan,",
+      "keyword": "warm shared table",
+      "image": "images/video-2026-12-09_02-50-51-045Z/scene-003-1796784659364-2973.png"
+    },
+    {
+      "start": 9.4,
+      "end": 13.5,
+      "text": "tetapi perlahan menjauh ketika kita sedang tidak punya apa-apa.",
+      "keyword": "bare wooden table",
+      "image": "images/video-2026-12-09_02-50-51-045Z/scene-004-1796784661614-6826.png"
+    },
+    {
+      "start": 14.1,
+      "end": 17,
+      "text": "Ada yang mudah memberi dukungan saat kita berhasil,",
+      "keyword": "spotlight stage microphone",
+      "image": "images/video-2026-12-09_02-50-51-045Z/scene-005-1796784664234-9123.png"
+    },
+    {
+      "start": 17.3,
+      "end": 21,
+      "text": "tetapi sulit ikut senang ketika kita mulai melangkah jauh.",
+      "keyword": "lone traveler road",
+      "image": "images/video-2026-12-09_02-50-51-045Z/scene-006-1796784667025-6262.png"
+    },
+    {
+      "start": 22.3,
+      "end": 23.9,
+      "text": "Tidak perlu membenci mereka,",
+      "keyword": "calm water ripples",
+      "image": "images/video-2026-12-09_02-50-51-045Z/scene-007-1796784669877-7196.png"
+    },
+    {
+      "start": 24.3,
+      "end": 27.6,
+      "text": "cukup jadikan pengalaman sebagai pelajaran buat kita.",
+      "keyword": "open vintage notebook",
+      "image": "images/video-2026-12-09_02-50-51-045Z/scene-008-1796784671970-1516.png"
+    },
+    {
+      "start": 28.1,
+      "end": 30.6,
+      "text": "Sebab semakin dewasa kita akan memahami,",
+      "keyword": "hourglass sand trickle",
+      "image": "images/video-2026-12-09_02-50-51-045Z/scene-009-1796784674116-1184.png"
+    },
+    {
+      "start": 31,
+      "end": 33.7,
+      "text": "bahwa tidak semua yang datang harus menetap,",
+      "keyword": "departing train station",
+      "image": "images/video-2026-12-09_02-50-51-045Z/scene-010-1796784676249-7228.png"
+    },
+    {
+      "start": 34,
+      "end": 41.330068,
+      "text": "dan tidak semua yang pergi harus disesali.",
+      "keyword": "sunset ocean horizon",
+      "image": "images/video-2026-12-09_02-50-51-045Z/scene-011-1796784678305-8671.png"
+    }
+  ]
+}
