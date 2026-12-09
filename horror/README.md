@@ -15,6 +15,10 @@ Pipeline produksi YouTube Shorts storytelling multi-genre untuk channel **Ruang 
 10. Artifact berisi video panjang, thumbnail, hingga tiga video Shorts, dan metadata disimpan selama 7 hari.
 11. Upload YouTube yang sudah ada tetap hanya mengunggah video panjang. Shorts disediakan sebagai artifact untuk ditinjau dan diunggah terpisah setelah kualitasnya disetujui.
 
+## Unified TTS Service
+
+Seluruh jalur produksi narasi menggunakan `src/audio/ttsService.js` sebagai pintu masuk provider. Provider yang tersedia: `arbo`, `edge`, `gemini`, dan adapter HTTP `f5`. Default per pipeline tetap dipertahankan untuk menjaga kompatibilitas: Long Video memakai ArboTTS, Episode memakai Gemini TTS dengan fallback Edge, sedangkan pipeline Shorts/legacy memakai Edge-TTS. Override sementara dapat dilakukan dengan environment variable `TTS_PROVIDER`; nilai ini berlaku global untuk proses yang dijalankan. Untuk F5-TTS, jalankan server kompatibel endpoint `POST /v1/audio/speech` dan atur `F5_TTS_URL` (default `http://127.0.0.1:8001`). Payload JSON: `input`, `voice`, `speed`, `response_format`; respons berupa audio binary WAV. Subtitle F5 saat ini berupa estimasi per kalimat, bukan forced alignment.
+
 ## Biaya AI Shorts
 Pembuatan Shorts tidak memanggil Gemini, FLUX, Pixabay, Pexels, atau Edge-TTS lagi. Shorts memakai ulang audio, subtitle, dan gambar yang sudah dihasilkan pada proses video panjang. Biaya tambahan utamanya adalah waktu render GitHub Actions dan penyimpanan artifact, bukan token AI atau kuota generate gambar.
 
