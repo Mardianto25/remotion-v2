@@ -120,7 +120,7 @@ if (stage === "story") {
  const expectedSpeed=Number(ttsProfile.speed||1);
  const previous=await readJson(path.join(dataDir,"audio-manifest.json")).catch(()=>null);
  const [audioStat,vttStat]=await Promise.all([fs.stat(audio).catch(()=>null),fs.stat(vtt).catch(()=>null)]);
- const valid=audioStat?.size>1024&&vttStat?.size>0&&previous?.alignmentMode==="one-audio-per-visual-beat"&&previous?.provider===ttsProfile.provider&&previous?.voice===expectedVoice&&previous?.tier===expectedTier&&Number(previous?.speed)===expectedSpeed&&previous?.beatCount===imageManifest.length&&imageManifest.every((item,index)=>previous?.beats?.[index]?.fileName===item.fileName&&previous?.beats?.[index]?.narration===item.narration);
+ const valid=audioStat?.size>1024&&vttStat?.size>0&&previous?.alignmentMode==="one-audio-per-visual-beat"&&previous?.profileKey===ttsProfile.cacheKey&&previous?.provider===ttsProfile.provider&&previous?.voice===expectedVoice&&previous?.tier===expectedTier&&Number(previous?.speed)===expectedSpeed&&previous?.beatCount===imageManifest.length&&imageManifest.every((item,index)=>previous?.beats?.[index]?.fileName===item.fileName&&previous?.beats?.[index]?.narration===item.narration);
  if(!valid){
   const temp=path.join(dataDir,".tmp-beat-audio-"+process.pid+"-"+Date.now());
   await fs.mkdir(temp,{recursive:true});
@@ -152,7 +152,7 @@ if (stage === "story") {
    await fs.writeFile(vtt,vttText,"utf8");
    const duration=await durationOf(audio);
    if(duration>930)throw new Error("Audio melebihi 15 menit 30 detik: "+duration.toFixed(1)+" detik.");
-   await writeJson(path.join(dataDir,"audio-manifest.json"),{durationSeconds:Number(duration.toFixed(3)),captions,beats:beatTimings,beatCount:imageManifest.length,alignmentMode:"one-audio-per-visual-beat",provider:ttsProfile.provider,model:ttsProfile.model||null,voice:expectedVoice,tier:expectedTier,speed:expectedSpeed,audio:"audio/narration.mp3",subtitles:"audio/narration.vtt"});
+   await writeJson(path.join(dataDir,"audio-manifest.json"),{durationSeconds:Number(duration.toFixed(3)),captions,beats:beatTimings,beatCount:imageManifest.length,alignmentMode:"one-audio-per-visual-beat",profileKey:ttsProfile.cacheKey,provider:ttsProfile.provider,model:ttsProfile.model||null,voice:expectedVoice,tier:expectedTier,speed:expectedSpeed,audio:"audio/narration.mp3",subtitles:"audio/narration.vtt"});
    console.log("[audio] Selesai:",imageManifest.length,"beat audio tersinkronisasi,",duration.toFixed(1),"detik.");
   }finally{await fs.rm(temp,{recursive:true,force:true});}
  }else console.log("[audio] Reuse audio beat yang sudah sinkron.");
