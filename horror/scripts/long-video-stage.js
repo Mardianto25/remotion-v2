@@ -6,7 +6,7 @@ import { generateStory } from "../src/ai/storyGenerator.js";
 import { generateSeo } from "../src/ai/seoGenerator.js";
 import { getSceneImage } from "../src/visual/providers.js";
 import { createSceneDirection, VIDEO_RUNTIME_RULES } from "../src/video/videoDirection.js";
-import { generateArboNarration } from "../src/audio/arboTts.js";
+import { generateTts, getTtsProfile } from "../src/audio/ttsService.js";
 import { buildLongAudioDesign } from "../src/audio/longAudioDesign.js";
 import { generateLongThumbnail } from "../src/visual/thumbnail.js";
 import { ROOT, LONG_PUBLIC_DIR, LONG_DATA_DIR, LONG_OUT_DIR } from "../src/config.js";
@@ -114,12 +114,13 @@ if (stage === "story") {
  const story=await getStory(), audio=path.join(audioDir,"narration.mp3"), vtt=path.join(audioDir,"narration.vtt");
  const imageManifest=await readJson(path.join(dataDir,"image-manifest.json"));
  if(!imageManifest.length)throw new Error("Image manifest kosong. Jalankan tahap images terlebih dahulu.");
- const expectedVoice=String(process.env.ARBOTTS_VOICE||"nina").toLowerCase();
- const expectedTier=String(process.env.ARBOTTS_TIER||"nina").toLowerCase();
- const expectedSpeed=Number(process.env.ARBOTTS_SPEED||"0.85");
+ const ttsProfile=getTtsProfile("arbo");
+ const expectedVoice=String(ttsProfile.voice||"").toLowerCase();
+ const expectedTier=String(ttsProfile.tier||"").toLowerCase();
+ const expectedSpeed=Number(ttsProfile.speed||1);
  const previous=await readJson(path.join(dataDir,"audio-manifest.json")).catch(()=>null);
  const [audioStat,vttStat]=await Promise.all([fs.stat(audio).catch(()=>null),fs.stat(vtt).catch(()=>null)]);
- const valid=audioStat?.size>1024&&vttStat?.size>0&&previous?.alignmentMode==="one-audio-per-visual-beat"&&previous?.voice===expectedVoice&&previous?.tier===expectedTier&&Number(previous?.speed)===expectedSpeed&&previous?.beatCount===imageManifest.length&&imageManifest.every((item,index)=>previous?.beats?.[index]?.fileName===item.fileName&&previous?.beats?.[index]?.narration===item.narration);
+ const valid=audioStat?.size>1024&&vttStat?.size>0&&previous?.alignmentMode==="one-audio-per-visual-beat"&&previous?.provider===ttsProfile.provider&&previous?.voice===expectedVoice&&previous?.tier===expectedTier&&Number(previous?.speed)===expectedSpeed&&previous?.beatCount===imageManifest.length&&imageManifest.every((item,index)=>previous?.beats?.[index]?.fileName===item.fileName&&previous?.beats?.[index]?.narration===item.narration);
  if(!valid){
   const temp=path.join(dataDir,".tmp-beat-audio-"+process.pid+"-"+Date.now());
   await fs.mkdir(temp,{recursive:true});
@@ -129,7 +130,7 @@ if (stage === "story") {
    for(let i=0;i<imageManifest.length;i++){
     const beat=imageManifest[i],part=path.join(temp,"beat-"+String(i+1).padStart(4,"0")+".mp3"),partVtt=path.join(temp,"beat-"+String(i+1).padStart(4,"0")+".vtt");
     console.log("[audio] Generate beat",i+1,"/",imageManifest.length,beat.narration);
-    await generateArboNarration(beat.narration,part,partVtt);
+    await generateTts(beat.narration,part,partVtt,{defaultProvider:"arbo"});
     const beatDuration=await durationOf(part);
     beatTimings.push({id:beat.id,fileName:beat.fileName,start:offset,end:offset+beatDuration,duration:beatDuration,narration:beat.narration});
     const cues=parseVtt(await fs.readFile(partVtt,"utf8"));
@@ -151,7 +152,7 @@ if (stage === "story") {
    await fs.writeFile(vtt,vttText,"utf8");
    const duration=await durationOf(audio);
    if(duration>930)throw new Error("Audio melebihi 15 menit 30 detik: "+duration.toFixed(1)+" detik.");
-   await writeJson(path.join(dataDir,"audio-manifest.json"),{durationSeconds:Number(duration.toFixed(3)),captions,beats:beatTimings,beatCount:imageManifest.length,alignmentMode:"one-audio-per-visual-beat",voice:expectedVoice,tier:expectedTier,speed:expectedSpeed,audio:"audio/narration.mp3",subtitles:"audio/narration.vtt"});
+   await writeJson(path.join(dataDir,"audio-manifest.json"),{durationSeconds:Number(duration.toFixed(3)),captions,beats:beatTimings,beatCount:imageManifest.length,alignmentMode:"one-audio-per-visual-beat",provider:ttsProfile.provider,model:ttsProfile.model||null,voice:expectedVoice,tier:expectedTier,speed:expectedSpeed,audio:"audio/narration.mp3",subtitles:"audio/narration.vtt"});
    console.log("[audio] Selesai:",imageManifest.length,"beat audio tersinkronisasi,",duration.toFixed(1),"detik.");
   }finally{await fs.rm(temp,{recursive:true,force:true});}
  }else console.log("[audio] Reuse audio beat yang sudah sinkron.");
