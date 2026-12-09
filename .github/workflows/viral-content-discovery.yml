@@ -90,6 +90,7 @@ jobs:
 
       - name: Produce channel-specific Shorts and schedule YouTube uploads
         env:
+          TTS_PROVIDER: ${{ vars.TTS_PROVIDER }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           YOUTUBE_COOKIES: ${{ secrets.YOUTUBE_COOKIES }}
           GEMINI_MODEL: gemini-3.8-flash
