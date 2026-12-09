@@ -58,6 +58,7 @@ jobs:
           exit 1
       - name: Generate narration and subtitles (reuse existing files)
         env:
+          TTS_PROVIDER: ${{ vars.TTS_PROVIDER }}
           ARBOTTS_URL: http://127.0.0.1:8000
           ARBOTTS_VOICE: nina
           ARBOTTS_TIER: nina
