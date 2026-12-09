@@ -7,7 +7,7 @@ Pipeline produksi YouTube Shorts storytelling multi-genre untuk channel **Ruang 
 2. Gemini menganalisis performa topik, lalu memilih tema untuk cerita orisinal.
 3. Gemini membuat naskah cerita panjang dan metadata SEO.
 4. Cloudflare Workers AI FLUX membuat visual; Pixabay fallback; Pexels opsional.
-5. Gemini TTS membuat narasi utama; jika terkena quota/rate limit, otomatis fallback ke Edge-TTS. Gemini menghasilkan subtitle VTT estimasi, sedangkan Edge-TTS memakai subtitle VTT bawaan.
+5. Unified TTS Service menghasilkan narasi melalui provider yang dipilih. Default jalur legacy/Shorts adalah Edge-TTS, jalur Long Video bertahap adalah ArboTTS, dan Episode memakai Gemini TTS dengan fallback Edge-TTS. Timing subtitle mengikuti kemampuan provider: Edge memakai VTT bawaan, sedangkan Gemini/F5 dan Arbo menggunakan estimasi.
 6. FLUX membuat thumbnail landscape dan Sharp menambahkan judul serta branding **Ruang Cerita Indonesia**.
 7. Remotion merender video panjang landscape 16:9.
 8. Generator Shorts memilih hingga tiga rentang subtitle yang tidak saling tumpang tindih, memotong audio asli dengan FFmpeg, lalu mengambil scene visual yang waktunya beririsan dengan rentang tersebut.
@@ -66,7 +66,7 @@ Buka Actions > **Generate Ruang Cerita Indonesia Video** > Run workflow.
 1. Masuk folder `horror/`.
 2. Salin `.env.example` menjadi `.env` dan isi credential.
 3. Jalankan `npm install`.
-4. Pastikan FFmpeg tersedia. Edge-TTS (Python package `edge-tts`) tetap dipasang sebagai fallback.
+4. Pastikan FFmpeg tersedia. Provider TTS dikelola melalui `src/audio/ttsService.js`. Default provider mengikuti jalur pipeline; untuk override global, atur repository Actions Variable `TTS_PROVIDER` ke `arbo`, `edge`, `gemini`, atau `f5` (kosong berarti default pipeline). F5 memerlukan service HTTP yang kompatibel dengan kontrak `POST /v1/audio/speech`; atur `F5_TTS_URL`, `F5_TTS_MODEL`, `F5_TTS_VOICE`, dan `F5_TTS_SPEED` sebagai environment/secrets/variables sesuai kebutuhan. Edge-TTS (Python package `edge-tts`) tetap diperlukan untuk jalur Edge dan fallback Gemini.
 5. Jalankan generate cerita: `npm run generate -- "Misteri Alas Purwo"` atau mode otomatis `npm run generate -- --auto`.
 6. Render video panjang: `npm run render`.
 7. Buat manifest dan audio potongan Shorts: `npm run generate:shorts`.
