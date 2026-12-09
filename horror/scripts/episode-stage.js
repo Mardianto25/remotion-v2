@@ -157,7 +157,7 @@ if (stage === "images") {
       readJson(path.join(episodeDir, "audio-manifest.json"))
     ]);
     // Never reuse cached audio after the episode narration has changed.
-    audioFilesReady = audioStat.size > 1024 && subtitleStat.size > 0 && manifest.narrationHash === narrationHash && manifest.ttsRequestedProvider === ttsProfile.provider;
+    audioFilesReady = audioStat.size > 1024 && subtitleStat.size > 0 && manifest.narrationHash === narrationHash && manifest.ttsProfileKey === ttsProfile.cacheKey;
     if (!audioFilesReady) console.log("[audio] Cache tidak cocok dengan naskah episode; audio dan subtitle akan dibuat ulang.");
   } catch {}
   if (audioFilesReady && !forceRegenerateAudio) {
@@ -172,7 +172,7 @@ if (stage === "images") {
   if (duration < SHORTS_STANDARD.minDurationSeconds) throw new Error("Audio " + duration.toFixed(1) + " detik kurang dari standar minimum Shorts 60 detik. Perbaiki narasi atau generate ulang audio.");
   const captions = parseVtt(await fs.readFile(subtitlePath, "utf8"));
   if (!captions.length) throw new Error("Subtitle VTT kosong/tidak valid.");
-  await writeJson(path.join(episodeDir, "audio-manifest.json"), { durationSeconds: Number(duration.toFixed(3)), narrationHash, captions, audio: "audio/narration.mp3", subtitles: "audio/narration.vtt", ttsRequestedProvider: ttsProfile.provider, ttsProvider: ttsResult.provider, ttsModel: ttsResult.model || null, ttsVoice: ttsResult.voice || null, fallbackReason: ttsResult.fallbackReason || null, captionsTiming: ttsResult.captionsTiming || (ttsResult.provider === "edge" ? "edge-vtt" : "cached") });
+  await writeJson(path.join(episodeDir, "audio-manifest.json"), { durationSeconds: Number(duration.toFixed(3)), narrationHash, captions, audio: "audio/narration.mp3", subtitles: "audio/narration.vtt", ttsProfileKey: ttsProfile.cacheKey, ttsRequestedProvider: ttsProfile.provider, ttsProvider: ttsResult.provider, ttsModel: ttsResult.model || null, ttsVoice: ttsResult.voice || null, fallbackReason: ttsResult.fallbackReason || null, captionsTiming: ttsResult.captionsTiming || (ttsResult.provider === "edge" ? "edge-vtt" : "cached") });
   await setEpisodeState("audio_ready", { durationSeconds: Number(duration.toFixed(1)), wordCount: narrationWordCount, sceneCount: story.scenes.length, ttsProvider: ttsResult.provider, productionStandard: "shorts-minimum-60s-v2" });
   console.log("[audio] Selesai: " + duration.toFixed(1) + " detik.");
 } else if (stage === "render") {
