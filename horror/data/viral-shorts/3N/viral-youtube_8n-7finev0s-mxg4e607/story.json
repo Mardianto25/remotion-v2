@@ -1,0 +1,114 @@
+{
+  "title": "POV: Kamu Merasa Doamu Bertepuk Sebelah Tangan, Padahal Allah Menyiapkan Jawaban Terbaik",
+  "description": "Renungan Islam tentang arti sabar saat doa terasa belum dikabulkan dan bagaimana Allah mengatur takdir terbaik untukmu.",
+  "category": "Islamic Reflection",
+  "genre": "islamic",
+  "disclaimer": "Kisah ini merupakan renungan Islami berdasarkan hikmah umum kesabaran dan tawakal kepada Allah.",
+  "narration": "Ponselmu bergetar menampilkan kabar penolakan lagi, sementara usahamu sudah habis-habisan. Kamu menatap layar kosong di kamar yang remang, bertanya-tanya mengapa doamu seolah membentur dinding tebal. Air mata hangat menetes tanpa suara di atas sajadah yang terbentur sepi. Rasanya lelah meminta hal yang sama setiap malam tanpa ada perubahan nyata di depan mata. Namun pernahkah kamu sadar, diamnya langit bukan berarti Allah menolakmu? Bisa jadi Dia sedang menahan marabahaya besar yang tak kamu ketahui, atau menyiapkan balasan yang jauh lebih indah di waktu yang paling tepat. Sabar bukan berarti menyerah pada keadaan, melainkan mempercayai skenario-Nya melebihi logika manusia. Ketika pintu rezeki atau harapan ditutup rapat, Allah sedang menuntunmu menuju pintu lain yang lebih luas. Tarik napas dalam, lepaskan beban itu, dan mulailah melangkah lagi dengan keyakinan penuh pada rahmat-Nya.",
+  "finalReveal": "Allah tidak pernah menolak doa, Dia hanya mengganti bentuknya dengan yang paling kamu butuhkan.",
+  "endingType": "Reflective",
+  "endingHook": "Saat tanganmu lelah menengadah dan langit terasa sunyi.",
+  "endingQuestion": "Apa langkah kecil yang akan kamu ambil hari ini untuk kembali berserah pada-Nya?",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "heading": "Kamar remang dengan ponsel bergetar",
+      "narration": "Ponselmu bergetar menampilkan kabar penolakan lagi, sementara usahamu sudah habis-habisan.",
+      "visualPrompt": "Premium cinematic 3D animated feature-film style, a young man sitting alone in a dim cozy bedroom looking at a smartphone screen showing a rejection notification, warm cinematic lighting, depth of field, vertical portrait 9:16, no text, no logo, no watermark",
+      "searchQuery": "person looking at phone in dim room sad 3d animation",
+      "mood": "melancholic",
+      "audioCues": [
+        {
+          "sound": "phone-vibration",
+          "action": "Ponsel bergetar di atas meja kayu",
+          "timing": "start",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "scene_2",
+      "heading": "Menatap layar kosong di kamar",
+      "narration": "Kamu menatap layar kosong di kamar yang remang, bertanya-tanya mengapa doamu seolah membentur dinding tebal.",
+      "visualPrompt": "Premium cinematic 3D animated feature-film style, medium shot of the same young man staring blankly at a dark phone screen in a dimly lit room, emotional expression, soft ambient light, vertical portrait 9:16, no text, no logo, no watermark",
+      "searchQuery": "person staring at blank phone screen 3d animation",
+      "mood": "lonely",
+      "audioCues": []
+    },
+    {
+      "id": "scene_3",
+      "heading": "Air mata di atas sajadah",
+      "narration": "Air mata hangat menetes tanpa suara di atas sajadah yang terbentur sepi.",
+      "visualPrompt": "Premium cinematic 3D animated feature-film style, close-up of tear drops falling onto a folded prayer rug on the floor, soft volumetric lighting, emotional atmosphere, vertical portrait 9:16, no text, no logo, no watermark",
+      "searchQuery": "tears falling on prayer rug 3d animation",
+      "mood": "somber",
+      "audioCues": [
+        {
+          "sound": "cloth-rustle",
+          "action": "Gerakan pelan saat bersiap berdoa di atas sajadah",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_4",
+      "heading": "Lelah meminta tanpa perubahan",
+      "narration": "Rasanya lelah meminta hal yang sama setiap malam tanpa ada perubahan nyata di depan mata.",
+      "visualPrompt": "Premium cinematic 3D animated feature-film style, over-the-shoulder shot of the young man with head bowed down in quiet prayer inside his room, warm golden rim light, vertical portrait 9:16, no text, no logo, no watermark",
+      "searchQuery": "person praying with head bowed down 3d animation",
+      "mood": "reflective",
+      "audioCues": [
+        {
+          "sound": "breathing",
+          "action": "Napas berat dan pelan karena lelah",
+          "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_5",
+      "heading": "Diamnya langit dan hikmah",
+      "narration": "Namun pernahkah kamu sadar, diamnya langit bukan berarti Allah menolakmu?",
+      "visualPrompt": "Premium cinematic 3D animated feature-film style, low angle shot looking up through a window at a starry night sky, serene and calming atmosphere, cinematic lighting, vertical portrait 9:16, no text, no logo, no watermark",
+      "searchQuery": "starry night sky through window 3d animation",
+      "mood": "hopeful",
+      "audioCues": []
+    },
+    {
+      "id": "scene_6",
+      "heading": "Skenario terbaik dari Allah",
+      "narration": "Bisa jadi Dia sedang menahan marabahaya besar yang tak kamu ketahui, atau menyiapkan balasan yang jauh lebih indah di waktu yang paling tepat.",
+      "visualPrompt": "Premium cinematic 3D animated feature-film style, medium shot of the young man looking out the window with a gentle calm expression, warm morning light beginning to enter, vertical portrait 9:16, no text, no logo, no watermark",
+      "searchQuery": "person looking out window morning light 3d animation",
+      "mood": "peaceful",
+      "audioCues": []
+    },
+    {
+      "id": "scene_7",
+      "heading": "Pintu rezeki yang lain",
+      "narration": "Sabar bukan berarti menyerah pada keadaan, melainkan mempercayai skenario-Nya melebihi logika manusia. Ketika pintu rezeki atau harapan ditutup rapat, Allah sedang menuntunmu menuju pintu lain yang lebih luas.",
+      "visualPrompt": "Premium cinematic 3D animated feature-film style, wide shot of the young man standing up with a determined look, room illuminated by warm sunlight, vertical portrait 9:16, no text, no logo, no watermark",
+      "searchQuery": "person standing up with determination sunlight 3d animation",
+      "mood": "inspiring",
+      "audioCues": []
+    },
+    {
+      "id": "scene_8",
+      "heading": "Melangkah kembali dengan keyakinan",
+      "narration": "Tarik napas dalam, lepaskan beban itu, dan mulailah melangkah lagi dengan keyakinan penuh pada rahmat-Nya.",
+      "visualPrompt": "Premium cinematic 3D animated feature-film style, cinematic shot from behind as the young man walks forward towards a bright sunlit doorway, hopeful and uplifting ambiance, vertical portrait 9:16, no text, no logo, no watermark",
+      "searchQuery": "person walking towards bright doorway 3d animation",
+      "mood": "uplifting",
+      "audioCues": [
+        {
+          "sound": "cloth-rustle",
+          "action": "Langkah mantap meninggalkan ruangan",
+          "timing": "end",
+          "intensity": "low"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "title": "POV: Kamu Takut Tabunganmu Habis Karena Memberi, Sampai Kamu Menyadari Sesuatu",
+  "description": "Sebuah renungan mendalam tentang rasa cemas akan rezeki dan keajaiban memberi dengan ikhlas. Rahasia ketenangan sejati ada pada keberanian melepaskan.",
+  "category": "Islamic Reflection & Motivation",
+  "genre": "islamic",
+  "disclaimer": "Konten ini bertujuan sebagai penyejuk hati dan renungan motivasi Islami berdasarkan nilai-nilai kebajikan umum tanpa mengubah atau mengarang dalil.",
+  "narration": "Kamu terus menatap angka saldo di layar ponselmu dengan cemas, takut uang yang kamu kumpulkan bertahun-tahun lenyap begitu saja. Setiap hari kamu bekerja keras dari fajar hingga malam, menahan diri dari banyak hal demi mengamankan masa depan yang belum pasti. Namun malam itu, sebuah pesan darurat masuk. Seorang tetangga tua membutuhkan bantuan biaya pengobatan yang sangat mendesak demi menyambung hidupnya. Jarimu bergetar ragu di atas layar ponsel. Membantu berarti memotong tabungan ketatmu, namun mengabaikannya membuat nuranimu terus terbebani rasa bersalah. Di tengah bisikan rasa takut melarat, kamu teringat janji Allah bahwa sedekah tidak akan pernah mengurangi harta, melainkan melipatgandakan keberkahannya. Dengan menarik napas panjang, kamu menekan tombol transfer dan mengikhlaskan nilainya. Seketika, rasa hangat dan lega yang luar biasa memenuhi dadamu. Pekan berikutnya, jalan rezeki tak terduga hadir mendatangkan pertolongan persis saat kamu membutuhkan. Ketenangan sejati akhirnya menyapa jiwamu yang lelah. Bukan tumpukan angka yang memberi jaminan rasa aman, melainkan tawakal penuh kepada Sang Pemilik Rezeki. Apa yang paling berat kamu lepaskan hari ini?",
+  "finalReveal": "Ketenangan sejati dan kelapangan rezeki tidak diukur dari seberapa keras kita menggenggam harta, melainkan seberapa besar kepercayaan kita kepada janji Allah saat memberi.",
+  "endingType": "Reflective Emotional Payoff",
+  "endingHook": "Bukan tumpukan angka yang memberi jaminan rasa aman, melainkan tawakal penuh kepada Sang Pemilik Rezeki.",
+  "endingQuestion": "Apa yang paling berat kamu lepaskan hari ini?",
+  "scenes": [
+    {
+      "id": 1,
+      "heading": "SCENE 1 - Cemas Melihat Saldo",
+      "narration": "Kamu terus menatap angka saldo di layar ponselmu dengan cemas, takut uang yang kamu kumpulkan bertahun-tahun lenyap begitu saja.",
+      "visualPrompt": "Medium close-up shot, a young Indonesian man with short black hair wearing a cozy olive green sweater sitting in a dimly lit bedroom at night, holding a glowing smartphone in 9:16 portrait orientation, anxious facial expression staring at the screen, soft blue lighting on his face, premium cinematic 3D animated feature-film style, expressive 3D character, polished Unreal Engine render, vertical portrait 9:16, no text, no logo.",
+      "searchQuery": "anxious man looking at smartphone night 3d animation",
+      "mood": "Anxious & Tense",
+      "audioCues": [
+        {
+          "sound": "room-tone",
+          "action": "Keheningan kamar di malam hari",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "breathing",
+          "action": "Napas berat karena gelisah dan cemas",
+          "timing": "middle",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "heading": "SCENE 2 - Perjuangan Kerja Keras",
+      "narration": "Setiap hari kamu bekerja keras dari fajar hingga malam, menahan diri dari banyak hal demi mengamankan masa depan yang belum pasti.",
+      "visualPrompt": "Wide shot, the same young Indonesian man in olive green sweater working late at night in a modest room, laptop screen glowing brightly, stack of documents beside him, dynamic cinematic lighting, depth of field, vertical portrait 9:16, premium stylized 3D animated film quality, high detail textures, no text, no watermark.",
+      "searchQuery": "working late night laptop 3d animation",
+      "mood": "Tired & Determined",
+      "audioCues": [
+        {
+          "sound": "typing",
+          "action": "Jari-jemari mengetik cepat di papan ketik",
+          "timing": "start",
+          "intensity": "medium"
+        },
+        {
+          "sound": "clock",
+          "action": "Detak jam dinding penanda malam kian larut",
+          "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "heading": "SCENE 3 - Pesan Darurat Datang",
+      "narration": "Namun malam itu, sebuah pesan darurat masuk. Seorang tetangga tua membutuhkan bantuan biaya pengobatan yang sangat mendesak demi menyambung hidupnya.",
+      "visualPrompt": "Over-the-shoulder medium shot, the young Indonesian man looking down at his smartphone displaying a high-contrast glowing notification preview, moody atmosphere with warm table lamp lighting in background, vertical portrait 9:16, stylized cinematic 3D animation feature film style, clear character focus, no text, no logo.",
+      "searchQuery": "smartphone notification night 3d animation",
+      "mood": "Urgent & Dramatic",
+      "audioCues": [
+        {
+          "sound": "phone-vibration",
+          "action": "Ponsel bergetar hebat di atas meja kayu",
+          "timing": "start",
+          "intensity": "high"
+        },
+        {
+          "sound": "notification",
+          "action": "Pesan masuk berbunyi singkat",
+          "timing": "start",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "heading": "SCENE 4 - Pergulatan Batin",
+      "narration": "Jarimu bergetar ragu di atas layar ponsel. Membantu berarti memotong tabungan ketatmu, namun mengabaikannya membuat nuranimu terus terbebani rasa bersalah.",
+      "visualPrompt": "Dramatic close-up shot of the young Indonesian man's face, showing hesitant and conflicted emotional expression, brow slightly furrowed, glowing screen reflection in his warm brown eyes, vertical portrait 9:16, smooth cinematic lighting, polished Unreal Engine 3D animation quality, no text, no watermark.",
+      "searchQuery": "conflicted face reflection phone screen 3d animation",
+      "mood": "Conflicted & Melancholy",
+      "audioCues": [
+        {
+          "sound": "heartbeat",
+          "action": "Detak jantung berdegup kencang karena keraguan",
+          "timing": "middle",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "heading": "SCENE 5 - Keheningan dan Kesadaran",
+      "narration": "Di tengah bisikan rasa takut melarat, kamu teringat janji Allah bahwa sedekah tidak akan pernah mengurangi harta, melainkan melipatgandakan keberkahannya.",
+      "visualPrompt": "Low angle medium shot, the young Indonesian man sitting by a bedroom window, soft moonlight pouring in framing his silhouette, looking up thoughtfully toward the starry sky, spiritual and serene mood, vertical portrait 9:16, atmospheric volumetric lighting, premium stylized 3D feature-film animation, no text, no logo.",
+      "searchQuery": "man looking at starry night window 3d animation",
+      "mood": "Spiritual & Hopeful",
+      "audioCues": [
+        {
+          "sound": "wind",
+          "action": "Hembusan angin malam lembut dari luar jendela",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "room-tone",
+          "action": "Suasana ruangan yang sunyi dan tenang",
+          "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "heading": "SCENE 6 - Keputusan dan Keikhlasan",
+      "narration": "Dengan menarik napas panjang, kamu menekan tombol transfer dan mengikhlaskan nilainya. Seketika, rasa hangat dan lega yang luar biasa memenuhi dadamu.",
+      "visualPrompt": "Close-up shot of the young man's thumb firmly tapping the mobile screen, suddenly illuminated by a soft golden ambient glow illuminating his peaceful smiling face, relief radiating from his eyes, vertical portrait 9:16, high-end 3D animated film quality, beautiful light blooms, no text, no logo.",
+      "searchQuery": "hand pressing smartphone screen golden glow 3d animation",
+      "mood": "Relieved & Peaceful",
+      "audioCues": [
+        {
+          "sound": "notification",
+          "action": "Suara konfirmasi transaksi berhasil pada aplikasi",
+          "timing": "start",
+          "intensity": "medium"
+        },
+        {
+          "sound": "breathing",
+          "action": "Hembusan napas lega yang mendalam",
+          "timing": "end",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "heading": "SCENE 7 - Pertolongan yang Tak Terduga",
+      "narration": "Pekan berikutnya, jalan rezeki tak terduga hadir mendatangkan pertolongan persis saat kamu membutuhkan. Ketenangan sejati akhirnya menyapa jiwamu yang lelah.",
+      "visualPrompt": "Medium wide shot, the young Indonesian man standing on a sunlit balcony during a bright morning, golden sunlight streaming down, gentle happy smile on his face as he looks out over a lush green landscape, vertical portrait 9:16, vibrant color palette, stylized 3D cinematic feature-film quality, no text, no watermark.",
+      "searchQuery": "man on balcony morning sun 3d animation",
+      "mood": "Uplifting & Grateful",
+      "audioCues": [
+        {
+          "sound": "birds",
+          "action": "Kicauan burung pagi hari di luar ruangan",
+          "timing": "start",
+          "intensity": "medium"
+        },
+        {
+          "sound": "wind-whistle",
+          "action": "Angin segar pagi berhembus lembut",
+          "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "heading": "SCENE 8 - Renungan Penutup",
+      "narration": "Bukan tumpukan angka yang memberi jaminan rasa aman, melainkan tawakal penuh kepada Sang Pemilik Rezeki. Apa yang paling berat kamu lepaskan hari ini?",
+      "visualPrompt": "Cinematic close-up shot of the young Indonesian man placing a hand gently over his chest/heart, looking warmly into the camera with a humble and wise smile, soft warm bokeh light in background, vertical portrait 9:16, polished 3D character modeling, feature-film animation finish, zero text, no logo.",
+      "searchQuery": "man hand on chest warm smile camera look 3d animation",
+      "mood": "Inspiring & Reflective",
+      "audioCues": [
+        {
+          "sound": "wind",
+          "action": "Deru angin senja yang menenangkan",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    }
+  ]
+}
