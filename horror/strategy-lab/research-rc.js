@@ -93,7 +93,7 @@ async function collectProductionHistory() {
     }
   };
 
-  await walk(path.join(ROOT, "horror", "data", "strategy-lab"));
+  await walk(path.join(ROOT, "horror", "data", "strategy-lab-rc"));
   await walk(path.join(ROOT, "horror", "data", "long-video-rc"));
   return entries.slice(-250);
 }
