@@ -12,6 +12,7 @@ const reportPath = path.join(dataDir, "viral-discovery-report.json");
 const queuePath = path.join(dataDir, "production-queue.json");
 const historyPath = path.join(dataDir, "viral-history.json");
 const outputDir = path.join(horrorData, "viral-shorts", profile.key);
+const artifactDir = path.join(horrorData, "viral-shorts-artifact");
 const MAX_DAILY = Math.max(1, Math.min(2, Number(process.env.VIRAL_DAILY_PRODUCTION_LIMIT || 2)));
 
 const readJson = async (file, fallback) => {
@@ -103,6 +104,10 @@ async function archiveProduction(id, candidate, publishAt) {
     selectedAt: candidate.selectedAt, publishAt: publishAt.toISOString()
   });
 }
+// O artifact de cada execução contém somente os vídeos produzidos nesta execução.
+await fs.rm(artifactDir, { recursive: true, force: true });
+await fs.mkdir(artifactDir, { recursive: true });
+
 const report = await readJson(reportPath, null);
 if (!report) throw new Error("viral-discovery-report.json belum tersedia. Jalankan discovery terlebih dahulu.");
 const selected = Array.isArray(report.selected) ? report.selected : [];
@@ -193,6 +198,7 @@ for (let index = 0; index < candidates.length; index++) {
     await runCommand("npx", ["remotion", "render", "remotion/index.jsx", "HorrorVideo", "out/indonesian-horror.mp4", "--codec=h264", "--crf=22"], commonEnv);
     // Simpan video dan seluruh bahan upload sebelum mencoba YouTube API.
     await archiveProduction(id, candidate, publishAt);
+    await fs.cp(path.join(outputDir, id), path.join(artifactDir, id), { recursive: true });
     await fs.mkdir(path.dirname(path.join(horrorRoot, statePath)), { recursive: true });
     await runNode(["scripts/uploadEpisode.js"], {
       ...commonEnv,
