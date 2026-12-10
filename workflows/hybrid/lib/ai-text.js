@@ -14,7 +14,7 @@ async function generateCloudflare(prompt, task) {
     throw new Error('Cloudflare Workers AI fallback belum dikonfigurasi. Isi CF_ACCOUNT_ID dan CF_API_TOKEN.');
   }
 
-  const model = process.env.CF_TEXT_MODEL || '@cf/google/gemma-4-26b-a4b-it';
+  const model = process.env.CF_TEXT_MODEL || '@cf/openai/gpt-oss-20b';
   const endpoint = `https://api.cloudflare.com/client/v4/accounts/${accountId}/ai/v1/chat/completions`;
   const response = await fetch(endpoint, {
     method: 'POST',
