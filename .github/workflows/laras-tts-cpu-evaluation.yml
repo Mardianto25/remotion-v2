@@ -1,0 +1,67 @@
+name: Laras TTS CPU Evaluation
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Download Laras CPU model and reference
+        run: |
+          git clone --depth 1 https://github.com/Urdemonlord/laras-tts "$RUNNER_TEMP/laras-src"
+          mkdir -p "$RUNNER_TEMP/laras-data/onnx" "$RUNNER_TEMP/laras-data/ref"
+          "$RUNNER_TEMP/laras-src/scripts/unduh-model.sh" \
+            --dir "$RUNNER_TEMP/laras-data/onnx" \
+            --ref-dir "$RUNNER_TEMP/laras-data/ref"
+          cp "$RUNNER_TEMP/laras-data/ref/common_voice_id_19961910.mp3" \
+            "$RUNNER_TEMP/laras-data/ref/suara.mp3"
+      - name: Start Laras API on CPU
+        run: |
+          docker pull ghcr.io/urdemonlord/laras-tts:0.2.1
+          docker run -d --name laras-cpu \
+            -p 127.0.0.1:8080:8080 \
+            -v "$RUNNER_TEMP/laras-data:/data" \
+            -e MODELS_DIR=/data/onnx \
+            -e REF_WAV=/data/ref/suara.mp3 \
+            -e USE_ASR=0 \
+            -e TAKES=1 \
+            ghcr.io/urdemonlord/laras-tts:0.2.1
+          for attempt in $(seq 1 90); do
+            if curl --fail --silent http://127.0.0.1:8080/health; then
+              echo
+              exit 0
+            fi
+            sleep 2
+          done
+          docker logs laras-cpu
+          exit 1
+      - name: Generate Indonesian narration sample
+        env:
+          TTS_PROVIDER: laras
+          LARAS_TTS_URL: http://127.0.0.1:8080
+          LARAS_TTS_TAKES: "1"
+        run: node horror/scripts/tts-eval/laras-smoke-test.js
+      - name: Show Laras container logs
+        if: always()
+        run: docker logs laras-cpu || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: laras-tts-cpu-sample
+          path: |
+            horror/out/tts-eval/laras/
+          if-no-files-found: warn
+          retention-days: 7
