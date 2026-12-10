@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 
 const ROOT = process.cwd();
-const OUT_DIR = path.join(ROOT, "horror", "data", "strategy-lab");
+const OUT_DIR = path.join(ROOT, "horror", "data", "strategy-lab-rc");
 const niche = String(process.env.STRATEGY_NICHE || "analisis horor, misteri, versus dan perbandingan").trim();
 const editorialMode = String(process.env.RC_EDITORIAL_MODE || "auto").toLowerCase();
 if (!["auto", "comparison", "horror_analysis"].includes(editorialMode)) throw new Error("RC_EDITORIAL_MODE harus auto, comparison, atau horror_analysis.");
@@ -94,7 +94,7 @@ async function collectProductionHistory() {
   };
 
   await walk(path.join(ROOT, "horror", "data", "strategy-lab"));
-  await walk(path.join(ROOT, "horror", "data", "long-video"));
+  await walk(path.join(ROOT, "horror", "data", "long-video-rc"));
   return entries.slice(-250);
 }
 
