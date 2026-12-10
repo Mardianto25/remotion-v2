@@ -90,6 +90,15 @@ jobs:
           STRATEGY_DAYS: ${{ inputs.days || '30' }}
           STRATEGY_QUERIES: ${{ inputs.queries || 'analisis horor,misteri Indonesia,urban legend,perbandingan makhluk horor,film horor vs kisah legenda' }}
         run: node horror/strategy-lab/research-rc.js
+      - name: Validate RC YouTube credential configuration
+        env:
+          YOUTUBE_CLIENT_ID_RC: ${{ secrets.YOUTUBE_CLIENT_ID_RC }}
+          YOUTUBE_CLIENT_SECRET_RC: ${{ secrets.YOUTUBE_CLIENT_SECRET_RC }}
+          YOUTUBE_REFRESH_TOKEN_RC: ${{ secrets.YOUTUBE_REFRESH_TOKEN_RC }}
+        run: |
+          test -n "$YOUTUBE_CLIENT_ID_RC" || { echo "Missing YOUTUBE_CLIENT_ID_RC"; exit 1; }
+          test -n "$YOUTUBE_CLIENT_SECRET_RC" || { echo "Missing YOUTUBE_CLIENT_SECRET_RC"; exit 1; }
+          test -n "$YOUTUBE_REFRESH_TOKEN_RC" || { echo "Missing YOUTUBE_REFRESH_TOKEN_RC"; exit 1; }
       - name: Produce, render, and schedule on Ruang Cerita Indonesia
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -117,8 +126,8 @@ jobs:
           LARAS_TTS_TIMEOUT_MS: "300000"
           YOUTUBE_CLIENT_ID_RC: ${{ secrets.YOUTUBE_CLIENT_ID_RC }}
           YOUTUBE_CLIENT_SECRET_RC: ${{ secrets.YOUTUBE_CLIENT_SECRET_RC }}
-          YOUTUBE_CHANNEL_HANDLE: ${{ vars.YOUTUBE_CHANNEL_HANDLE_RC || 'ruangceritaindonesia' }}
           YOUTUBE_REFRESH_TOKEN_RC: ${{ secrets.YOUTUBE_REFRESH_TOKEN_RC }}
+          YOUTUBE_CHANNEL_HANDLE: ${{ vars.YOUTUBE_CHANNEL_HANDLE_RC || 'ruangceritaindonesia' }}
           TARGET_CHANNEL: RC
           RC_EDITORIAL_MODE: ${{ inputs.editorial_mode || 'auto' }}
           LONG_VIDEO_DURATION: "10"
