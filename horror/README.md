@@ -139,7 +139,7 @@ GitHub Actions Secrets yang diperlukan untuk upload:
 - `YOUTUBE_REFRESH_TOKEN_RC`
 
 Opsional GitHub Actions Variable:
-- `YOUTUBE_CHANNEL_HANDLE_RC` (default: `ruangceritaindonesia`; isi dengan handle persis milik channel RC jika berbeda).
+- `YOUTUBE_CHANNEL_HANDLE_RC` (default: `ruangcerita3n`; isi dengan handle persis milik channel RC jika berbeda).
 
 Analytics RC (opsional agar analisis performa berjalan):
 - `YOUTUBE_ANALYTICS_REFRESH_TOKEN_RC`
