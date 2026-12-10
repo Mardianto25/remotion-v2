@@ -147,7 +147,7 @@ if (stage === "images") {
   const subtitlePath = path.join(audioDir, "narration.vtt");
   const forceRegenerateAudio = String(process.env.FORCE_REGENERATE_AUDIO || "no").toLowerCase() === "yes";
   let audioFilesReady = false;
-  const ttsProfile = getTtsProfile("gemini");
+  const ttsProfile = getTtsProfile("laras");
   let ttsResult = { ...ttsProfile, provider: "cached" };
   const narrationHash = createHash("sha256").update(String(story.narration || "").replace(/\s+/g, " ").trim()).digest("hex");
   try {
@@ -166,7 +166,7 @@ if (stage === "images") {
     ttsResult = { ...ttsResult, provider: cachedManifest.ttsProvider || "cached", model: cachedManifest.ttsModel, voice: cachedManifest.ttsVoice, fallbackReason: cachedManifest.fallbackReason, captionsTiming: cachedManifest.captionsTiming };
   } else {
     if (forceRegenerateAudio) console.log("[audio] Regenerate dipaksa oleh input workflow.");
-    ttsResult = await generateTts(story.narration, audioPath, subtitlePath, { defaultProvider: "gemini" });
+    ttsResult = await generateTts(story.narration, audioPath, subtitlePath, { defaultProvider: "laras" });
   }
   const duration = await durationOf(audioPath);
   if (duration < SHORTS_STANDARD.minDurationSeconds) throw new Error("Audio " + duration.toFixed(1) + " detik kurang dari standar minimum Shorts 60 detik. Perbaiki narasi atau generate ulang audio.");
