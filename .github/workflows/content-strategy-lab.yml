@@ -75,18 +75,6 @@ jobs:
           done
           docker logs laras-tts
           exit 1
-      - name: Select Cloudflare image account (V2)
-        env:
-          ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID_V2 }}
-          API_TOKEN: ${{ secrets.CF_API_TOKEN_V2 }}
-        run: |
-          test -n "$ACCOUNT_ID" && test -n "$API_TOKEN" || { echo "Secret CF_ACCOUNT_ID_V2 / CF_API_TOKEN_V2 belum lengkap"; exit 1; }
-          echo "::add-mask::$ACCOUNT_ID"
-          echo "::add-mask::$API_TOKEN"
-          {
-            echo "CF_ACCOUNT_ID=$ACCOUNT_ID"
-            echo "CF_API_TOKEN=$API_TOKEN"
-          } >> "$GITHUB_ENV"
       - name: Research YouTube trends and create strategy
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
@@ -109,6 +97,14 @@ jobs:
           HORROR_VISUAL_STYLE: 3d-cinematic-animation
           HORROR_STRICT_VISUAL_STYLE: "true"
           CF_IMAGE_MODEL: "@cf/black-forest-labs/flux-1-schnell"
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID || secrets.CF_ACCOUNT_ID_V2 }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN || secrets.CF_API_TOKEN_V2 }}
+          CF_ACCOUNT_ID_V2: ${{ secrets.CF_ACCOUNT_ID_V2 }}
+          CF_API_TOKEN_V2: ${{ secrets.CF_API_TOKEN_V2 }}
+          CF_ACCOUNT_ID_V3: ${{ secrets.CF_ACCOUNT_ID_V3 }}
+          CF_API_TOKEN_V3: ${{ secrets.CF_API_TOKEN_V3 }}
+          CF_ACCOUNT_ID_V4: ${{ secrets.CF_ACCOUNT_ID_V4 }}
+          CF_API_TOKEN_V4: ${{ secrets.CF_API_TOKEN_V4 }}
           TTS_PROVIDER: laras
           LARAS_TTS_URL: http://127.0.0.1:8080
           LARAS_TTS_TAKES: "3"

@@ -50,6 +50,8 @@ Workflow **03 - SHORT | Images**, **06 - SHORT | Thumbnail & SEO**, **10 - LONG 
 
 Tambahkan pasangan secret untuk akun lain di **Settings > Secrets and variables > Actions** sebelum memilih profile tersebut. Token tidak ditampilkan di log dan tidak disimpan ke file repository. Jika secret profile yang dipilih belum lengkap, workflow berhenti dengan pesan yang jelas.
 
+Untuk proses generate gambar FLUX, sistem juga memiliki **automatic account failover**: akun utama (`CF_ACCOUNT_ID`/`CF_API_TOKEN`) dicoba lebih dulu. Jika Cloudflare mengembalikan rate limit/quota/capacity (mis. HTTP 429/503 atau pesan limit), proses otomatis mencoba akun `v2`, lalu `v3`, lalu `v4`. Error prompt safety seperti NSFW atau error konfigurasi tidak dianggap rate limit dan tidak memutar akun. Pastikan secret V2, V3, dan V4 sudah diisi agar failover berfungsi.
+
 Workflow 06 juga menyediakan pilihan **Thumbnail Style**: `cinematic-3d` atau `2d-animation`. Pilihan ini terpisah dari style gambar scene di workflow 03. Cache thumbnail mengikuti style yang dipilih, sehingga mengganti style akan membuat thumbnail baru saat dijalankan ulang. Long Video thumbnail juga memiliki pilihan style landscape 16:9.
 
 

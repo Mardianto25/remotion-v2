@@ -123,6 +123,12 @@ jobs:
       - name: Generate scene images
         env:
           CF_IMAGE_MODEL: "@cf/black-forest-labs/flux-1-schnell"
+          CF_ACCOUNT_ID_V2: ${{ secrets.CF_ACCOUNT_ID_V2 }}
+          CF_API_TOKEN_V2: ${{ secrets.CF_API_TOKEN_V2 }}
+          CF_ACCOUNT_ID_V3: ${{ secrets.CF_ACCOUNT_ID_V3 }}
+          CF_API_TOKEN_V3: ${{ secrets.CF_API_TOKEN_V3 }}
+          CF_ACCOUNT_ID_V4: ${{ secrets.CF_ACCOUNT_ID_V4 }}
+          CF_API_TOKEN_V4: ${{ secrets.CF_API_TOKEN_V4 }}
           HORROR_VISUAL_STYLE: ${{ inputs.visual_style }}
           HORROR_STRICT_VISUAL_STYLE: "true"
           FORCE_REGENERATE_IMAGES: ${{ inputs.regenerate_images }}

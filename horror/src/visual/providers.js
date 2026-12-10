@@ -97,35 +97,58 @@ function safeRewritePrompt(aspectRatio = "9:16", attempt = 1) {
     : "A peaceful cinematic establishing shot of a modest Indonesian home interior, warm practical lighting, a table, chair and window, carefully composed environment, no people.";
   return subject + " " + style + ". Polished animated film composition, expressive storytelling through pose and environment, balanced cinematic lighting, detailed 3D materials. " + orientation + ". Family-friendly, non-graphic, ordinary everyday scene. No lettering, captions, logos or watermark.";
 }
-async function requestCloudflareImage(endpoint, prompt) {
+function isCloudflareCapacityError(status, detail) {
+  return status === 429 || status === 503 || status === 529 ||
+    /rate.?limit|too many requests|quota|capacity|temporarily unavailable|resource exhausted|limit exceeded/i.test(String(detail || ""));
+}
+async function requestCloudflareImage(account, prompt) {
+  const endpoint = "https://api.cloudflare.com/client/v4/accounts/" + account.accountId + "/ai/run/" + config.cloudflareModel;
   const response = await fetch(endpoint, {
     method: "POST",
-    headers: { Authorization: "Bearer " + config.cloudflareApiToken, "Content-Type": "application/json" },
+    headers: { Authorization: "Bearer " + account.apiToken, "Content-Type": "application/json" },
     body: JSON.stringify({ prompt, steps: 4 })
   });
-  if (!response.ok) {
-    const detail = (await response.text()).slice(0, 1200);
-    return { response, detail };
-  }
+  if (!response.ok) return { response, detail: (await response.text()).slice(0, 1200) };
   return { response, detail: "" };
 }
 export async function cloudflareImage(prompt, destination, aspectRatio = "9:16") {
-  if (!config.cloudflareAccountId || !config.cloudflareApiToken) throw new Error("Cloudflare credentials belum tersedia.");
-  const endpoint = "https://api.cloudflare.com/client/v4/accounts/" + config.cloudflareAccountId + "/ai/run/" + config.cloudflareModel;
-  let result = await requestCloudflareImage(endpoint, buildVisualPrompt(prompt, aspectRatio));
-  if (!result.response.ok && isNsfwPromptRejection(result.response.status, result.detail)) {
-    console.warn("[visual] Prompt ditolak filter keamanan Cloudflare (8007). Menulis ulang prompt visual yang aman dan mencoba ulang...");
-    result = await requestCloudflareImage(endpoint, safeRewritePrompt(aspectRatio, 1));
+  const accounts = Array.isArray(config.cloudflareAccounts) ? config.cloudflareAccounts : [];
+  if (!accounts.length) throw new Error("Cloudflare credentials belum tersedia. Isi CF_ACCOUNT_ID/CF_API_TOKEN atau secret profile V2-V4.");
+  const accountErrors = [];
+  for (let accountIndex = 0; accountIndex < accounts.length; accountIndex++) {
+    const account = accounts[accountIndex];
+    const endpointLabel = account.profile.toUpperCase();
+    let result = await requestCloudflareImage(account, buildVisualPrompt(prompt, aspectRatio));
+    if (!result.response.ok && isNsfwPromptRejection(result.response.status, result.detail)) {
+      console.warn("[visual] Prompt ditolak filter keamanan Cloudflare (8007) pada " + endpointLabel + ". Menulis ulang prompt aman...");
+      result = await requestCloudflareImage(account, safeRewritePrompt(aspectRatio, 1));
+      if (!result.response.ok && isNsfwPromptRejection(result.response.status, result.detail)) {
+        result = await requestCloudflareImage(account, safeRewritePrompt(aspectRatio, 2));
+      }
+    }
+    if (result.response.ok) {
+      await saveCloudflareImage(result.response, destination);
+      console.log("[visual] Berhasil memakai akun Cloudflare " + endpointLabel + ".");
+      return {
+        provider: "cloudflare-workers-ai",
+        accountProfile: account.profile,
+        model: config.cloudflareModel,
+        visualStyle: (process.env.HORROR_VISUAL_STYLE || "cinematic-3d").toLowerCase() === "2d" ? "2d-animation" : (process.env.HORROR_VISUAL_STYLE || "cinematic-3d").toLowerCase(),
+        genre: process.env.STORY_GENRE || "mystery",
+        sourceUrl: null,
+        fileName: path.basename(destination)
+      };
+    }
+    const message = "Cloudflare " + endpointLabel + " HTTP " + result.response.status + (result.detail ? ": " + result.detail : "");
+    accountErrors.push(message);
+    if (!isCloudflareCapacityError(result.response.status, result.detail)) {
+      throw new Error(message);
+    }
+    if (accountIndex < accounts.length - 1) {
+      console.warn("[visual] Akun " + endpointLabel + " terkena rate limit/kapasitas. Beralih ke " + accounts[accountIndex + 1].profile.toUpperCase() + "...");
+    }
   }
-  if (!result.response.ok && isNsfwPromptRejection(result.response.status, result.detail)) {
-    console.warn("[visual] Prompt hasil rewrite masih ditolak. Mencoba visual establishing shot netral...");
-    result = await requestCloudflareImage(endpoint, safeRewritePrompt(aspectRatio, 2));
-  }
-  if (!result.response.ok) {
-    throw new Error("Cloudflare HTTP " + result.response.status + (result.detail ? ": " + result.detail : ""));
-  }
-  await saveCloudflareImage(result.response, destination);
-  return { provider: "cloudflare-workers-ai", model: config.cloudflareModel, visualStyle: (process.env.HORROR_VISUAL_STYLE || "cinematic-3d").toLowerCase() === "2d" ? "2d-animation" : (process.env.HORROR_VISUAL_STYLE || "cinematic-3d").toLowerCase(), genre: process.env.STORY_GENRE || "mystery", sourceUrl: null, fileName: path.basename(destination) };
+  throw new Error("Semua akun Cloudflare FLUX terkena limit atau gagal: " + accountErrors.join(" | "));
 }
 
 export async function pixabayImage(query, destination, aspectRatio = "9:16") {

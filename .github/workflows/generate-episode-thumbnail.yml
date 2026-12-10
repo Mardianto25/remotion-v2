@@ -115,6 +115,12 @@ jobs:
           GEMINI_MODEL: gemini-3.5-flash
           GEMINI_FALLBACK_MODELS: gemini-2.5-flash
           CF_IMAGE_MODEL: "@cf/black-forest-labs/flux-1-schnell"
+          CF_ACCOUNT_ID_V2: ${{ secrets.CF_ACCOUNT_ID_V2 }}
+          CF_API_TOKEN_V2: ${{ secrets.CF_API_TOKEN_V2 }}
+          CF_ACCOUNT_ID_V3: ${{ secrets.CF_ACCOUNT_ID_V3 }}
+          CF_API_TOKEN_V3: ${{ secrets.CF_API_TOKEN_V3 }}
+          CF_ACCOUNT_ID_V4: ${{ secrets.CF_ACCOUNT_ID_V4 }}
+          CF_API_TOKEN_V4: ${{ secrets.CF_API_TOKEN_V4 }}
           HORROR_THUMBNAIL_STYLE: ${{ inputs.thumbnail_style }}
           FORCE_THUMBNAIL_REGENERATE: ${{ inputs.regenerate_thumbnail }}
         run: node scripts/episode-stage.js thumbnail --season "${{ inputs.series_id }}" --episode "${{ inputs.episode_number }}"
