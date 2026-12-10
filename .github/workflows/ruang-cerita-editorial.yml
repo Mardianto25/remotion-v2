@@ -87,11 +87,10 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODELS: gemini-3.8-flash,gemini-3.5-flash
           RC_EDITORIAL_MODE: ${{ inputs.editorial_mode || 'auto' }}
-          RC_EDITORIAL_MODE: ${{ inputs.editorial_mode || 'auto' }}
           STRATEGY_NICHE: ${{ inputs.niche || 'analisis horor, misteri, urban legend, versus dan perbandingan' }}
           STRATEGY_DAYS: ${{ inputs.days || '30' }}
           STRATEGY_QUERIES: ${{ inputs.queries || 'analisis horor,misteri Indonesia,urban legend,perbandingan makhluk horor,film horor vs kisah legenda' }}
-        run: node horror/strategy-lab/research.js
+        run: node horror/strategy-lab/research-rc.js
       - name: Produce, render, and schedule on Ruang Cerita Indonesia
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -100,7 +99,8 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL || 'openai/gpt-4o-mini' }}
           OPENROUTER_FALLBACK_MODELS: ${{ vars.OPENROUTER_FALLBACK_MODELS || 'qwen/qwen3-235b-a22a-2507,deepseek/deepseek-v3.2' }}
-          STORY_GENRE: ${{ env.RC_SELECTED_GENRE || 'mystery' }}
+          STORY_GENRE: mystery
+          RC_EDITORIAL_MODE: ${{ inputs.editorial_mode || 'auto' }}
           YOUTUBE_CHANNEL_NAME: Ruang Cerita Indonesia
           HORROR_VISUAL_STYLE: 3d-cinematic-animation
           HORROR_STRICT_VISUAL_STYLE: "true"
@@ -119,10 +119,6 @@ jobs:
           LARAS_TTS_TIMEOUT_MS: "300000"
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID_RC }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET_RC }}
-          YOUTUBE_REFRESH_TOKEN_V2: ${{ secrets.YOUTUBE_REFRESH_TOKEN_RC }}
-          YOUTUBE_CHANNEL_HANDLE: ${{ vars.YOUTUBE_CHANNEL_HANDLE_RC || 'ruangceritaindonesia' }}
-          TARGET_CHANNEL: RC
-          YOUTUBE_REFRESH_TOKEN_V2: ${{ secrets.YOUTUBE_REFRESH_TOKEN_RC }}
           YOUTUBE_CHANNEL_HANDLE: ${{ vars.YOUTUBE_CHANNEL_HANDLE_RC || 'ruangceritaindonesia' }}
           TARGET_CHANNEL: RC
           LONG_VIDEO_DURATION: "10"
@@ -130,7 +126,7 @@ jobs:
           RC_EDITORIAL_MODE: ${{ inputs.editorial_mode || 'auto' }}
           GITHUB_RUN_ID: ${{ github.run_id }}
           GITHUB_RUN_ATTEMPT: ${{ github.run_attempt }}
-        run: node horror/strategy-lab/produce.js
+        run: node horror/strategy-lab/produce-rc.js
       - name: Analyze YouTube Analytics performance for Ruang Cerita
         if: success()
         env:
