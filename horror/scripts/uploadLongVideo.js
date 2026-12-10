@@ -58,7 +58,7 @@ function nextJakartaPublishTime(now=new Date()){
  for(let offset=0;offset<=2;offset++){
   const calendarDate=new Date(Date.UTC(year,month-1,day+offset));
   const date=calendarDate.getUTCFullYear()+"-"+String(calendarDate.getUTCMonth()+1).padStart(2,"0")+"-"+String(calendarDate.getUTCDate()).padStart(2,"0");
-  for(const hour of [6,19]){
+  for(const hour of [19]){
    const publishAt=date+"T"+String(hour).padStart(2,"0")+":00:00+07:00";
    const timestamp=Date.parse(publishAt);
    if(timestamp>=minimumTime)candidates.push({publishAt,timestamp,slotLabel:String(hour).padStart(2,"0")+":00 WIB"});

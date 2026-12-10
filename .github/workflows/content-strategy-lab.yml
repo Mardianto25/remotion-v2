@@ -1,8 +1,8 @@
 name: 00 - 3n04 | Auto Content Strategy & Publish
 on:
-  # 17.00 WIB setiap hari (10.00 UTC), slot malam cocok untuk tema renungan Islam dan motivasi.
+  # Riset dan produksi dimulai pukul 15.00 WIB (08.00 UTC); publikasi dijadwalkan pukul 19.00 WIB.
   schedule:
-    - cron: '0 10 * * *'
+    - cron: '0 8 * * *'
   workflow_dispatch:
     inputs:
       niche:
@@ -114,7 +114,7 @@ jobs:
           YOUTUBE_REFRESH_TOKEN_V2: ${{ secrets.YOUTUBE_REFRESH_TOKEN_3N }}
           YOUTUBE_CHANNEL_HANDLE: 3n04
           TARGET_CHANNEL: 3N
-          LONG_VIDEO_DURATION: "6"
+          LONG_VIDEO_DURATION: "10"
           GITHUB_RUN_ID: ${{ github.run_id }}
           GITHUB_RUN_ATTEMPT: ${{ github.run_attempt }}
         run: node horror/strategy-lab/produce.js
@@ -138,6 +138,6 @@ jobs:
         run: |
           echo "## 3n04 Auto Content Strategy & Publish" >> "$GITHUB_STEP_SUMMARY"
           echo "- Research niche: ${{ inputs.niche || 'renungan Islam dan motivasi' }}" >> "$GITHUB_STEP_SUMMARY"
-          echo "- Daily schedule: 17.00 WIB (10.00 UTC); manual runs remain available." >> "$GITHUB_STEP_SUMMARY"
+          echo "- Workflow starts daily at 15.00 WIB (08.00 UTC); publication target is 19.00 WIB." >> "$GITHUB_STEP_SUMMARY"
           echo "- Upload target: YouTube channel @3n04." >> "$GITHUB_STEP_SUMMARY"
           echo "- Check job logs and horror/data/long-video for the final publication state." >> "$GITHUB_STEP_SUMMARY"

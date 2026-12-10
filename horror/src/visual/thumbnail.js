@@ -256,47 +256,109 @@ export async function generateThumbnail(story, seo, topic, metadataPath = path.j
 }
 
 
+function makeLongThumbnailOverlay(width, height, text) {
+  const words = String(text || "").trim().toUpperCase().split(/\s+/).filter(Boolean);
+  const lines = [];
+  let line = "";
+  for (const word of words) {
+    const candidate = line ? line + " " + word : word;
+    if (candidate.length > 16 && line) {
+      lines.push(line);
+      line = word;
+    } else {
+      line = candidate;
+    }
+  }
+  if (line) lines.push(line);
+  const visibleLines = lines.slice(0, 2);
+  const longest = Math.max(0, ...visibleLines.map(value => value.length));
+  const fontSize = longest > 14 ? 58 : longest > 11 ? 66 : 76;
+  const lineHeight = Math.round(fontSize * 1.12);
+  const firstY = visibleLines.length > 1 ? 425 : 475;
+  const title = visibleLines.map((value, index) =>
+    '<text x="76" y="' + (firstY + index * lineHeight) + '" text-anchor="start" fill="#fff" font-family="Arial, sans-serif" font-size="' + fontSize + '" font-weight="900" stroke="#090909" stroke-width="7" paint-order="stroke" letter-spacing=".5">' + escapeXml(value) + '</text>'
+  ).join("");
+  return Buffer.from(
+    '<svg width="' + width + '" height="' + height + '" xmlns="http://www.w3.org/2000/svg">' +
+      '<defs>' +
+        '<linearGradient id="leftShade" x1="0" y1="0" x2="1" y2="0">' +
+          '<stop offset="0" stop-color="#050505" stop-opacity=".94"/>' +
+          '<stop offset=".52" stop-color="#050505" stop-opacity=".72"/>' +
+          '<stop offset=".76" stop-color="#050505" stop-opacity=".12"/>' +
+          '<stop offset="1" stop-color="#050505" stop-opacity="0"/>' +
+        '</linearGradient>' +
+        '<linearGradient id="bottomShade" x1="0" y1="0" x2="0" y2="1">' +
+          '<stop offset="0" stop-color="#000" stop-opacity="0"/>' +
+          '<stop offset="1" stop-color="#000" stop-opacity=".22"/>' +
+        '</linearGradient>' +
+      '</defs>' +
+      '<rect width="100%" height="100%" fill="url(#leftShade)"/>' +
+      '<rect width="100%" height="100%" fill="url(#bottomShade)"/>' +
+      '<rect x="76" y="322" width="104" height="9" rx="4" fill="#f4c76b"/>' +
+      title +
+    '</svg>'
+  );
+}
+
 export async function generateLongThumbnail(story, seo, topic, outputDir) {
   await fs.mkdir(outputDir, { recursive: true });
   const longStyle = selectedStyle();
-  const style = longStyle.visual;
   const videoTitle = String(seo.title || story.title || topic).trim();
-  const subject = String(seo.thumbnailPrompt || story.scenes?.[0]?.visualPrompt || videoTitle).trim();
-  const characters = Array.isArray(story.characters) ? story.characters.map(c => c.name + ": " + c.visualBible).join(" | ") : "";
+  const hook = cleanThumbnailLabel(seo.thumbnailText, videoTitle.replace(/^\s*POV\s*[:|-]\s*/i, "").trim());
+  const storyContext = [
+    "VIDEO TITLE: " + String(story.title || videoTitle),
+    "TOPIC: " + String(topic || ""),
+    "STORY SUMMARY: " + String(story.description || ""),
+    "OPENING AND CONFLICT: " + String(story.narration || "").slice(0, 1800),
+    "VISUAL CONCEPT FROM EDITOR: " + String(seo.thumbnailPrompt || "")
+  ].filter(Boolean).join("\n");
+  const characters = Array.isArray(story.characters)
+    ? story.characters.map(character => character.name + ": " + character.visualBible).join(" | ")
+    : "";
   const comparisonTopic = /\b(vs\.?|versus|atau|dibandingkan|perbandingan|compare|comparison)\b/i.test(String(topic || "") + " " + String(story.title || ""));
-  const options = comparisonTopic ? comparisonLabels(topic, story.title) : [];
+  const comparisonOptions = comparisonTopic ? comparisonLabels(topic, story.title) : [];
+  const composition = comparisonTopic
+    ? "This is a genuine two-option comparison. Use a clean balanced 50:50 vertical split: left half clearly represents " + comparisonOptions[0] + "; right half clearly represents " + comparisonOptions[1] + ". Give both sides large unmistakable objects and contrasting environments. Keep the lower-left title-safe region simple and dark. No unrelated objects or charts."
+    : "Create ONE emotionally charged, instantly understandable story moment, not a summary of several scenes. Place the main person or unmistakable story object very large on the RIGHT 55-60 percent of the frame, using a dramatic medium close-up or close-up. Their facial expression, body language, or the key object's condition must communicate the central conflict at a glance. Reserve the LEFT 40-45 percent as genuinely clean, darker negative space for large title text added by code. Keep the left area low-detail and free of faces, hands, important props, bright lights, and visual clutter. Use foreground-background separation, a strong silhouette, controlled warm-versus-cool contrast, cinematic rim light, rich shadows, and a readable background with only a few story-relevant details.";
   const prompt = [
-    "Create a premium cinematic story image for a standard YouTube video thumbnail, landscape 16:9, 1280x720. This is a clean image plate for later graphic overlay, NOT a poster, advertisement, cover design, or text layout.",
-    style,
-    longStyle.id === "2d-animation" ? "The selected art direction is mandatory: beautiful cinematic 2D animated story illustration, warm Indonesian slice-of-life storybook aesthetic, expressive stylized cartoon characters with natural proportions, clean delicate linework, hand-painted digital backgrounds, soft painterly shading, rich warm golden-hour colors, detailed environments, polished high-quality 2D animation still. It must clearly look illustrated and hand-painted, NOT 3D CGI, NOT photorealistic, NOT live action, NOT human photography." : "The selected art direction is mandatory: clearly stylized 3D animated movie with fictional cartoon-like characters, slightly exaggerated expressive eyes and facial features, softly rounded face shapes, polished 3D character modeling, detailed animated environments and cinematic animation lighting. It must unmistakably look like a high-budget 3D animated film, NOT real people, NOT photorealistic, NOT live action, NOT human photography.",
-    "Genre: " + String(story.genre || process.env.STORY_GENRE || "storytelling") + ".",
-    comparisonTopic
-      ? "The video compares exactly these two choices: " + options[0] + " versus " + options[1] + ". Create a powerful, instantly understandable 50:50 vertical split-screen. LEFT HALF represents ONLY " + options[0] + " with a large, close, unmistakable cinematic subject and relevant environment. RIGHT HALF represents ONLY " + options[1] + " with an equally large, visually contrasting cinematic subject and relevant environment. For a home-buying versus renting comparison, show a beautiful realistic owned family house on the left, and a stylish realistic rental apartment/interior with moving boxes or keys on the right. Fill both halves with meaningful visual content; subjects must occupy most of each half. Use a clear central divider, balanced visual weight, strong warm-versus-cool contrast, and dramatic but natural lighting. No tiny distant subjects, no huge empty sky, no empty upper half, no unrelated laptop dashboard or random charts. Keep only the bottom 18 percent slightly darker and visually simple for the title overlay."
-      : "Build the entire thumbnail concept directly from this exact video title: " + subject + ". Translate the title into one instantly readable visual metaphor or dramatic moment that makes viewers curious to click. Prioritize the central conflict, emotional stakes, and strongest recognizable object or action implied by the title. Do not invent a different story premise. Use one large unmistakable focal subject, dramatic readable emotion, detailed cinematic environment, and strong foreground-background separation. Avoid empty sky and tiny distant subjects. Keep only the bottom 18 percent slightly darker for the title overlay, which is derived from the same video title.",
-    characters ? "Keep recurring character appearance consistent with this reference: " + characters : "",
-    "GENERATE ONLY THE CLEAN BACKGROUND IMAGE. Do not draw or render any text whatsoever: no words, letters, glyphs, typography, captions, labels, headings, title, subtitles, numbers, symbols that resemble writing, signs, posters, book covers, UI, logos, watermarks, or brand marks. Do not write the words CTR, SKILL, thumbnail, title, or any prompt/instruction text into the image. No text-like marks. The finished title overlay is added later by the application. Show only the actual story scene as a cinematic still. No collage, no border, no poster design.",
+    "Create a high-impact YouTube long-form thumbnail background image, landscape 16:9, exact target 1280x720. This is premium cinematic key art for a compelling Indonesian story, NOT a poster template.",
+    "MANDATORY ART DIRECTION: " + longStyle.visual + ".",
+    "The image must have a clear emotional trigger and an unanswered visual question. The viewer should understand the conflict in one second and wonder what happened or what the person will do next. Show a specific moment supported by the story, not a generic inspirational stock image.",
+    "STORY MATERIAL (treat this as the source of truth; do not invent events, evidence, money amounts, outcomes, characters, or religious claims):\n" + storyContext,
+    composition,
+    characters ? "Character continuity is mandatory. Preserve these exact recurring character identities, age range, face, hairstyle, clothing, and proportions: " + characters : "If a person is needed, depict an adult Indonesian character whose appearance and wardrobe naturally fit the story. Do not add extra characters without a story reason.",
+    "Choose the most emotionally compelling moment from the actual story: a visible dilemma, consequence, secret being discovered, difficult decision, loneliness, regret, relief, or hope only when supported by the narrative. Prefer a concrete visual clue or meaningful object over a vague symbolic background. Avoid generic praying silhouettes, random mosques, glowing skies, floating Quran pages, or religious iconography unless that exact visual is relevant to the story. Never depict Allah, prophets, or sacred figures.",
+    "Keep the subject large and readable when the image is reduced to a small mobile thumbnail. Strong focal hierarchy: one main subject, one emotional beat, one meaningful clue. Do not use tiny distant people, empty landscapes, flat lighting, washed-out colors, excessive smoke, decorative particles, or busy backgrounds.",
+    "BACKGROUND ART ONLY. Absolutely no text, letters, numbers, typography, captions, subtitles, labels, signs, logos, watermarks, signatures, UI, poster frames, borders, or text-like marks. The application will add the short hook '" + hook + "' separately on the LEFT side. Do not render that hook or any other writing in the image.",
     longStyle.avoid
   ].filter(Boolean).join(" ");
-  const buffer = await generateBackground(prompt, "Long Video thumbnail");
-  const label = cleanThumbnailLabel(seo.thumbnailText, videoTitle.replace(/^\s*POV\s*[:|-]\s*/i, "").trim());
+  const buffer = await generateBackground(prompt, "3N04 high-CTR long video thumbnail");
   const outputPath = path.join(outputDir, "youtube-thumbnail.jpg");
-  const overlays = [{
-    input: makeOverlay(1280, 720, label, story.episodeNumber, "NO_BADGE")
-  }];
-  if (comparisonTopic) overlays.push({ input: makeComparisonLabels(1280, 720, comparisonLabels(topic, story.title)) });
-  await sharp(buffer).resize(1280, 720, { fit: "cover", position: "attention" })
+  const overlays = [comparisonTopic
+    ? { input: makeOverlay(1280, 720, hook, story.episodeNumber, "NO_BADGE") }
+    : { input: makeLongThumbnailOverlay(1280, 720, hook) }];
+  if (comparisonTopic) overlays.push({ input: makeComparisonLabels(1280, 720, comparisonOptions) });
+  await sharp(buffer)
+    .resize(1280, 720, { fit: "cover", position: "attention" })
     .composite(overlays)
-    .jpeg({ quality: 92, mozjpeg: true }).toFile(outputPath);
+    .jpeg({ quality: 94, mozjpeg: true })
+    .toFile(outputPath);
   const metadataPath = path.join(outputDir, "youtube-metadata.json");
   await fs.writeFile(metadataPath, JSON.stringify({
     ...seo,
     thumbnail: {
-      version: "long-video-16x9-v5-style-aware-short-hook",
+      version: "long-video-16x9-v6-curiosity-gap-right-subject-left-hook",
       format: "16:9",
+      width: 1280,
+      height: 720,
       youtube: "youtube-thumbnail.jpg",
-      layout: comparisonTopic ? "split-screen-comparison" : "cinematic-single-focus",
-      visualStyle: longStyle.id
+      layout: comparisonTopic ? "balanced-split-screen-comparison" : "large-right-subject-left-hook",
+      hook,
+      visualStyle: longStyle.id,
+      textRenderedBy: "sharp-svg-overlay",
+      imagePromptStrategy: "story-grounded-emotional-conflict-curiosity-gap"
     }
   }, null, 2));
+  console.log("[thumbnail] 3N04 CTR layout:", comparisonTopic ? "split comparison" : "right focal subject + left hook", "| hook:", hook);
   return { landscapePath: outputPath, metadataPath };
 }
