@@ -20,8 +20,6 @@ on:
         default: "2"
         type: choice
         options: ["1", "2"]
-  schedule:
-    - cron: "0 1 * * *" # Setiap hari pukul 08.00 WIB
 
 permissions:
   contents: write
