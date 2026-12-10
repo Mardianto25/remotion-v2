@@ -41,7 +41,7 @@ const ensureSoundEffects = async () => {
   try{const st=await fs.stat(target);if(st.size>1000)continue;}catch{}
   await run("ffmpeg",["-y","-f","lavfi","-i",source,"-af",filter,"-ac","2","-ar","44100",target]);
  }
- return "long-video/"+id+"/sfx";
+ return path.basename(LONG_PUBLIC_DIR)+"/"+id+"/sfx";
 };
 const splitVisualBeats = (text,maxChars=180) => {
  const sentences=String(text||"").replace(/\r/g,"").split(/(?<=[.!?…])\s+/);
@@ -185,7 +185,7 @@ if (stage === "story") {
    return {id:item.id,fileName:item.fileName,startFrame,durationInFrames:endFrame-startFrame,narration:item.narration,heading:sourceScene.heading||"",mood:sourceScene.mood||"",cameraMotion:createSceneDirection({...sourceScene,narration:item.narration},index),audioCues:Array.isArray(sourceScene.audioCues)?sourceScene.audioCues:[]};
  });
  const audioDesign=await buildLongAudioDesign({id,scenes,durationSeconds:duration,genre:story.genre||story.category||"",fps,totalFrames});
- const manifest={assetPrefix:"long-video/"+id,title:story.title,description:story.description||"",disclaimer:story.disclaimer||"",durationInFrames:totalFrames,fps,videoDirectionGuidance:VIDEO_RUNTIME_RULES,scenes,captions:audioManifest.captions,...audioDesign};
+ const manifest={assetPrefix:path.basename(LONG_PUBLIC_DIR)+"/"+id,title:story.title,description:story.description||"",disclaimer:story.disclaimer||"",durationInFrames:totalFrames,fps,videoDirectionGuidance:VIDEO_RUNTIME_RULES,scenes,captions:audioManifest.captions,...audioDesign};
  await fs.writeFile(path.join(ROOT,"remotion","generatedLongStory.js"),"export const generatedLongStory = "+JSON.stringify(manifest,null,2)+";\n");
  const video=path.join(outDir,"long-video.mp4");
  await run("npx",["remotion","render","remotion/index.jsx","LongVideo",video,"--codec=h264","--crf=22"]);
