@@ -118,6 +118,7 @@ jobs:
           YOUTUBE_CLIENT_ID_RC: ${{ secrets.YOUTUBE_CLIENT_ID_RC }}
           YOUTUBE_CLIENT_SECRET_RC: ${{ secrets.YOUTUBE_CLIENT_SECRET_RC }}
           YOUTUBE_CHANNEL_HANDLE: ${{ vars.YOUTUBE_CHANNEL_HANDLE_RC || 'ruangceritaindonesia' }}
+          YOUTUBE_REFRESH_TOKEN_RC: ${{ secrets.YOUTUBE_REFRESH_TOKEN_RC }}
           TARGET_CHANNEL: RC
           RC_EDITORIAL_MODE: ${{ inputs.editorial_mode || 'auto' }}
           LONG_VIDEO_DURATION: "10"
@@ -137,7 +138,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add horror/data/strategy-lab/ horror/data/long-video/ horror/public/long-video/ horror/long-out/ horror/remotion/generatedLongStory.js || true
+          git add horror/data/strategy-lab-rc/ horror/data/long-video-rc/ horror/public/long-video-rc/ horror/long-out-rc/ horror/remotion/generatedLongStory.js || true
           git diff --cached --quiet || (git commit -m "chore(Ruang Cerita): save automated content production" && git push)
       - name: Publish run summary
         if: always()
