@@ -7,7 +7,7 @@ import { generateLarasNarration } from "./larasTts.js";
 const PROVIDERS = new Set(["arbo", "edge", "gemini", "f5", "laras"]);
 const withCacheKey = profile => ({ ...profile, cacheKey: JSON.stringify(profile) });
 
-export function resolveTtsProvider(defaultProvider = "edge") {
+export function resolveTtsProvider(defaultProvider = "laras") {
   const provider = String(process.env.TTS_PROVIDER || defaultProvider).trim().toLowerCase();
   if (!PROVIDERS.has(provider)) {
     throw new Error("TTS_PROVIDER tidak dikenal: " + provider + ". Pilih: " + [...PROVIDERS].join(", "));
@@ -46,7 +46,7 @@ export function getTtsProfile(defaultProvider = "edge") {
 }
 
 export async function generateTts(text, audioPath, subtitlePath, options = {}) {
-  const profile = getTtsProfile(options.defaultProvider || "edge");
+  const profile = getTtsProfile(options.defaultProvider || "laras");
   let result;
   switch (profile.provider) {
     case "arbo":
