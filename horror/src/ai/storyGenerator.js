@@ -182,7 +182,7 @@ export async function generateStory(topic, options = {}) {
     if (!hasCommentCta) {
       const question = String(normalized.endingQuestion || "").trim().replace(/[.\s]+$/, "");
       const cta = (question && /[?؟]$/.test(question) ? question : question ? question + "?" : "Kalau kamu berada di posisi ini, apa yang akan kamu lakukan?") + " Tulis jawabanmu di komentar.";
-      normalized.narration = normalized.narration.trimEnd() + "\\n\\n" + cta;
+      normalized.narration = normalized.narration.trimEnd() + "\n\n" + cta;
       const lastScene = normalized.scenes[normalized.scenes.length - 1];
       lastScene.narration = String(lastScene.narration || "").trimEnd() + " " + cta;
       lastScene.heading = lastScene.heading || "Refleksi dan ajakan berdiskusi";
