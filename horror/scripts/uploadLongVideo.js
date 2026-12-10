@@ -31,7 +31,7 @@ const credentialMap={
 for(const [key,value] of Object.entries(credentialMap))if(!value)throw new Error("GitHub Secret belum diatur untuk "+channelSuffix+": "+key);
 
 const dataDir=path.join(LONG_DATA_DIR,id),outDir=path.join(LONG_OUT_DIR,id);
-const videoPath=path.join(outDir,"long-video.mp4"),thumbnailPath=path.join(outDir,"youtube-thumbnail.jpg"),metadataPath=path.join(dataDir,"youtube-metadata.json"),statePath=path.join(dataDir,"youtube-upload-"+targetChannel+".json");
+const videoPath=path.join(outDir,"long_video.mp4"),thumbnailPath=path.join(outDir,"youtube-thumbnail.jpg"),metadataPath=path.join(dataDir,"youtube-metadata.json"),statePath=path.join(dataDir,"youtube-upload-"+targetChannel+".json");
 for(const file of [videoPath,thumbnailPath,metadataPath])await fs.access(file);
 const metadata=JSON.parse(await fs.readFile(metadataPath,"utf8"));
 const mode=String(process.env.LONG_VIDEO_UPLOAD_MODE||"new_video");
