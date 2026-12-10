@@ -1,0 +1,190 @@
+{
+  "title": "POV: Kebaikanmu Dibalas Kekecewaan, Sampai Kamu Memahami Niat yang Sebenarnya",
+  "description": "Sebuah renungan mendalam tentang keikhlasan, rasa kecewa, dan rahasia berserah diri ketika usaha tulusmu tidak dihargai manusia.",
+  "category": "Islamic Reflection",
+  "genre": "islamic",
+  "disclaimer": "Kisah ini adalah dramatisasi reflektif dan renungan moral kehidupan, ditujukan sebagai motivasi spiritual dan evaluasi diri.",
+  "narration": "Jam dinding berdenting pelan larut malam saat kamu menutup layar laptop dengan jemari bergetar, menatap pesan penolakan yang begitu dingin. Berbulan-bulan kamu mengorbankan waktu istirahat dan tenaga demi membantu proyek bersama, tetapi mereka justru mengabaikan seluruh jerih payahmu begitu saja. Rasa kecewa mendadak merayap di dadamu, memicu bisikan getir yang melemahkan: untuk apa terus berbuat baik jika akhirnya selalu disakiti dan diremehkan? Kamu berdiri mematung di dekat jendela kamar yang dibasahi tetesan hujan, menyadari betapa lelahnya jiwa ketika terus menggantungkan pengakuan kepada sesama manusia. Di tengah keheningan itu sebuah renungan mengetuk hatimu: selama pandanganmu mencari apresiasi manusia, kamu akan selalu mudah terhempas oleh kepedihan dan kekecewaan. Tetapi ketika kebaikan dan keikhlasan itu kamu pasrahkan semata-mata kepada Allah, tiada setetes pun keringat lelahmu yang akan luput dari perhitungan-Nya. Kamu mengembuskan napas panjang dan melepaskan dendam, lalu melangkah mengambil wudu, membiarkan air sejuk menyapu sisa sesak di dalam dadamu. Malam ini tanyakanlah pada hatimu sendiri, apakah selama ini kamu berbuat baik untuk mencari pujian dunia, atau semata-mata mengharap rida-Nya?",
+  "finalReveal": "Kekecewaan hadir bukan karena kamu berbuat baik, melainkan karena kamu masih menggantungkan balasan pada sanjungan manusia.",
+  "endingType": "Emotional & Reflective",
+  "endingHook": "Malam ini, lepaskan keinginan dipuji dan biarkan Allah yang membalas setiap lelahmu.",
+  "endingQuestion": "Pernahkah kamu merasa lelah berbuat baik hanya karena orang lain tidak tahu berterima kasih?",
+  "scenes": [
+    {
+      "id": 1,
+      "heading": "Kamar Tidur Larut Malam",
+      "narration": "Jam dinding berdenting pelan larut malam saat kamu menutup layar laptop dengan jemari bergetar, menatap pesan penolakan yang begitu dingin.",
+      "visualPrompt": "Close-up shot in premium cinematic 3D animated feature-film style. A 25-year-old Indonesian young man with short neat black hair, warm brown eyes, wearing a simple olive-green linen shirt, his trembling fingers gently closing a modern laptop on a wooden desk. Warm amber desk lamp light contrast with cool ambient shadows. Detailed skin textures, physically based materials, shallow depth of field, vertical portrait 9:16, no text, no logo.",
+      "searchQuery": "young man closing laptop late night 3D animation",
+      "mood": "Disheartened",
+      "audioCues": [
+        {
+          "sound": "clock",
+          "action": "wall clock ticking in the quiet room",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "notification",
+          "action": "rejection email ping on phone screen",
+          "timing": "middle",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "heading": "Meja Kerja yang Berantakan",
+      "narration": "Berbulan-bulan kamu mengorbankan waktu istirahat dan tenaga demi membantu proyek bersama, tetapi mereka justru mengabaikan seluruh jerih payahmu begitu saja.",
+      "visualPrompt": "Medium shot in premium cinematic 3D animated feature-film style. The same 25-year-old Indonesian young man sitting slumped in an ergonomic chair, surrounded by piles of organized notes, drafts, and charts on the wall. His posture shows deep physical and emotional exhaustion. Cinematic volumetric lighting from desk lamp, expressive facial acting, vertical portrait 9:16, no text, no watermark.",
+      "searchQuery": "exhausted young man at messy desk 3D animation",
+      "mood": "Unappreciated",
+      "audioCues": [
+        {
+          "sound": "room-tone",
+          "action": "still room ambience with subtle computer fan",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "paper-rustle",
+          "action": "fingers brushing crumpled project sketches on desk",
+          "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "heading": "Konflik Batin di Sudut Ruangan",
+      "narration": "Rasa kecewa mendadak merayap di dadamu, memicu bisikan getir yang melemahkan: untuk apa terus berbuat baik jika akhirnya selalu disakiti dan diremehkan?",
+      "visualPrompt": "Over-the-shoulder medium close-up in premium cinematic 3D animated feature-film style. The young man with olive-green linen shirt pressing one hand firmly over his chest, his eyes shimmering with held-back tears of disillusionment. Subtle cinematic rim lighting outlining his silhouette, moody atmospheric shadows, vertical portrait 9:16, no text.",
+      "searchQuery": "young man holding chest in emotional pain 3D animation",
+      "mood": "Bitter",
+      "audioCues": [
+        {
+          "sound": "breathing",
+          "action": "shaky heavy sigh of frustration",
+          "timing": "start",
+          "intensity": "medium"
+        },
+        {
+          "sound": "heartbeat",
+          "action": "subtle dull thudding pulse in ears",
+          "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "heading": "Menatap Hujan di Balik Jendela",
+      "narration": "Kamu berdiri mematung di dekat jendela kamar yang dibasahi tetesan hujan, menyadari betapa lelahnya jiwa ketika terus menggantungkan pengakuan kepada sesama manusia.",
+      "visualPrompt": "Medium wide shot in premium cinematic 3D animated feature-film style. The 25-year-old Indonesian young man standing motionless facing a large glass window streaked with rain droplets. Beyond the glass, soft bokeh of nocturnal city lights in deep indigo and amber. Cinematic reflections on the glass pane, vertical portrait 9:16, no text.",
+      "searchQuery": "man looking out rainy window at night 3D animation",
+      "mood": "Reflective",
+      "audioCues": [
+        {
+          "sound": "rain",
+          "action": "gentle rain droplets hitting glass window",
+          "timing": "start",
+          "intensity": "medium"
+        },
+        {
+          "sound": "footsteps-wood",
+          "action": "slow bare feet footsteps crossing wooden floor",
+          "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "heading": "Titik Kesadaran Hati",
+      "narration": "Di tengah keheningan itu sebuah renungan mengetuk hatimu: selama pandanganmu mencari apresiasi manusia, kamu akan selalu mudah terhempas oleh kepedihan dan kekecewaan.",
+      "visualPrompt": "Close-up profile shot in premium cinematic 3D animated feature-film style. The young man's face softens as a warm moonlight beam breaks through the clouds, illuminating his thoughtful brown eyes. His expression shifts from resentment to deep spiritual realization. Realistic facial micro-expressions, soft depth of field, vertical portrait 9:16, no text.",
+      "searchQuery": "peaceful contemplation face close up 3D animation",
+      "mood": "Enlightened",
+      "audioCues": [
+        {
+          "sound": "wind",
+          "action": "gentle night breeze rustling thin window curtain",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "cloth-rustle",
+          "action": "soft rustle as he lowers his arms and looks up",
+          "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "heading": "Kepasrahan Kepada Sang Pencipta",
+      "narration": "Tetapi ketika kebaikan dan keikhlasan itu kamu pasrahkan semata-mata kepada Allah, tiada setetes pun keringat lelahmu yang akan luput dari perhitungan-Nya.",
+      "visualPrompt": "Low-angle medium shot in premium cinematic 3D animated feature-film style. The same young man with olive-green linen shirt, his posture straightening gracefully with calm dignity. A warm divine golden rim light bathes the background, creating an aura of serenity and contentment. Polished Unreal Engine quality lighting, vertical portrait 9:16, no text.",
+      "searchQuery": "serene young man relieved spiritual lighting 3D animation",
+      "mood": "Peaceful",
+      "audioCues": [
+        {
+          "sound": "room-tone",
+          "action": "peaceful warm room ambiance",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "breathing",
+          "action": "deep calm breath of relief",
+          "timing": "end",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "heading": "Membasuh Diri dengan Wudu",
+      "narration": "Kamu mengembuskan napas panjang dan melepaskan dendam, lalu melangkah mengambil wudu, membiarkan air sejuk menyapu sisa sesak di dalam dadamu.",
+      "visualPrompt": "Medium shot in premium cinematic 3D animated feature-film style. In a clean minimalist bathroom with matte stone tiles, the young man gently cups clear flowing tap water with both hands to wash his face. Crystalline water droplets splashing in slow motion, soft clean lighting reflecting on the wet stone, vertical portrait 9:16, no text.",
+      "searchQuery": "man taking wudu ablution water splashing 3D animation",
+      "mood": "Purifying",
+      "audioCues": [
+        {
+          "sound": "footsteps",
+          "action": "light steps entering the tiled ablution space",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "water",
+          "action": "fresh clear tap water splashing softly on hands and face",
+          "timing": "middle",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "heading": "Renungan Akhir di Sajadah",
+      "narration": "Malam ini tanyakanlah pada hatimu sendiri, apakah selama ini kamu berbuat baik untuk mencari pujian dunia, atau semata-mata mengharap rida-Nya?",
+      "visualPrompt": "Wide shot in premium cinematic 3D animated feature-film style. The 25-year-old Indonesian young man sitting peacefully on a traditional woven prayer mat in his quiet bedroom, hands resting gently on his lap in quiet supplication and thought. A warm soft lamp glows behind him, casting long serene shadows. Atmospheric depth, vertical portrait 9:16, no text, no watermark.",
+      "searchQuery": "young man praying on prayer mat night 3D animation",
+      "mood": "Humble",
+      "audioCues": [
+        {
+          "sound": "room-tone",
+          "action": "tranquil, sacred quiet room tone",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "cloth-rustle",
+          "action": "sitting peacefully onto an embroidered prayer mat",
+          "timing": "end",
+          "intensity": "low"
+        }
+      ]
+    }
+  ]
+}
