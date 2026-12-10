@@ -1,9 +1,9 @@
 export const generatedLongStory = {
-  "assetPrefix": "long-video-rc/long-rc-48486159496-1",
-  "title": "POV: Kamu Beli Mobil Bekas Cash Rp80 Juta, Iparmu Kredit Mobil Baru Rp350 Juta",
-  "description": "Menelusuri perang batin antara gengsi di hadapan keluarga besar versus ketenangan batin tanpa cicilan mobil saat krisis ekonomi mendadak datang.",
-  "disclaimer": "Kisah ini adalah ilustrasi drama kehidupan untuk refleksi finansial. Perhitungan cicilan, bunga leasing, dan depresiasi mobil merupakan estimasi umum pasar otomotif Indonesia.",
-  "durationInFrames": 9366,
+  "assetPrefix": "long-video/long-3n04-48520373660-1",
+  "title": "POV: Kamu Menerima Uang Kembalian Lebih Rp 100 Ribu, Di Antara Dilema Perut Lapar dan Kejujuran",
+  "description": "Sebuah kisah reflektif tentang seorang buruh cuci motor yang diuji dengan uang kembalian berlebih Rp 100 ribu di tengah himpitan ekonomi keluarga.",
+  "disclaimer": "Cerita ini merupakan ilustrasi fiktif yang diadaptasi dari kisah nyata kehidupan sehari-hari untuk merenungkan nilai kejujuran dan integritas dalam pandangan Islam.",
+  "durationInFrames": 8510,
   "fps": 30,
   "videoDirectionGuidance": "Use gentle varied Ken Burns motion per image: slow push-in for emotional close-ups, subtle pull-out for establishing shots, crop-safe horizontal drift for wide compositions, near-static motion for reflective moments, and controlled push-in for important reveals. Vary direction across consecutive beats. Add short, clean fades only where they do not create black gaps. Preserve exact image/audio beat timing, caption safe areas, character continuity, and target aspect ratio. Never use aggressive zoom, shake, random transitions, or decorative motion without story purpose.",
   "scenes": [
@@ -11,82 +11,76 @@ export const generatedLongStory = {
       "id": "beat-1",
       "fileName": "beat-001.jpg",
       "startFrame": 0,
-      "durationInFrames": 251,
-      "narration": "Bayangkan saat kumpul keluarga besar tiba, kamu harus memarkir mobil bekasmu di ujung gang yang agak becek.",
-      "heading": "EXT. GANG RUMAH KELUARGA - DAY",
-      "mood": "Awkward and grounded",
+      "durationInFrames": 280,
+      "narration": "Pernahkah kamu memegang selembar uang pecahan seratus ribu rupiah dan merasakan betapa berartinya nominal itu untuk mengisi perut keluargamu hari ini?",
+      "heading": "Pangkalan Cuci Motor Sederhana di Pinggir Jalan",
+      "mood": "melancholic",
       "cameraMotion": {
-        "movement": "pull-out",
+        "movement": "pan",
         "direction": 1,
-        "intensity": 0.035
+        "intensity": 0.03
       },
       "audioCues": [
         {
           "sound": "vehicle",
-          "action": "suara mesin mobil tua menderu pelan di tanjakan gang sempit",
+          "action": "Suara kendaraan melintas di jalan raya dekat pangkalan cuci motor",
           "timing": "start",
-          "intensity": "medium"
+          "intensity": "low"
         },
         {
-          "sound": "crowd",
-          "action": "bisik-bisik dan tawa kecil kerabat di kejauhan",
-          "timing": "end",
-          "intensity": "low"
+          "sound": "water",
+          "action": "Suara cipratan air selang cuci motor",
+          "timing": "middle",
+          "intensity": "medium"
         }
       ]
     },
     {
       "id": "beat-2",
       "fileName": "beat-002.jpg",
-      "startFrame": 251,
-      "durationInFrames": 278,
-      "narration": "Mobil berusia sepuluh tahun seharga delapan puluh juta rupiah itu tampak kusam di samping mobil baru iparmu yang berkilau seharga tiga ratus lima puluh juta.",
-      "heading": "EXT. GANG RUMAH KELUARGA - DAY",
-      "mood": "Awkward and grounded",
+      "startFrame": 280,
+      "durationInFrames": 311,
+      "narration": "Bayangkan rasanya berdiri di bawah terik matahari, tanganmu bau kaporit dan sabun colek, sementara di dalam saku celana kerjamu hanya tersisa uang pas-pasan untuk ongkos angkot pulang.",
+      "heading": "Pangkalan Cuci Motor Sederhana di Pinggir Jalan",
+      "mood": "melancholic",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "push-in",
         "direction": -1,
-        "intensity": 0.035
+        "intensity": 0.045
       },
       "audioCues": [
         {
           "sound": "vehicle",
-          "action": "suara mesin mobil tua menderu pelan di tanjakan gang sempit",
+          "action": "Suara kendaraan melintas di jalan raya dekat pangkalan cuci motor",
           "timing": "start",
-          "intensity": "medium"
+          "intensity": "low"
         },
         {
-          "sound": "crowd",
-          "action": "bisik-bisik dan tawa kecil kerabat di kejauhan",
-          "timing": "end",
-          "intensity": "low"
+          "sound": "water",
+          "action": "Suara cipratan air selang cuci motor",
+          "timing": "middle",
+          "intensity": "medium"
         }
       ]
     },
     {
       "id": "beat-3",
       "fileName": "beat-003.jpg",
-      "startFrame": 529,
-      "durationInFrames": 272,
-      "narration": "Knalpot mobilmu sempat mengeluarkan sedikit asap tipis saat menanjak, dan kamu bisa mendengar beberapa kerabat berbisik sambil tersenyum kecil.",
-      "heading": "EXT. GANG RUMAH KELUARGA - DAY",
-      "mood": "Awkward and grounded",
+      "startFrame": 591,
+      "durationInFrames": 234,
+      "narration": "Hari ini, cucian motor sepi. Sejak pagi, baru tiga motor yang mampir ke tempat kerjamu.",
+      "heading": "Suasana Sepi Pelanggan di Tempat Kerja",
+      "mood": "somber",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "pan",
         "direction": 1,
-        "intensity": 0.045
+        "intensity": 0.03
       },
       "audioCues": [
         {
-          "sound": "vehicle",
-          "action": "suara mesin mobil tua menderu pelan di tanjakan gang sempit",
+          "sound": "footsteps",
+          "action": "Langkah kaki berjalan di atas tanah berkerikil",
           "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "crowd",
-          "action": "bisik-bisik dan tawa kecil kerabat di kejauhan",
-          "timing": "end",
           "intensity": "low"
         }
       ]
@@ -94,11 +88,11 @@ export const generatedLongStory = {
     {
       "id": "beat-4",
       "fileName": "beat-004.jpg",
-      "startFrame": 801,
-      "durationInFrames": 381,
-      "narration": "Di ruang tamu, semua orang berebut mencoba duduk di jok kulit mobil baru iparmu. Mereka memuji wangi mobil baru, fitur layar sentuh canggih, dan panoramic roof yang megah.",
-      "heading": "INT. RUANG TAMU KELUARGA - DAY",
-      "mood": "Socially tense yet poised",
+      "startFrame": 825,
+      "durationInFrames": 230,
+      "narration": "Upah harianmu belum tentu cukup untuk membeli beras dua liter dan lauk sederhana di warung sebelah.",
+      "heading": "Suasana Sepi Pelanggan di Tempat Kerja",
+      "mood": "somber",
       "cameraMotion": {
         "movement": "push-in",
         "direction": -1,
@@ -106,15 +100,9 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "door-close",
-          "action": "suara pintu mobil baru ditutup di luar dengan bunyi mantap kedap",
+          "sound": "footsteps",
+          "action": "Langkah kaki berjalan di atas tanah berkerikil",
           "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "laughter",
-          "action": "tawa hangat dan obrolan heboh sanak saudara di ruang tamu",
-          "timing": "middle",
           "intensity": "low"
         }
       ]
@@ -122,27 +110,21 @@ export const generatedLongStory = {
     {
       "id": "beat-5",
       "fileName": "beat-005.jpg",
-      "startFrame": 1182,
-      "durationInFrames": 287,
-      "narration": "Sementara kamu, duduk tenang di sudut ruangan, hanya tersenyum tipis saat seorang paman bertanya mengapa kamu tidak mengambil cicilan mobil baru saja seperti iparmu.",
-      "heading": "INT. RUANG TAMU KELUARGA - DAY",
-      "mood": "Socially tense yet poised",
+      "startFrame": 1055,
+      "durationInFrames": 253,
+      "narration": "Di tengah lelah yang mendera, kamu melangkah ke warung kelontong kecil di ujung jalan untuk membeli secangkir kopi sachet dan sebungkus mie instan.",
+      "heading": "Suasana Sepi Pelanggan di Tempat Kerja",
+      "mood": "somber",
       "cameraMotion": {
-        "movement": "pull-out",
+        "movement": "pan",
         "direction": 1,
-        "intensity": 0.035
+        "intensity": 0.03
       },
       "audioCues": [
         {
-          "sound": "door-close",
-          "action": "suara pintu mobil baru ditutup di luar dengan bunyi mantap kedap",
+          "sound": "footsteps",
+          "action": "Langkah kaki berjalan di atas tanah berkerikil",
           "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "laughter",
-          "action": "tawa hangat dan obrolan heboh sanak saudara di ruang tamu",
-          "timing": "middle",
           "intensity": "low"
         }
       ]
@@ -150,26 +132,26 @@ export const generatedLongStory = {
     {
       "id": "beat-6",
       "fileName": "beat-006.jpg",
-      "startFrame": 1469,
-      "durationInFrames": 404,
-      "narration": "Mereka tidak tahu pertarungan batin yang kamu lalui setahun lalu. Gajimu saat itu sebenarnya cukup untuk membayar uang muka mobil baru. Tapi kamu tahu risikonya.",
-      "heading": "INT. KAMUR TIDUR - FLASHBACK - NIGHT",
-      "mood": "Pensive and analytical",
+      "startFrame": 1308,
+      "durationInFrames": 381,
+      "narration": "Pemilik warung, seorang lelaki paruh baya dengan kopiah luntur, menghitung belanjaanmu dengan tangan gemetar. Kamu menyerahkan selembar uang pecahan lima puluh ribuan.",
+      "heading": "Warung Kelontong Kecil Milik Lelaki Paruh Baya",
+      "mood": "neutral",
       "cameraMotion": {
         "movement": "push-in",
         "direction": -1,
-        "intensity": 0.03
+        "intensity": 0.045
       },
       "audioCues": [
         {
-          "sound": "clock",
-          "action": "detak jam dinding saat merenungkan keputusan keuangan larut malam",
+          "sound": "door-open",
+          "action": "Pintu kayu warung berderit saat dibuka",
           "timing": "start",
-          "intensity": "medium"
+          "intensity": "low"
         },
         {
-          "sound": "breathing",
-          "action": "tarikan napas panjang menimbang risiko cicilan panjang",
+          "sound": "cloth-rustle",
+          "action": "Suara uang kertas dimasukkan ke dalam saku celana",
           "timing": "end",
           "intensity": "low"
         }
@@ -178,11 +160,11 @@ export const generatedLongStory = {
     {
       "id": "beat-7",
       "fileName": "beat-007.jpg",
-      "startFrame": 1873,
-      "durationInFrames": 292,
-      "narration": "Jika kamu memaksakan diri mengambil mobil tiga ratus lima puluh juta, kamu harus mengikat lehermu dengan cicilan hampir tujuh juta per bulan selama lima tahun penuh.",
-      "heading": "INT. KAMUR TIDUR - FLASHBACK - NIGHT",
-      "mood": "Pensive and analytical",
+      "startFrame": 1689,
+      "durationInFrames": 236,
+      "narration": "Lelaki itu membuka laci kayu yang berderit, lalu memberikan uang kembalian kepadamu beserta bungkus mie instan.",
+      "heading": "Warung Kelontong Kecil Milik Lelaki Paruh Baya",
+      "mood": "neutral",
       "cameraMotion": {
         "movement": "pan",
         "direction": 1,
@@ -190,14 +172,14 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "clock",
-          "action": "detak jam dinding saat merenungkan keputusan keuangan larut malam",
+          "sound": "door-open",
+          "action": "Pintu kayu warung berderit saat dibuka",
           "timing": "start",
-          "intensity": "medium"
+          "intensity": "low"
         },
         {
-          "sound": "breathing",
-          "action": "tarikan napas panjang menimbang risiko cicilan panjang",
+          "sound": "cloth-rustle",
+          "action": "Suara uang kertas dimasukkan ke dalam saku celana",
           "timing": "end",
           "intensity": "low"
         }
@@ -206,26 +188,26 @@ export const generatedLongStory = {
     {
       "id": "beat-8",
       "fileName": "beat-008.jpg",
-      "startFrame": 2165,
-      "durationInFrames": 217,
-      "narration": "Demi menyelamatkan tabungan keluarga dan masa depan anak yang baru lahir, kamu memilih menelan gengsi.",
-      "heading": "INT. RUANG TENGAH RUMAH - DAY",
-      "mood": "Relieved and protective",
+      "startFrame": 1925,
+      "durationInFrames": 232,
+      "narration": "Tanpa menghitungnya, kamu memasukkan uang itu begitu saja ke dalam saku celana lalu berjalan kembali ke pangkalan cucian motor.",
+      "heading": "Warung Kelontong Kecil Milik Lelaki Paruh Baya",
+      "mood": "neutral",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "push-in",
         "direction": -1,
-        "intensity": 0.035
+        "intensity": 0.03
       },
       "audioCues": [
         {
-          "sound": "keys",
-          "action": "gemerincing kunci mobil bekas diletakkan di atas meja kayu",
-          "timing": "middle",
-          "intensity": "medium"
+          "sound": "door-open",
+          "action": "Pintu kayu warung berderit saat dibuka",
+          "timing": "start",
+          "intensity": "low"
         },
         {
-          "sound": "paper-rustle",
-          "action": "membuka buku tabungan dengan saldo aman tersimpan",
+          "sound": "cloth-rustle",
+          "action": "Suara uang kertas dimasukkan ke dalam saku celana",
           "timing": "end",
           "intensity": "low"
         }
@@ -234,235 +216,67 @@ export const generatedLongStory = {
     {
       "id": "beat-9",
       "fileName": "beat-009.jpg",
-      "startFrame": 2382,
-      "durationInFrames": 191,
-      "narration": "Uang delapan puluh juta tabungan dingin kamu belikan mobil bekas sederhana secara tunai.",
-      "heading": "INT. RUANG TENGAH RUMAH - DAY",
-      "mood": "Relieved and protective",
+      "startFrame": 2157,
+      "durationInFrames": 263,
+      "narration": "Sesampainya di bangku kayu usang, kamu mengeluarkan uang kembalian tadi untuk merapikannya. Jantungmu langsung berdegup kencang.",
+      "heading": "Kembali ke Bangku Kayu Usang",
+      "mood": "tense",
       "cameraMotion": {
-        "movement": "pull-out",
+        "movement": "pan",
         "direction": 1,
-        "intensity": 0.035
+        "intensity": 0.03
       },
       "audioCues": [
         {
-          "sound": "keys",
-          "action": "gemerincing kunci mobil bekas diletakkan di atas meja kayu",
+          "sound": "paper-rustle",
+          "action": "Suara lembaran uang kertas dibuka dan dirapikan di tangan",
           "timing": "middle",
           "intensity": "medium"
         },
         {
-          "sound": "paper-rustle",
-          "action": "membuka buku tabungan dengan saldo aman tersimpan",
+          "sound": "heartbeat",
+          "action": "Detak jantung berdegup kencang saat melihat kelebihan uang",
           "timing": "end",
-          "intensity": "low"
+          "intensity": "medium"
         }
       ]
     },
     {
       "id": "beat-10",
       "fileName": "beat-010.jpg",
-      "startFrame": 2573,
-      "durationInFrames": 235,
-      "narration": "Sisa uangmu tetap aman di rekening sebagai dana darurat, tanpa utang sepeser pun yang membebani pundakmu setiap akhir bulan.",
-      "heading": "INT. RUANG TENGAH RUMAH - DAY",
-      "mood": "Relieved and protective",
+      "startFrame": 2420,
+      "durationInFrames": 352,
+      "narration": "Di telapak tanganmu, ada tiga lembar uang seratus ribuan dan beberapa lembar uang sepuluhan. Jelas sekali, pemilik warung salah menghitung uang kembalian.",
+      "heading": "Kembali ke Bangku Kayu Usang",
+      "mood": "tense",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "push-in",
         "direction": -1,
-        "intensity": 0.035
+        "intensity": 0.045
       },
       "audioCues": [
         {
-          "sound": "keys",
-          "action": "gemerincing kunci mobil bekas diletakkan di atas meja kayu",
+          "sound": "paper-rustle",
+          "action": "Suara lembaran uang kertas dibuka dan dirapikan di tangan",
           "timing": "middle",
           "intensity": "medium"
         },
         {
-          "sound": "paper-rustle",
-          "action": "membuka buku tabungan dengan saldo aman tersimpan",
+          "sound": "heartbeat",
+          "action": "Detak jantung berdegup kencang saat melihat kelebihan uang",
           "timing": "end",
-          "intensity": "low"
+          "intensity": "medium"
         }
       ]
     },
     {
       "id": "beat-11",
       "fileName": "beat-011.jpg",
-      "startFrame": 2808,
-      "durationInFrames": 210,
-      "narration": "Tentu saja, tahun pertama memelihara mobil tua bukan tanpa drama.",
-      "heading": "INT. BENGKEL MOBIL - DAY",
-      "mood": "Stressed and realistic",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "impact",
-          "action": "benturan kunci pas montir saat melepas komponen mesin di kolong mobil",
-          "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "vehicle",
-          "action": "suara decit fan belt dan mesin mobil tua di bengkel",
-          "timing": "middle",
-          "intensity": "high"
-        }
-      ]
-    },
-    {
-      "id": "beat-12",
-      "fileName": "beat-012.jpg",
-      "startFrame": 3018,
-      "durationInFrames": 383,
-      "narration": "Di bulan kelima, kompresor AC mobilmu mendadak mati di tengah terik matahari Jakarta, disusul bunyi berdecit dari kaki-kaki roda.",
-      "heading": "INT. BENGKEL MOBIL - DAY",
-      "mood": "Stressed and realistic",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.045
-      },
-      "audioCues": [
-        {
-          "sound": "impact",
-          "action": "benturan kunci pas montir saat melepas komponen mesin di kolong mobil",
-          "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "vehicle",
-          "action": "suara decit fan belt dan mesin mobil tua di bengkel",
-          "timing": "middle",
-          "intensity": "high"
-        }
-      ]
-    },
-    {
-      "id": "beat-13",
-      "fileName": "beat-013.jpg",
-      "startFrame": 3401,
-      "durationInFrames": 201,
-      "narration": "Kamu harus merogoh kocek tujuh juta rupiah sekaligus untuk perbaikan besar di bengkel langganan.",
-      "heading": "INT. BENGKEL MOBIL - DAY",
-      "mood": "Stressed and realistic",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "impact",
-          "action": "benturan kunci pas montir saat melepas komponen mesin di kolong mobil",
-          "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "vehicle",
-          "action": "suara decit fan belt dan mesin mobil tua di bengkel",
-          "timing": "middle",
-          "intensity": "high"
-        }
-      ]
-    },
-    {
-      "id": "beat-14",
-      "fileName": "beat-014.jpg",
-      "startFrame": 3602,
-      "durationInFrames": 371,
-      "narration": "Rasa minder dan penyesalan sempat menyelinap ke pikiranmu saat tanganmu kotor memeriksa oli di garasi. Kamu sempat berpikir, apakah keputusanmu salah?",
-      "heading": "INT. GARASI RUMAH - EVENING",
-      "mood": "Vulnerable then comforted",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.045
-      },
-      "audioCues": [
-        {
-          "sound": "cloth-rustle",
-          "action": "mengelap tangan berlumur oli menggunakan kain lap",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "breathing",
-          "action": "hembusan napas lega setelah memeriksa saldo rekening",
-          "timing": "end",
-          "intensity": "medium"
-        }
-      ]
-    },
-    {
-      "id": "beat-15",
-      "fileName": "beat-015.jpg",
-      "startFrame": 3973,
-      "durationInFrames": 351,
-      "narration": "Namun begitu melihat rekening tabungan yang masih utuh dan tidak ada surat tagihan di meja kerja, napasmu kembali lega. Biaya servis itu selesai hari itu juga, tanpa bunga.",
-      "heading": "INT. GARASI RUMAH - EVENING",
-      "mood": "Vulnerable then comforted",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": 1,
-        "intensity": 0.045
-      },
-      "audioCues": [
-        {
-          "sound": "cloth-rustle",
-          "action": "mengelap tangan berlumur oli menggunakan kain lap",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "breathing",
-          "action": "hembusan napas lega setelah memeriksa saldo rekening",
-          "timing": "end",
-          "intensity": "medium"
-        }
-      ]
-    },
-    {
-      "id": "beat-16",
-      "fileName": "beat-016.jpg",
-      "startFrame": 4324,
-      "durationInFrames": 235,
-      "narration": "Sementara itu, di balik senyum bangga iparmu, badai tak terlihat mulai menggerogoti rumah tangganya.",
-      "heading": "INT. RUANG KERJA IPAR - NIGHT",
-      "mood": "Anxious and burdened",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": -1,
-        "intensity": 0.035
-      },
-      "audioCues": [
-        {
-          "sound": "notification",
-          "action": "denting notifikasi tagihan jatuh tempo di layar ponsel ipar",
-          "timing": "middle",
-          "intensity": "high"
-        },
-        {
-          "sound": "room-tone",
-          "action": "suasana hening tegang larut malam",
-          "timing": "end",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-17",
-      "fileName": "beat-017.jpg",
-      "startFrame": 4559,
-      "durationInFrames": 224,
-      "narration": "Cicilan tujuh juta rupiah per bulan ternyata memakan hampir separuh dari penghasilan bersihnya.",
-      "heading": "INT. RUANG KERJA IPAR - NIGHT",
-      "mood": "Anxious and burdened",
+      "startFrame": 2772,
+      "durationInFrames": 323,
+      "narration": "Seharusnya kamu hanya menerima kembalian belasan ribu rupiah, bukan ratusan ribu. Uang di tanganmu ini lebih banyak seratus ribu rupiah dari yang seharusnya.",
+      "heading": "Menyadari Kelebihan Uang Rp 100 Ribu",
+      "mood": "tense",
       "cameraMotion": {
         "movement": "push-in",
         "direction": 1,
@@ -470,15 +284,127 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "notification",
-          "action": "denting notifikasi tagihan jatuh tempo di layar ponsel ipar",
-          "timing": "middle",
-          "intensity": "high"
-        },
+          "sound": "car-pass",
+          "action": "Suara mobil melintas cepat di latar belakang",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-12",
+      "fileName": "beat-012.jpg",
+      "startFrame": 3095,
+      "durationInFrames": 292,
+      "narration": "Nominal yang bagi pemilik warung mungkin hasil kerja setengah hari, tapi bagimu itu adalah rezeki nomplok yang bisa menutup semua utang warung beras minggu ini.",
+      "heading": "Menyadari Kelebihan Uang Rp 100 Ribu",
+      "mood": "tense",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.055
+      },
+      "audioCues": [
         {
-          "sound": "room-tone",
-          "action": "suasana hening tegang larut malam",
-          "timing": "end",
+          "sound": "car-pass",
+          "action": "Suara mobil melintas cepat di latar belakang",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-13",
+      "fileName": "beat-013.jpg",
+      "startFrame": 3387,
+      "durationInFrames": 437,
+      "narration": "Suara bensin motor dan deru kendaraan di jalan raya mendadak terasa senyap di telingamu. Pikiranmu langsung terbelah menjadi dua. Di sisi kiri, bisikan kecil menggoda: 'Ambil saja.",
+      "heading": "Menyadari Kelebihan Uang Rp 100 Ribu",
+      "mood": "tense",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": 1,
+        "intensity": 0.055
+      },
+      "audioCues": [
+        {
+          "sound": "car-pass",
+          "action": "Suara mobil melintas cepat di latar belakang",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-14",
+      "fileName": "beat-014.jpg",
+      "startFrame": 3824,
+      "durationInFrames": 168,
+      "narration": "Dia tidak sengaja, dan warungnya juga kelihatan cukup ramai.",
+      "heading": "Bisikan Godaan di Kepala",
+      "mood": "conflicted",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.03
+      },
+      "audioCues": []
+    },
+    {
+      "id": "beat-15",
+      "fileName": "beat-015.jpg",
+      "startFrame": 3992,
+      "durationInFrames": 471,
+      "narration": "Anggap saja ini rezeki anak soleh yang sedang kesulitan.' Perutmu yang terasa perih sejak pagi seolah mendukung bisikan itu, membayangkan sebungkus nasi padang hangat yang bisa langsung kamu santap bersama anak skripsianmu di rumah.",
+      "heading": "Bisikan Godaan di Kepala",
+      "mood": "conflicted",
+      "cameraMotion": {
+        "movement": "pull-out",
+        "direction": 1,
+        "intensity": 0.035
+      },
+      "audioCues": []
+    },
+    {
+      "id": "beat-16",
+      "fileName": "beat-016.jpg",
+      "startFrame": 4463,
+      "durationInFrames": 114,
+      "narration": "Namun, di sisi kanan, hatimu yang lain bergeming.",
+      "heading": "Pertimbangan Hati Nurani dan Empati",
+      "mood": "melancholic",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.03
+      },
+      "audioCues": [
+        {
+          "sound": "wind",
+          "action": "Suara angin sore berhembus pelan melewati pepohonan",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-17",
+      "fileName": "beat-017.jpg",
+      "startFrame": 4577,
+      "durationInFrames": 292,
+      "narration": "Kamu teringat wajah renta pemilik warung tadi, cucu-cucunya yang masih kecil, dan bagaimana ia mencari nafkah dengan jujur setiap hari di bawah terik matahari.",
+      "heading": "Pertimbangan Hati Nurani dan Empati",
+      "mood": "melancholic",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": 1,
+        "intensity": 0.045
+      },
+      "audioCues": [
+        {
+          "sound": "wind",
+          "action": "Suara angin sore berhembus pelan melewati pepohonan",
+          "timing": "start",
           "intensity": "low"
         }
       ]
@@ -486,27 +412,21 @@ export const generatedLongStory = {
     {
       "id": "beat-18",
       "fileName": "beat-018.jpg",
-      "startFrame": 4783,
-      "durationInFrames": 280,
-      "narration": "Setiap tanggal dua puluh lima, wajahnya terlihat tegang menatap layar ponsel, menghitung sisa saldo untuk kebutuhan dapur dan popok anak.",
-      "heading": "INT. RUANG KERJA IPAR - NIGHT",
-      "mood": "Anxious and burdened",
+      "startFrame": 4869,
+      "durationInFrames": 208,
+      "narration": "Kamu tahu persis, uang seratus ribu itu mungkin adalah keuntungan bersih warungnya selama dua hari penuh.",
+      "heading": "Pertimbangan Hati Nurani dan Empati",
+      "mood": "melancholic",
       "cameraMotion": {
         "movement": "push-in",
         "direction": -1,
-        "intensity": 0.045
+        "intensity": 0.03
       },
       "audioCues": [
         {
-          "sound": "notification",
-          "action": "denting notifikasi tagihan jatuh tempo di layar ponsel ipar",
-          "timing": "middle",
-          "intensity": "high"
-        },
-        {
-          "sound": "room-tone",
-          "action": "suasana hening tegang larut malam",
-          "timing": "end",
+          "sound": "wind",
+          "action": "Suara angin sore berhembus pelan melewati pepohonan",
+          "timing": "start",
           "intensity": "low"
         }
       ]
@@ -514,11 +434,11 @@ export const generatedLongStory = {
     {
       "id": "beat-19",
       "fileName": "beat-019.jpg",
-      "startFrame": 5063,
-      "durationInFrames": 230,
-      "narration": "Iparmu mulai menolak ajakan makan bersama keluarga dengan alasan lelah bekerja lembur.",
-      "heading": "EXT. PARKIRAN PUSAT PERBELANJAAN - DAY",
-      "mood": "Frantic and trapped",
+      "startFrame": 5077,
+      "durationInFrames": 242,
+      "narration": "Jika ia menutup toko nanti sore dan mendapati uangnya kurang, lelaki tua itu pasti akan kebingungan menutupi nomboknya.",
+      "heading": "Pertimbangan Hati Nurani dan Empati",
+      "mood": "melancholic",
       "cameraMotion": {
         "movement": "pan",
         "direction": 1,
@@ -526,15 +446,9 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "car-pass",
-          "action": "mobil lain melintas kencang di samping mobil baru ipar di area parkir",
-          "timing": "middle",
-          "intensity": "medium"
-        },
-        {
-          "sound": "footsteps-gravel",
-          "action": "langkah terburu-buru memeriksa bodi mobil di area parkir terbuka",
-          "timing": "end",
+          "sound": "wind",
+          "action": "Suara angin sore berhembus pelan melewati pepohonan",
+          "timing": "start",
           "intensity": "low"
         }
       ]
@@ -542,39 +456,33 @@ export const generatedLongStory = {
     {
       "id": "beat-20",
       "fileName": "beat-020.jpg",
-      "startFrame": 5293,
-      "durationInFrames": 239,
-      "narration": "Dia juga selalu panik berlebihan setiap kali melihat goresan kecil di pintu mobil barunya saat parkir di tempat umum.",
-      "heading": "EXT. PARKIRAN PUSAT PERBELANJAAN - DAY",
-      "mood": "Frantic and trapped",
+      "startFrame": 5319,
+      "durationInFrames": 248,
+      "narration": "Kamu menatap uang di tanganmu, meremas kertasnya pelan-pelan. Keringat dingin bercampur sabun cuci mengalir di pelipis.",
+      "heading": "Meremas Kertas Uang dengan Ragu",
+      "mood": "tense",
       "cameraMotion": {
         "movement": "push-in",
         "direction": -1,
-        "intensity": 0.03
+        "intensity": 0.045
       },
       "audioCues": [
         {
-          "sound": "car-pass",
-          "action": "mobil lain melintas kencang di samping mobil baru ipar di area parkir",
+          "sound": "paper-rustle",
+          "action": "Suara kertas uang diremas pelan di tangan",
           "timing": "middle",
           "intensity": "medium"
-        },
-        {
-          "sound": "footsteps-gravel",
-          "action": "langkah terburu-buru memeriksa bodi mobil di area parkir terbuka",
-          "timing": "end",
-          "intensity": "low"
         }
       ]
     },
     {
       "id": "beat-21",
       "fileName": "beat-021.jpg",
-      "startFrame": 5532,
-      "durationInFrames": 236,
-      "narration": "Mobil yang awalnya dibeli untuk menunjukkan kesuksesan, perlahan berubah menjadi jeratan yang merampas waktu tidurnya.",
-      "heading": "EXT. PARKIRAN PUSAT PERBELANJAAN - DAY",
-      "mood": "Frantic and trapped",
+      "startFrame": 5567,
+      "durationInFrames": 254,
+      "narration": "Dalam tradisi yang diajarkan orang tuamu dulu, sekecil apapun harta yang bukan hak kita tidak akan pernah membawa berkah.",
+      "heading": "Meremas Kertas Uang dengan Ragu",
+      "mood": "tense",
       "cameraMotion": {
         "movement": "pan",
         "direction": 1,
@@ -582,27 +490,21 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "car-pass",
-          "action": "mobil lain melintas kencang di samping mobil baru ipar di area parkir",
+          "sound": "paper-rustle",
+          "action": "Suara kertas uang diremas pelan di tangan",
           "timing": "middle",
           "intensity": "medium"
-        },
-        {
-          "sound": "footsteps-gravel",
-          "action": "langkah terburu-buru memeriksa bodi mobil di area parkir terbuka",
-          "timing": "end",
-          "intensity": "low"
         }
       ]
     },
     {
       "id": "beat-22",
       "fileName": "beat-022.jpg",
-      "startFrame": 5768,
-      "durationInFrames": 326,
-      "narration": "Memasuki tahun ketiga, ujian sesungguhnya datang tanpa peringatan. Efisiensi besar-besaran melanda industri tempat kalian berdua mencari nafkah.",
-      "heading": "INT. KANTOR KORPORAT - DAY",
-      "mood": "Ominous and tense",
+      "startFrame": 5821,
+      "durationInFrames": 181,
+      "narration": "Tapi di sisi lain, kebutuhan dapurmu mendesak untuk segera dipenuhi hari ini juga.",
+      "heading": "Meremas Kertas Uang dengan Ragu",
+      "mood": "tense",
       "cameraMotion": {
         "movement": "pan",
         "direction": -1,
@@ -610,55 +512,43 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "typing",
-          "action": "ketikan cepat keyboard di dalam ruangan kantor yang tegang",
-          "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "wind",
-          "action": "hembusan angin kencang menerpa jendela gedung perkantoran bertingkat",
+          "sound": "paper-rustle",
+          "action": "Suara kertas uang diremas pelan di tangan",
           "timing": "middle",
-          "intensity": "low"
+          "intensity": "medium"
         }
       ]
     },
     {
       "id": "beat-23",
       "fileName": "beat-023.jpg",
-      "startFrame": 6094,
-      "durationInFrames": 256,
-      "narration": "Restrukturisasi kantor membuat tunjangan dipangkas dan ancaman pemutusan hubungan kerja membayangi setiap obrolan di meja makan.",
-      "heading": "INT. KANTOR KORPORAT - DAY",
-      "mood": "Ominous and tense",
+      "startFrame": 6002,
+      "durationInFrames": 235,
+      "narration": "Kamu berdiri dari bangku kayu, melangkah mondar-mandir di samping tumpukan selang air yang melingkar.",
+      "heading": "Mondar-mandir di Samping Selang Air",
+      "mood": "tense",
       "cameraMotion": {
-        "movement": "pull-out",
+        "movement": "pan",
         "direction": 1,
-        "intensity": 0.035
+        "intensity": 0.03
       },
       "audioCues": [
         {
-          "sound": "typing",
-          "action": "ketikan cepat keyboard di dalam ruangan kantor yang tegang",
+          "sound": "footsteps",
+          "action": "Langkah gelisah mondar-mandir di lantai semen",
           "timing": "start",
           "intensity": "medium"
-        },
-        {
-          "sound": "wind",
-          "action": "hembusan angin kencang menerpa jendela gedung perkantoran bertingkat",
-          "timing": "middle",
-          "intensity": "low"
         }
       ]
     },
     {
       "id": "beat-24",
       "fileName": "beat-024.jpg",
-      "startFrame": 6350,
-      "durationInFrames": 234,
-      "narration": "Gajimu ikut terpotong tiga puluh persen karena pengurangan jam kerja. Tapi malam itu, kamu dan pasanganmu tetap bisa tidur nyenyak.",
-      "heading": "INT. RUMAH PROTAGONIS - NIGHT",
-      "mood": "Tranquil and secure",
+      "startFrame": 6237,
+      "durationInFrames": 220,
+      "narration": "Bayangan anak dan istrimu di rumah berkelebat silih berganti dengan rasa bersalah yang mulai menghimpit dada.",
+      "heading": "Mondar-mandir di Samping Selang Air",
+      "mood": "tense",
       "cameraMotion": {
         "movement": "pan",
         "direction": -1,
@@ -666,55 +556,43 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "room-tone",
-          "action": "suasana kamar tidur yang hening dan tenteram di malam hari",
+          "sound": "footsteps",
+          "action": "Langkah gelisah mondar-mandir di lantai semen",
           "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "breathing",
-          "action": "napas tenang dan damai saat tidur pulas tanpa beban utang",
-          "timing": "middle",
-          "intensity": "low"
+          "intensity": "medium"
         }
       ]
     },
     {
       "id": "beat-25",
       "fileName": "beat-025.jpg",
-      "startFrame": 6584,
-      "durationInFrames": 299,
-      "narration": "Mobil tuamu sudah lunas, biaya hidupmu fleksibel, dan dana darurat yang kamu jaga selama tiga tahun siap menopang keluarga kalian hingga berbulan-bulan ke depan.",
-      "heading": "INT. RUMAH PROTAGONIS - NIGHT",
-      "mood": "Tranquil and secure",
+      "startFrame": 6457,
+      "durationInFrames": 339,
+      "narration": "Di dalam dada, nuranimu terus berteriak bahwa integritas seorang mukmin diuji bukan saat ia hidup berkecukupan, melainkan saat ia berada di titik terlemah dalam hidupnya.",
+      "heading": "Mondar-mandir di Samping Selang Air",
+      "mood": "tense",
       "cameraMotion": {
-        "movement": "pull-out",
+        "movement": "pan",
         "direction": 1,
-        "intensity": 0.035
+        "intensity": 0.03
       },
       "audioCues": [
         {
-          "sound": "room-tone",
-          "action": "suasana kamar tidur yang hening dan tenteram di malam hari",
+          "sound": "footsteps",
+          "action": "Langkah gelisah mondar-mandir di lantai semen",
           "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "breathing",
-          "action": "napas tenang dan damai saat tidur pulas tanpa beban utang",
-          "timing": "middle",
-          "intensity": "low"
+          "intensity": "medium"
         }
       ]
     },
     {
       "id": "beat-26",
       "fileName": "beat-026.jpg",
-      "startFrame": 6883,
-      "durationInFrames": 249,
-      "narration": "Kondisi berbanding terbalik terjadi pada iparmu. Divisinya dibubarkan, dan dia kehilangan pekerjaan utamanya dalam semalam.",
-      "heading": "INT. RUMAH IPAR - DAY",
-      "mood": "Desperate and overwhelming",
+      "startFrame": 6796,
+      "durationInFrames": 204,
+      "narration": "Kamu menarik napas dalam-dalam, merasakan udara berdebu jalanan masuk memenuhi rongga dada.",
+      "heading": "Menarik Napas dalam-dalam di Sore Hari",
+      "mood": "hopeful",
       "cameraMotion": {
         "movement": "pan",
         "direction": -1,
@@ -722,14 +600,14 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "phone-ringtone",
-          "action": "dering telepon berulang kali dari penagih leasing yang membisingkan",
+          "sound": "breathing",
+          "action": "Suara hela napas panjang yang lega dan mantap",
           "timing": "start",
-          "intensity": "high"
+          "intensity": "low"
         },
         {
-          "sound": "phone-vibration",
-          "action": "getaran ponsel di atas meja kaca yang diabaikan dalam kepanikan",
+          "sound": "footsteps",
+          "action": "Langkah kaki cepat berjalan meninggalkan tempat cuci motor",
           "timing": "end",
           "intensity": "medium"
         }
@@ -738,26 +616,26 @@ export const generatedLongStory = {
     {
       "id": "beat-27",
       "fileName": "beat-027.jpg",
-      "startFrame": 7132,
-      "durationInFrames": 373,
-      "narration": "Tanpa dana darurat yang memadai, cicilan mobil bulan berikutnya langsung menunggak. Notifikasi denda dan dering telepon dari pihak penagih mulai meneror ponselnya setiap pagi.",
-      "heading": "INT. RUMAH IPAR - DAY",
-      "mood": "Desperate and overwhelming",
+      "startFrame": 7000,
+      "durationInFrames": 227,
+      "narration": "Keputusan harus diambil sekarang sebelum langkahmu semakin berat menanggung beban rasa bersalah.",
+      "heading": "Menarik Napas dalam-dalam di Sore Hari",
+      "mood": "hopeful",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "static",
         "direction": 1,
-        "intensity": 0.045
+        "intensity": 0.008
       },
       "audioCues": [
         {
-          "sound": "phone-ringtone",
-          "action": "dering telepon berulang kali dari penagih leasing yang membisingkan",
+          "sound": "breathing",
+          "action": "Suara hela napas panjang yang lega dan mantap",
           "timing": "start",
-          "intensity": "high"
+          "intensity": "low"
         },
         {
-          "sound": "phone-vibration",
-          "action": "getaran ponsel di atas meja kaca yang diabaikan dalam kepanikan",
+          "sound": "footsteps",
+          "action": "Langkah kaki cepat berjalan meninggalkan tempat cuci motor",
           "timing": "end",
           "intensity": "medium"
         }
@@ -766,27 +644,27 @@ export const generatedLongStory = {
     {
       "id": "beat-28",
       "fileName": "beat-028.jpg",
-      "startFrame": 7505,
-      "durationInFrames": 191,
-      "narration": "Sore itu, iparmu datang ke rumahmu dengan langkah gontai dan mata sembab.",
-      "heading": "EXT. TERAS RUMAH PROTAGONIS - AFTERNOON",
-      "mood": "Humble and poignant",
+      "startFrame": 7227,
+      "durationInFrames": 268,
+      "narration": "Kamu memilih untuk meletakkan kembali mie instan itu, lalu bergegas melangkah kembali ke warung kelontong tadi dengan langkah pasti.",
+      "heading": "Menarik Napas dalam-dalam di Sore Hari",
+      "mood": "hopeful",
       "cameraMotion": {
         "movement": "push-in",
         "direction": -1,
-        "intensity": 0.045
+        "intensity": 0.03
       },
       "audioCues": [
         {
-          "sound": "door-knock",
-          "action": "ketukan pintu rumah yang ragu-ragu dan perlahan",
+          "sound": "breathing",
+          "action": "Suara hela napas panjang yang lega dan mantap",
           "timing": "start",
-          "intensity": "medium"
+          "intensity": "low"
         },
         {
-          "sound": "door-open",
-          "action": "pintu depan kayu dibuka perlahan memperlihatkan sosok ipar",
-          "timing": "middle",
+          "sound": "footsteps",
+          "action": "Langkah kaki cepat berjalan meninggalkan tempat cuci motor",
+          "timing": "end",
           "intensity": "medium"
         }
       ]
@@ -794,55 +672,43 @@ export const generatedLongStory = {
     {
       "id": "beat-29",
       "fileName": "beat-029.jpg",
-      "startFrame": 7696,
-      "durationInFrames": 297,
-      "narration": "Dia berniat menjual mobil barunya, namun harga pasaran mobil itu sudah anjlok drastis, menyisakan sisa utang pokok yang bahkan lebih besar dari harga jualnya.",
-      "heading": "EXT. TERAS RUMAH PROTAGONIS - AFTERNOON",
-      "mood": "Humble and poignant",
+      "startFrame": 7495,
+      "durationInFrames": 265,
+      "narration": "Sesampainya di depan warung, lelaki paruh baya itu mendongak, menatapmu dengan pandangan bingung saat kamu mengulurkan kembali kelebihan uang tersebut.",
+      "heading": "Kembali ke Depan Warung Kelontong",
+      "mood": "warm",
       "cameraMotion": {
-        "movement": "pull-out",
+        "movement": "pan",
         "direction": 1,
-        "intensity": 0.035
+        "intensity": 0.03
       },
       "audioCues": [
         {
-          "sound": "door-knock",
-          "action": "ketukan pintu rumah yang ragu-ragu dan perlahan",
-          "timing": "start",
-          "intensity": "medium"
-        },
-        {
           "sound": "door-open",
-          "action": "pintu depan kayu dibuka perlahan memperlihatkan sosok ipar",
-          "timing": "middle",
-          "intensity": "medium"
+          "action": "Pintu kayu warung dibuka kembali",
+          "timing": "start",
+          "intensity": "low"
         }
       ]
     },
     {
       "id": "beat-30",
       "fileName": "beat-030.jpg",
-      "startFrame": 7993,
-      "durationInFrames": 378,
-      "narration": "Rasa bangga yang dulu berkilau kini berganti menjadi permohonan bantuan. Dari jendela teras, kamu menatap mobil tuamu yang terparkir tenang di depan pagar.",
-      "heading": "EXT. HALAMAN DEPAN RUMAH - SUNSET",
-      "mood": "Nostalgic and appreciative",
+      "startFrame": 7760,
+      "durationInFrames": 299,
+      "narration": "Senyum tulus terbit di wajah keriputnya, mengucapkan terima kasih dengan suara bergetar yang membuat dadamu justru terasa jauh lebih ringan ketimbang memegang uang panas tadi.",
+      "heading": "Kembali ke Depan Warung Kelontong",
+      "mood": "warm",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "push-in",
         "direction": -1,
-        "intensity": 0.035
+        "intensity": 0.045
       },
       "audioCues": [
         {
-          "sound": "birds",
-          "action": "kicau burung sore hari di pepohonan depan rumah",
+          "sound": "door-open",
+          "action": "Pintu kayu warung dibuka kembali",
           "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "wind-whistle",
-          "action": "desau angin sore menggerakkan dedaunan di samping mobil tua",
-          "timing": "end",
           "intensity": "low"
         }
       ]
@@ -850,84 +716,28 @@ export const generatedLongStory = {
     {
       "id": "beat-31",
       "fileName": "beat-031.jpg",
-      "startFrame": 8371,
-      "durationInFrames": 349,
-      "narration": "Catnya mungkin sudah memudar dan modelnya tertinggal zaman, namun mesinnya selalu setia mengantar anakmu ke dokter dan keluargamu ke tempat tujuan tanpa pernah menuntut air mata.",
-      "heading": "EXT. HALAMAN DEPAN RUMAH - SUNSET",
-      "mood": "Nostalgic and appreciative",
+      "startFrame": 8059,
+      "durationInFrames": 451,
+      "narration": "Kamu berjalan pulang dengan saku celana yang tetap ringan, namun jiwamu terasa merdeka tanpa beban. Kalau kamu di posisi itu, apa yang akan kamu pilih? Tulis alasanmu di komentar.",
+      "heading": "Pulang dengan Jiwa yang Merdeka",
+      "mood": "uplifting",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "pan",
         "direction": 1,
-        "intensity": 0.045
+        "intensity": 0.03
       },
       "audioCues": [
         {
-          "sound": "birds",
-          "action": "kicau burung sore hari di pepohonan depan rumah",
+          "sound": "footsteps",
+          "action": "Langkah kaki tenang berjalan pulang di jalan kampung saat senja",
           "timing": "start",
           "intensity": "low"
         },
         {
-          "sound": "wind-whistle",
-          "action": "desau angin sore menggerakkan dedaunan di samping mobil tua",
-          "timing": "end",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-32",
-      "fileName": "beat-032.jpg",
-      "startFrame": 8720,
-      "durationInFrames": 369,
-      "narration": "Kamu akhirnya menyadari satu hal berharga. Mobil pada hakikatnya hanyalah alat berpindah dari satu tempat ke tempat lain, bukan takaran harga diri seorang manusia.",
-      "heading": "INT. RUMAH - NIGHT",
-      "mood": "Enlightening and peaceful",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.055
-      },
-      "audioCues": [
-        {
-          "sound": "room-tone",
-          "action": "keheningan malam yang menenangkan di dalam rumah",
+          "sound": "birds",
+          "action": "Suara burung pulang ke sarang menjelang malam",
           "timing": "middle",
           "intensity": "low"
-        },
-        {
-          "sound": "light-switch",
-          "action": "sakelar lampu kamar dimatikan sebelum tidur dengan damai",
-          "timing": "end",
-          "intensity": "medium"
-        }
-      ]
-    },
-    {
-      "id": "beat-33",
-      "fileName": "beat-033.jpg",
-      "startFrame": 9089,
-      "durationInFrames": 276,
-      "narration": "Kekayaan sejati bukanlah apa yang bisa kamu pamerkan di garasi, melainkan ketenangan pikiran yang kamu rasakan saat memejamkan mata di malam hari.",
-      "heading": "INT. RUMAH - NIGHT",
-      "mood": "Enlightening and peaceful",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": 1,
-        "intensity": 0.045
-      },
-      "audioCues": [
-        {
-          "sound": "room-tone",
-          "action": "keheningan malam yang menenangkan di dalam rumah",
-          "timing": "middle",
-          "intensity": "low"
-        },
-        {
-          "sound": "light-switch",
-          "action": "sakelar lampu kamar dimatikan sebelum tidur dengan damai",
-          "timing": "end",
-          "intensity": "medium"
         }
       ]
     }
@@ -935,228 +745,213 @@ export const generatedLongStory = {
   "captions": [
     {
       "start": 0,
-      "end": 7.92,
-      "text": "Bayangkan saat kumpul keluarga besar tiba, kamu harus memarkir mobil bekasmu di ujung gang yang agak becek."
+      "end": 8.88,
+      "text": "Pernahkah kamu memegang selembar uang pecahan seratus ribu rupiah dan merasakan betapa berartinya nominal itu untuk mengisi perut keluargamu hari ini?"
     },
     {
-      "start": 8.37,
-      "end": 17.17,
-      "text": "Mobil berusia sepuluh tahun seharga delapan puluh juta rupiah itu tampak kusam di samping mobil baru iparmu yang berkilau seharga tiga ratus lima puluh juta."
+      "start": 9.33,
+      "end": 19.25,
+      "text": "Bayangkan rasanya berdiri di bawah terik matahari, tanganmu bau kaporit dan sabun colek, sementara di dalam saku celana kerjamu hanya tersisa uang pas-pasan untuk ongkos angkot pulang."
     },
     {
-      "start": 17.62,
-      "end": 26.26,
-      "text": "Knalpot mobilmu sempat mengeluarkan sedikit asap tipis saat menanjak, dan kamu bisa mendengar beberapa kerabat berbisik sambil tersenyum kecil."
+      "start": 19.7,
+      "end": 22.096,
+      "text": "Hari ini, cucian motor sepi."
     },
     {
-      "start": 26.71,
-      "end": 32.465,
-      "text": "Di ruang tamu, semua orang berebut mencoba duduk di jok kulit mobil baru iparmu."
+      "start": 22.096,
+      "end": 27.06,
+      "text": "Sejak pagi, baru tiga motor yang mampir ke tempat kerjamu."
     },
     {
-      "start": 32.465,
-      "end": 38.94,
-      "text": "Mereka memuji wangi mobil baru, fitur layar sentuh canggih, dan panoramic roof yang megah."
+      "start": 27.51,
+      "end": 34.71,
+      "text": "Upah harianmu belum tentu cukup untuk membeli beras dua liter dan lauk sederhana di warung sebelah."
     },
     {
-      "start": 39.39,
-      "end": 48.51,
-      "text": "Sementara kamu, duduk tenang di sudut ruangan, hanya tersenyum tipis saat seorang paman bertanya mengapa kamu tidak mengambil cicilan mobil baru saja seperti iparmu."
+      "start": 35.16,
+      "end": 43.16,
+      "text": "Di tengah lelah yang mendera, kamu melangkah ke warung kelontong kecil di ujung jalan untuk membeli secangkir kopi sachet dan sebungkus mie instan."
     },
     {
-      "start": 48.96,
-      "end": 54.283,
-      "text": "Mereka tidak tahu pertarungan batin yang kamu lalui setahun lalu."
+      "start": 43.61,
+      "end": 51.641,
+      "text": "Pemilik warung, seorang lelaki paruh baya dengan kopiah luntur, menghitung belanjaanmu dengan tangan gemetar."
     },
     {
-      "start": 54.283,
-      "end": 59.933,
-      "text": "Gajimu saat itu sebenarnya cukup untuk membayar uang muka mobil baru."
+      "start": 51.641,
+      "end": 55.84,
+      "text": "Kamu menyerahkan selembar uang pecahan lima puluh ribuan."
     },
     {
-      "start": 59.933,
-      "end": 61.98,
-      "text": "Tapi kamu tahu risikonya."
+      "start": 56.29,
+      "end": 63.73,
+      "text": "Lelaki itu membuka laci kayu yang berderit, lalu memberikan uang kembalian kepadamu beserta bungkus mie instan."
     },
     {
-      "start": 62.43,
-      "end": 71.71,
-      "text": "Jika kamu memaksakan diri mengambil mobil tiga ratus lima puluh juta, kamu harus mengikat lehermu dengan cicilan hampir tujuh juta per bulan selama lima tahun penuh."
+      "start": 64.18,
+      "end": 71.46,
+      "text": "Tanpa menghitungnya, kamu memasukkan uang itu begitu saja ke dalam saku celana lalu berjalan kembali ke pangkalan cucian motor."
     },
     {
-      "start": 72.16,
-      "end": 78.96,
-      "text": "Demi menyelamatkan tabungan keluarga dan masa depan anak yang baru lahir, kamu memilih menelan gengsi."
+      "start": 71.91,
+      "end": 77.872,
+      "text": "Sesampainya di bangku kayu usang, kamu mengeluarkan uang kembalian tadi untuk merapikannya."
     },
     {
-      "start": 79.41,
-      "end": 85.33,
-      "text": "Uang delapan puluh juta tabungan dingin kamu belikan mobil bekas sederhana secara tunai."
+      "start": 77.872,
+      "end": 80.23,
+      "text": "Jantungmu langsung berdegup kencang."
     },
     {
-      "start": 85.78,
-      "end": 93.14,
-      "text": "Sisa uangmu tetap aman di rekening sebagai dana darurat, tanpa utang sepeser pun yang membebani pundakmu setiap akhir bulan."
+      "start": 80.68,
+      "end": 87.457,
+      "text": "Di telapak tanganmu, ada tiga lembar uang seratus ribuan dan beberapa lembar uang sepuluhan."
     },
     {
-      "start": 93.59,
-      "end": 100.15,
-      "text": "Tentu saja, tahun pertama memelihara mobil tua bukan tanpa drama."
+      "start": 87.457,
+      "end": 91.95,
+      "text": "Jelas sekali, pemilik warung salah menghitung uang kembalian."
     },
     {
-      "start": 100.6,
-      "end": 112.92,
-      "text": "Di bulan kelima, kompresor AC mobilmu mendadak mati di tengah terik matahari Jakarta, disusul bunyi berdecit dari kaki-kaki roda."
+      "start": 92.4,
+      "end": 97.753,
+      "text": "Seharusnya kamu hanya menerima kembalian belasan ribu rupiah, bukan ratusan ribu."
     },
     {
-      "start": 113.37,
-      "end": 119.61,
-      "text": "Kamu harus merogoh kocek tujuh juta rupiah sekaligus untuk perbaikan besar di bengkel langganan."
+      "start": 97.753,
+      "end": 102.71,
+      "text": "Uang di tanganmu ini lebih banyak seratus ribu rupiah dari yang seharusnya."
     },
     {
-      "start": 120.06,
-      "end": 128.213,
-      "text": "Rasa minder dan penyesalan sempat menyelinap ke pikiranmu saat tanganmu kotor memeriksa oli di garasi."
+      "start": 103.16,
+      "end": 112.44,
+      "text": "Nominal yang bagi pemilik warung mungkin hasil kerja setengah hari, tapi bagimu itu adalah rezeki nomplok yang bisa menutup semua utang warung beras minggu ini."
     },
     {
-      "start": 128.213,
-      "end": 131.97,
-      "text": "Kamu sempat berpikir, apakah keputusanmu salah?"
+      "start": 112.89,
+      "end": 119.92,
+      "text": "Suara bensin motor dan deru kendaraan di jalan raya mendadak terasa senyap di telingamu."
     },
     {
-      "start": 132.42,
-      "end": 140.263,
-      "text": "Namun begitu melihat rekening tabungan yang masih utuh dan tidak ada surat tagihan di meja kerja, napasmu kembali lega."
+      "start": 119.92,
+      "end": 123.116,
+      "text": "Pikiranmu langsung terbelah menjadi dua."
     },
     {
-      "start": 140.263,
-      "end": 143.69,
-      "text": "Biaya servis itu selesai hari itu juga, tanpa bunga."
+      "start": 123.116,
+      "end": 127.03,
+      "text": "Di sisi kiri, bisikan kecil menggoda 'Ambil saja."
     },
     {
-      "start": 144.14,
-      "end": 151.5,
-      "text": "Sementara itu, di balik senyum bangga iparmu, badai tak terlihat mulai menggerogoti rumah tangganya."
+      "start": 127.48,
+      "end": 132.6,
+      "text": "Dia tidak sengaja, dan warungnya juga kelihatan cukup ramai."
     },
     {
-      "start": 151.95,
-      "end": 158.99,
-      "text": "Cicilan tujuh juta rupiah per bulan ternyata memakan hampir separuh dari penghasilan bersihnya."
+      "start": 133.05,
+      "end": 148.32,
+      "text": "Anggap saja ini rezeki anak soleh yang sedang kesulitan.' Perutmu yang terasa perih sejak pagi seolah mendukung bisikan itu, membayangkan sebungkus nasi padang hangat yang bisa langsung kamu santap bersama anak skripsianmu di rumah."
     },
     {
-      "start": 159.44,
-      "end": 168.32,
-      "text": "Setiap tanggal dua puluh lima, wajahnya terlihat tegang menatap layar ponsel, menghitung sisa saldo untuk kebutuhan dapur dan popok anak."
+      "start": 148.77,
+      "end": 152.13,
+      "text": "Namun, di sisi kanan, hatimu yang lain bergeming."
     },
     {
-      "start": 168.77,
-      "end": 175.97,
-      "text": "Iparmu mulai menolak ajakan makan bersama keluarga dengan alasan lelah bekerja lembur."
+      "start": 152.58,
+      "end": 161.86,
+      "text": "Kamu teringat wajah renta pemilik warung tadi, cucu-cucunya yang masih kecil, dan bagaimana ia mencari nafkah dengan jujur setiap hari di bawah terik matahari."
     },
     {
-      "start": 176.42,
-      "end": 183.94,
-      "text": "Dia juga selalu panik berlebihan setiap kali melihat goresan kecil di pintu mobil barunya saat parkir di tempat umum."
+      "start": 162.31,
+      "end": 168.79,
+      "text": "Kamu tahu persis, uang seratus ribu itu mungkin adalah keuntungan bersih warungnya selama dua hari penuh."
     },
     {
-      "start": 184.39,
-      "end": 191.83,
-      "text": "Mobil yang awalnya dibeli untuk menunjukkan kesuksesan, perlahan berubah menjadi jeratan yang merampas waktu tidurnya."
+      "start": 169.24,
+      "end": 176.84,
+      "text": "Jika ia menutup toko nanti sore dan mendapati uangnya kurang, lelaki tua itu pasti akan kebingungan menutupi nomboknya."
     },
     {
-      "start": 192.28,
-      "end": 197.08,
-      "text": "Memasuki tahun ketiga, ujian sesungguhnya datang tanpa peringatan."
+      "start": 177.29,
+      "end": 181.343,
+      "text": "Kamu menatap uang di tanganmu, meremas kertasnya pelan pelan."
     },
     {
-      "start": 197.08,
-      "end": 202.68,
-      "text": "Efisiensi besar-besaran melanda industri tempat kalian berdua mencari nafkah."
+      "start": 181.343,
+      "end": 185.13,
+      "text": "Keringat dingin bercampur sabun cuci mengalir di pelipis."
     },
     {
-      "start": 203.13,
-      "end": 211.21,
-      "text": "Restrukturisasi kantor membuat tunjangan dipangkas dan ancaman pemutusan hubungan kerja membayangi setiap obrolan di meja makan."
+      "start": 185.58,
+      "end": 193.58,
+      "text": "Dalam tradisi yang diajarkan orang tuamu dulu, sekecil apapun harta yang bukan hak kita tidak akan pernah membawa berkah."
     },
     {
-      "start": 211.66,
-      "end": 215.566,
-      "text": "Gajimu ikut terpotong tiga puluh persen karena pengurangan jam kerja."
+      "start": 194.03,
+      "end": 199.63,
+      "text": "Tapi di sisi lain, kebutuhan dapurmu mendesak untuk segera dipenuhi hari ini juga."
     },
     {
-      "start": 215.566,
-      "end": 219.02,
-      "text": "Tapi malam itu, kamu dan pasanganmu tetap bisa tidur nyenyak."
+      "start": 200.08,
+      "end": 207.44,
+      "text": "Kamu berdiri dari bangku kayu, melangkah mondar-mandir di samping tumpukan selang air yang melingkar."
     },
     {
-      "start": 219.47,
-      "end": 228.99,
-      "text": "Mobil tuamu sudah lunas, biaya hidupmu fleksibel, dan dana darurat yang kamu jaga selama tiga tahun siap menopang keluarga kalian hingga berbulan-bulan ke depan."
+      "start": 207.89,
+      "end": 214.77,
+      "text": "Bayangan anak dan istrimu di rumah berkelebat silih berganti dengan rasa bersalah yang mulai menghimpit dada."
     },
     {
-      "start": 229.44,
-      "end": 232.525,
-      "text": "Kondisi berbanding terbalik terjadi pada iparmu."
+      "start": 215.22,
+      "end": 226.1,
+      "text": "Di dalam dada, nuranimu terus berteriak bahwa integritas seorang mukmin diuji bukan saat ia hidup berkecukupan, melainkan saat ia berada di titik terlemah dalam hidupnya."
     },
     {
-      "start": 232.525,
-      "end": 237.28,
-      "text": "Divisinya dibubarkan, dan dia kehilangan pekerjaan utamanya dalam semalam."
+      "start": 226.55,
+      "end": 232.87,
+      "text": "Kamu menarik napas dalam dalam, merasakan udara berdebu jalanan masuk memenuhi rongga dada."
     },
     {
-      "start": 237.73,
-      "end": 243.449,
-      "text": "Tanpa dana darurat yang memadai, cicilan mobil bulan berikutnya langsung menunggak."
+      "start": 233.32,
+      "end": 240.44,
+      "text": "Keputusan harus diambil sekarang sebelum langkahmu semakin berat menanggung beban rasa bersalah."
     },
     {
-      "start": 243.449,
-      "end": 249.72,
-      "text": "Notifikasi denda dan dering telepon dari pihak penagih mulai meneror ponselnya setiap pagi."
+      "start": 240.89,
+      "end": 249.37,
+      "text": "Kamu memilih untuk meletakkan kembali mie instan itu, lalu bergegas melangkah kembali ke warung kelontong tadi dengan langkah pasti."
     },
     {
-      "start": 250.17,
-      "end": 256.09,
-      "text": "Sore itu, iparmu datang ke rumahmu dengan langkah gontai dan mata sembab."
+      "start": 249.82,
+      "end": 258.22,
+      "text": "Sesampainya di depan warung, lelaki paruh baya itu mendongak, menatapmu dengan pandangan bingung saat kamu mengulurkan kembali kelebihan uang tersebut."
     },
     {
-      "start": 256.54,
-      "end": 265.98,
-      "text": "Dia berniat menjual mobil barunya, namun harga pasaran mobil itu sudah anjlok drastis, menyisakan sisa utang pokok yang bahkan lebih besar dari harga jualnya."
+      "start": 258.67,
+      "end": 268.19,
+      "text": "Senyum tulus terbit di wajah keriputnya, mengucapkan terima kasih dengan suara bergetar yang membuat dadamu justru terasa jauh lebih ringan ketimbang memegang uang panas tadi."
     },
     {
-      "start": 266.43,
-      "end": 272.111,
-      "text": "Rasa bangga yang dulu berkilau kini berganti menjadi permohonan bantuan."
+      "start": 268.64,
+      "end": 277.041,
+      "text": "Kamu berjalan pulang dengan saku celana yang tetap ringan, namun jiwamu terasa merdeka tanpa beban."
     },
     {
-      "start": 272.111,
-      "end": 278.58,
-      "text": "Dari jendela teras, kamu menatap mobil tuamu yang terparkir tenang di depan pagar."
+      "start": 277.041,
+      "end": 281.369,
+      "text": "Kalau kamu di posisi itu, apa yang akan kamu pilih?"
     },
     {
-      "start": 279.03,
-      "end": 290.23,
-      "text": "Catnya mungkin sudah memudar dan modelnya tertinggal zaman, namun mesinnya selalu setia mengantar anakmu ke dokter dan keluargamu ke tempat tujuan tanpa pernah menuntut air mata."
-    },
-    {
-      "start": 290.68,
-      "end": 293.747,
-      "text": "Kamu akhirnya menyadari satu hal berharga."
-    },
-    {
-      "start": 293.747,
-      "end": 302.51,
-      "text": "Mobil pada hakikatnya hanyalah alat berpindah dari satu tempat ke tempat lain, bukan takaran harga diri seorang manusia."
-    },
-    {
-      "start": 302.96,
-      "end": 312.16,
-      "text": "Kekayaan sejati bukanlah apa yang bisa kamu pamerkan di garasi, melainkan ketenangan pikiran yang kamu rasakan saat memejamkan mata di malam hari."
+      "start": 281.369,
+      "end": 283.66,
+      "text": "Tulis alasanmu di komentar."
     }
   ],
-  "sfxPrefix": "long-video-rc/long-rc-48486159496-1/audio/sfx",
+  "sfxPrefix": "long-video/long-3n04-48520373660-1/audio/sfx",
   "musicBed": {
-    "asset": "long-video-rc/long-rc-48486159496-1/audio/music-bed.wav",
+    "asset": "long-video/long-3n04-48520373660-1/audio/music-bed.wav",
     "volume": 0.19,
     "style": "emotional-piano-pad"
   },
@@ -1164,347 +959,213 @@ export const generatedLongStory = {
     {
       "asset": "engine.wav",
       "startFrame": 6,
+      "volume": 0.07
+    },
+    {
+      "asset": "water.wav",
+      "startFrame": 140,
       "volume": 0.13
     },
     {
       "asset": "engine.wav",
-      "startFrame": 257,
-      "volume": 0.13
-    },
-    {
-      "asset": "engine.wav",
-      "startFrame": 535,
-      "volume": 0.13
-    },
-    {
-      "asset": "door-close.wav",
-      "startFrame": 807,
-      "volume": 0.13
-    },
-    {
-      "asset": "laughter.wav",
-      "startFrame": 992,
+      "startFrame": 286,
       "volume": 0.07
     },
     {
-      "asset": "door-close.wav",
-      "startFrame": 1188,
+      "asset": "water.wav",
+      "startFrame": 436,
       "volume": 0.13
     },
     {
-      "asset": "laughter.wav",
-      "startFrame": 1326,
+      "asset": "footsteps.wav",
+      "startFrame": 597,
       "volume": 0.07
     },
     {
-      "asset": "clock.wav",
-      "startFrame": 1475,
-      "volume": 0.13
-    },
-    {
-      "asset": "breathing.wav",
-      "startFrame": 1858,
+      "asset": "footsteps.wav",
+      "startFrame": 831,
       "volume": 0.07
     },
     {
-      "asset": "clock.wav",
-      "startFrame": 1879,
-      "volume": 0.13
-    },
-    {
-      "asset": "breathing.wav",
-      "startFrame": 2150,
+      "asset": "footsteps.wav",
+      "startFrame": 1061,
       "volume": 0.07
     },
     {
-      "asset": "keys.wav",
-      "startFrame": 2274,
-      "volume": 0.13
-    },
-    {
-      "asset": "paper-rustle.wav",
-      "startFrame": 2367,
+      "asset": "creak.wav",
+      "startFrame": 1314,
       "volume": 0.07
-    },
-    {
-      "asset": "keys.wav",
-      "startFrame": 2478,
-      "volume": 0.13
-    },
-    {
-      "asset": "paper-rustle.wav",
-      "startFrame": 2558,
-      "volume": 0.07
-    },
-    {
-      "asset": "keys.wav",
-      "startFrame": 2691,
-      "volume": 0.13
-    },
-    {
-      "asset": "paper-rustle.wav",
-      "startFrame": 2793,
-      "volume": 0.07
-    },
-    {
-      "asset": "impact.wav",
-      "startFrame": 2814,
-      "volume": 0.13
-    },
-    {
-      "asset": "engine.wav",
-      "startFrame": 2913,
-      "volume": 0.22
-    },
-    {
-      "asset": "impact.wav",
-      "startFrame": 3024,
-      "volume": 0.13
-    },
-    {
-      "asset": "engine.wav",
-      "startFrame": 3210,
-      "volume": 0.22
-    },
-    {
-      "asset": "impact.wav",
-      "startFrame": 3407,
-      "volume": 0.13
-    },
-    {
-      "asset": "engine.wav",
-      "startFrame": 3502,
-      "volume": 0.22
     },
     {
       "asset": "cloth-rustle.wav",
-      "startFrame": 3608,
+      "startFrame": 1674,
       "volume": 0.07
     },
     {
-      "asset": "breathing.wav",
-      "startFrame": 3958,
-      "volume": 0.13
+      "asset": "creak.wav",
+      "startFrame": 1695,
+      "volume": 0.07
     },
     {
       "asset": "cloth-rustle.wav",
-      "startFrame": 3979,
+      "startFrame": 1910,
       "volume": 0.07
     },
     {
-      "asset": "breathing.wav",
-      "startFrame": 4309,
+      "asset": "creak.wav",
+      "startFrame": 1931,
+      "volume": 0.07
+    },
+    {
+      "asset": "footsteps.wav",
+      "startFrame": 2041,
+      "volume": 0.09
+    },
+    {
+      "asset": "cloth-rustle.wav",
+      "startFrame": 2142,
+      "volume": 0.07
+    },
+    {
+      "asset": "paper-rustle.wav",
+      "startFrame": 2289,
       "volume": 0.13
     },
     {
-      "asset": "notification.wav",
-      "startFrame": 4442,
-      "volume": 0.22
+      "asset": "heartbeat.wav",
+      "startFrame": 2405,
+      "volume": 0.13
     },
     {
-      "asset": "notification.wav",
-      "startFrame": 4671,
-      "volume": 0.22
+      "asset": "paper-rustle.wav",
+      "startFrame": 2596,
+      "volume": 0.13
     },
     {
-      "asset": "notification.wav",
-      "startFrame": 4923,
-      "volume": 0.22
+      "asset": "heartbeat.wav",
+      "startFrame": 2757,
+      "volume": 0.13
     },
     {
       "asset": "car-pass.wav",
-      "startFrame": 5178,
-      "volume": 0.13
-    },
-    {
-      "asset": "footsteps-gravel.wav",
-      "startFrame": 5278,
+      "startFrame": 2778,
       "volume": 0.07
     },
     {
       "asset": "car-pass.wav",
-      "startFrame": 5413,
-      "volume": 0.13
-    },
-    {
-      "asset": "footsteps-gravel.wav",
-      "startFrame": 5517,
+      "startFrame": 3101,
       "volume": 0.07
     },
     {
       "asset": "car-pass.wav",
-      "startFrame": 5650,
-      "volume": 0.13
-    },
-    {
-      "asset": "footsteps-gravel.wav",
-      "startFrame": 5753,
+      "startFrame": 3393,
       "volume": 0.07
     },
     {
-      "asset": "typing.wav",
-      "startFrame": 5774,
+      "asset": "paper-rustle.wav",
+      "startFrame": 5443,
       "volume": 0.13
     },
     {
-      "asset": "typing.wav",
-      "startFrame": 6100,
+      "asset": "paper-rustle.wav",
+      "startFrame": 5694,
+      "volume": 0.13
+    },
+    {
+      "asset": "paper-rustle.wav",
+      "startFrame": 5912,
+      "volume": 0.13
+    },
+    {
+      "asset": "footsteps.wav",
+      "startFrame": 6008,
+      "volume": 0.13
+    },
+    {
+      "asset": "footsteps.wav",
+      "startFrame": 6243,
+      "volume": 0.13
+    },
+    {
+      "asset": "footsteps.wav",
+      "startFrame": 6463,
       "volume": 0.13
     },
     {
       "asset": "breathing.wav",
-      "startFrame": 6467,
+      "startFrame": 6802,
       "volume": 0.07
+    },
+    {
+      "asset": "footsteps.wav",
+      "startFrame": 6985,
+      "volume": 0.13
     },
     {
       "asset": "breathing.wav",
-      "startFrame": 6734,
+      "startFrame": 7006,
       "volume": 0.07
     },
     {
-      "asset": "phone-ringtone.wav",
-      "startFrame": 6889,
-      "volume": 0.22
-    },
-    {
-      "asset": "phone-vibration.wav",
-      "startFrame": 7117,
+      "asset": "footsteps.wav",
+      "startFrame": 7212,
       "volume": 0.13
     },
     {
-      "asset": "phone-ringtone.wav",
-      "startFrame": 7138,
-      "volume": 0.22
+      "asset": "breathing.wav",
+      "startFrame": 7233,
+      "volume": 0.07
     },
     {
-      "asset": "phone-vibration.wav",
-      "startFrame": 7490,
-      "volume": 0.13
-    },
-    {
-      "asset": "knock.wav",
-      "startFrame": 7511,
+      "asset": "footsteps.wav",
+      "startFrame": 7480,
       "volume": 0.13
     },
     {
       "asset": "creak.wav",
-      "startFrame": 7601,
-      "volume": 0.13
-    },
-    {
-      "asset": "knock.wav",
-      "startFrame": 7702,
-      "volume": 0.13
+      "startFrame": 7501,
+      "volume": 0.07
     },
     {
       "asset": "creak.wav",
-      "startFrame": 7845,
-      "volume": 0.13
-    },
-    {
-      "asset": "wind-whistle.wav",
-      "startFrame": 8356,
+      "startFrame": 7766,
       "volume": 0.07
     },
     {
-      "asset": "wind-whistle.wav",
-      "startFrame": 8705,
+      "asset": "footsteps.wav",
+      "startFrame": 8065,
       "volume": 0.07
-    },
-    {
-      "asset": "switch.wav",
-      "startFrame": 9074,
-      "volume": 0.13
-    },
-    {
-      "asset": "switch.wav",
-      "startFrame": 9350,
-      "volume": 0.13
     }
   ],
   "soundBeds": [
     {
-      "asset": "crowd.wav",
-      "startFrame": 0,
-      "durationInFrames": 251,
-      "volume": 0.07
-    },
-    {
-      "asset": "crowd.wav",
-      "startFrame": 251,
-      "durationInFrames": 278,
-      "volume": 0.07
-    },
-    {
-      "asset": "crowd.wav",
-      "startFrame": 529,
-      "durationInFrames": 272,
-      "volume": 0.07
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 4324,
-      "durationInFrames": 235,
-      "volume": 0.07
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 4559,
-      "durationInFrames": 224,
-      "volume": 0.07
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 4783,
-      "durationInFrames": 280,
+      "asset": "night-wind.wav",
+      "startFrame": 4463,
+      "durationInFrames": 114,
       "volume": 0.07
     },
     {
       "asset": "night-wind.wav",
-      "startFrame": 5768,
-      "durationInFrames": 326,
+      "startFrame": 4577,
+      "durationInFrames": 292,
       "volume": 0.07
     },
     {
       "asset": "night-wind.wav",
-      "startFrame": 6094,
-      "durationInFrames": 256,
+      "startFrame": 4869,
+      "durationInFrames": 208,
       "volume": 0.07
     },
     {
-      "asset": "room-tone.wav",
-      "startFrame": 6350,
-      "durationInFrames": 234,
-      "volume": 0.07
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 6584,
-      "durationInFrames": 299,
+      "asset": "night-wind.wav",
+      "startFrame": 5077,
+      "durationInFrames": 242,
       "volume": 0.07
     },
     {
       "asset": "birds.wav",
-      "startFrame": 7993,
-      "durationInFrames": 378,
-      "volume": 0.07
-    },
-    {
-      "asset": "birds.wav",
-      "startFrame": 8371,
-      "durationInFrames": 349,
-      "volume": 0.07
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 8720,
-      "durationInFrames": 369,
-      "volume": 0.07
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 9089,
-      "durationInFrames": 276,
+      "startFrame": 8059,
+      "durationInFrames": 451,
       "volume": 0.07
     }
   ]

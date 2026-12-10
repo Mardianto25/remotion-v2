@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "productionHistoryChecked": true,
-  "productionHistoryCount": 26,
+  "productionHistoryCount": 29,
   "productionHistory": [
     {
       "title": "Rahasia Uang Rp 5.000 Terakhir yang Menyelamatkan Seorang Penjual Kerupuk",
@@ -14,6 +14,13 @@
       "title": "Rahasia Mendoakan Orang yang Membencimu di Sepertiga Malam",
       "premise": "Kisah kontemplatif tentang seorang pekerja yang dizalimi rekan kerjanya, namun memilih tidak membalas dendam melainkan mendoakan kebaikan bagi perusak nama baiknya di dalam sujud malam.",
       "uniqueAngle": "Mendoakan musuh bukan dibuat untuk menyucikan lawan, melainkan cara tercepat menyembuhkan racun kebencian di dalam hati kita sendiri agar tidak ikut membusuk.",
+      "genre": "islamic",
+      "source": "strategy-lab"
+    },
+    {
+      "title": "Sebelum Suara di Telepon Itu Hilang Selamanya: Renungan untuk Anak yang Terlalu Sibuk",
+      "premise": "Kisah refleksi tentang seorang anak rantau yang selalu menunda panggilan telepon orang tuanya dengan alasan rapat dan lembur, hingga tersadar bahwa setiap detik yang ia habiskan untuk mengejar dunia, ada orang tua di kampung yang rambutnya kian memutih dan langkahnya kian tertatih.",
+      "uniqueAngle": "Menyoroti 'rasa bersalah modern' pada generasi pekerja yang merasa telah cukup berbakti hanya dengan mengirimkan uang bulanan, padahal orang tua hanya merindukan kehadiran dan percakapan tulus.",
       "genre": "islamic",
       "source": "strategy-lab"
     },
@@ -41,6 +48,20 @@
     {
       "title": "Saat Hati Hancur Disakiti, Coba Bisikkan Nama Ini di Sepertiga Malam",
       "premise": "Terbangun di sepertiga malam dengan ingatan akan orang yang menyakitimu tentu membuat dada terasa sesak. Namun, mendoakan orang yang membencimu di sepertiga malam menyimpan rahasia spiritual luar biasa yang sanggup menyembuhkan rasa sakit tersebut. Video perenungan ini mengulas perjuangan batin antara membalas dendam atau memaafkan, keutamaan doa diam-diam yang didoakan balik oleh malaikat, hingga bagaimana ketenangan sejati diraih saat kita menyerahkan keadilan sepenuhnya kepada Allah SWT. Disclaimer: Video ini berisi perenungan spiritual dan ajaran kebaikan dalam Islam. Tidak menggantikan konsultasi psikologis medis atau hukum profesional. Jika video ini menyentuh hatimu, mari bagikan cerita atau pengalamanmu di kolom komentar dan dukung channel ini dengan subscribe. Video ini berisi perenungan spiritual dan ajaran kebaikan dalam Islam. Tidak menggantikan konsultasi psikologis medis atau hukum profesional. Ikuti 3n04 untuk cerita dan konten menarik lainnya. #SepertigaMalam #RenunganIslam #DoaTahajjud #PenyembuhHati",
+      "uniqueAngle": "",
+      "genre": "",
+      "source": "long-video-metadata"
+    },
+    {
+      "title": "POV: Sebelum Suara di Telepon Itu Hilang Selamanya",
+      "premise": "Sebuah renungan mendalam tentang hubungan anak dan orang tua di tengah kesibukan kerja modern. Mengapa kita begitu mudah mengabaikan panggilan ibu demi pekerjaan, dan apa yang sebenarnya hilang saat kita menundanya?",
+      "uniqueAngle": "Kesuksesan dan harta benda yang kita kejar tidak akan pernah bisa membeli kembali satu detik pun waktu percakapan dengan orang tua setelah pintu kubur tertutup rapat.",
+      "genre": "islamic",
+      "source": "long-video-story"
+    },
+    {
+      "title": "Sebelum Panggilan Ibu Berubah Jadi Nada Sambung Kosong Selamanya",
+      "premise": "Berapa kali kita menolak telepon Ibu demi pekerjaan kantor, lalu berjanji akan menelepon balik namun lupa hingga malam tiba? Renungan berbakti kepada orang tua (birrul walidain) ini mengajak kita menatap kembali prioritas hidup sebelum terlambat. Di tengah kesibukan mengejar karier dan materi, kita kerap lupa bahwa dunia orang tua kita justru perlahan menyusut dalam kesepian. Melalui refleksi mendalam ini, mari sadari berharganya setiap detik suara dan doa tulus orang tua selagi mereka masih ada di ujung sambungan telepon. Disclaimer: Video ini merupakan narasi reflektif dan dramatisasi situasi sehari-hari yang berlandaskan nilai-nilai akhlak serta birrul walidain dalam Islam. Karakter dan visualisasi hanyalah ilustrasi untuk perenungan moral bersama. Jika video ini menyentuh hatimu, dukung channel 3n04 dengan klik subscribe dan bagikan ke orang-orang terkasih. Kisah ini adalah refleksi dan dramatization situasi sehari-hari yang berakar pada nilai-nilai birrul walidain dalam Islam. Nama dan visualisasi karakter merupakan representasi ilustratif untuk tujuan perenungan moral. Ikuti 3n04 untuk cerita dan konten menarik lainnya. #BirrulWalidain #RenunganIslam #DoaIbu #Keluarga",
       "uniqueAngle": "",
       "genre": "",
       "source": "long-video-metadata"
@@ -186,24 +207,27 @@
       "source": "long-video-metadata"
     }
   ],
-  "status": "scheduled_verified",
+  "status": "production_failed",
   "approvalRequired": false,
-  "niche": "renungan Islam dan motivasi",
+  "niche": "renungan Islam dan motivasi Indonesia",
   "days": 30,
   "queries": [
     "renungan Islam",
     "motivasi Islami",
     "kisah inspiratif Islam",
-    "ceramah singkat Islam",
-    "quotes Islami"
+    "masalah kehidupan dalam Islam",
+    "ujian hidup dan kesabaran",
+    "hijrah dan taubat",
+    "keluarga Islami",
+    "utang dan rezeki"
   ],
   "dateKey": "20261210",
-  "generatedAt": "2026-12-10T04:14:01.463Z",
+  "generatedAt": "2026-12-10T10:02:07.651Z",
   "source": {
     "platform": "YouTube Data API v3",
     "region": "ID",
-    "publishedAfter": "2026-11-10T04:14:01.463Z",
-    "collectedVideos": 240,
+    "publishedAfter": "2026-11-10T10:02:07.651Z",
+    "collectedVideos": 364,
     "analyzedTopVideos": 40
   },
   "sourceVideos": [
@@ -213,11 +237,11 @@
       "channelTitle": "MOTIVASI KEHIDUPAN",
       "publishedAt": "2026-12-09T05:00:39Z",
       "duration": "PT5S",
-      "views": 2824706,
-      "likes": 3943,
-      "comments": 509,
-      "viewsPerDay": 2824706,
-      "engagementRate": 0.16,
+      "views": 3148412,
+      "likes": 4280,
+      "comments": 556,
+      "viewsPerDay": 2603372,
+      "engagementRate": 0.15,
       "url": "https://www.youtube.com/watch?v=FP_GEu_01gU",
       "matchedQuery": "motivasi Islami"
     },
@@ -227,10 +251,10 @@
       "channelTitle": "Rizkia News",
       "publishedAt": "2026-12-09T11:14:01Z",
       "duration": "PT7S",
-      "views": 936531,
-      "likes": 572,
-      "comments": 4,
-      "viewsPerDay": 936531,
+      "views": 956398,
+      "likes": 582,
+      "comments": 7,
+      "viewsPerDay": 956398,
       "engagementRate": 0.06,
       "url": "https://www.youtube.com/watch?v=kBsnmCgKD1E",
       "matchedQuery": "motivasi Islami"
@@ -241,10 +265,10 @@
       "channelTitle": "MOTIVASI KEHIDUPAN",
       "publishedAt": "2026-12-08T01:00:21Z",
       "duration": "PT5S",
-      "views": 1992668,
-      "likes": 1832,
-      "comments": 375,
-      "viewsPerDay": 933554,
+      "views": 2146033,
+      "likes": 1994,
+      "comments": 391,
+      "viewsPerDay": 903123,
       "engagementRate": 0.11,
       "url": "https://www.youtube.com/watch?v=KCmvvqn5PTA",
       "matchedQuery": "motivasi Islami"
@@ -255,13 +279,27 @@
       "channelTitle": "DRAMA POLITIK",
       "publishedAt": "2026-12-01T09:03:34Z",
       "duration": "PT5S",
-      "views": 6376951,
-      "likes": 17141,
-      "comments": 260,
-      "viewsPerDay": 724742,
+      "views": 6491280,
+      "likes": 17408,
+      "comments": 263,
+      "viewsPerDay": 718009,
       "engagementRate": 0.27,
       "url": "https://www.youtube.com/watch?v=kYDG-tmN-do",
-      "matchedQuery": "quotes Islami"
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "GQADCGBW8SI",
+      "title": "Bangga Indonesia#dakwah #trending #motivasi #shortvideo #fyp #shorts #viralvideo #islam #qoutes",
+      "channelTitle": "MOTIVASI KEHIDUPAN",
+      "publishedAt": "2026-12-09T11:00:07Z",
+      "duration": "PT5S",
+      "views": 684725,
+      "likes": 615,
+      "comments": 273,
+      "viewsPerDay": 684725,
+      "engagementRate": 0.13,
+      "url": "https://www.youtube.com/watch?v=GQADCGBW8SI",
+      "matchedQuery": "motivasi Islami"
     },
     {
       "videoId": "_T3b3m7g72A",
@@ -269,10 +307,10 @@
       "channelTitle": "GOSIP TANAH AIR ",
       "publishedAt": "2026-12-02T05:00:03Z",
       "duration": "PT4S",
-      "views": 5131830,
-      "likes": 3881,
+      "views": 5170970,
+      "likes": 3906,
       "comments": 158,
-      "viewsPerDay": 644052,
+      "viewsPerDay": 629855,
       "engagementRate": 0.08,
       "url": "https://www.youtube.com/watch?v=_T3b3m7g72A",
       "matchedQuery": "motivasi Islami"
@@ -283,10 +321,10 @@
       "channelTitle": "MOTIVASI KEHIDUPAN",
       "publishedAt": "2026-12-07T07:00:05Z",
       "duration": "PT5S",
-      "views": 1664633,
-      "likes": 1302,
-      "comments": 465,
-      "viewsPerDay": 577060,
+      "views": 1758991,
+      "likes": 1402,
+      "comments": 503,
+      "viewsPerDay": 562622,
       "engagementRate": 0.11,
       "url": "https://www.youtube.com/watch?v=dpAmIkkQIUA",
       "matchedQuery": "motivasi Islami"
@@ -297,27 +335,13 @@
       "channelTitle": "MOTIVASI KEHIDUPAN",
       "publishedAt": "2026-12-06T07:00:36Z",
       "duration": "PT5S",
-      "views": 2219086,
-      "likes": 1071,
-      "comments": 138,
-      "viewsPerDay": 571293,
-      "engagementRate": 0.05,
+      "views": 2310418,
+      "likes": 1125,
+      "comments": 147,
+      "viewsPerDay": 559957,
+      "engagementRate": 0.06,
       "url": "https://www.youtube.com/watch?v=o8NuzIx_kD0",
       "matchedQuery": "motivasi Islami"
-    },
-    {
-      "videoId": "U6SxbHXoswQ",
-      "title": "i am Muslim, Alhamdulillah Iran 😱🫀🥹 #motivation​ #eidmubarak​ #allahuakbar​ #mashallahﷺ​  #eid​",
-      "channelTitle": "Game Challenge Hub YT",
-      "publishedAt": "2026-12-02T13:43:03Z",
-      "duration": "PT14S",
-      "views": 3653812,
-      "likes": 82211,
-      "comments": 182,
-      "viewsPerDay": 480459,
-      "engagementRate": 2.25,
-      "url": "https://www.youtube.com/watch?v=U6SxbHXoswQ",
-      "matchedQuery": "quotes Islami"
     },
     {
       "videoId": "mQMcPKK-7zw",
@@ -325,27 +349,13 @@
       "channelTitle": "MOTIVASI KEHIDUPAN",
       "publishedAt": "2026-12-08T09:00:15Z",
       "duration": "PT5S",
-      "views": 815057,
-      "likes": 900,
-      "comments": 482,
-      "viewsPerDay": 452500,
+      "views": 841684,
+      "likes": 942,
+      "comments": 500,
+      "viewsPerDay": 411990,
       "engagementRate": 0.17,
       "url": "https://www.youtube.com/watch?v=mQMcPKK-7zw",
       "matchedQuery": "motivasi Islami"
-    },
-    {
-      "videoId": "6Lw97V7iTCQ",
-      "title": "semoga bermanfaat #dakwah #trending #motivasi #fyp #short #viralvideo #islam #quotes",
-      "channelTitle": "Risma Update33",
-      "publishedAt": "2026-12-09T12:16:06Z",
-      "duration": "PT6S",
-      "views": 437011,
-      "likes": 581,
-      "comments": 65,
-      "viewsPerDay": 437011,
-      "engagementRate": 0.15,
-      "url": "https://www.youtube.com/watch?v=6Lw97V7iTCQ",
-      "matchedQuery": "quotes Islami"
     },
     {
       "videoId": "FHgCUO7Sic8",
@@ -353,26 +363,12 @@
       "channelTitle": "GOSIP TANAH AIR ",
       "publishedAt": "2026-12-01T17:00:27Z",
       "duration": "PT4S",
-      "views": 2657493,
-      "likes": 6266,
+      "views": 2667811,
+      "likes": 6276,
       "comments": 92,
-      "viewsPerDay": 313837,
+      "viewsPerDay": 306311,
       "engagementRate": 0.24,
       "url": "https://www.youtube.com/watch?v=FHgCUO7Sic8",
-      "matchedQuery": "quotes Islami"
-    },
-    {
-      "videoId": "wuMVo_K-Uco",
-      "title": "Semogabermanfaat#dakwah#trending #motivasi#shortvidio#fyp#sh ort#viralvidio#islam#quotes",
-      "channelTitle": "Rizkia News",
-      "publishedAt": "2026-12-06T22:03:32Z",
-      "duration": "PT7S",
-      "views": 896314,
-      "likes": 1491,
-      "comments": 135,
-      "viewsPerDay": 275172,
-      "engagementRate": 0.18,
-      "url": "https://www.youtube.com/watch?v=wuMVo_K-Uco",
       "matchedQuery": "motivasi Islami"
     },
     {
@@ -381,27 +377,27 @@
       "channelTitle": "MOTIVASI KEHIDUPAN",
       "publishedAt": "2026-12-03T05:00:37Z",
       "duration": "PT5S",
-      "views": 1913555,
-      "likes": 1235,
-      "comments": 322,
-      "viewsPerDay": 274634,
+      "views": 1931681,
+      "likes": 1241,
+      "comments": 323,
+      "viewsPerDay": 267940,
       "engagementRate": 0.08,
       "url": "https://www.youtube.com/watch?v=LSvg3oFZXfs",
       "matchedQuery": "motivasi Islami"
     },
     {
-      "videoId": "35bpYKcBWIM",
-      "title": "semoga bermanfaat #dakwah #trending #motivasi #fyp #short #viralvideo #islam #quotes",
-      "channelTitle": "Risma Update33",
-      "publishedAt": "2026-12-04T07:10:22Z",
-      "duration": "PT6S",
-      "views": 1545170,
-      "likes": 2169,
-      "comments": 112,
-      "viewsPerDay": 262894,
-      "engagementRate": 0.15,
-      "url": "https://www.youtube.com/watch?v=35bpYKcBWIM",
-      "matchedQuery": "quotes Islami"
+      "videoId": "wuMVo_K-Uco",
+      "title": "Semogabermanfaat#dakwah#trending #motivasi#shortvidio#fyp#sh ort#viralvidio#islam#quotes",
+      "channelTitle": "Rizkia News",
+      "publishedAt": "2026-12-06T22:03:32Z",
+      "duration": "PT7S",
+      "views": 905636,
+      "likes": 1524,
+      "comments": 138,
+      "viewsPerDay": 258825,
+      "engagementRate": 0.18,
+      "url": "https://www.youtube.com/watch?v=wuMVo_K-Uco",
+      "matchedQuery": "motivasi Islami"
     },
     {
       "videoId": "NHdiw_85ltk",
@@ -409,10 +405,10 @@
       "channelTitle": "apel news",
       "publishedAt": "2026-12-04T01:00:03Z",
       "duration": "PT6S",
-      "views": 1597110,
-      "likes": 1297,
-      "comments": 1164,
-      "viewsPerDay": 260340,
+      "views": 1618124,
+      "likes": 1311,
+      "comments": 1169,
+      "viewsPerDay": 253766,
       "engagementRate": 0.15,
       "url": "https://www.youtube.com/watch?v=NHdiw_85ltk",
       "matchedQuery": "motivasi Islami"
@@ -423,11 +419,11 @@
       "channelTitle": "Balad Kuring",
       "publishedAt": "2026-11-23T02:00:04Z",
       "duration": "PT5S",
-      "views": 4131847,
-      "likes": 14559,
-      "comments": 78,
-      "viewsPerDay": 241727,
-      "engagementRate": 0.35,
+      "views": 4214528,
+      "likes": 14886,
+      "comments": 80,
+      "viewsPerDay": 243126,
+      "engagementRate": 0.36,
       "url": "https://www.youtube.com/watch?v=sy3pUtN1deE",
       "matchedQuery": "renungan Islam"
     },
@@ -437,10 +433,10 @@
       "channelTitle": "Rizkia News",
       "publishedAt": "2026-12-05T08:02:02Z",
       "duration": "PT7S",
-      "views": 1141370,
-      "likes": 1382,
+      "views": 1145474,
+      "likes": 1387,
       "comments": 163,
-      "viewsPerDay": 235739,
+      "viewsPerDay": 225336,
       "engagementRate": 0.14,
       "url": "https://www.youtube.com/watch?v=0WW3yt9NLXE",
       "matchedQuery": "motivasi Islami"
@@ -451,10 +447,10 @@
       "channelTitle": "civeen~ news",
       "publishedAt": "2026-12-06T08:46:01Z",
       "duration": "PT4S",
-      "views": 846352,
-      "likes": 333,
+      "views": 861509,
+      "likes": 341,
       "comments": 26,
-      "viewsPerDay": 222075,
+      "viewsPerDay": 212568,
       "engagementRate": 0.04,
       "url": "https://www.youtube.com/watch?v=veQrdtoV6gk",
       "matchedQuery": "motivasi Islami"
@@ -465,27 +461,41 @@
       "channelTitle": "Balad Kuring",
       "publishedAt": "2026-12-05T12:07:31Z",
       "duration": "PT5S",
-      "views": 940464,
-      "likes": 3464,
-      "comments": 173,
-      "viewsPerDay": 201333,
+      "views": 1030680,
+      "likes": 3871,
+      "comments": 189,
+      "viewsPerDay": 209790,
       "engagementRate": 0.39,
       "url": "https://www.youtube.com/watch?v=UI9iRfu1eYc",
       "matchedQuery": "renungan Islam"
     },
     {
-      "videoId": "89ZP2Xy8pZQ",
-      "title": "#wazifa#trending#islamic#shorts#quotes#islamicprayer#love#whatsappstatus#today#islam",
-      "channelTitle": "Creative Furqaan",
-      "publishedAt": "2026-12-06T08:35:18Z",
-      "duration": "PT6S",
-      "views": 703049,
-      "likes": 2044,
-      "comments": 3,
-      "viewsPerDay": 184114,
-      "engagementRate": 0.29,
-      "url": "https://www.youtube.com/watch?v=89ZP2Xy8pZQ",
-      "matchedQuery": "quotes Islami"
+      "videoId": "gKLHQ4AbRvI",
+      "title": "Warung Kecil Tempat Nenek Mencari Rezeki, Disiram Comberan",
+      "channelTitle": "Cahaya Lunas",
+      "publishedAt": "2026-11-21T04:30:07Z",
+      "duration": "PT1M37S",
+      "views": 4025387,
+      "likes": 51970,
+      "comments": 204,
+      "viewsPerDay": 209322,
+      "engagementRate": 1.3,
+      "url": "https://www.youtube.com/watch?v=gKLHQ4AbRvI",
+      "matchedQuery": "utang dan rezeki"
+    },
+    {
+      "videoId": "ng-2NzoxHZo",
+      "title": "Bangga Indonesia#dakwah #trending #motivasi #shortvideo #fyp #shorts #viralvideo #islam #qoutes",
+      "channelTitle": "MOTIVASI KEHIDUPAN",
+      "publishedAt": "2026-12-07T03:00:30Z",
+      "duration": "PT5S",
+      "views": 647331,
+      "likes": 335,
+      "comments": 140,
+      "viewsPerDay": 196590,
+      "engagementRate": 0.07,
+      "url": "https://www.youtube.com/watch?v=ng-2NzoxHZo",
+      "matchedQuery": "motivasi Islami"
     },
     {
       "videoId": "r0L_RRATvcw",
@@ -493,68 +503,54 @@
       "channelTitle": "UlasanTerkini",
       "publishedAt": "2026-12-05T02:00:30Z",
       "duration": "PT6S",
-      "views": 928439,
-      "likes": 1307,
-      "comments": 129,
-      "viewsPerDay": 182307,
-      "engagementRate": 0.15,
+      "views": 975370,
+      "likes": 1395,
+      "comments": 137,
+      "viewsPerDay": 182843,
+      "engagementRate": 0.16,
       "url": "https://www.youtube.com/watch?v=r0L_RRATvcw",
       "matchedQuery": "motivasi Islami"
     },
     {
-      "videoId": "0DWS8QklWak",
-      "title": "Semogabermanfaat#dakwah#trending #motivasi#shortvidio#fyp#sh ort#viralvidio#islam#quotes",
-      "channelTitle": "Rizkia News",
-      "publishedAt": "2026-12-09T08:42:49Z",
-      "duration": "PT7S",
-      "views": 165534,
-      "likes": 142,
-      "comments": 3,
-      "viewsPerDay": 165534,
-      "engagementRate": 0.09,
-      "url": "https://www.youtube.com/watch?v=0DWS8QklWak",
-      "matchedQuery": "quotes Islami"
-    },
-    {
-      "videoId": "f_2gYSwYWaQ",
-      "title": "Semoga bermanfaat #dakwah #trending #motivasi #shortvideo #fyp #short #viralvideo #islam #quotes",
-      "channelTitle": "MULUT NETIZEN",
-      "publishedAt": "2026-12-02T14:54:11Z",
-      "duration": "PT6S",
-      "views": 1228107,
-      "likes": 714,
-      "comments": 24,
-      "viewsPerDay": 162546,
-      "engagementRate": 0.06,
-      "url": "https://www.youtube.com/watch?v=f_2gYSwYWaQ",
-      "matchedQuery": "quotes Islami"
-    },
-    {
-      "videoId": "lHZcMNI3PkI",
-      "title": "Semoga bermanfaat #dakwah #trending #motivasi #shortvideo #fyp #shorts #viralvidio #islam #quotes",
-      "channelTitle": "Riska news",
-      "publishedAt": "2026-12-04T08:00:34Z",
-      "duration": "PT5S",
-      "views": 832860,
-      "likes": 828,
-      "comments": 1113,
-      "viewsPerDay": 142548,
-      "engagementRate": 0.23,
-      "url": "https://www.youtube.com/watch?v=lHZcMNI3PkI",
+      "videoId": "85wH8J26LEo",
+      "title": "Masya Allah Semoga bermanfaat 🥰🤲#shorts #trending #islam #fyp #viralshorts #motivasi",
+      "channelTitle": "Menuju Ramadhan19",
+      "publishedAt": "2026-12-04T12:31:48Z",
+      "duration": "PT16S",
+      "views": 984208,
+      "likes": 4784,
+      "comments": 146,
+      "viewsPerDay": 166926,
+      "engagementRate": 0.5,
+      "url": "https://www.youtube.com/watch?v=85wH8J26LEo",
       "matchedQuery": "motivasi Islami"
     },
     {
-      "videoId": "brKYfagEAjQ",
-      "title": "Semoga bermanfaat#dakwah#trending#motivasi#shortvidio#fyp#short#viralvidio#islam#quotes",
-      "channelTitle": "Clarissa Mustika",
-      "publishedAt": "2026-12-05T05:00:29Z",
-      "duration": "PT6S",
-      "views": 679419,
-      "likes": 854,
-      "comments": 6,
-      "viewsPerDay": 136766,
-      "engagementRate": 0.13,
-      "url": "https://www.youtube.com/watch?v=brKYfagEAjQ",
+      "videoId": "XkSOPoB887I",
+      "title": "HARTA MUZDALIFAH, Fadel Islami Tak Gentar Dicap Matre, Rumah Tangga Tetap Harmonis❗",
+      "channelTitle": "MSeleb",
+      "publishedAt": "2026-12-03T10:06:42Z",
+      "duration": "PT1M39S",
+      "views": 1163161,
+      "likes": 7998,
+      "comments": 467,
+      "viewsPerDay": 166241,
+      "engagementRate": 0.73,
+      "url": "https://www.youtube.com/watch?v=XkSOPoB887I",
+      "matchedQuery": "keluarga Islami"
+    },
+    {
+      "videoId": "yMyBqu7e9wk",
+      "title": "Semoga bermanfaat#dakwah #trending #motivasi #shortvideo #fyp #short #viralvidio #islam #quotes",
+      "channelTitle": "Gtx",
+      "publishedAt": "2026-12-06T11:00:15Z",
+      "duration": "PT5S",
+      "views": 585262,
+      "likes": 1189,
+      "comments": 222,
+      "viewsPerDay": 147807,
+      "engagementRate": 0.24,
+      "url": "https://www.youtube.com/watch?v=yMyBqu7e9wk",
       "matchedQuery": "motivasi Islami"
     },
     {
@@ -563,26 +559,26 @@
       "channelTitle": "Nurul Hidayah",
       "publishedAt": "2026-12-04T02:00:52Z",
       "duration": "PT7S",
-      "views": 792161,
-      "likes": 416,
-      "comments": 28,
-      "viewsPerDay": 130023,
+      "views": 911397,
+      "likes": 491,
+      "comments": 35,
+      "viewsPerDay": 143885,
       "engagementRate": 0.06,
       "url": "https://www.youtube.com/watch?v=ETuwoCXyDvg",
       "matchedQuery": "motivasi Islami"
     },
     {
-      "videoId": "87GV1JN2o5E",
-      "title": "motivasihidup#dakwahX#trending#motivasi#shortvideo# fyp#short#viralvidio#islam#quotes",
-      "channelTitle": "GOSIP TANAH AIR ",
-      "publishedAt": "2026-11-30T23:00:05Z",
-      "duration": "PT4S",
-      "views": 1093499,
-      "likes": 2204,
-      "comments": 226,
-      "viewsPerDay": 118626,
-      "engagementRate": 0.22,
-      "url": "https://www.youtube.com/watch?v=87GV1JN2o5E",
+      "videoId": "lHZcMNI3PkI",
+      "title": "Semoga bermanfaat #dakwah #trending #motivasi #shortvideo #fyp #shorts #viralvidio #islam #quotes",
+      "channelTitle": "Riska news",
+      "publishedAt": "2026-12-04T08:00:34Z",
+      "duration": "PT5S",
+      "views": 833666,
+      "likes": 829,
+      "comments": 1116,
+      "viewsPerDay": 137017,
+      "engagementRate": 0.23,
+      "url": "https://www.youtube.com/watch?v=lHZcMNI3PkI",
       "matchedQuery": "motivasi Islami"
     },
     {
@@ -591,40 +587,12 @@
       "channelTitle": "bekal akhirat",
       "publishedAt": "2026-11-13T05:09:05Z",
       "duration": "PT1M31S",
-      "views": 3189020,
-      "likes": 24451,
+      "views": 3202031,
+      "likes": 24540,
       "comments": 360,
-      "viewsPerDay": 118279,
+      "viewsPerDay": 117707,
       "engagementRate": 0.78,
       "url": "https://www.youtube.com/watch?v=gmoeLJ1NuqA",
-      "matchedQuery": "motivasi Islami"
-    },
-    {
-      "videoId": "5Qq7KBtfbJA",
-      "title": "Semoga bermanfaat#dakwahX#trending#motivasi#shortvideo#fyp#short#viralvidio#islam#quotes",
-      "channelTitle": "Sus News",
-      "publishedAt": "2026-12-03T00:00:22Z",
-      "duration": "PT6S",
-      "views": 847844,
-      "likes": 717,
-      "comments": 316,
-      "viewsPerDay": 118147,
-      "engagementRate": 0.12,
-      "url": "https://www.youtube.com/watch?v=5Qq7KBtfbJA",
-      "matchedQuery": "motivasi Islami"
-    },
-    {
-      "videoId": "9wbk4RJuUOw",
-      "title": "Semoga bermanfaat#dakwah#trending#motivasi#shortvideo#fyp#short#viralvidio#islam#quotes",
-      "channelTitle": "apel news",
-      "publishedAt": "2026-12-05T11:00:38Z",
-      "duration": "PT6S",
-      "views": 547404,
-      "likes": 304,
-      "comments": 53,
-      "viewsPerDay": 116034,
-      "engagementRate": 0.07,
-      "url": "https://www.youtube.com/watch?v=9wbk4RJuUOw",
       "matchedQuery": "motivasi Islami"
     },
     {
@@ -633,27 +601,41 @@
       "channelTitle": "Putri Cantika",
       "publishedAt": "2026-12-04T00:30:00Z",
       "duration": "PT7S",
-      "views": 713791,
-      "likes": 451,
+      "views": 746329,
+      "likes": 468,
       "comments": 0,
-      "viewsPerDay": 115959,
+      "viewsPerDay": 116663,
       "engagementRate": 0.06,
       "url": "https://www.youtube.com/watch?v=uwyJcrU9Lik",
-      "matchedQuery": "quotes Islami"
+      "matchedQuery": "motivasi Islami"
     },
     {
-      "videoId": "ybw4PEB4U_s",
-      "title": "semoga bermanfaat #dakwah #trending #motivasi #fyp #short #viralvideo #islam #quotes",
-      "channelTitle": "Risma Update33",
-      "publishedAt": "2026-12-03T06:25:37Z",
+      "videoId": "87GV1JN2o5E",
+      "title": "motivasihidup#dakwahX#trending#motivasi#shortvideo# fyp#short#viralvidio#islam#quotes",
+      "channelTitle": "GOSIP TANAH AIR ",
+      "publishedAt": "2026-11-30T23:00:05Z",
+      "duration": "PT4S",
+      "views": 1093881,
+      "likes": 2204,
+      "comments": 226,
+      "viewsPerDay": 115635,
+      "engagementRate": 0.22,
+      "url": "https://www.youtube.com/watch?v=87GV1JN2o5E",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "5Qq7KBtfbJA",
+      "title": "Semoga bermanfaat#dakwahX#trending#motivasi#shortvideo#fyp#short#viralvidio#islam#quotes",
+      "channelTitle": "Sus News",
+      "publishedAt": "2026-12-03T00:00:22Z",
       "duration": "PT6S",
-      "views": 789189,
-      "likes": 936,
-      "comments": 971,
-      "viewsPerDay": 114233,
-      "engagementRate": 0.24,
-      "url": "https://www.youtube.com/watch?v=ybw4PEB4U_s",
-      "matchedQuery": "quotes Islami"
+      "views": 848039,
+      "likes": 717,
+      "comments": 316,
+      "viewsPerDay": 114323,
+      "engagementRate": 0.12,
+      "url": "https://www.youtube.com/watch?v=5Qq7KBtfbJA",
+      "matchedQuery": "motivasi Islami"
     },
     {
       "videoId": "cBAQK7P09i8",
@@ -661,27 +643,13 @@
       "channelTitle": "Jejak Pemuda Kampung",
       "publishedAt": "2026-12-05T11:00:28Z",
       "duration": "PT2M59S",
-      "views": 537107,
-      "likes": 5886,
-      "comments": 67,
-      "viewsPerDay": 113848,
+      "views": 565410,
+      "likes": 6197,
+      "comments": 70,
+      "viewsPerDay": 114006,
       "engagementRate": 1.11,
       "url": "https://www.youtube.com/watch?v=cBAQK7P09i8",
       "matchedQuery": "kisah inspiratif Islam"
-    },
-    {
-      "videoId": "xrCGMyS7jD4",
-      "title": "negara asal para nabi #dakwah #motivasiislam #renungan #shortindonesia",
-      "channelTitle": "Balad Kuring",
-      "publishedAt": "2026-12-06T12:07:26Z",
-      "duration": "PT5S",
-      "views": 416242,
-      "likes": 2005,
-      "comments": 31,
-      "viewsPerDay": 113379,
-      "engagementRate": 0.49,
-      "url": "https://www.youtube.com/watch?v=xrCGMyS7jD4",
-      "matchedQuery": "renungan Islam"
     },
     {
       "videoId": "kdiUugkv-FM",
@@ -689,12 +657,54 @@
       "channelTitle": "Jonberita",
       "publishedAt": "2026-12-03T11:30:25Z",
       "duration": "PT6S",
-      "views": 752384,
-      "likes": 600,
-      "comments": 129,
-      "viewsPerDay": 112347,
+      "views": 780461,
+      "likes": 622,
+      "comments": 136,
+      "viewsPerDay": 112480,
       "engagementRate": 0.1,
       "url": "https://www.youtube.com/watch?v=kdiUugkv-FM",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "xrCGMyS7jD4",
+      "title": "negara asal para nabi #dakwah #motivasiislam #renungan #shortindonesia",
+      "channelTitle": "Balad Kuring",
+      "publishedAt": "2026-12-06T12:07:26Z",
+      "duration": "PT5S",
+      "views": 435702,
+      "likes": 2072,
+      "comments": 35,
+      "viewsPerDay": 111348,
+      "engagementRate": 0.48,
+      "url": "https://www.youtube.com/watch?v=xrCGMyS7jD4",
+      "matchedQuery": "renungan Islam"
+    },
+    {
+      "videoId": "ybw4PEB4U_s",
+      "title": "semoga bermanfaat #dakwah #trending #motivasi #fyp #short #viralvideo #islam #quotes",
+      "channelTitle": "Risma Update33",
+      "publishedAt": "2026-12-03T06:25:37Z",
+      "duration": "PT6S",
+      "views": 792862,
+      "likes": 940,
+      "comments": 976,
+      "viewsPerDay": 110884,
+      "engagementRate": 0.24,
+      "url": "https://www.youtube.com/watch?v=ybw4PEB4U_s",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "9wbk4RJuUOw",
+      "title": "Semoga bermanfaat#dakwah#trending#motivasi#shortvideo#fyp#short#viralvidio#islam#quotes",
+      "channelTitle": "apel news",
+      "publishedAt": "2026-12-05T11:00:38Z",
+      "duration": "PT6S",
+      "views": 547682,
+      "likes": 304,
+      "comments": 53,
+      "viewsPerDay": 110434,
+      "engagementRate": 0.07,
+      "url": "https://www.youtube.com/watch?v=9wbk4RJuUOw",
       "matchedQuery": "motivasi Islami"
     },
     {
@@ -703,10 +713,10 @@
       "channelTitle": "apel news",
       "publishedAt": "2026-12-03T09:00:09Z",
       "duration": "PT6S",
-      "views": 760310,
-      "likes": 741,
+      "views": 764975,
+      "likes": 743,
       "comments": 77,
-      "viewsPerDay": 111789,
+      "viewsPerDay": 108614,
       "engagementRate": 0.11,
       "url": "https://www.youtube.com/watch?v=ucM6Czu1oPo",
       "matchedQuery": "motivasi Islami"
@@ -717,27 +727,13 @@
       "channelTitle": "Catatan Harian",
       "publishedAt": "2026-12-01T03:00:30Z",
       "duration": "PT6S",
-      "views": 1003544,
-      "likes": 4738,
+      "views": 1007603,
+      "likes": 4779,
       "comments": 346,
-      "viewsPerDay": 110876,
+      "viewsPerDay": 108428,
       "engagementRate": 0.51,
       "url": "https://www.youtube.com/watch?v=YFTZlQiIABc",
       "matchedQuery": "motivasi Islami"
-    },
-    {
-      "videoId": "PxwVBHVFuLI",
-      "title": "Is it haram #muslim #desi #islam #islamic #islamicquotes #islamicquote #islamicpost",
-      "channelTitle": "Browniesaadi",
-      "publishedAt": "2026-11-26T17:09:36Z",
-      "duration": "PT15S",
-      "views": 1465880,
-      "likes": 12982,
-      "comments": 1546,
-      "viewsPerDay": 108895,
-      "engagementRate": 0.99,
-      "url": "https://www.youtube.com/watch?v=PxwVBHVFuLI",
-      "matchedQuery": "quotes Islami"
     },
     {
       "videoId": "UdBb_pmPGyg",
@@ -745,10 +741,10 @@
       "channelTitle": "Risma Update33",
       "publishedAt": "2026-12-03T06:15:35Z",
       "duration": "PT6S",
-      "views": 740251,
-      "likes": 534,
-      "comments": 86,
-      "viewsPerDay": 107041,
+      "views": 768818,
+      "likes": 542,
+      "comments": 89,
+      "viewsPerDay": 107417,
       "engagementRate": 0.08,
       "url": "https://www.youtube.com/watch?v=UdBb_pmPGyg",
       "matchedQuery": "motivasi Islami"
@@ -759,219 +755,310 @@
       "channelTitle": "Risma Update33",
       "publishedAt": "2026-12-03T07:10:16Z",
       "duration": "PT6S",
-      "views": 718356,
-      "likes": 495,
-      "comments": 88,
-      "viewsPerDay": 104449,
+      "views": 745240,
+      "likes": 514,
+      "comments": 91,
+      "viewsPerDay": 104678,
       "engagementRate": 0.08,
       "url": "https://www.youtube.com/watch?v=87mC_6mjhEw",
+      "matchedQuery": "motivasi Islami"
+    },
+    {
+      "videoId": "m4QTVSy1Q28",
+      "title": "Ingat Ya Guys Inilah Rumah Abadi Kita #dakwah #motivasiislami #renungan #shortindonesia",
+      "channelTitle": "Catatan Harian",
+      "publishedAt": "2026-12-05T03:00:09Z",
+      "duration": "PT6S",
+      "views": 488733,
+      "likes": 2379,
+      "comments": 30,
+      "viewsPerDay": 92335,
+      "engagementRate": 0.49,
+      "url": "https://www.youtube.com/watch?v=m4QTVSy1Q28",
+      "matchedQuery": "renungan Islam"
+    },
+    {
+      "videoId": "bd7ryJU9tu0",
+      "title": "Harga diri tak ternilai uang #islam #motivasi #selfreminder #viralshorts",
+      "channelTitle": "bekal akhirat",
+      "publishedAt": "2026-11-30T11:16:46Z",
+      "duration": "PT1M12S",
+      "views": 884766,
+      "likes": 5280,
+      "comments": 17,
+      "viewsPerDay": 88938,
+      "engagementRate": 0.6,
+      "url": "https://www.youtube.com/watch?v=bd7ryJU9tu0",
       "matchedQuery": "motivasi Islami"
     }
   ],
   "strategy": {
-    "executiveSummary": "Analisis terhadap 40 data video YouTube berkinerja tinggi dalam niche 'renungan Islam dan motivasi' menunjukkan bahwa format video pendek (Shorts) dengan teks ringkas, kutipan hikmah emosional, serta pengingat moral mendominasi volume penayangan harian (ViewsPerDay). Mengingat riwayat produksi channel telah mencakup tema sedekah uang terakhir, doa sepertiga malam untuk pembenci, sholat Subuh vs kerja, dan persiapan Ramadan, strategi channel faceless ini diarahkan pada celah tematik yang belum dieksplorasi: bakti kepada orang tua yang menua (birrul walidain), jebakan istidraj di balik kesuksesan semu, dosa lisan di era digital, hikmah di balik doa yang belum terkabul, serta fenomena riya halus/haus validasi dalam beragama. Pendekatan narasi faceless bertumpu pada voiceover reflektif, visual sinematik b-roll (footage stok/AI), dan musik latar syahdu.",
+    "executiveSummary": "Analisis ini menyusun strategi konten untuk channel faceless berniche 'renungan Islam dan motivasi Indonesia'. Karena data analitik internal channel (seperti retention, CTR, demografi, dan traffic source) tidak tersedia, profil audiens saat ini dinyatakan masih berupa hipotesis. Strategi disusun berorientasi pada tren publik YouTube Indonesia—khususnya pola performa tinggi pada format narasi reflektif berbasis kisah kehidupan nyata (seperti video gKLHQ4AbRvI dan gmoeLJ1NuqA)—sambil secara ketat memfilter riwayat produksi terdahulu agar tidak terjadi pengulangan tema, konflik, maupun premis.",
+    "audienceProfile": {
+      "evidenceBasedSignals": [
+        "Penonton konten riset publik menunjukkan respons emosional tinggi (engagement rate >1%) pada narasi bertema ujian ketabahan, kejujuran di tengah kesulitan ekonomi, dan moralitas Islami sehari-hari (terbukti pada gKLHQ4AbRvI dengan 51k+ likes dan cBAQK7P09i8).",
+        "Format cerita pendek (1-3 menit) yang menyentuh empati kemanusiaan memiliki durasi tayang efektif dan jumlah komentar interaktif yang signifikan."
+      ],
+      "audienceHypotheses": [
+        "Penonton didominasi oleh kelompok usia produktif dan kelas pekerja yang kerap mengalami kelelahan mental, tekanan ekonomi, atau masalah relasi sosial, sehingga mencari pelarian spiritual yang menenangkan.",
+        "Audien lebih menyukai narasi imersif (POV/cerita nyata) dibandingkan ceramah formal yang menggurui."
+      ],
+      "unknowns": [
+        "Demografi pasti (usia, jenis kelamin, lokasi geografis penonton setia channel).",
+        "Metrik retensi penonton (Audience Retention rate), Click-Through Rate (CTR) thumbnail, dan sumber lalu lintas utama (Suggested vs Browse vs Short Feed)."
+      ],
+      "corePromise": "Menyajikan renungan kehidupan dan motivasi Islami yang jujur, menyentuh hati, dan memberikan ketenangan batin tanpa kesan menggurui bagi jiwa yang sedang lelah."
+    },
+    "pillarPerformance": [
+      {
+        "pillar": "rezeki dan masalah ekonomi",
+        "evidence": "Video tema rezeki dan kejujuran (seperti gKLHQ4AbRvI dan cBAQK7P09i8) mencatatkan viewsPerDay di atas 100.000 dengan tingkat interaksi tinggi.",
+        "confidence": "high",
+        "nextExperiment": "Uji coba cerita naratif tentang kejujuran pekerja kecil di tengah himpitan utang dan ujian integritas."
+      },
+      {
+        "pillar": "renungan dan ketenangan hati",
+        "evidence": "Konten bertema self-reminder dan empati (gmoeLJ1NuqA dan bd7ryJU9tu0) menghasilkan rata-rata engagement rate di atas 0.6%.",
+        "confidence": "medium",
+        "nextExperiment": "Format studi kasus refleksi batin mengatasi penyakit hati (hasad/iri) akibat tekanan media sosial modern."
+      },
+      {
+        "pillar": "ujian kehidupan",
+        "evidence": "Topik seputar perjuangan hidup orang kecil mendapat respons empati publik yang konsisten.",
+        "confidence": "medium",
+        "nextExperiment": "Eksplorasi kisah perjuangan kepala keluarga yang kehilangan pekerjaan namun tetap menjaga martabat dan ketakwaan."
+      },
+      {
+        "pillar": "keluarga dan hubungan",
+        "evidence": "Konten relasi sosial dan pengorbanan tersembunyi mendapat reaksi positif dari audiens dewasa.",
+        "confidence": "low",
+        "nextExperiment": "Narasi pengorbanan tersembunyi anggota keluarga yang sering disalahpahami oleh orang terdekat."
+      },
+      {
+        "pillar": "hijrah dan taubat",
+        "evidence": "Topik pemaafan dan penerimaan taubat memperoleh engagement stabil pada kanal berbasis renungan.",
+        "confidence": "low",
+        "nextExperiment": "Kisah tentang seseorang dengan masa lalu kelam yang berjuang diterima kembali di lingkungan tempat tinggal."
+      }
+    ],
+    "retentionAndPackagingActions": {
+      "hook": [
+        "Buka video langsung di tengah puncak konflik emosional (in media res) dalam 3 detik pertama tanpa intro berbelit.",
+        "Gunakan kalimat pembuka yang mempertanyakan asumsi atau menyenggol empati langsung penonton."
+      ],
+      "story": [
+        "Terapkan struktur tiga babak sederhana: Pengenalan Krisis -> Ujian Moral/Dilema Batin -> Resolusi Hikmah Islami.",
+        "Jaga tempo narasi suara (voiceover) agar tidak terlalu cepat namun memiliki jeda dramatis di momen-momen krusial."
+      ],
+      "titleThumbnail": [
+        "Gunakan judul yang memicu rasa ingin tahu (curiosity gap) tanpa menjadi clickbait palsu.",
+        "Buat visual thumbnail berfokus pada objek/subjek dramatis dengan teks kontras maksimal 3-4 kata yang melengkapi judul."
+      ],
+      "nextVideoBridge": "Di akhir video, berikan pertanyaan reflektif terkait topik selanjutnya dan arahkan penonton ke playlist renungan ketenangan hati."
+    },
     "dataLimitations": [
-      "Data sampel hanya mencakup 40 video hasil pencarian kata kunci tertentu dan tidak mewakili keseluruhan ekosistem YouTube Indonesia.",
-      "Metrik retensi penonton (audience retention), rasio klik-tayang (CTR), sumber lalu lintas (traffic source), dan demografi audiens tidak tersedia dalam data publik.",
-      "Mayoritas video dalam dataset berdurasi di bawah 15 detik (Shorts), sehingga performa format video panjang (long-form) harus diuji secara terpisah dengan data terbatas.",
-      "ViewsPerDay adalah rata-rata kumulatif pembagian total views dengan umur video dalam hari, bukan kecepatan tonton riil (real-time velocity).",
-      "Tidak ada data apakah video kompetitor berwajah atau faceless, sehingga model produksi faceless diadaptasi berdasarkan efisiensi produksi internal."
+      "Tidak ada data analitik internal channel (retensi, CTR, traffic sources) sehingga preferensi audiens spesifik channel ini belum bisa dipastikan sepenuhnya.",
+      "Metrik viewsPerDay pada data riset adalah hasil pembagian total views dengan umur video dalam hari, bukan kecepatan tontonan real-time.",
+      "Data tren publik didominasi oleh video sangat pendek (<10 detik) bermetrik otomatis yang kurang mewakili retensi konten narasi panjang/penceritaan faceless.",
+      "Status apakah video pesaing benar-benar faceless tidak dapat diverifikasi secara mutlak tanpa pemeriksaan visual manual."
     ],
     "winningPatterns": {
       "themes": [
-        "Pengingat waktu dan penyesalan hidup sebelum terlambat",
-        "Kisah ketulusan dan kebaikan tanpa pamrih sehari-hari",
-        "Refleksi rasa syukur dan ketenteraman batin di tengah kesulitan",
-        "Fakta dan trivia sejarah Islami yang memicu rasa kagum/keimanan"
+        "Kejujuran di saat terdesak materi.",
+        "Pengorbanan tersembunyi yang tidak diketahui orang lain.",
+        "Pertolongan Allah yang datang dari arah tidak terduga bagi orang bersabar."
       ],
       "titlePatterns": [
-        "Pernyataan menggugah langsung (e.g., 'Tidak ada kata terlambat...', 'Bukti Bahwa Ketika Kita...')",
-        "Format pertanyaan reflektif yang menyentuh nurani pembaca",
-        "Penggunaan kata kunci kuat: Renungan, Motivasi Islami, Rahasia, Doa, dan Istighfar"
+        "Penggunaan pola aksi dramatis + subjek (Contoh: 'Warung Kecil Tempat... Disiram...').",
+        "Penggunaan klaim nilai moral (Contoh: 'Harga Diri Tak Ternilai Uang')."
       ],
       "thumbnailPatterns": [
-        "Visual fokus tunggal dengan kontras emosional tinggi (figur siluet, tetesan air mata, tangan bersimpuh, suasana temaram)",
-        "Teks thumbnail pendek (2-4 kata) yang memicu rasa penasaran tanpa mengulang judul",
-        "Warna latar bernuansa hangat atau monokrom gelap dengan aksen teks emas/kuning cerah"
+        "Visual kontras tinggi menampilkan objek emosional atau figur bertopi/belakang layar.",
+        "Teks thumbnail singkat yang memicu empati atau keheranan."
       ],
       "emotionalTriggers": [
-        "Rasa bersalah konstruktif (guilt/remorse) terhadap kelalaian moral",
-        "Kecemasan spiritual (spiritual anxiety) terhadap hisab dan keberkahan hidup",
-        "Kelegaan emosional (catharsis/hope) atas rahmat dan pengampunan Allah",
-        "Nostalgia dan kerinduan kasih sayang keluarga/orang tua"
+        "Rasa iba dan empati terhadap kaum lemah.",
+        "Rasa tersentuh akan keagungan ketetapan Allah.",
+        "Refleksi atas dosa dan rasa syukur atas nikmat yang sering terabaikan."
       ],
       "formatObservations": [
-        "Shorts berdurasi 5-7 detik dengan loop teks menghasilkan perputaran views tinggi namun tingkat keterlibatan komentar bervariasi.",
-        "Video berdurasi 1-3 menit dengan alur penceritaan naratif (seperti kisah kebaikan sepiring nasi) mencatatkan engagement rate yang lebih organik dan mendalam."
+        "Video berdurasi 1-3 menit dengan alur cerita utuh memiliki keterikatan (engagement) audiens yang lebih berkualitas dibanding video quote 5 detik."
       ]
     },
     "topVideoAnalysis": [
       {
+        "videoId": "gKLHQ4AbRvI",
+        "whyItMayWork": "Mengangkat ketidakadilan sosial terhadap lansia rentan yang memicu empati serta kemarahan penonton, lalu ditutup dengan hikmah kebaikan.",
+        "titleMechanic": "Deskriptif naratif yang menggambarkan penindasan fisik/verbal ('Warung Kecil... Disiram Comberan').",
+        "thumbnailHypothesis": "Menampilkan visual warung sederhana yang kontras untuk memperkuat narasi keterzaliman.",
+        "caveat": "Metrik retensi tontonan dan sumber lalu lintas tidak diketahui secara pasti."
+      },
+      {
         "videoId": "gmoeLJ1NuqA",
-        "whyItMayWork": "Menyajikan narasi mikro tentang kebaikan sederhana (sepiring nasi goreng) yang menyentuh empati dasar manusia dan rasa syukur.",
-        "titleMechanic": "Menonjolkan objek sederhana yang sarat makna ('Kebaikan sepiring nasi goreng') digabung tagar refleksi.",
-        "thumbnailHypothesis": "Kemungkinan menampilkan kontras antara makanan sederhana dan situasi haru penerima, memicu rasa kemanusiaan.",
-        "caveat": "Format video adalah narasi pendek 91 detik; keberhasilan replikasi membutuhkan kemampuan storytelling visual yang presisi tanpa dialog berbelit."
+        "whyItMayWork": "Menggunakan objek makanan sederhana (nasi goreng) sebagai simbol kepedulian sosial yang dekat dengan kehidupan sehari-hari.",
+        "titleMechanic": "Pernyataan puitis dan hangat yang mengundang rasa penasaran akan kisah di baliknya.",
+        "thumbnailHypothesis": "Fokus pada gambar piring makanan sederhana untuk membangkitkan kehangatan emosional.",
+        "caveat": "Performa bisa dipengaruhi oleh alogaritma Shorts yang fluktuatif."
       },
       {
         "videoId": "cBAQK7P09i8",
-        "whyItMayWork": "Menjawab keresahan ekonomi masyarakat dengan mengaitkan syukur langsung pada janji pertambahan rezeki.",
-        "titleMechanic": "Format klaim sebab-akibat yang meyakinkan ('Bukti Bahwa Ketika Kita Bersyukur... Rezeki kita Akan Bertambah').",
-        "thumbnailHypothesis": "Diduga menggunakan representasi visual kesederhanaan hidup di pedesaan yang menenangkan batin penonton kota.",
-        "caveat": "Narasi berbasis klaim rezeki berisiko terdengar klise jika tidak dibarengi perspektif psikologis dan landasan dalil yang proporsional."
+        "whyItMayWork": "Pesan langsung tentang keutamaan rasa syukur yang dibuktikan melalui alur cerita konkret.",
+        "titleMechanic": "Penggabungan kata kunci 'Kisah Inspiratif' dengan janji manfaat spiritual ('Rezeki Akan Bertambah').",
+        "thumbnailHypothesis": "Penggunaan teks besar yang menegaskan konsep rasa syukur.",
+        "caveat": "Durasi hampir 3 menit memerlukan daya tahan retensi yang kuat dari penonton."
       },
       {
-        "videoId": "sy3pUtN1deE",
-        "whyItMayWork": "Memberikan suntikan harapan universal bagi orang-orang yang merasa terpuruk atau tertinggal dalam perjalanan hidup.",
-        "titleMechanic": "Kalimat penenang yang intim dan langsung ('Tidak ada kata terlambat guys').",
-        "thumbnailHypothesis": "Teks berukuran besar dengan latar belakang pemandangan senja atau jalan sunyi yang memberi jeda berpikir.",
-        "caveat": "Durasi video hanya 5 detik; tingginya angka views belum tentu mencerminkan kesiapan audiens untuk mencerna video renungan panjang bertempo lambat."
+        "videoId": "bd7ryJU9tu0",
+        "whyItMayWork": "Menyentuh prinsip kebanggaan dan kehormatan diri di tengah tekanan ekonomi.",
+        "titleMechanic": "Pernyataan tegas/Aforisme tentang prinsip hidup.",
+        "thumbnailHypothesis": "Visual sederhana yang menyoroti keteguhan karakter.",
+        "caveat": "Tingkat pembagian (share rate) tidak terukur dalam data publik."
       }
     ],
     "ideas": [
       {
         "id": "idea-01",
-        "workingTitle": "Sebelum Suara di Telepon Itu Hilang Selamanya: Renungan untuk Anak yang Terlalu Sibuk",
-        "premise": "Kisah refleksi tentang seorang anak rantau yang selalu menunda panggilan telepon orang tuanya dengan alasan rapat dan lembur, hingga tersadar bahwa setiap detik yang ia habiskan untuk mengejar dunia, ada orang tua di kampung yang rambutnya kian memutih dan langkahnya kian tertatih.",
-        "uniqueAngle": "Menyoroti 'rasa bersalah modern' pada generasi pekerja yang merasa telah cukup berbakti hanya dengan mengirimkan uang bulanan, padahal orang tua hanya merindukan kehadiran dan percakapan tulus.",
-        "openingHook": "Pernahkah kamu menyadari, kapan terakhir kali kamu mendengarkan cerita ibumu di telepon tanpa melihat jam dan terburu-buru mengakhirinya?",
+        "workingTitle": "Uang Kembalian Lebih Rp 100 Ribu: Ujian Kejujuran Buruh Cuci Motor",
+        "premise": "Anak seorang buruh cuci motor membutuhkan biaya pengobatan darurat. Saat menyapu tempat kerja, ia menemukan amplop berisi uang tunai milik pelanggan kaya yang tadi membentaknya. Meski sangat membutuhkan uang tersebut, ia memilih mengembalikannya hingga tindakan jujurnya mengetuk hati pemilik uang.",
+        "uniqueAngle": "Membahas konsep 'Istidraj vs Barokah'—bagaimana uang haram tidak akan pernah membawa kedamaian, sementara rezeki halal yang sedikit memicu jalan pertolongan Allah yang tak disangka.",
+        "openingHook": "Pernahkah kamu memegang uang yang bisa menyelamatkan keluargamu, tapi tahu uang itu bukan hakmu?",
         "storyBeats": [
-          "Pemberitahuan panggilan tak terjawab dari 'Ibu' di layar ponsel saat sedang sibuk di kantor.",
-          "Rasionalisasi diri: 'Nanti malam kuhubungi lagi setelah urusan selesai', namun malam berganti lelah dan terlelap.",
-          "Ilustrasi kondisi orang tua di rumah: menunggu kabar, menatap pintu, memaklumi kesibukan anak dengan senyum getir.",
-          "Tinjauan hadis riwayat Al-Bukhari & Muslim mengenai pintu surga pertengahan yang bisa tertutup sewaktu-waktu.",
-          "Resolusi: Meletakkan ego kesibukan demi menelepon orang tua malam ini sebelum nomor tersebut tak lagi bersuara."
+          "Sore hari di tempat cuci motor, buruh kecil menerima kabar anaknya mendadak demam tinggi dan butuh obat.",
+          "Seorang pelanggan kaya memarahinya karena sisa air di spion, lalu pergi terburu-buru.",
+          "Buruh menemukan amplop tebal jatuh di dekat area pencucian.",
+          "Dilema batin yang hebat antara memakai uang tersebut atau mengembalikannya sesuai ajaran agama.",
+          "Ia berlari mengejar kendaraan pelanggan dan mengembalikan uang utuh, yang membuat sang pelanggan sadar akan kesombongannya."
         ],
         "titleOptions": [
-          "Uang Bulananmu Tak Bisa Menggantikan Waktu Mereka yang Kian Habis",
-          "Sebelum Pintu Surga Itu Tertutup: Jangan Tunggu Rumah Itu Kosong",
-          "Sibuk Kejar Karier, Lupa Orang Tua Makin Renta: Renungan Anak Rantau",
-          "Kapan Terakhir Kali Mendengar Cerita Ibumu Tanpa Terburu-Buru?",
-          "Saat Sukses Akhirnya Tiba, Jangan Sampai Mereka Sudah Tiada"
+          "Amplop Jatuh di Tempat Cuci Motor: Ujian Kejujuran Orang Kecil",
+          "Menemukan Uang Puluhan Juta Saat Anak Sakit: Apa yang Ia Lakukan?",
+          "Ketika Rezeki Halal Diuji: Kisah Jujur Buruh Cuci Motor",
+          "Jangan Ambil yang Bukan Hakmu: Keajaiban Kejujuran di Saat Sempit",
+          "Uang Bertumpuk di Lapangan Parkir: Rahasia Keberkahan Buruh Miskin"
         ],
-        "thumbnailConcept": "Siluet lansia duduk sendiri di samping jendela temaram memegang telepon rumah jadul, dengan cahaya layar smartphone anak di sisi kontras.",
-        "thumbnailText": "MEREKA SEMAKIN TERTATIH",
-        "emotionalTrigger": "Nostalgia mendalam, rasa bersalah, dan urgensi untuk segera berbakti.",
-        "whyItFits": "Sepenuhnya orisinal dibanding riwayat produksi (belum pernah membahas bakti anak/orang tua), menyasar emosi terdalam masyarakat Indonesia, dan sangat mudah divisualisasikan dengan footage faceless sinematik.",
+        "thumbnailConcept": "Ilustrasi tangan kasar memegang amplop tebal di atas lantai semen basah tempat cuci motor.",
+        "thumbnailText": "Ujian Kejujuran Saat Sempit",
+        "emotionalTrigger": "Rasa haru dan kagum akan keteguhan iman orang kecil.",
+        "whyItFits": "Sangat sesuai dengan pilar Rezeki dan Masalah Ekonomi tanpa mengulang kisah sedekah 5rb penjual kerupuk.",
         "sourceVideoIds": [
-          "sy3pUtN1deE",
-          "gmoeLJ1NuqA"
+          "gKLHQ4AbRvI",
+          "cBAQK7P09i8"
         ]
       },
       {
         "id": "idea-02",
-        "workingTitle": "Saat Maksiat Berjalan Lancar dan Rezeki Tetap Melimpah: Bahaya Tersembunyi Bernama Istidraj",
-        "premise": "Mengupas fenomena orang yang melalaikan perintah Allah namun karier dan hartanya tampak semakin melejit, membedah ilusi keberkahan tersebut melalui konsep istidraj.",
-        "uniqueAngle": "Membongkar miskonsepsi bahwa kelancaran hidup selalu merupakan tanda rida Allah, melainkan bisa jadi bentuk pembiaran paling mengerikan sebelum kejatuhan total.",
-        "openingHook": "Jika hidupmu terasa begitu mudah dan rezekimu kian deras padahal sholatmu ditinggalkan, jangan tersenyum dulu. Bisa jadi kamu sedang dibiarkan untuk jatuh dari tempat tertinggi.",
+        "workingTitle": "Suami Dituduh Malas Oleh Mertua, Padahal Lembur Diam-diam Demi Obatnya",
+        "premise": "Seorang buruh pabrik shift malam selalu dikira bermalas-malasan dan tidur siang oleh mertuanya. Tanpa sepengetahuan istri dan mertuanya, waktu tidurnya dipotong untuk mengambil pekerjaan sampingan demi membelikan obat herbal mahal untuk penyakit kronis sang mertua.",
+        "uniqueAngle": "Konsep 'Ihsan Tanpa Suara'—bahwa pengorbanan terbesar dalam rumah tangga sering kali terjadi dalam kesunyian tanpa perlu pamer atau pembuktian manusia.",
+        "openingHook": "Bagaimana rasanya dicap tidak berguna oleh orang yang setiap hari kamu perjuangkan hidupnya secara diam-diam?",
         "storyBeats": [
-          "Kontras kehidupan: pekerja curang yang naik jabatan vs pekerja jujur yang hidup pas-pasan.",
-          "Pertanyaan batin penonton: 'Mengapa orang yang jauh dari agama justru tampak lebih bahagia dan kaya?'",
-          "Penjelasan konsep Al-Quran tentang istidraj (dibukakan pintu kenikmatan hingga terlena lalu diazab seketika).",
-          "Perbedaan antara rezeki berkah yang mendatangkan ketenangan jiwa vs rezeki panas yang menyulut kecemasan batin.",
-          "Langkah introspeksi diri: cara mendeteksi apakah nikmat yang kita terima adalah rahmat atau jeratan."
+          "Suami sering mendapat sindiran tajam dari mertua karena terlihat tidur di siang hari.",
+          "Istri merasa serba salah di antara suami dan orang tuanya.",
+          "Kenyataan terungkap saat sang istri menemukan resi pembayaran obat mahal dan kantung mata suami yang menghitam.",
+          "Penyesalan mertua saat menyadari dari mana obat yang selama ini menyembuhkannya berasal.",
+          "Renungan tentang pentingnya prasangka baik dalam hubungan keluarga."
         ],
         "titleOptions": [
-          "Ibadah Bolong Tapi Rezeki Lancar? Waspadai Jebakan Spiritual Ini",
-          "Ketika Dosa Dibalas Kemewahan: Rahasia Mengerikan di Balik Istidraj",
-          "Jangan Iri pada Sukses Mereka yang Melupakan Tuhan: Ini Akhir Kisahnya",
-          "Bukan Karena Allah Sayang, Hati-hati Jika Hidupmu Terlalu Mudah",
-          "Mewah di Dunia, Celaka di Akhirat: Cara Mengenali Harta yang Beracun"
+          "Dituduh Mantu Pemalas, Ternyata Diam-diam Beli Obat Mertua",
+          "Pengorbanan Tersembunyi Suami yang Sering Disalahpahami",
+          "Saat Kebaikanmu Tak Dianggap: Renungan Ketulusan Dalam Keluarga",
+          "Jangan Buruk Sangka Dulu: Rahasia Jam Tidur Seorang Suami",
+          "Dibalik Lelahnya Suami yang Selalu Diam Saat Dihina"
         ],
-        "thumbnailConcept": "Pria berjas berjalan di atas karpet merah megah yang tanpa disadari ujungnya berada di tepi jurang kabut gelap.",
-        "thumbnailText": "JEBAKAN NIKMAT PALSU",
-        "emotionalTrigger": "Kewaspadaan spiritual, keinsafan diri, dan meredakan rasa iri sosial.",
-        "whyItFits": "Topik fundamental akidah dan motivasi yang sering dicari saat orang merasa resah melihat ketidakadilan sosial, belum pernah ada di riwayat produksi.",
+        "thumbnailConcept": "Visual seorang pria tertidur lelah di meja kayu dengan resi obat dan sajadah di sampingnya.",
+        "thumbnailText": "Pengorbanan Tanpa Suara",
+        "emotionalTrigger": "Empati mendalam dan penyesalan atas prasangka buruk.",
+        "whyItFits": "Cocok untuk pilar Keluarga dan Hubungan, sepenuhnya berbeda dari konflik nikah muda/mewah/KPR di riwayat.",
         "sourceVideoIds": [
-          "cBAQK7P09i8",
-          "YFTZlQiIABc"
+          "gmoeLJ1NuqA",
+          "XkSOPoB887I"
         ]
       },
       {
         "id": "idea-03",
-        "workingTitle": "Pahala Habis Tanpa Disadari: Hisab Jari dan Dosa Lisan di Kolom Komentar",
-        "premise": "Sebuah perenungan tentang bahaya transfer pahala secara cuma-cuma di akhirat akibat kebiasaan berkomentar sinis, menyebarkan aib orang lain, dan menyulut kebencian di media sosial.",
-        "uniqueAngle": "Mengaitkan konsep muflis (orang bangkrut di akhirat) secara spesifik dengan perilaku digital modern, bukan sekadar teori umum melainkan realitas jari jemari di balik layar HP.",
-        "openingHook": "Bayangkan kamu lelah sholat tahajjud dan berpuasa puluhan tahun, tapi di padang mahsyar seluruh pahalamu dipindahkan ke akun orang yang pernah kamu caci di media sosial.",
+        "workingTitle": "Mantan Napi Minta Dipukul Warga Daripada Dituduh Curi Kotak Amal",
+        "premise": "Seorang pria yang baru keluar dari penjara berusaha memulai hidup baru dengan rajin beribadah di masjid. Ketika uang di kotak amal hilang, seluruh warga langsung menuduhnya, padahal ia justru orang yang mengintai pencuri sebenarnya hingga terluka.",
+        "uniqueAngle": "Menatap fenomena 'Pintu Taubat yang Ditutup Manusia'—bagaimana masyarakat sering sulit memaafkan masa lalu seseorang, padahal Allah Maha Penerima Taubat.",
+        "openingHook": "Mengapa manusia begitu sulit mempercayai seseorang yang sedang berjuang keras untuk berubah?",
         "storyBeats": [
-          "Kebiasaan mengetik komentar pedas atau sarkas dalam hitungan detik tanpa rasa bersalah.",
-          "Ilusi layar kaca: merasa anonim dan aman di kamar tidur, lupa bahwa malaikat mencatat setiap ketikan huruf.",
-          "Refleksi hadis tentang bahaya satu kalimat yang diucapkan tanpa dipikirkan lalu menjatuhkan pelakunya ke dasar neraka.",
-          "Simulasi hisab digital: bagaimana jejak digital yang sudah dihapus di dunia tetap utuh di catatan akhirat.",
-          "Panduan puasa digital: etika menahan diri dari merespons hal yang bukan urusan kita."
+          "Pemuda mantan napi rajin datang paling awal untuk membersihkan karpet masjid.",
+          "Suatu pagi, rantai kotak amal rusak dan uang di dalamnya raib.",
+          "Warga berkerumun dan langsung menunjuk sang pemuda sebagai pelaku utama.",
+          "Pemuda tersebut menyerahkan rekaman atau bukti kejujurannya sambil menahan luka bekas melindungi masjid semalam.",
+          "Pesan moral tentang tidak menghakimi masa lalu orang yang sedang mengetuk pintu taubat."
         ],
         "titleOptions": [
-          "Satu Komentar Jahat Bisa Menghapus Ibadah Seumur Hidup: Hisab Jari",
-          "Jangan Sampai Bangkrut di Akhirat Hanya Karena Mengetik Tanpa Mikir",
-          "Pahalamu Diam-Diam Pindah ke Mereka: Bahaya Ghibah di Media Sosial",
-          "Merasa Aman Menghujat Lewat Akun Palsu? Ingat Catatan Malaikat",
-          "Cara Menyelamatkan Diri dari Transfer Pahala Cuma-Cuma di Akhirat"
+          "Fitnah di Halaman Masjid: Ujian Berat Mantan Narapidana",
+          "Ketika Taubatmu Tak Dipercaya Manusia: Kisah Nyata Kejujuran",
+          "Dituduh Curi Kotak Amal, Pria Ini Justru Lakukan Hal Tak Terduga",
+          "Jangan Judge Masa Lalu Orang: Renungan Penerimaan Taubat",
+          "Ketulusan yang Terfitnah: Perjuangan Pria Berubah Jadi Baik"
         ],
-        "thumbnailConcept": "Tangan mengetik di layar smartphone yang menyala menyilaukan, dengan bayangan jari di dinding tampak seperti rantai besi membara.",
-        "thumbnailText": "HISAB KETIKAN JARIMU",
-        "emotionalTrigger": "Rasa takut yang mendidik (khauf), kehati-hatian dalam bertindak, dan kesadaran diri.",
-        "whyItFits": "Sangat relevan dengan perilaku audiens YouTube/medsos Indonesia masa kini, belum pernah diproduksi di channel.",
+        "thumbnailConcept": "Siluet pria berpeci menunduk di pelataran masjid dengan latar bayangan warga yang menunjuk.",
+        "thumbnailText": "Taubat yang Difitnah",
+        "emotionalTrigger": "Rasa haru, keadilan emosional, dan dorongan untuk tidak menghakimi.",
+        "whyItFits": "Mengisi pilar Hijrah dan Taubat tanpa mengulang narasi perselisihan kantor/mendoakan musuh di sepertiga malam.",
         "sourceVideoIds": [
-          "f_2gYSwYWaQ",
-          "kYDG-tmN-do"
+          "sy3pUtN1deE",
+          "bd7ryJU9tu0"
         ]
       },
       {
         "id": "idea-04",
-        "workingTitle": "Ketika Doa Bertahun-tahun Belum Dijawab: Rahasia Penolakan yang Menyelamatkanmu",
-        "premise": "Menjawab rasa putus asa dan kelelahan spiritual seseorang yang telah memohon hajat bertahun-tahun namun selalu menemui jalan buntu, dengan mengupas sudut pandang perlindungan ilahi.",
-        "uniqueAngle": "Memandang penolakan Allah bukan sebagai tanda kebencian, melainkan bentuk kasih sayang tertinggi untuk mencegah kehancuran diri yang belum mampu kita bayangkan.",
-        "openingHook": "Bisa jadi, pintu yang selama ini kamu gedor dengan air mata sengaja dikunci rapat oleh Allah, bukan untuk menyiksamu, tapi karena ada racun mematikan di balik pintu itu.",
+        "workingTitle": "Berangkat Kerja Pakai Seragam Padahal Sudah di-PHK 3 Bulan",
+        "premise": "Seorang kepala keluarga berusia 45 tahun setiap pagi tetap pamit kepada anak istrinya memakai seragam rapi. Namun di luar rumah, ia berganti pakaian menjadi buruh angkut pasar demi menyambung hidup dan menjaga agar keluarganya tidak cemas.",
+        "uniqueAngle": "Menyoroti martabat seorang Ayah dan konsep tanggung jawab penuh (Amanah) kepala rumah tangga dalam ajaran Islam.",
+        "openingHook": "Apa yang akan kamu lakukan jika harus pura-pura tersenyum setiap pagi demi menyembunyikan badai besar dari keluargamu?",
         "storyBeats": [
-          "Lelahnya bersimpuh: rasa kecewa saat melihat orang lain begitu mudah mendapatkan apa yang kita tangisi bertahun-tahun.",
-          "Kisah hikmah Nabi Khidir dan perahu yang dilubangi: kerusakan sementara yang menyelamatkan dari perampasan raja lalim.",
-          "Keterbatasan akal manusia: kita hanya tahu apa yang kita inginkan sekarang, Allah tahu apa yang akan menghancurkan kita sepuluh tahun lagi.",
-          "Tiga cara Allah menjawab doa: langsung dikabulkan, ditunda untuk waktu terbaik, atau diganti dengan keselamatan dari musibah setara.",
-          "Ketenangan rida: melepaskan kendali dan berbaik sangka pada takdir Sang Perancang Terbaik."
+          "Rutinitas pagi ayah pamit kerja dengan seragam rapi dan senyum hangat.",
+          "Di dalam toilet umum, ia berganti baju lusuh dan bekerja mengangkut karung di pasar.",
+          "Ujian berat saat ia berpapasan dengan tetangga yang mengenalnya.",
+          "Sang anak tanpa sengaja melihat ayahnya mengangkut barang berat di pasar.",
+          "Momen haru saling pengertian antara anak dan ayah tentang arti kerja keras yang halal."
         ],
         "titleOptions": [
-          "Doamu Belum Terkabul? Mungkin Allah Sedang Menyelamatkanmu dari Kehancuran",
-          "Bukan Ditolak, Tapi Dijaga: Renungan untuk Hatimu yang Mulai Putus Asa",
-          "Saat Allah Mengunci Pintu Impianmu: Percayalah, Ada Racun di Dalamnya",
-          "Rahasia di Balik Doa yang Tak Kunjung Diijabah: Pandangan Khusyuk",
-          "Belajarlah Menerima 'Tidak' dari Tuhan: Karena Dia Tahu Masa Depanmu"
+          "Kebenaran di Balik Seragam Rapi Ayah Setiap Pagi",
+          "Rela Jadi Buruh Kasar Demi Senyum Anak Istri di Rumah",
+          "Martabat Seorang Ayah: Pengorbanan Tanpa Keluh Kesah",
+          "Pura-pura Kerja Setiap Pagi: Rahasia Perjuangan Kepala Keluarga",
+          "Bercucuran Keringat Halal: Pengorbanan Ayah yang Bikin Menangis"
         ],
-        "thumbnailConcept": "Seseorang menatap pintu kayu besar yang tertutup rapat, sementara dari celah atas terpancar cahaya hangat yang melindunginya dari hujan badai.",
-        "thumbnailText": "ALLAH SEDANG MENJAGAMU",
-        "emotionalTrigger": "Pelepasan emosi (catharsis), ketenangan hati, harapan baru, dan penerimaan takdir.",
-        "whyItFits": "Memberikan kedamaian mental bagi penonton yang sedang mengalami burnout spiritual atau patah hati, melengkapi tema tanpa tumpang tindih dengan arsip sebelumnya.",
+        "thumbnailConcept": "Visual dua pakaian bergantungan: seragam kantor rapi dan kaus lusuh penuh keringat.",
+        "thumbnailText": "Rahasia Perjuangan Ayah",
+        "emotionalTrigger": "Empati mendalam, rasa hormat kepada orang tua/suami.",
+        "whyItFits": "Menguatkan pilar Ujian Kehidupan dengan konflik sosial yang sangat hangat dan relevan bagi penonton Indonesia.",
         "sourceVideoIds": [
-          "cBAQK7P09i8",
-          "sy3pUtN1deE"
+          "bd7ryJU9tu0",
+          "gKLHQ4AbRvI"
         ]
       },
       {
         "id": "idea-05",
-        "workingTitle": "Ibadah yang Mengering: Mengapa Hati Masih Gelisah Meski Rajin Mengaji dan Sholat?",
-        "premise": "Membahas kehampaan spiritual yang dialami orang beriman ketika ibadah telah berubah menjadi rutinitas mekanik tanpa rasa cinta, dan bahaya riya halus yang haus validasi lingkungan sosial.",
-        "uniqueAngle": "Eksplorasi psikologi spiritual tentang 'burnout ibadah': bagaimana mengembalikan getaran manisnya iman saat sujud terasa hampa dan hambar.",
-        "openingHook": "Pernahkah kamu merasa sholat lima waktu tak pernah tinggal, tapi hatimu masih terasa kosong, gelisah, dan mudah marah pada hal sepele?",
+        "workingTitle": "Gelisah Melihat Keberhasilan Teman: Renungan Mengobati Iri Hati",
+        "premise": "Seorang pemuda merasa minder dan tertekan setiap kali membuka media sosial karena melihat teman-temannya sudah membeli mobil dan rumah. Kehidupannya berubah ketika ia menemukan catatan tua berisi filosofi 'porsi rizki' dan batas kecukupan.",
+        "uniqueAngle": "Mengurai penyakit hati 'Hasad' di era digital berbasis sudut pandang kedamaian batin dan konsep Takdir.",
+        "openingHook": "Mengapa sukses orang lain yang kamu lihat di layar HP bisa merusak kedamaian hatimu sendiri?",
         "storyBeats": [
-          "Fenomena tubuh yang beribadah tapi pikiran yang melayang ke target duniawi.",
-          "Jebakan rutinitas: sholat sekadar menggugurkan kewajiban tanpa menghadirkan hati (hudhurul qalb).",
-          "Penyakit hati tersembunyi: riya halus yang senang dipandang saleh oleh orang lain dan ingin dipuji kesabarannya.",
-          "Kisah para sahabat nabi yang menangis bukan karena takut neraka, melainkan takut kehilangan rasa manisnya mencintai Allah.",
-          "Terapi batin: satu amalan tersembunyi yang dilakukan tanpa kamera, tanpa cerita, hanya antara kamu dan Allah untuk memulihkan jiwa."
+          "Pemuda yang selalu membandingkan hidupnya dengan unggahan mewah teman seangkatannya.",
+          "Rasa cemas dan iri hati yang mulai mengganggu kualitas ibadah dan tidurnya.",
+          "Ia membaca nasihat bijak tentang bagaimana media sosial hanya menampilkan 'panggung depan' kehidupan.",
+          "Pemahaman baru tentang konsep takdir: bahwa rizki orang lain tidak akan mengurangi rizkimu.",
+          "Langkah praktis menenangkan pikiran dan kembali bersyukur atas hal kecil."
         ],
         "titleOptions": [
-          "Rajin Sholat Tapi Hati Masih Gelisah? Ini Penyakit Batin yang Jarang Disadari",
-          "Ibadah Terasa Hampa dan Hambar: Cara Mengembalikan Manisnya Iman",
-          "Tubuh Rukuk Tapi Hati Mengembara: Mengapa Sholat Kita Belum Mengubah Diri?",
-          "Awas Riya Halus: Saat Ibadah Diam-Diam Hanya Mencari Pujian Manusia",
-          "Menyembuhkan Jiwa yang Lelah: Satu Ibadah Rahasia Pemulih Batin"
+          "Stop Bandingkan Hidupmu! Cara Mengobati Iri Hati di Era Sosmed",
+          "Mengapa Sukses Orang Lain Bikin Hatimu Gelisah? Ini Jawabannya",
+          "Racun Membandingkan Diri: Rahasia Ketenangan Hati yang Hilang",
+          "Lepaskan Beban Hasad: Renungan Bagi Jiwa yang Lelah Mengejar Dunia",
+          "Ketika Rezeki Teman Bikin Kamu Insecure: Pengingat Lembut Batin"
         ],
-        "thumbnailConcept": "Sosok bersujud di atas sajadah di ruangan temaram, dengan visual detak jantung bercahaya lembut di bagian dada yang mulai meredup.",
-        "thumbnailText": "KENAPA HATI KOSONG?",
-        "emotionalTrigger": "Keinsafan mendalam, refleksi kerendahan hati, dan ketenangan spiritual.",
-        "whyItFits": "Memberikan solusi praktis terhadap problem eksistensial sehari-hari umat Muslim yang taat namun mengalami kekeringan jiwa.",
+        "thumbnailConcept": "Layar smartphone menyala menampilkan foto kemewahan, dipegang tangan yang redup di kegelapan.",
+        "thumbnailText": "Obati Iri Hati",
+        "emotionalTrigger": "Kesadaran diri, lega, dan ketenangan jiwa.",
+        "whyItFits": "Memenuhi pilar Renungan dan Ketenangan Hati dengan pendekatan masalah psikologis-spiritual modern.",
         "sourceVideoIds": [
-          "FP_GEu_01gU",
-          "gmoeLJ1NuqA"
+          "cBAQK7P09i8",
+          "m4QTVSy1Q28"
         ]
       }
     ],
@@ -979,78 +1066,75 @@
       {
         "day": 2,
         "format": "long",
-        "topic": "Bakti Orang Tua / Birrul Walidain",
-        "workingTitle": "Sebelum Suara di Telepon Itu Hilang Selamanya: Renungan untuk Anak yang Terlalu Sibuk",
-        "oneLineDescription": "Refleksi emosional tentang orang tua yang menua sendirian di kampung sementara anaknya larut dalam dalih kesibukan kantor."
+        "topic": "Ujian Kejujuran Ekonomi",
+        "workingTitle": "Amplop Jatuh di Tempat Cuci Motor: Ujian Kejujuran Orang Kecil",
+        "oneLineDescription": "Kisah buruh cuci motor yang menemukan uang puluhan juta di saat anaknya butuh biaya pengobatan."
       },
       {
         "day": 5,
         "format": "shorts",
-        "topic": "Pengingat Telepon Orang Tua",
-        "workingTitle": "Sudahkah Telepon Ibumu Hari Ini?",
-        "oneLineDescription": "Pesan mikro 30 detik yang menyadarkan anak muda untuk segera menghubungi orang tua sebelum terlambat."
+        "topic": "Highlights Kejujuran",
+        "workingTitle": "Kejujuran Saat Sempit Selalu Dibalas Keberkahan #Shorts",
+        "oneLineDescription": "Cuplikan poin emosional dari cerita buruh cuci motor untuk menjangkau penonton singkat."
       },
       {
         "day": 9,
         "format": "long",
-        "topic": "Akidah & Istidraj",
-        "workingTitle": "Saat Maksiat Berjalan Lancar dan Rezeki Tetap Melimpah: Bahaya Tersembunyi Bernama Istidraj",
-        "oneLineDescription": "Membedah fenomena hidup nyaman meski melupakan ibadah melalui sudut pandang jebakan istidraj dalam Islam."
+        "topic": "Pengorbanan Dalam Keluarga",
+        "workingTitle": "Dituduh Mantu Pemalas, Ternyata Diam-diam Beli Obat Mertua",
+        "oneLineDescription": "Penceritaan tentang suami yang dituduh malas padahal lembur malam demi obat mertuanya."
       },
       {
         "day": 12,
         "format": "shorts",
-        "topic": "Kutipan Renungan Rezeki",
-        "workingTitle": "Beda Rezeki Berkah vs Rezeki Panas",
-        "oneLineDescription": "Pembeda singkat antara kenikmatan yang mendekatkan pada Allah vs kemewahan yang menjerumuskan."
+        "topic": "Renungan Prasangka",
+        "workingTitle": "Jangan Buruk Sangka Pada Lelahnya Pasanganmu #Shorts",
+        "oneLineDescription": "Pesan singkat tentang bahaya prasangka buruk dalam hubungan keluarga."
       },
       {
         "day": 16,
         "format": "long",
-        "topic": "Etika Digital & Dosa Lisan",
-        "workingTitle": "Pahala Habis Tanpa Disadari: Hisab Jari dan Dosa Lisan di Kolom Komentar",
-        "oneLineDescription": "Peringatan kontemplatif tentang bahaya mentransfer seluruh pahala ibadah hanya gara-gara satu ketikan ketidaksukaan di medsos."
+        "topic": "Penerimaan Taubat & Masarakat",
+        "workingTitle": "Fitnah di Halaman Masjid: Ujian Berat Mantan Narapidana",
+        "oneLineDescription": "Kisah mantan napi yang dituduh mencuri kotak amal masjid padahal berusaha melindunginya."
       },
       {
         "day": 19,
         "format": "shorts",
-        "topic": "Adab Berkomentar",
-        "workingTitle": "Jejak Digitalmu di Padang Mahsyar",
-        "oneLineDescription": "Visualisasi singkat bahwa setiap komentar anonim di internet tetap terekam dalam kitab amal malaikat."
+        "topic": "Edukasi Sikap",
+        "workingTitle": "Jangan Pernah Menutup Pintu Taubat Orang Lain #Shorts",
+        "oneLineDescription": "Refleksi singkat tentang mempercayai proses perubahan baik seseorang."
       },
       {
         "day": 23,
         "format": "long",
-        "topic": "Penyembuhan Spiritual & Rida",
-        "workingTitle": "Ketika Doa Bertahun-tahun Belum Dijawab: Rahasia Penolakan yang Menyelamatkanmu",
-        "oneLineDescription": "Pengingat teduh bagi hati yang kecewa karena impian tertolak, menunjukkan hikmah penyelamatan ilahi di balik musibah."
+        "topic": "Tanggung Jawab Kepala Keluarga",
+        "workingTitle": "Kebenaran di Balik Seragam Rapi Ayah Setiap Pagi",
+        "oneLineDescription": "Kisah ayah yang pura-pura berangkat kerja seragam rapi demi menyembunyikan status PHK dari anak istri."
       },
       {
         "day": 26,
         "format": "shorts",
-        "topic": "Kekuatan Pasrah (Tawakkal)",
-        "workingTitle": "Alasan Allah Berkata 'Belum'",
-        "oneLineDescription": "Kutipan suara teduh tentang kesabaran menunggu waktu pengabulan terbaik menurut ketetapan takdir."
+        "topic": "Apresiasi Orang Tua",
+        "workingTitle": "Hormati Keringat Halal Ayahmu Apapun Pekerjaannya #Shorts",
+        "oneLineDescription": "Pesan moral menghargai perjuangan keras seorang ayah demi keluarga."
       },
       {
         "day": 30,
         "format": "long",
-        "topic": "Keikhlasan & Kekosongan Hati",
-        "workingTitle": "Ibadah yang Mengering: Mengapa Hati Masih Gelisah Meski Rajin Mengaji dan Sholat?",
-        "oneLineDescription": "Analisis mendalam mengenai burnout spiritual dan langkah menghidupkan kembali kekhusyukan tanpa terjebak riya halus."
+        "topic": "Ketenangan Hati & Media Sosial",
+        "workingTitle": "Stop Bandingkan Hidupmu! Cara Mengobati Iri Hati di Era Sosmed",
+        "oneLineDescription": "Renungan mengurai rasa iri dan cemas akibat membandingkan diri di media sosial."
       }
     ],
     "nextActions": [
-      "Eksekusi langsung produksi naskah video Idea-01 ('Sebelum Suara di Telepon Itu Hilang Selamanya') tanpa memerlukan persetujuan manual, sesuai protokol prioritas.",
-      "Lakukan verifikasi fakta teks hadis dan riwayat tafsir Al-Bukhari & Muslim terkait bab birrul walidain agar narasi akurat dan terhindar dari hadis daif/palsu.",
-      "Kurasi footage stok video faceless berkualitas tinggi (pemandangan sunyi, potret lansia dari belakang, aktivitas kantor malam hari) dengan lisensi komersial bebas royalti.",
-      "Uji coba voiceover dengan intonasi lambat, hangat, dan berwibawa, dipadukan dengan instrumen piano minor lembut tanpa drum/beat agresif.",
-      "Rancang 3 variasi thumbnail A/B testing untuk Idea-01 dengan fokus visual emosi lansia dan teks kontras maksimal 4 kata."
+      "Memulai produksi untuk Idea-01 ('Amplop Jatuh di Tempat Cuci Motor: Ujian Kejujuran Orang Kecil') sebagai prioritas utama minggu ini tanpa memerlukan approval manual.",
+      "Menyiapkan narasi voiceover emosional bersuara dalam (deep voice) dan pencarian gambar stok/AI faceless yang mendukung atmosfer dramatis tempat cuci motor basah.",
+      "Melakukan verifikasi konten jika terdapat klaim kisah nyata untuk memastikan penambahan disclaimer fiksi/fabel moral pada deskripsi video.",
+      "Menyiapkan dua variasi thumbnail (satu fokus objek amplop, satu fokus ekspresi siluet) untuk dipasang saat publikasi."
     ]
   },
   "selectedIdeaId": "idea-01",
-  "outputId": "long-3n04-48470212542-1",
-  "videoId": "DpfMxqNuy-U",
-  "videoUrl": "https://www.youtube.com/watch?v=DpfMxqNuy-U",
-  "publishAt": "2026-12-10T12:00:00Z"
+  "outputId": "long-3n04-48520373660-1",
+  "productionError": "Upload dan jadwalkan ke YouTube 3n04 gagal dengan exit code 1"
 }
