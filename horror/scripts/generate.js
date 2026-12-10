@@ -135,7 +135,7 @@ await fs.writeFile(path.join(DATA_DIR, "youtube-metadata.json"), JSON.stringify(
 console.log("[3/6] Generate narasi melalui Unified TTS Service");
 const audioPath = path.join(AUDIO_DIR, "narration.mp3");
 const subtitlePath = path.join(AUDIO_DIR, "narration.vtt");
-await generateTts(story.narration, audioPath, subtitlePath, { defaultProvider: "edge" });
+await generateTts(story.narration, audioPath, subtitlePath, { defaultProvider: "laras" });
 const captions = parseVtt(await fs.readFile(subtitlePath, "utf8"));
 const duration = await audioDuration(audioPath);
 // Durasi mengikuti hasil narasi TTS. Tidak ada batas minimum/maksimum agar produksi tidak terhenti hanya karena durasi.
