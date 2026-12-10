@@ -4,11 +4,25 @@ import path from "node:path";
 const ROOT = process.cwd();
 const OUT_DIR = path.join(ROOT, "horror", "data", "strategy-lab-rc");
 const niche = String(process.env.STRATEGY_NICHE || "analisis horor, misteri, versus dan perbandingan").trim();
-const editorialMode = String(process.env.RC_EDITORIAL_MODE || "auto").toLowerCase();
-if (!["auto", "comparison", "horror_analysis"].includes(editorialMode)) throw new Error("RC_EDITORIAL_MODE harus auto, comparison, atau horror_analysis.");
+const requestedEditorialMode = String(process.env.RC_EDITORIAL_MODE || "auto").toLowerCase();
+if (!["auto", "comparison", "horror_analysis"].includes(requestedEditorialMode)) throw new Error("RC_EDITORIAL_MODE harus auto, comparison, atau horror_analysis.");
 const days = Number(process.env.STRATEGY_DAYS || 30);
 const queries = String(process.env.STRATEGY_QUERIES || "analisis horor,misteri Indonesia,urban legend,perbandingan makhluk horor,film horor versus legenda")
   .split(",").map(x => x.trim()).filter(Boolean).slice(0, 8);
+
+// Mode manual selalu menang. Jika mode auto, arah editorial dan kata kunci
+// menentukan format bila sinyalnya jelas; arahan campuran tetap auto.
+const editorialSignals = (niche + " " + queries.join(" ")).toLowerCase();
+const comparisonSignal = /\b(vs|versus|perbandingan|perbandingkan|dibandingkan|adu|siapa lebih kuat|lebih kuat|battle|duel|head to head)\b/.test(editorialSignals);
+const analysisSignal = /\b(analisis|analysis|bedah|membedah|teori|lore|makna|fakta|mitos|misteri|asal usul|asal-usul|kisah nyata|urban legend)\b/.test(editorialSignals);
+const editorialMode = requestedEditorialMode !== "auto"
+  ? requestedEditorialMode
+  : comparisonSignal && !analysisSignal
+    ? "comparison"
+    : analysisSignal && !comparisonSignal
+      ? "horror_analysis"
+      : "auto";
+console.log("[strategy-lab] Mode editorial:", editorialMode, "| diminta:", requestedEditorialMode);
 const apiKey = process.env.YOUTUBE_API_KEY;
 const geminiKey = process.env.GEMINI_API_KEY;
 const models = String(process.env.GEMINI_MODELS || "gemini-3.8-flash,gemini-3.5-flash").split(",").map(x => x.trim()).filter(Boolean);
@@ -241,7 +255,7 @@ const result = {
   productionHistory,
   status: "research_completed",
   approvalRequired: false,
-  niche, editorialMode, days, queries, dateKey,
+  niche, requestedEditorialMode, editorialMode, days, queries, dateKey,
   generatedAt: now.toISOString(),
   source: { platform: "YouTube Data API v3", region: "ID", publishedAfter, collectedVideos: videos.length, analyzedTopVideos: topVideos.length },
   sourceVideos: topVideos,
