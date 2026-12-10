@@ -15,7 +15,7 @@ export function resolveTtsProvider(defaultProvider = "laras") {
   return provider;
 }
 
-export function getTtsProfile(defaultProvider = "edge") {
+export function getTtsProfile(defaultProvider = "laras") {
   const provider = resolveTtsProvider(defaultProvider);
   if (provider === "arbo") return withCacheKey({
     provider, voice: process.env.ARBOTTS_VOICE || "nina",
