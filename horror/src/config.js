@@ -28,7 +28,8 @@ export const config = {
     { profile: "v2", accountId: process.env.CF_ACCOUNT_ID_V2, apiToken: process.env.CF_API_TOKEN_V2 },
     { profile: "v3", accountId: process.env.CF_ACCOUNT_ID_V3, apiToken: process.env.CF_API_TOKEN_V3 },
     { profile: "v4", accountId: process.env.CF_ACCOUNT_ID_V4, apiToken: process.env.CF_API_TOKEN_V4 }
-  ].filter(account => account.accountId && account.apiToken),
+  ].filter((account, index, all) => account.accountId && account.apiToken &&
+    all.findIndex(candidate => candidate.accountId === account.accountId) === index),
   cloudflareModel: process.env.CF_IMAGE_MODEL || "@cf/black-forest-labs/flux-1-schnell",
   pixabayApiKey: process.env.PIXABAY_API_KEY,
   pexelsApiKey: process.env.PEXELS_API_KEY,
