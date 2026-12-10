@@ -90,8 +90,17 @@ Let the decision produce a believable emotional or practical result. Resolve the
 ### F. Reflection — one memorable meaning
 End with one clear insight that grows naturally from the events. Avoid stacking multiple morals or repeating the entire story.
 
-### G. CTA — only after the story lands
-Use one short, natural invitation to reflect or comment. Never interrupt the hook, climax, or emotional payoff with a subscribe request.
+### G. CTA — mandatory, only after the story lands
+Every long-form video must end with one specific, natural question tied to the story, followed by an explicit invitation to answer in the comments.
+
+- Put the CTA after the emotional/practical payoff and final reflection; never interrupt the hook, escalation, climax, or resolution.
+- Make the question easy to answer: a choice, a viewpoint, or a general experience related to the topic.
+- For Islamic reflection, invite a respectful reflection or practical takeaway. Never pressure viewers to disclose sins, private hardship, or sensitive personal details.
+- For life analysis/comparison, ask which option/viewpoint the viewer agrees with and why.
+- The final narration must actually speak the CTA; a question only in the description, pinned comment, or metadata does not count.
+- Keep it concise: one question plus one short line such as "Tulis jawabanmu di komentar."
+- Do not stack like, subscribe, share, and comment requests. Do not use a generic CTA unrelated to the story.
+- The CTA must be the final line of the full narration and be included verbatim in the final scene narration. The final scene should visually show a natural invitation to discuss, without rendered text.
 
 ## 5. Retention and pacing
 
