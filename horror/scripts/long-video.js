@@ -25,7 +25,7 @@ if (!storyFile && !topic) {
 }
 const safeId = String(arg("--output-id", topic || path.basename(storyFile || "single-video", ".json")))
   .toLowerCase().normalize("NFKD").replace(/[^a-z0-9-]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 70) || "long-video";
-const assetPrefix = "long-video/" + safeId;
+const assetPrefix = path.basename(LONG_PUBLIC_DIR) + "/" + safeId;
 const assetsDir = path.join(LONG_PUBLIC_DIR, safeId, "assets");
 const audioDir = path.join(LONG_PUBLIC_DIR, safeId, "audio");
 const dataDir = path.join(LONG_DATA_DIR, safeId);

@@ -9,10 +9,10 @@ export const AUDIO_DIR = path.join(PUBLIC_DIR, "audio");
 export const DATA_DIR = path.join(ROOT, "data");
 export const OUT_DIR = path.join(ROOT, "out");
 // Long Video memakai namespace aset/data/output sendiri agar tidak menyentuh Shorts.
-export const LONG_PUBLIC_DIR = path.join(PUBLIC_DIR, String(process.env.TARGET_CHANNEL || "3N").toUpperCase() === "RC" ? "long-video-rc" : "long-video");
+const LONG_CHANNEL_SUFFIX = String(process.env.TARGET_CHANNEL || "3N").toUpperCase() === "RC" ? "RC" : "3N";
+export const LONG_PUBLIC_DIR = path.join(PUBLIC_DIR, LONG_CHANNEL_SUFFIX === "RC" ? "long-video-rc" : "long-video");
 export const LONG_ASSETS_DIR = path.join(LONG_PUBLIC_DIR, "assets");
 export const LONG_AUDIO_DIR = path.join(LONG_PUBLIC_DIR, "audio");
-const LONG_CHANNEL_SUFFIX = String(process.env.TARGET_CHANNEL || "RC").toUpperCase() === "3N" ? "3N" : "RC";
 export const LONG_DATA_DIR = path.join(DATA_DIR, LONG_CHANNEL_SUFFIX === "RC" ? "long-video-rc" : "long-video");
 export const LONG_OUT_DIR = path.join(ROOT, LONG_CHANNEL_SUFFIX === "RC" ? "long-out-rc" : "long-out");
 export const CHANNEL_NAME = process.env.YOUTUBE_CHANNEL_NAME || "Ruang Cerita Indonesia";
