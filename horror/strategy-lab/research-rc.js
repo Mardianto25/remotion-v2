@@ -3,25 +3,26 @@ import path from "node:path";
 
 const ROOT = process.cwd();
 const OUT_DIR = path.join(ROOT, "horror", "data", "strategy-lab-rc");
-const niche = String(process.env.STRATEGY_NICHE || "analisis horor, misteri, versus dan perbandingan").trim();
+const niche = String(process.env.STRATEGY_NICHE || "dilema kehidupan sehari-hari, keputusan finansial, keluarga, karier, hubungan, dan pilihan hidup").trim();
 const requestedEditorialMode = String(process.env.RC_EDITORIAL_MODE || "auto").toLowerCase();
-if (!["auto", "comparison", "horror_analysis"].includes(requestedEditorialMode)) throw new Error("RC_EDITORIAL_MODE harus auto, comparison, atau horror_analysis.");
+if (!["auto", "comparison", "life_analysis", "life_pov"].includes(requestedEditorialMode)) throw new Error("RC_EDITORIAL_MODE harus auto, comparison, life_analysis, atau life_pov.");
 const days = Number(process.env.STRATEGY_DAYS || 30);
-const queries = String(process.env.STRATEGY_QUERIES || "analisis horor,misteri Indonesia,urban legend,perbandingan makhluk horor,film horor versus legenda")
+const queries = String(process.env.STRATEGY_QUERIES || "kontrak rumah vs KPR,beli mobil vs beli rumah,resign vs bertahan kerja,utang atau menabung,menikah atau mapan dulu,dilema sandwich generation,biaya hidup keluarga")
   .split(",").map(x => x.trim()).filter(Boolean).slice(0, 8);
 
-// Mode manual selalu menang. Jika mode auto, arah editorial dan kata kunci
-// menentukan format bila sinyalnya jelas; arahan campuran tetap auto.
+// Mode manual selalu menang. Dalam mode auto, arah editorial dan kata kunci
+// mendeteksi format pilihan hidup; sinyal campuran menghasilkan variasi semua format.
 const editorialSignals = (niche + " " + queries.join(" ")).toLowerCase();
-const comparisonSignal = /\b(vs|versus|perbandingan|perbandingkan|dibandingkan|adu|siapa lebih kuat|lebih kuat|battle|duel|head to head)\b/.test(editorialSignals);
-const analysisSignal = /\b(analisis|analysis|bedah|membedah|teori|lore|makna|fakta|mitos|misteri|asal usul|asal-usul|kisah nyata|urban legend)\b/.test(editorialSignals);
+const comparisonSignal = /\b(vs|versus|perbandingan|perbandingkan|dibandingkan|pilih mana|lebih baik|atau)\b/.test(editorialSignals);
+const analysisSignal = /\b(analisis|analysis|bedah|membedah|mengapa|kenapa|dampak|risiko|keuangan|finansial|karier|keluarga|hubungan|kehidupan|dilema)\b/.test(editorialSignals);
+const povSignal = /\b(pov|sudut pandang|bayangkan kamu|ketika kamu|seandainya kamu|cerita kehidupan)\b/.test(editorialSignals);
+const detectedModes = [comparisonSignal, analysisSignal, povSignal].filter(Boolean).length;
 const editorialMode = requestedEditorialMode !== "auto"
   ? requestedEditorialMode
-  : comparisonSignal && !analysisSignal
-    ? "comparison"
-    : analysisSignal && !comparisonSignal
-      ? "horror_analysis"
-      : "auto";
+  : detectedModes > 1 ? "auto"
+    : comparisonSignal ? "comparison"
+      : povSignal ? "life_pov"
+        : analysisSignal ? "life_analysis" : "auto";
 console.log("[strategy-lab] Mode editorial:", editorialMode, "| diminta:", requestedEditorialMode);
 const apiKey = process.env.YOUTUBE_API_KEY;
 const geminiKey = process.env.GEMINI_API_KEY;
