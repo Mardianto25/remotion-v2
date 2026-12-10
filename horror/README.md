@@ -126,10 +126,14 @@ Workflow `99 - LEGACY | Season Planner` hanya dipertahankan untuk kompatibilitas
 
 Workflow `00 - RC | Auto Editorial Strategy & Publish` terpisah dari workflow 3n04. Workflow berjalan harian pukul 17.00 WIB dan juga dapat dijalankan manual.
 
-Mode editorial:
-- `auto`: riset dan menyiapkan ide dari dua jalur, VS/perbandingan dan analisis horor. Ide dengan prioritas tertinggi diproduksi otomatis.
-- `comparison`: hanya menghasilkan format VS/perbandingan dengan sumber versi/universe dan kriteria penilaian yang setara.
-- `horror_analysis`: hanya membuat analisis horor, teori, simbol, motif, pola cerita, dan pembahasan legenda dengan pemisahan fakta/interpretasi.
+Mode editorial berfokus pada kegalauan dan keputusan kehidupan sehari-hari di Indonesia, bukan lagi horor sebagai tema utama:
+- `auto`: riset mencampur VS pilihan hidup, analisis kehidupan, dan POV kehidupan; ide prioritas tertinggi diproduksi otomatis.
+- `comparison`: hanya membuat perbandingan dua pilihan hidup nyata, misalnya ngontrak vs KPR, beli mobil vs beli rumah, atau resign vs bertahan.
+- `life_analysis`: membahas akar masalah dan dampak keputusan finansial, keluarga, karier, hubungan, dan kehidupan dewasa.
+- `life_pov`: storytelling POV orang kedua yang menempatkan penonton di dalam dilema kehidupan sehari-hari.
+
+Contoh arah riset: `dilema kehidupan sehari-hari, keputusan finansial, keluarga, karier, hubungan, dan pilihan hidup`.
+Contoh kata kunci: `kontrak rumah vs KPR,beli mobil vs beli rumah,resign vs bertahan kerja,utang atau menabung,menikah atau mapan dulu,dilema sandwich generation,biaya hidup keluarga`.
 
 Pipeline menggunakan video panjang 16:9, narasi Laras, visual FLUX (fallback akun default → V2 → V3 → V4), thumbnail, render Remotion, dan upload terjadwal. Upload RC memiliki validasi handle untuk mencegah salah channel dan state upload terpisah `youtube-upload-RC.json`. Artefak dan data produksi menggunakan namespace `long-rc-`.
 
