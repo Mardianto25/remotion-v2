@@ -7,7 +7,14 @@ import { LONG_DATA_DIR, LONG_OUT_DIR } from "../src/config.js";
 
 const id=String(process.env.LONG_VIDEO_ID||"").replace(/[^a-z0-9-]/gi,"");
 if(!id)throw new Error("LONG_VIDEO_ID wajib diisi.");
-for(const key of ["YOUTUBE_CLIENT_ID","YOUTUBE_CLIENT_SECRET","YOUTUBE_REFRESH_TOKEN_V2"])if(!process.env[key])throw new Error("GitHub Secret belum diatur: "+key);
+const channelSuffix=targetChannel==="RC"?"RC":"3N";
+const credentialMap={
+ YOUTUBE_CLIENT_ID:process.env["YOUTUBE_CLIENT_ID_"+channelSuffix],
+ YOUTUBE_CLIENT_SECRET:process.env["YOUTUBE_CLIENT_SECRET_"+channelSuffix],
+ YOUTUBE_REFRESH_TOKEN_V2:process.env["YOUTUBE_REFRESH_TOKEN_"+channelSuffix]||process.env.YOUTUBE_REFRESH_TOKEN_V2
+};
+for(const [key,value] of Object.entries(credentialMap))if(!value)throw new Error("GitHub Secret belum diatur untuk "+channelSuffix+": "+key);
+
 const dataDir=path.join(LONG_DATA_DIR,id),outDir=path.join(LONG_OUT_DIR,id);
 const targetChannel=String(process.env.TARGET_CHANNEL||"RC").toUpperCase();
 if(!["3N","RC"].includes(targetChannel))throw new Error("TARGET_CHANNEL harus 3N atau RC.");
@@ -16,12 +23,12 @@ for(const file of [videoPath,thumbnailPath,metadataPath])await fs.access(file);
 const metadata=JSON.parse(await fs.readFile(metadataPath,"utf8"));
 const mode=String(process.env.LONG_VIDEO_UPLOAD_MODE||"new_video");
 if(!["new_video","retry_thumbnail"].includes(mode))throw new Error("Mode upload tidak valid.");
-const oauth=new google.auth.OAuth2(process.env.YOUTUBE_CLIENT_ID,process.env.YOUTUBE_CLIENT_SECRET);
-oauth.setCredentials({refresh_token:process.env.YOUTUBE_REFRESH_TOKEN_V2});
+const oauth=new google.auth.OAuth2(credentialMap.YOUTUBE_CLIENT_ID,credentialMap.YOUTUBE_CLIENT_SECRET);
+oauth.setCredentials({refresh_token:credentialMap.YOUTUBE_REFRESH_TOKEN_V2});
 const youtube=google.youtube({version:"v3",auth:oauth});
 const {data:channels}=await youtube.channels.list({part:["snippet"],mine:true});
 const channel=channels.items?.[0];if(!channel)throw new Error("OAuth tidak memiliki akses ke channel YouTube.");
-const expectedHandle=String(process.env.YOUTUBE_CHANNEL_HANDLE||process.env.YOUTUBE_CHANNEL_NAME||(targetChannel==="3N"?"3n04":"Ruang Cerita Indonesia")).trim().replace(/^@/,"").toLocaleLowerCase("id-ID");
+const expectedHandle=String(process.env.YOUTUBE_CHANNEL_HANDLE||process.env.YOUTUBE_CHANNEL_NAME||(targetChannel==="3N"?"3n04":"ruangceritaindonesia")).trim().replace(/^@/,"").toLocaleLowerCase("id-ID");
 const actualHandle=String(channel.snippet?.customUrl||"").trim().replace(/^@/,"").toLocaleLowerCase("id-ID");
 const actualTitle=String(channel.snippet?.title||"").trim();
 if(actualHandle!==expectedHandle)throw new Error('Channel tidak cocok. Expected handle "@'+expectedHandle+'", actual handle "'+(actualHandle?"@"+actualHandle:"tidak tersedia") +'", title "'+actualTitle+'", channelId "'+channel.id+'".');
