@@ -132,7 +132,7 @@ Mode editorial berfokus pada kegalauan dan keputusan kehidupan sehari-hari di In
 - `life_analysis`: membahas akar masalah dan dampak keputusan finansial, keluarga, karier, hubungan, dan kehidupan dewasa.
 - `life_pov`: storytelling POV orang kedua yang menempatkan penonton di dalam dilema kehidupan sehari-hari.
 
-Contoh arah riset: `dilema kehidupan sehari-hari, keputusan finansial, keluarga, karier, hubungan, dan pilihan hidup`.
+Contoh arah riset: `campuran VS pilihan hidup, analisis kehidupan, dan POV kehidupan sehari-hari`.
 Contoh kata kunci: `kontrak rumah vs KPR,beli mobil vs beli rumah,resign vs bertahan kerja,utang atau menabung,menikah atau mapan dulu,dilema sandwich generation,biaya hidup keluarga`.
 
 Pipeline menggunakan video panjang 16:9, narasi Laras, visual FLUX (fallback akun default → V2 → V3 → V4), thumbnail, render Remotion, dan upload terjadwal. Upload RC memiliki validasi handle untuk mencegah salah channel dan state upload terpisah `youtube-upload-RC.json`. Artefak dan data produksi menggunakan namespace `long-rc-`.
