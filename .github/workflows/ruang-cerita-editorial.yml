@@ -1,0 +1,159 @@
+name: 00 - RC | Auto Editorial Strategy & Publish
+on:
+  # 17.00 WIB setiap hari (10.00 UTC), proses editorial Ruang Cerita sebelum publikasi.
+  schedule:
+    - cron: '0 10 * * *'
+  workflow_dispatch:
+    inputs:
+      editorial_mode:
+        description: Pilih format editorial Ruang Cerita
+        required: true
+        default: "auto"
+        type: choice
+        options: ["auto", "comparison", "horror_analysis"]
+      niche:
+        description: Arah editorial riset Ruang Cerita
+        required: true
+        default: "analisis horor, misteri, urban legend, versus dan perbandingan"
+        type: string
+      days:
+        description: Rentang hari data YouTube
+        required: true
+        default: "30"
+        type: choice
+        options: ["14", "30", "60"]
+      queries:
+        description: Kata kunci dipisahkan koma
+        required: false
+        default: "analisis horor,misteri Indonesia,urban legend,perbandingan makhluk horor,film horor vs kisah legenda"
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: ruang-cerita-auto-content-production
+  cancel-in-progress: false
+jobs:
+  research-and-production:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install project dependencies and system tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg espeak-ng
+          cd horror
+          npm install
+          npm install googleapis
+      - name: Start Laras Indonesian CPU TTS (default voice)
+        timeout-minutes: 15
+        run: |
+          git clone --depth 1 https://github.com/Urdemonlord/laras-tts "$RUNNER_TEMP/laras-src"
+          mkdir -p "$RUNNER_TEMP/laras-data/onnx" "$RUNNER_TEMP/laras-data/ref"
+          "$RUNNER_TEMP/laras-src/scripts/unduh-model.sh" \
+            --dir "$RUNNER_TEMP/laras-data/onnx" \
+            --ref-dir "$RUNNER_TEMP/laras-data/ref"
+          cp "$RUNNER_TEMP/laras-data/ref/common_voice_id_19961910.mp3" \
+            "$RUNNER_TEMP/laras-data/ref/suara.mp3"
+          docker pull ghcr.io/urdemonlord/laras-tts:0.2.1
+          docker run -d --name laras-tts \
+            -p 127.0.0.1:8080:8080 \
+            -v "$RUNNER_TEMP/laras-data:/data" \
+            -e MODELS_DIR=/data/onnx \
+            -e REF_WAV=/data/ref/suara.mp3 \
+            -e LARAS_LANG=id \
+            -e TAKES=3 \
+            -e USE_ASR=1 \
+            -e CHUNK=1 \
+            ghcr.io/urdemonlord/laras-tts:0.2.1
+          for attempt in $(seq 1 120); do
+            if curl --fail --silent http://127.0.0.1:8080/health; then
+              echo
+              echo "Laras ready: Indonesian default CC0 reference voice."
+              exit 0
+            fi
+            sleep 2
+          done
+          docker logs laras-tts
+          exit 1
+      - name: Research YouTube trends and create RC editorial strategy
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODELS: gemini-3.8-flash,gemini-3.5-flash
+          STRATEGY_NICHE: ${{ inputs.niche || 'analisis horor, misteri, urban legend, versus dan perbandingan' }}
+          STRATEGY_DAYS: ${{ inputs.days || '30' }}
+          STRATEGY_QUERIES: ${{ inputs.queries || 'analisis horor,misteri Indonesia,urban legend,perbandingan makhluk horor,film horor vs kisah legenda' }}
+        run: node horror/strategy-lab/research-rc.js
+      - name: Validate RC YouTube credential configuration
+        env:
+          YOUTUBE_CLIENT_ID_RC: ${{ secrets.YOUTUBE_CLIENT_ID_RC }}
+          YOUTUBE_CLIENT_SECRET_RC: ${{ secrets.YOUTUBE_CLIENT_SECRET_RC }}
+          YOUTUBE_REFRESH_TOKEN_RC: ${{ secrets.YOUTUBE_REFRESH_TOKEN_RC }}
+        run: |
+          test -n "$YOUTUBE_CLIENT_ID_RC" || { echo "Missing YOUTUBE_CLIENT_ID_RC"; exit 1; }
+          test -n "$YOUTUBE_CLIENT_SECRET_RC" || { echo "Missing YOUTUBE_CLIENT_SECRET_RC"; exit 1; }
+          test -n "$YOUTUBE_REFRESH_TOKEN_RC" || { echo "Missing YOUTUBE_REFRESH_TOKEN_RC"; exit 1; }
+      - name: Produce, render, and schedule on Ruang Cerita Indonesia
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.8-flash
+          GEMINI_FALLBACK_MODELS: gemini-3.5-flash,gemini-2.5-flash
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL || 'openai/gpt-4o-mini' }}
+          OPENROUTER_FALLBACK_MODELS: ${{ vars.OPENROUTER_FALLBACK_MODELS || 'qwen/qwen3-235b-a22a-2507,deepseek/deepseek-v3.2' }}
+          STORY_GENRE: mystery
+          YOUTUBE_CHANNEL_NAME: Ruang Cerita Indonesia
+          HORROR_VISUAL_STYLE: 3d-cinematic-animation
+          HORROR_STRICT_VISUAL_STYLE: "true"
+          CF_IMAGE_MODEL: "@cf/black-forest-labs/flux-1-schnell"
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID || secrets.CF_ACCOUNT_ID_V2 }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN || secrets.CF_API_TOKEN_V2 }}
+          CF_ACCOUNT_ID_V2: ${{ secrets.CF_ACCOUNT_ID_V2 }}
+          CF_API_TOKEN_V2: ${{ secrets.CF_API_TOKEN_V2 }}
+          CF_ACCOUNT_ID_V3: ${{ secrets.CF_ACCOUNT_ID_V3 }}
+          CF_API_TOKEN_V3: ${{ secrets.CF_API_TOKEN_V3 }}
+          CF_ACCOUNT_ID_V4: ${{ secrets.CF_ACCOUNT_ID_V4 }}
+          CF_API_TOKEN_V4: ${{ secrets.CF_API_TOKEN_V4 }}
+          TTS_PROVIDER: laras
+          LARAS_TTS_URL: http://127.0.0.1:8080
+          LARAS_TTS_TAKES: "3"
+          LARAS_TTS_TIMEOUT_MS: "300000"
+          YOUTUBE_CLIENT_ID_RC: ${{ secrets.YOUTUBE_CLIENT_ID_RC }}
+          YOUTUBE_CLIENT_SECRET_RC: ${{ secrets.YOUTUBE_CLIENT_SECRET_RC }}
+          YOUTUBE_REFRESH_TOKEN_RC: ${{ secrets.YOUTUBE_REFRESH_TOKEN_RC }}
+          YOUTUBE_CHANNEL_HANDLE: ${{ vars.YOUTUBE_CHANNEL_HANDLE_RC || 'ruangcerita3n' }}
+          TARGET_CHANNEL: RC
+          RC_EDITORIAL_MODE: ${{ inputs.editorial_mode || 'auto' }}
+          LONG_VIDEO_DURATION: "10"
+          GITHUB_RUN_ID: ${{ github.run_id }}
+          GITHUB_RUN_ATTEMPT: ${{ github.run_attempt }}
+        run: node horror/strategy-lab/produce-rc.js
+      - name: Analyze YouTube Analytics performance for Ruang Cerita
+        if: success()
+        env:
+          YOUTUBE_CLIENT_ID_RC: ${{ secrets.YOUTUBE_CLIENT_ID_RC }}
+          YOUTUBE_CLIENT_SECRET_RC: ${{ secrets.YOUTUBE_CLIENT_SECRET_RC }}
+          YOUTUBE_ANALYTICS_REFRESH_TOKEN_RC: ${{ secrets.YOUTUBE_ANALYTICS_REFRESH_TOKEN_RC }}
+          YOUTUBE_CHANNEL_HANDLE: ${{ vars.YOUTUBE_CHANNEL_HANDLE_RC || 'ruangcerita3n' }}
+        run: node horror/strategy-lab/performance-analyzer.js
+      - name: Persist research and production checkpoints
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add horror/data/strategy-lab-rc/ horror/data/long-video-rc/ horror/public/long-video-rc/ horror/long-out-rc/ horror/remotion/generatedLongStory.js || true
+          git diff --cached --quiet || (git commit -m "chore(Ruang Cerita): save automated content production" && git push)
+      - name: Publish run summary
+        if: always()
+        run: |
+          echo "## Ruang Cerita Auto Editorial Strategy & Publish" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Research niche: ${{ inputs.niche || 'analisis horor, misteri, versus dan perbandingan' }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Daily schedule: 17.00 WIB (10.00 UTC); manual runs remain available." >> "$GITHUB_STEP_SUMMARY"
+          echo "- Upload target: YouTube channel Ruang Cerita Indonesia." >> "$GITHUB_STEP_SUMMARY"
+          echo "- Check job logs and horror/data/long-video for the final publication state." >> "$GITHUB_STEP_SUMMARY"
