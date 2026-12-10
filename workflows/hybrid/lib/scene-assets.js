@@ -1,11 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { execFile } from 'node:child_process';
-import { promisify } from 'node:util';
 import { generateTextWithFallback } from './ai-text.js';
 import { writeJson, updateJob, duration } from './process.js';
-
-const execFileAsync = promisify(execFile);
 
 function cleanJson(text) {
   return String(text||'').trim().replace(/^\`\`\`json\s*/i,'').replace(/^\`\`\`\s*/,'').replace(/\s*\`\`\`$/,'');
