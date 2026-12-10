@@ -7,7 +7,7 @@ const niche = String(process.env.STRATEGY_NICHE || "analisis horor, misteri, ver
 const editorialMode = String(process.env.RC_EDITORIAL_MODE || "auto").toLowerCase();
 if (!["auto", "comparison", "horror_analysis"].includes(editorialMode)) throw new Error("RC_EDITORIAL_MODE harus auto, comparison, atau horror_analysis.");
 const days = Number(process.env.STRATEGY_DAYS || 30);
-const queries = String(process.env.STRATEGY_QUERIES || "renungan Islam,motivasi Islami,kisah inspiratif Islam,ceramah singkat Islam,quotes Islami")
+const queries = String(process.env.STRATEGY_QUERIES || "analisis horor,misteri Indonesia,urban legend,perbandingan makhluk horor,film horor versus legenda")
   .split(",").map(x => x.trim()).filter(Boolean).slice(0, 8);
 const apiKey = process.env.YOUTUBE_API_KEY;
 const geminiKey = process.env.GEMINI_API_KEY;
