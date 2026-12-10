@@ -19,7 +19,7 @@ Optional GitHub secrets/variables:
 - `GEMINI_MODELS`
 - `GEMINI_TTS_MODEL`
 - `GEMINI_TTS_VOICE`
-- `CF_TEXT_MODEL` (default: `@cf/google/gemma-4-26b-a4b-it`)
+- `CF_TEXT_MODEL` (default: `@cf/openai/gpt-oss-20b`)
 - `CF_TEXT_TIMEOUT_MS` (default: `90000`)
 
 ## AI fallback behavior
