@@ -95,9 +95,10 @@ jobs:
           LARAS_TTS_URL: http://127.0.0.1:8080
           LARAS_TTS_TAKES: "3"
           LARAS_TTS_TIMEOUT_MS: "300000"
-          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID_3N }}
-          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET_3N }}
-          YOUTUBE_REFRESH_TOKEN_V2: ${{ secrets.YOUTUBE_REFRESH_TOKEN_3N }}
+          # Names must match uploadLongVideo.js credential lookup for TARGET_CHANNEL=3N.
+          YOUTUBE_CLIENT_ID_3N: ${{ secrets.YOUTUBE_CLIENT_ID_3N }}
+          YOUTUBE_CLIENT_SECRET_3N: ${{ secrets.YOUTUBE_CLIENT_SECRET_3N }}
+          YOUTUBE_REFRESH_TOKEN_3N: ${{ secrets.YOUTUBE_REFRESH_TOKEN_3N }}
           YOUTUBE_CHANNEL_HANDLE: 3n04
           TARGET_CHANNEL: 3N
           LONG_VIDEO_DURATION: "10"
