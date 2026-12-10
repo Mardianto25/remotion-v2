@@ -43,6 +43,19 @@ const packagingHeaders = packaging?.columnHeaders?.map(h => h.name) || [];
 const packagingRows = (packaging?.rows || []).map(row => Object.fromEntries(packagingHeaders.map((name, i) => [name, row[i]])));
 const packagingByVideo = new Map(packagingRows.map(row => [row.video, row]));
 const videos = rows.map(row => ({ ...row, ...(packagingByVideo.get(row.video) || {}) }));
+const videoTitles = new Map();
+const videoIds = videos.map(row => row.video).filter(Boolean);
+for (let i = 0; i < videoIds.length; i += 50) {
+  const response = await youtube.videos.list({ part: ["snippet"], id: videoIds.slice(i, i + 50) });
+  for (const item of response.data.items || []) {
+    videoTitles.set(item.id, {
+      title: item.snippet?.title || "",
+      publishedAt: item.snippet?.publishedAt || "",
+      channelTitle: item.snippet?.channelTitle || ""
+    });
+  }
+}
+for (const row of videos) Object.assign(row, videoTitles.get(row.video) || {});
 
 const totals = videos.reduce((acc, row) => {
   for (const key of ["views", "estimatedMinutesWatched", "likes", "comments", "shares", "subscribersGained", "subscribersLost"]) acc[key] = (acc[key] || 0) + Number(row[key] || 0);
@@ -73,7 +86,8 @@ const report = {
     impressionsAndCtr: packaging ? "Returned where available by YouTube Analytics." : "Not available for this query/channel/permission: " + packagingUnavailable,
     shortsViewedVsSwiped: "Viewed vs swiped away is a Shorts-specific Studio metric and is not assumed to be available from this report query.",
     audienceRetentionCurve: "This report includes averageViewPercentage and averageViewDuration, not the full per-second retention curve.",
-    missingRows: "Only videos with reportable activity in the selected date range may appear."
+    missingRows: "Only videos with reportable activity in the selected date range may appear.",
+    audienceProfile: "This report does not provide a complete demographic or interest profile; topic-level audience hypotheses must be validated with YouTube Studio audience reports."
   }
 };
 
@@ -99,14 +113,14 @@ const lines = [
   "",
   "## 10 video berdasarkan views",
   "",
-  "| Video ID | Views | Avg view % | Avg duration | Likes |",
-  "|---|---:|---:|---:|---:|",
-  ...ranked.slice(0, 10).map(v => "| " + v.video + " | " + (v.views || 0) + " | " + pct(v.averageViewPercentage) + " | " + sec(v.averageViewDuration) + " | " + (v.likes || 0) + " |"),
+  "| Video ID | Judul | Views | Avg view % | Avg duration | Likes |",
+  "|---|---|---:|---:|---:|---:|",
+  ...ranked.slice(0, 10).map(v => "| " + v.video + " | " + String(v.title || "").replace(/\\|/g, "/") + " | " + (v.views || 0) + " | " + pct(v.averageViewPercentage) + " | " + sec(v.averageViewDuration) + " | " + (v.likes || 0) + " |"),
   "",
   "## Catatan",
   "- Viewed vs swiped away Shorts dan kurva retensi per detik tidak diasumsikan tersedia dari query ini.",
   "- CTR thumbnail hanya ditampilkan jika metrik impressions dan impressionClickThroughRate dikembalikan API.",
-  "- Laporan mengukur data channel; evaluasi kualitas hook/cerita membutuhkan interpretasi metrik per video dan data Studio tambahan.",
+  "- Laporan mengukur data channel; evaluasi kualitas hook/cerita membutuhkan interpretasi metrik per video dan data Studio tambahan.\n  - Judul video disertakan agar AI riset berikutnya dapat mengelompokkan performa berdasarkan tema/pilar.",
   "",
   "Data JSON: channel-performance.json"
 ];

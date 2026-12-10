@@ -99,6 +99,19 @@ async function collectProductionHistory() {
 const productionHistory = await collectProductionHistory();
 console.log("[strategy-lab] Riwayat tema produksi ditemukan:", productionHistory.length);
 
+async function loadLatestPerformance() {
+  const dir = path.join(ROOT, "horror", "data", "long-video", "performance");
+  let entries = [];
+  try { entries = (await fs.readdir(dir, { withFileTypes: true })).filter(x => x.isDirectory()).map(x => x.name).sort().reverse(); } catch {}
+  for (const key of entries) {
+    const report = await readJson(path.join(dir, key, "channel-performance.json"));
+    if (report) return report;
+  }
+  return null;
+}
+const channelPerformance = await loadLatestPerformance();
+console.log("[strategy-lab] Data performa channel sebelumnya:", channelPerformance ? channelPerformance.period?.endDate : "belum tersedia");
+
 async function youtubeRequest(resource, params) {
   const url = new URL("https://www.googleapis.com/youtube/v3/" + resource);
   for (const [key, value] of Object.entries({ ...params, key: apiKey })) url.searchParams.set(key, String(value));
@@ -159,11 +172,26 @@ function parseJson(raw) {
   }
 }
 const sourceData = { niche, region: "Indonesia", windowDays: days, collectedAt: now.toISOString(), videos: topVideos };
+const audienceLearning = channelPerformance ? {
+  period: channelPerformance.period,
+  metrics: channelPerformance.metrics,
+  topVideos: channelPerformance.topVideos,
+  bottomVideos: channelPerformance.bottomVideos,
+  dataLimitations: channelPerformance.dataLimitations
+} : null;
 const prompt = `Anda adalah YouTube strategist untuk channel faceless Indonesia berniche "${niche}".
-Analisis data video YouTube dan RIWAYAT PRODUKSI CHANNEL yang terlampir. Riwayat produksi adalah sumber utama untuk mencegah pengulangan tema; data video YouTube dipakai untuk membaca tren. Data video berisi video yang ditemukan lewat kata kunci niche dan statistik publik; ini bukan keseluruhan YouTube. ViewsPerDay adalah views dibagi umur video dalam hari, bukan kecepatan real-time. Jangan mengklaim data retention, CTR, traffic source, atau apakah video benar-benar faceless karena metrik itu tidak tersedia.
+Analisis data video YouTube, DATA PERFORMA CHANNEL SENDIRI (jika tersedia), dan RIWAYAT PRODUKSI CHANNEL yang terlampir.
+Prioritas sumber: (1) performa channel sendiri untuk memahami penonton yang benar-benar datang, (2) tren publik YouTube Indonesia sebagai sinyal permintaan eksternal, (3) riwayat produksi untuk menghindari pengulangan.
+Jika data performa channel kosong atau sedikit, nyatakan bahwa profil audiens masih hipotesis. Jangan menyimpulkan demografi, minat personal, atau kepuasan penonton yang tidak tersedia dalam data.
+Gunakan views, watch time, averageViewDuration, averageViewPercentage, subscribers gained/lost, impressions, dan CTR hanya jika tersedia. Jangan membandingkan video dengan umur/periode paparan berbeda tanpa caveat. Jangan menyamakan korelasi dengan sebab-akibat.
+Pilar editorial tetap: (1) ujian kehidupan, (2) rezeki dan masalah ekonomi, (3) keluarga dan hubungan, (4) hijrah dan taubat, (5) renungan dan ketenangan hati.
+Buat profil audiens berbasis bukti: kebutuhan/masalah yang tampak dari tema video yang berhasil, sinyal yang belum diketahui, dan hipotesis yang perlu diuji. Buat rekomendasi eksperimen konten berikutnya. Riwayat produksi adalah sumber utama untuk mencegah pengulangan tema; data video YouTube dipakai untuk membaca tren. Data video berisi video yang ditemukan lewat kata kunci niche dan statistik publik; ini bukan keseluruhan YouTube. ViewsPerDay adalah views dibagi umur video dalam hari, bukan kecepatan real-time. Jangan mengklaim data retention, CTR, traffic source, atau apakah video benar-benar faceless karena metrik itu tidak tersedia.
 Buat laporan dalam Bahasa Indonesia dengan JSON valid dan struktur. Sebelum menulis ide, bandingkan tema, konflik, pesan utama, premis, dan sudut pandang dengan setiap entri RIWAYAT PRODUKSI. Jangan mengulang ide yang sudah pernah diproduksi meskipun judul, tokoh, atau latarnya berbeda. Jika ada kemiripan substansial, buang dan ganti dengan konsep yang benar-benar berbeda. Riwayat produksi bukan inspirasi untuk didaur ulang. Urutkan tepat 5 ide dari prioritas produksi tertinggi ke terendah; ide pertama adalah pilihan otomatis untuk diproduksi tanpa approval manual:
 {
  "executiveSummary":"...",
+ "audienceProfile":{"evidenceBasedSignals":["..."],"audienceHypotheses":["..."],"unknowns":["..."],"corePromise":"..."},
+ "pillarPerformance":[{"pillar":"ujian kehidupan|rezeki dan masalah ekonomi|keluarga dan hubungan|hijrah dan taubat|renungan dan ketenangan hati","evidence":"...","confidence":"high|medium|low","nextExperiment":"..."}],
+ "retentionAndPackagingActions":{"hook":["..."],"story":["..."],"titleThumbnail":["..."],"nextVideoBridge":"..."},
  "dataLimitations":["..."],
  "winningPatterns":{"themes":["..."],"titlePatterns":["..."],"thumbnailPatterns":["..."],"emotionalTriggers":["..."],"formatObservations":["..."]},
  "topVideoAnalysis":[{"videoId":"ID dari data","whyItMayWork":"...","titleMechanic":"...","thumbnailHypothesis":"...","caveat":"..."}],
