@@ -153,7 +153,7 @@ jobs:
         if: always()
         run: |
           echo "## Ruang Cerita Auto Editorial Strategy & Publish" >> "$GITHUB_STEP_SUMMARY"
-          echo "- Research niche: ${{ inputs.niche || 'dilema kehidupan sehari-hari, keputusan finansial, keluarga, karier, hubungan, dan pilihan hidup' }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Research niche: ${{ inputs.niche || 'campuran VS pilihan hidup, analisis kehidupan, dan POV kehidupan sehari-hari' }}" >> "$GITHUB_STEP_SUMMARY"
           echo "- Daily schedule: 17.00 WIB (10.00 UTC); manual runs remain available." >> "$GITHUB_STEP_SUMMARY"
           echo "- Upload target: YouTube channel Ruang Cerita Indonesia." >> "$GITHUB_STEP_SUMMARY"
           echo "- Check job logs and horror/data/long-video for the final publication state." >> "$GITHUB_STEP_SUMMARY"
