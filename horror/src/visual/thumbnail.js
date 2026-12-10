@@ -246,43 +246,44 @@ export async function generateThumbnail(story, seo, topic, metadataPath = path.j
 export async function generateLongThumbnail(story, seo, topic, outputDir) {
   await fs.mkdir(outputDir, { recursive: true });
   const longStyle = selectedStyle();
-  const style = longStyle.visual;
   const videoTitle = String(seo.title || story.title || topic).trim();
   const subject = String(seo.thumbnailPrompt || story.scenes?.[0]?.visualPrompt || videoTitle).trim();
+  const hook = cleanThumbnailLabel(seo.thumbnailText, videoTitle.replace(/^\\s*POV\\s*[:|-]\\s*/i, "").trim());
   const characters = Array.isArray(story.characters) ? story.characters.map(c => c.name + ": " + c.visualBible).join(" | ") : "";
-  const comparisonTopic = /\b(vs\.?|versus|atau|dibandingkan|perbandingan|compare|comparison)\b/i.test(String(topic || "") + " " + String(story.title || ""));
-  const options = comparisonTopic ? comparisonLabels(topic, story.title) : [];
+  const comparisonTopic = /\\b(vs\\.?|versus|atau|dibandingkan|perbandingan|compare|comparison)\\b/i.test(String(topic || "") + " " + String(story.title || ""));
+  const composition = comparisonTopic
+    ? "The story genuinely compares two choices. Create a balanced 50:50 split-screen composition: left side clearly represents the first choice, right side clearly represents the second choice, with distinct recognizable objects and environments on each side. Keep both sides equally prominent and visually easy to understand at a glance. Do not add labels to either side."
+    : "Build one instantly understandable cinematic visual metaphor or dramatic story moment directly from the exact video title and premise. Show the central conflict, emotional stakes, and strongest recognizable object or action implied by the story. Use one large focal subject, expressive readable emotion, and strong foreground-background separation. Do not invent a different story premise.";
   const prompt = [
-    "Create a premium cinematic story image for a standard YouTube video thumbnail, landscape 16:9, 1280x720. This is a clean image plate for later graphic overlay, NOT a poster, advertisement, cover design, or text layout.",
+    "Create the COMPLETE finished YouTube thumbnail artwork, not a background plate. Landscape 16:9, 1280x720, premium professional Indonesian YouTube storytelling thumbnail.",
     style,
-    longStyle.id === "2d-animation" ? "The selected art direction is mandatory: beautiful cinematic 2D animated story illustration, warm Indonesian slice-of-life storybook aesthetic, expressive stylized cartoon characters with natural proportions, clean delicate linework, hand-painted digital backgrounds, soft painterly shading, rich warm golden-hour colors, detailed environments, polished high-quality 2D animation still. It must clearly look illustrated and hand-painted, NOT 3D CGI, NOT photorealistic, NOT live action, NOT human photography." : "The selected art direction is mandatory: clearly stylized 3D animated movie with fictional cartoon-like characters, slightly exaggerated expressive eyes and facial features, softly rounded face shapes, polished 3D character modeling, detailed animated environments and cinematic animation lighting. It must unmistakably look like a high-budget 3D animated film, NOT real people, NOT photorealistic, NOT live action, NOT human photography.",
-    "Genre: " + String(story.genre || process.env.STORY_GENRE || "storytelling") + ".",
-    comparisonTopic
-      ? "The video compares exactly these two choices: " + options[0] + " versus " + options[1] + ". Create a powerful, instantly understandable 50:50 vertical split-screen. LEFT HALF represents ONLY " + options[0] + " with a large, close, unmistakable cinematic subject and relevant environment. RIGHT HALF represents ONLY " + options[1] + " with an equally large, visually contrasting cinematic subject and relevant environment. For a home-buying versus renting comparison, show a beautiful realistic owned family house on the left, and a stylish realistic rental apartment/interior with moving boxes or keys on the right. Fill both halves with meaningful visual content; subjects must occupy most of each half. Use a clear central divider, balanced visual weight, strong warm-versus-cool contrast, and dramatic but natural lighting. No tiny distant subjects, no huge empty sky, no empty upper half, no unrelated laptop dashboard or random charts. Keep only the bottom 18 percent slightly darker and visually simple for the title overlay."
-      : "Build the entire thumbnail concept directly from this exact video title: " + subject + ". Translate the title into one instantly readable visual metaphor or dramatic moment that makes viewers curious to click. Prioritize the central conflict, emotional stakes, and strongest recognizable object or action implied by the title. Do not invent a different story premise. Use one large unmistakable focal subject, dramatic readable emotion, detailed cinematic environment, and strong foreground-background separation. Avoid empty sky and tiny distant subjects. Keep only the bottom 18 percent slightly darker for the title overlay, which is derived from the same video title.",
-    characters ? "Keep recurring character appearance consistent with this reference: " + characters : "",
-    "GENERATE ONLY THE CLEAN BACKGROUND IMAGE. Do not draw or render any text whatsoever: no words, letters, glyphs, typography, captions, labels, headings, title, subtitles, numbers, symbols that resemble writing, signs, posters, book covers, UI, logos, watermarks, or brand marks. Do not write the words CTR, SKILL, thumbnail, title, or any prompt/instruction text into the image. No text-like marks. The finished title overlay is added later by the application. Show only the actual story scene as a cinematic still. No collage, no border, no poster design.",
+    longStyle.id === "2d-animation"
+      ? "Mandatory art direction: premium cinematic 2D animated story illustration, expressive characters with natural proportions, clean delicate linework, hand-painted detailed backgrounds and polished animation quality. Clearly illustrated, NOT 3D CGI, NOT photorealistic, NOT live action."
+      : "Mandatory art direction: premium cinematic 3D animated feature-film style, fully modeled fictional characters, natural human proportions, expressive but believable emotion, detailed physically based materials, richly modeled environments and polished cinematic lighting. Clearly animated, NOT real people, NOT photorealistic, NOT live action.",
+    "Story genre: " + String(story.genre || process.env.STORY_GENRE || "storytelling") + ". Exact video title and creative brief: " + videoTitle + ". Visual concept guidance: " + subject,
+    composition,
+    characters ? "Character continuity: preserve these exact recurring character designs, faces, ages, hairstyles, proportions and signature clothing: " + characters : "",
+    "RENDER THIS EXACT INDONESIAN THUMBNAIL HOOK AS VISIBLE TYPOGRAPHY: \"" + hook + "\". The wording must be letter-for-letter exactly as provided, with correct Indonesian spelling. Do not translate, paraphrase, add words, repeat words, or invent any other text.",
+    "Typography is part of the generated image itself: large, bold, premium condensed sans-serif lettering, exceptionally legible at small mobile size, high contrast against a subtle darkened area, clean professional kerning, crisp correctly formed letters. Place the hook in the upper-left or lower-left safe area, whichever does not cover the main subject. Use tasteful white lettering with a restrained warm-yellow emphasis on one key word if it improves hierarchy. Keep every letter fully inside the frame.",
+    "The image must contain ONLY the exact hook text specified above. No other words, letters, numbers, captions, subtitles, labels, signs, logos, watermarks, UI, brand marks, or decorative pseudo-text. No overlay will be added by code afterward. No collage, no border, no poster mockup.",
     longStyle.avoid
   ].filter(Boolean).join(" ");
-  const buffer = await generateBackground(prompt, "Long Video thumbnail");
-  const label = cleanThumbnailLabel(seo.thumbnailText, videoTitle.replace(/^\s*POV\s*[:|-]\s*/i, "").trim());
+  const buffer = await generateBackground(prompt, "Long Video thumbnail with generated typography");
   const outputPath = path.join(outputDir, "youtube-thumbnail.jpg");
-  const overlays = [{
-    input: makeOverlay(1280, 720, label, story.episodeNumber, "NO_BADGE")
-  }];
-  if (comparisonTopic) overlays.push({ input: makeComparisonLabels(1280, 720, comparisonLabels(topic, story.title)) });
   await sharp(buffer).resize(1280, 720, { fit: "cover", position: "attention" })
-    .composite(overlays)
     .jpeg({ quality: 92, mozjpeg: true }).toFile(outputPath);
   const metadataPath = path.join(outputDir, "youtube-metadata.json");
   await fs.writeFile(metadataPath, JSON.stringify({
     ...seo,
     thumbnail: {
-      version: "long-video-16x9-v5-style-aware-short-hook",
+      version: "long-video-16x9-v6-prompt-generated-typography",
       format: "16:9",
       youtube: "youtube-thumbnail.jpg",
-      layout: comparisonTopic ? "split-screen-comparison" : "cinematic-single-focus",
-      visualStyle: longStyle.id
+      layout: comparisonTopic ? "split-screen-comparison-with-generated-hook" : "cinematic-single-focus-with-generated-hook",
+      visualStyle: longStyle.id,
+      textRendering: "image-model-prompt",
+      generatedHook: hook,
+      postGenerationTextOverlay: false
     }
   }, null, 2));
   return { landscapePath: outputPath, metadataPath };
