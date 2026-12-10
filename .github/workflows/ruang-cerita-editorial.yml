@@ -127,7 +127,7 @@ jobs:
           YOUTUBE_CLIENT_ID_RC: ${{ secrets.YOUTUBE_CLIENT_ID_RC }}
           YOUTUBE_CLIENT_SECRET_RC: ${{ secrets.YOUTUBE_CLIENT_SECRET_RC }}
           YOUTUBE_REFRESH_TOKEN_RC: ${{ secrets.YOUTUBE_REFRESH_TOKEN_RC }}
-          YOUTUBE_CHANNEL_HANDLE: ${{ vars.YOUTUBE_CHANNEL_HANDLE_RC || 'ruangceritaindonesia' }}
+          YOUTUBE_CHANNEL_HANDLE: ${{ vars.YOUTUBE_CHANNEL_HANDLE_RC || 'ruangcerita3n' }}
           TARGET_CHANNEL: RC
           RC_EDITORIAL_MODE: ${{ inputs.editorial_mode || 'auto' }}
           LONG_VIDEO_DURATION: "10"
@@ -140,7 +140,7 @@ jobs:
           YOUTUBE_CLIENT_ID_RC: ${{ secrets.YOUTUBE_CLIENT_ID_RC }}
           YOUTUBE_CLIENT_SECRET_RC: ${{ secrets.YOUTUBE_CLIENT_SECRET_RC }}
           YOUTUBE_ANALYTICS_REFRESH_TOKEN_RC: ${{ secrets.YOUTUBE_ANALYTICS_REFRESH_TOKEN_RC }}
-          YOUTUBE_CHANNEL_HANDLE: ${{ vars.YOUTUBE_CHANNEL_HANDLE_RC || 'ruangceritaindonesia' }}
+          YOUTUBE_CHANNEL_HANDLE: ${{ vars.YOUTUBE_CHANNEL_HANDLE_RC || 'ruangcerita3n' }}
         run: node horror/strategy-lab/performance-analyzer.js
       - name: Persist research and production checkpoints
         if: always()
