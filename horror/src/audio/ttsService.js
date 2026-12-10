@@ -15,7 +15,7 @@ export function normalizeTtsText(text) {
   return String(text || "")
     .replace(/\b([\p{L}]+)-\1\b/giu, "$1 $1")
     .replace(/:/g, " ")
-    .replace(/\\s+/g, " ")
+    .replace(/\s+/g, " ")
     .trim();
 }
 
