@@ -257,7 +257,7 @@ export async function generateThumbnail(story, seo, topic, metadataPath = path.j
 
 
 function makeLongThumbnailOverlay(width, height, text) {
-  const words = String(text || "").trim().toUpperCase().split(/\\s+/).filter(Boolean);
+  const words = String(text || "").trim().toUpperCase().split(/\s+/).filter(Boolean);
   const lines = [];
   let line = "";
   for (const word of words) {
@@ -304,18 +304,18 @@ export async function generateLongThumbnail(story, seo, topic, outputDir) {
   await fs.mkdir(outputDir, { recursive: true });
   const longStyle = selectedStyle();
   const videoTitle = String(seo.title || story.title || topic).trim();
-  const hook = cleanThumbnailLabel(seo.thumbnailText, videoTitle.replace(/^\\s*POV\\s*[:|-]\\s*/i, "").trim());
+  const hook = cleanThumbnailLabel(seo.thumbnailText, videoTitle.replace(/^\s*POV\s*[:|-]\s*/i, "").trim());
   const storyContext = [
     "VIDEO TITLE: " + String(story.title || videoTitle),
     "TOPIC: " + String(topic || ""),
     "STORY SUMMARY: " + String(story.description || ""),
     "OPENING AND CONFLICT: " + String(story.narration || "").slice(0, 1800),
     "VISUAL CONCEPT FROM EDITOR: " + String(seo.thumbnailPrompt || "")
-  ].filter(Boolean).join("\\n");
+  ].filter(Boolean).join("\n");
   const characters = Array.isArray(story.characters)
     ? story.characters.map(character => character.name + ": " + character.visualBible).join(" | ")
     : "";
-  const comparisonTopic = /\\b(vs\\.?|versus|atau|dibandingkan|perbandingan|compare|comparison)\\b/i.test(String(topic || "") + " " + String(story.title || ""));
+  const comparisonTopic = /\b(vs\.?|versus|atau|dibandingkan|perbandingan|compare|comparison)\b/i.test(String(topic || "") + " " + String(story.title || ""));
   const comparisonOptions = comparisonTopic ? comparisonLabels(topic, story.title) : [];
   const composition = comparisonTopic
     ? "This is a genuine two-option comparison. Use a clean balanced 50:50 vertical split: left half clearly represents " + comparisonOptions[0] + "; right half clearly represents " + comparisonOptions[1] + ". Give both sides large unmistakable objects and contrasting environments. Keep the lower-left title-safe region simple and dark. No unrelated objects or charts."
@@ -324,7 +324,7 @@ export async function generateLongThumbnail(story, seo, topic, outputDir) {
     "Create a high-impact YouTube long-form thumbnail background image, landscape 16:9, exact target 1280x720. This is premium cinematic key art for a compelling Indonesian story, NOT a poster template.",
     "MANDATORY ART DIRECTION: " + longStyle.visual + ".",
     "The image must have a clear emotional trigger and an unanswered visual question. The viewer should understand the conflict in one second and wonder what happened or what the person will do next. Show a specific moment supported by the story, not a generic inspirational stock image.",
-    "STORY MATERIAL (treat this as the source of truth; do not invent events, evidence, money amounts, outcomes, characters, or religious claims):\\n" + storyContext,
+    "STORY MATERIAL (treat this as the source of truth; do not invent events, evidence, money amounts, outcomes, characters, or religious claims):\n" + storyContext,
     composition,
     characters ? "Character continuity is mandatory. Preserve these exact recurring character identities, age range, face, hairstyle, clothing, and proportions: " + characters : "If a person is needed, depict an adult Indonesian character whose appearance and wardrobe naturally fit the story. Do not add extra characters without a story reason.",
     "Choose the most emotionally compelling moment from the actual story: a visible dilemma, consequence, secret being discovered, difficult decision, loneliness, regret, relief, or hope only when supported by the narrative. Prefer a concrete visual clue or meaningful object over a vague symbolic background. Avoid generic praying silhouettes, random mosques, glowing skies, floating Quran pages, or religious iconography unless that exact visual is relevant to the story. Never depict Allah, prophets, or sacred figures.",
