@@ -7,6 +7,18 @@ import { generateLarasNarration } from "./larasTts.js";
 const PROVIDERS = new Set(["arbo", "edge", "gemini", "f5", "laras"]);
 const withCacheKey = profile => ({ ...profile, cacheKey: JSON.stringify(profile) });
 
+/**
+ * Normalize Indonesian narration before it reaches any TTS provider.
+ * Only identical reduplication is expanded; other hyphenated compounds stay intact.
+ */
+export function normalizeTtsText(text) {
+  return String(text || "")
+    .replace(/\\b([\\p{L}]+)-\\1\\b/giu, "$1 $1")
+    .replace(/:/g, " ")
+    .replace(/\\s+/g, " ")
+    .trim();
+}
+
 export function resolveTtsProvider(defaultProvider = "laras") {
   const provider = String(process.env.TTS_PROVIDER || defaultProvider).trim().toLowerCase();
   if (!PROVIDERS.has(provider)) {
@@ -46,23 +58,23 @@ export function getTtsProfile(defaultProvider = "laras") {
 }
 
 export async function generateTts(text, audioPath, subtitlePath, options = {}) {
-  const profile = getTtsProfile(options.defaultProvider || "laras");
+  const normalizedText = normalizeTtsText(text);\n  if (!normalizedText) throw new Error("Teks narasi kosong setelah normalisasi TTS.");\n  const profile = getTtsProfile(options.defaultProvider || "laras");
   let result;
   switch (profile.provider) {
     case "arbo":
-      result = await generateArboNarration(text, audioPath, subtitlePath);
+      result = await generateArboNarration(normalizedText, audioPath, subtitlePath);
       break;
     case "edge":
-      result = await generateEdgeNarration(text, audioPath, subtitlePath);
+      result = await generateEdgeNarration(normalizedText, audioPath, subtitlePath);
       break;
     case "gemini":
-      result = await generateGeminiNarration(text, audioPath, subtitlePath);
+      result = await generateGeminiNarration(normalizedText, audioPath, subtitlePath);
       break;
     case "f5":
-      result = await generateF5Narration(text, audioPath, subtitlePath);
+      result = await generateF5Narration(normalizedText, audioPath, subtitlePath);
       break;
     case "laras":
-      result = await generateLarasNarration(text, audioPath, subtitlePath);
+      result = await generateLarasNarration(normalizedText, audioPath, subtitlePath);
       break;
     default:
       throw new Error("Provider TTS belum diimplementasikan: " + profile.provider);
