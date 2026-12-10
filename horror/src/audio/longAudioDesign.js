@@ -113,9 +113,10 @@ export async function buildLongAudioDesign({ id, scenes, durationSeconds, genre,
   }
   if (suspense) addBed("drone.wav", 0, totalFrames, 0.05);
   soundEffects.sort((a, b) => a.startFrame - b.startFrame);
+  const publicPrefix = path.basename(LONG_PUBLIC_DIR);
   return {
-    sfxPrefix: "long-video/" + id + "/audio/sfx",
-    musicBed: { asset: "long-video/" + id + "/audio/music-bed.wav", volume: suspense ? 0.17 : 0.19, style: musicInfo.style },
+    sfxPrefix: publicPrefix + "/" + id + "/audio/sfx",
+    musicBed: { asset: publicPrefix + "/" + id + "/audio/music-bed.wav", volume: suspense ? 0.17 : 0.19, style: musicInfo.style },
     soundEffects,
     soundBeds
   };
