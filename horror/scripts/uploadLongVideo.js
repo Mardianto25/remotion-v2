@@ -13,7 +13,7 @@ const channelSuffix=targetChannel;
 const credentialMap={
  YOUTUBE_CLIENT_ID:process.env["YOUTUBE_CLIENT_ID_"+channelSuffix],
  YOUTUBE_CLIENT_SECRET:process.env["YOUTUBE_CLIENT_SECRET_"+channelSuffix],
- YOUTUBE_REFRESH_TOKEN_V2:process.env["YOUTUBE_REFRESH_TOKEN_"+channelSuffix]||process.env.YOUTUBE_REFRESH_TOKEN_RC||process.env.YOUTUBE_REFRESH_TOKEN_V2
+ YOUTUBE_REFRESH_TOKEN_V2:process.env["YOUTUBE_REFRESH_TOKEN_"+channelSuffix]
 };
 for(const [key,value] of Object.entries(credentialMap))if(!value)throw new Error("GitHub Secret belum diatur untuk "+channelSuffix+": "+key);
 
