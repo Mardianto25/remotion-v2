@@ -21,6 +21,7 @@ const runId = String(process.env.GITHUB_RUN_ID || Date.now()).replace(/[^0-9]/g,
 const attempt = String(process.env.GITHUB_RUN_ATTEMPT || "1").replace(/[^0-9]/g, "");
 const outputId = ("long-rc-" + runId + "-" + attempt).slice(0, 70);
 const duration = String(process.env.LONG_VIDEO_DURATION || "10");
+if (!["comparison", "horror_analysis"].includes(idea.editorialType)) throw new Error("Ide pilihan tidak memiliki editorialType RC yang valid.");
 const genre = idea.editorialType === "comparison" ? "comparison" : "mystery";
 if (idea.editorialType === "comparison" && !Array.isArray(idea.comparisonCriteria)) throw new Error("Ide comparison wajib memiliki comparisonCriteria.");
 if (idea.editorialType === "horror_analysis" && !idea.uniqueAngle) throw new Error("Ide horror_analysis wajib memiliki uniqueAngle.");
