@@ -56,12 +56,12 @@ function run(args, label, extraEnv = {}) {
   });
 }
 try {
-  await run(["scripts/long-video-stage.js", "story", "--output-id", outputId, "--duration", duration, "--topic", topic], "Generate naskah", { STORY_GENRE: genre, RC_EDITORIAL_TYPE: idea.editorialType, RC_EDITORIAL_BRIEF: JSON.stringify(idea), YOUTUBE_CHANNEL_NAME: "Ruang Cerita Indonesia" });
-  await run(["scripts/long-video-stage.js", "images", "--output-id", outputId, "--duration", duration], "Generate visual");
-  await run(["scripts/long-video-stage.js", "audio", "--output-id", outputId, "--duration", duration], "Generate narasi dan subtitle");
-  await run(["scripts/long-video-stage.js", "thumbnail", "--output-id", outputId, "--duration", duration], "Generate thumbnail dan SEO");
-  await run(["scripts/long-video-stage.js", "render", "--output-id", outputId, "--duration", duration], "Render video");
-  await run(["scripts/uploadLongVideo.js"], "Upload dan jadwalkan ke YouTube Ruang Cerita Indonesia", { LONG_VIDEO_ID: outputId, TARGET_CHANNEL: "RC" });
+  await run(["scripts/long-video-stage.js", "story", "--output-id", outputId, "--duration", duration, "--topic", topic], "Generate naskah", { STORY_GENRE: genre, RC_EDITORIAL_TYPE: idea.editorialType, RC_EDITORIAL_BRIEF: JSON.stringify(idea), YOUTUBE_CHANNEL_NAME: "Ruang Cerita Indonesia", TARGET_CHANNEL: "RC" });
+  await run(["scripts/long-video-stage.js", "images", "--output-id", outputId, "--duration", duration], "Generate visual", { TARGET_CHANNEL: "RC" });
+  await run(["scripts/long-video-stage.js", "audio", "--output-id", outputId, "--duration", duration], "Generate narasi dan subtitle", { TARGET_CHANNEL: "RC" });
+  await run(["scripts/long-video-stage.js", "thumbnail", "--output-id", outputId, "--duration", duration], "Generate thumbnail dan SEO", { TARGET_CHANNEL: "RC" });
+  await run(["scripts/long-video-stage.js", "render", "--output-id", outputId, "--duration", duration], "Render video", { TARGET_CHANNEL: "RC" });
+  await run(["scripts/uploadLongVideo.js"], "Upload dan jadwalkan ke YouTube Ruang Cerita Indonesia", { LONG_VIDEO_ID: outputId, TARGET_CHANNEL: "RC", YOUTUBE_CLIENT_ID_RC: process.env.YOUTUBE_CLIENT_ID_RC, YOUTUBE_CLIENT_SECRET_RC: process.env.YOUTUBE_CLIENT_SECRET_RC, YOUTUBE_REFRESH_TOKEN_RC: process.env.YOUTUBE_REFRESH_TOKEN_RC, YOUTUBE_CHANNEL_HANDLE: process.env.YOUTUBE_CHANNEL_HANDLE || "ruangceritaindonesia" });
   const uploadStatePath = path.join(projectRoot, "data", "long-video-rc", outputId, "youtube-upload-RC.json");
   const uploadState = JSON.parse(await fs.readFile(uploadStatePath, "utf8"));
   if (uploadState.publicationStatus !== "scheduled_verified" || uploadState.privacyStatus !== "private" || !uploadState.actualPublishAt) {
