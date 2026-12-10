@@ -14,7 +14,7 @@ on:
       niche:
         description: Arah editorial riset Ruang Cerita
         required: true
-        default: "dilema kehidupan sehari-hari, keputusan finansial, keluarga, karier, hubungan, dan pilihan hidup"
+        default: "campuran VS pilihan hidup, analisis kehidupan, dan POV kehidupan sehari-hari"
         type: string
       days:
         description: Rentang hari data YouTube
