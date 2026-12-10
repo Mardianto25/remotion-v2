@@ -77,22 +77,36 @@ function selectedStyle() {
   const id = value === "2d" ? "2d-animation" : (styles[value] ? value : "cinematic-3d");
   return { id, ...styles[id] };
 }
+function isCloudflareCapacityError(status, detail) {
+  return status === 429 || status === 503 || status === 529 ||
+    /rate.?limit|too many requests|quota|capacity|temporarily unavailable|resource exhausted|limit exceeded/i.test(String(detail || ""));
+}
 async function generateBackground(prompt, label = "thumbnail") {
-  if (!config.cloudflareAccountId || !config.cloudflareApiToken) throw new Error("CF_ACCOUNT_ID dan CF_API_TOKEN wajib tersedia untuk membuat thumbnail.");
-  const endpoint = "https://api.cloudflare.com/client/v4/accounts/" + config.cloudflareAccountId + "/ai/run/" + config.cloudflareModel;
-  const maxAttempts = 2;
-  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+  const accounts = Array.isArray(config.cloudflareAccounts) ? config.cloudflareAccounts : [];
+  if (!accounts.length) throw new Error("Cloudflare credentials belum tersedia untuk membuat thumbnail.");
+  const errors = [];
+  for (let index = 0; index < accounts.length; index++) {
+    const account = accounts[index];
+    const endpoint = "https://api.cloudflare.com/client/v4/accounts/" + account.accountId + "/ai/run/" + config.cloudflareModel;
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 45000);
     try {
-      console.log("[thumbnail] " + label + ": request Cloudflare (" + attempt + "/" + maxAttempts + ").");
+      console.log("[thumbnail] " + label + ": request Cloudflare akun " + account.profile.toUpperCase() + ".");
       const response = await fetch(endpoint, {
         method: "POST",
-        headers: { Authorization: "Bearer " + config.cloudflareApiToken, "Content-Type": "application/json" },
+        headers: { Authorization: "Bearer " + account.apiToken, "Content-Type": "application/json" },
         body: JSON.stringify({ prompt: String(prompt).slice(0, 2048), steps: 4 }),
         signal: controller.signal
       });
-      if (!response.ok) throw new Error("Cloudflare thumbnail HTTP " + response.status + ": " + (await response.text()).slice(0, 400));
+      if (!response.ok) {
+        const detail = (await response.text()).slice(0, 800);
+        errors.push(account.profile.toUpperCase() + " HTTP " + response.status + ": " + detail);
+        if (!isCloudflareCapacityError(response.status, detail)) {
+          throw new Error("Cloudflare thumbnail gagal pada akun " + account.profile.toUpperCase() + ": HTTP " + response.status + ": " + detail);
+        }
+        if (index < accounts.length - 1) console.warn("[thumbnail] Akun " + account.profile.toUpperCase() + " terkena limit. Beralih ke " + accounts[index + 1].profile.toUpperCase() + ".");
+        continue;
+      }
       const type = response.headers.get("content-type") || "";
       let buffer;
       if (type.includes("application/json")) {
@@ -103,17 +117,16 @@ async function generateBackground(prompt, label = "thumbnail") {
         buffer = Buffer.from(await response.arrayBuffer());
       }
       if (!buffer.length) throw new Error("Cloudflare mengembalikan gambar kosong.");
-      console.log("[thumbnail] " + label + ": gambar diterima (" + buffer.length + " bytes).");
+      console.log("[thumbnail] " + label + ": berhasil memakai akun " + account.profile.toUpperCase() + " (" + buffer.length + " bytes).");
       return buffer;
     } catch (error) {
-      const timedOut = error.name === "AbortError";
-      console.warn("[thumbnail] " + label + ": percobaan " + attempt + " gagal" + (timedOut ? " (timeout 45 detik)" : "") + ": " + error.message);
-      if (attempt === maxAttempts) throw new Error("Gagal membuat " + label + " setelah " + maxAttempts + " percobaan: " + error.message);
-      if (attempt < maxAttempts) await new Promise(resolve => setTimeout(resolve, 1000));
+      if (error.name === "AbortError") errors.push(account.profile.toUpperCase() + " timeout 45 detik");
+      else if (!isCloudflareCapacityError(0, error.message)) throw error;
     } finally {
       clearTimeout(timeout);
     }
   }
+  throw new Error("Semua akun Cloudflare FLUX terkena limit atau gagal: " + errors.join(" | "));
 }
 function makeOverlay(width, height, text, episodeNumber, labelOverride = "", themeTitle = "", isFinalEpisode = false) {
   const isLandscape = width > height;
