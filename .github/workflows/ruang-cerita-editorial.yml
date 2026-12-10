@@ -6,15 +6,15 @@ on:
   workflow_dispatch:
     inputs:
       editorial_mode:
-        description: Pilih format editorial Ruang Cerita
+        description: Pilih format konten Ruang Cerita
         required: true
         default: "auto"
         type: choice
-        options: ["auto", "comparison", "horror_analysis"]
+        options: ["auto", "comparison", "life_analysis", "life_pov"]
       niche:
         description: Arah editorial riset Ruang Cerita
         required: true
-        default: "analisis horor, misteri, urban legend, versus dan perbandingan"
+        default: "campuran VS pilihan hidup, analisis kehidupan, dan POV kehidupan sehari-hari"
         type: string
       days:
         description: Rentang hari data YouTube
@@ -25,7 +25,7 @@ on:
       queries:
         description: Kata kunci dipisahkan koma
         required: false
-        default: "analisis horor,misteri Indonesia,urban legend,perbandingan makhluk horor,film horor vs kisah legenda"
+        default: "kontrak rumah vs KPR,beli mobil vs beli rumah,resign vs bertahan kerja,utang atau menabung,menikah atau mapan dulu,dilema sandwich generation,analisis masalah keluarga,POV kehidupan sehari-hari"
         type: string
 permissions:
   contents: write
@@ -86,10 +86,10 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODELS: gemini-3.8-flash,gemini-3.5-flash
-          STRATEGY_NICHE: ${{ inputs.niche || 'analisis horor, misteri, urban legend, versus dan perbandingan' }}
+          STRATEGY_NICHE: ${{ inputs.niche || 'campuran VS pilihan hidup, analisis kehidupan, dan POV kehidupan sehari-hari' }}
           RC_EDITORIAL_MODE: ${{ inputs.editorial_mode || 'auto' }}
           STRATEGY_DAYS: ${{ inputs.days || '30' }}
-          STRATEGY_QUERIES: ${{ inputs.queries || 'analisis horor,misteri Indonesia,urban legend,perbandingan makhluk horor,film horor vs kisah legenda' }}
+          STRATEGY_QUERIES: ${{ inputs.queries || 'kontrak rumah vs KPR,beli mobil vs beli rumah,resign vs bertahan kerja,utang atau menabung,menikah atau mapan dulu,dilema sandwich generation,analisis masalah keluarga,POV kehidupan sehari-hari' }}
         run: node horror/strategy-lab/research-rc.js
       - name: Validate RC YouTube credential configuration
         env:
@@ -108,10 +108,9 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL || 'openai/gpt-4o-mini' }}
           OPENROUTER_FALLBACK_MODELS: ${{ vars.OPENROUTER_FALLBACK_MODELS || 'qwen/qwen3-235b-a22a-2507,deepseek/deepseek-v3.2' }}
-          STORY_GENRE: mystery
+          STORY_GENRE: life
           YOUTUBE_CHANNEL_NAME: Ruang Cerita Indonesia
           HORROR_VISUAL_STYLE: 3d-cinematic-animation
-          HORROR_STRICT_VISUAL_STYLE: "true"
           CF_IMAGE_MODEL: "@cf/black-forest-labs/flux-1-schnell"
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID || secrets.CF_ACCOUNT_ID_V2 }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN || secrets.CF_API_TOKEN_V2 }}
@@ -154,7 +153,7 @@ jobs:
         if: always()
         run: |
           echo "## Ruang Cerita Auto Editorial Strategy & Publish" >> "$GITHUB_STEP_SUMMARY"
-          echo "- Research niche: ${{ inputs.niche || 'analisis horor, misteri, versus dan perbandingan' }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Research niche: ${{ inputs.niche || 'campuran VS pilihan hidup, analisis kehidupan, dan POV kehidupan sehari-hari' }}" >> "$GITHUB_STEP_SUMMARY"
           echo "- Daily schedule: 17.00 WIB (10.00 UTC); manual runs remain available." >> "$GITHUB_STEP_SUMMARY"
           echo "- Upload target: YouTube channel Ruang Cerita Indonesia." >> "$GITHUB_STEP_SUMMARY"
           echo "- Check job logs and horror/data/long-video for the final publication state." >> "$GITHUB_STEP_SUMMARY"

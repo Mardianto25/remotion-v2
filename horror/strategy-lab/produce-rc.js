@@ -21,22 +21,23 @@ const runId = String(process.env.GITHUB_RUN_ID || Date.now()).replace(/[^0-9]/g,
 const attempt = String(process.env.GITHUB_RUN_ATTEMPT || "1").replace(/[^0-9]/g, "");
 const outputId = ("long-rc-" + runId + "-" + attempt).slice(0, 70);
 const duration = String(process.env.LONG_VIDEO_DURATION || "10");
-if (!["comparison", "horror_analysis"].includes(idea.editorialType)) throw new Error("Ide pilihan tidak memiliki editorialType RC yang valid.");
-const genre = idea.editorialType === "comparison" ? "comparison" : "mystery";
+if (!["comparison", "life_analysis", "life_pov"].includes(idea.editorialType)) throw new Error("Ide pilihan tidak memiliki editorialType kehidupan RC yang valid.");
+const genre = idea.editorialType === "comparison" ? "comparison" : idea.editorialType === "life_pov" ? "drama" : "life";
 if (idea.editorialType === "comparison" && !Array.isArray(idea.comparisonCriteria)) throw new Error("Ide comparison wajib memiliki comparisonCriteria.");
-if (idea.editorialType === "horror_analysis" && !idea.uniqueAngle) throw new Error("Ide horror_analysis wajib memiliki uniqueAngle.");
+if (idea.editorialType === "life_analysis" && !Array.isArray(idea.analysisFramework)) throw new Error("Ide life_analysis wajib memiliki analysisFramework.");
+if (idea.editorialType === "life_pov" && !idea.povScenario) throw new Error("Ide life_pov wajib memiliki povScenario.");
 const reportDir = path.dirname(reportPath);
 const selected = {
   selectedAt: new Date().toISOString(),
   selectionMode: "automatic",
   productionHistoryChecked: true,
   productionHistoryCount: report.productionHistoryCount || report.productionHistory.length,
-  selectionRule: "Gemini mengurutkan lima ide dari prioritas tertinggi sesuai editorial; ide pertama diproduksi otomatis.",
+  selectionRule: "Gemini mengurutkan lima ide kehidupan dari prioritas tertinggi sesuai editorial; ide pertama diproduksi otomatis.",
   idea,
   outputId,
   topic,
   targetChannel: "RC",
-  targetHandle: "@ruangceritaindonesia",
+  targetHandle: "@ruangcerita3n",
   durationMinutes: Number(duration),
   visualStyle: process.env.HORROR_VISUAL_STYLE || "3d-cinematic-animation",
   genre

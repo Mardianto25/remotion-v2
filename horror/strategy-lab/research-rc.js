@@ -3,25 +3,34 @@ import path from "node:path";
 
 const ROOT = process.cwd();
 const OUT_DIR = path.join(ROOT, "horror", "data", "strategy-lab-rc");
-const niche = String(process.env.STRATEGY_NICHE || "analisis horor, misteri, versus dan perbandingan").trim();
+const niche = String(process.env.STRATEGY_NICHE || "campuran VS pilihan hidup, analisis kehidupan, dan POV kehidupan sehari-hari").trim();
 const requestedEditorialMode = String(process.env.RC_EDITORIAL_MODE || "auto").toLowerCase();
-if (!["auto", "comparison", "horror_analysis"].includes(requestedEditorialMode)) throw new Error("RC_EDITORIAL_MODE harus auto, comparison, atau horror_analysis.");
+if (!["auto", "comparison", "life_analysis", "life_pov"].includes(requestedEditorialMode)) throw new Error("RC_EDITORIAL_MODE harus auto, comparison, life_analysis, atau life_pov.");
 const days = Number(process.env.STRATEGY_DAYS || 30);
-const queries = String(process.env.STRATEGY_QUERIES || "analisis horor,misteri Indonesia,urban legend,perbandingan makhluk horor,film horor versus legenda")
+const queries = String(process.env.STRATEGY_QUERIES || "kontrak rumah vs KPR,beli mobil vs beli rumah,resign vs bertahan kerja,utang atau menabung,menikah atau mapan dulu,dilema sandwich generation,analisis masalah keluarga,POV kehidupan sehari-hari")
   .split(",").map(x => x.trim()).filter(Boolean).slice(0, 8);
 
-// Mode manual selalu menang. Jika mode auto, arah editorial dan kata kunci
-// menentukan format bila sinyalnya jelas; arahan campuran tetap auto.
-const editorialSignals = (niche + " " + queries.join(" ")).toLowerCase();
-const comparisonSignal = /\b(vs|versus|perbandingan|perbandingkan|dibandingkan|adu|siapa lebih kuat|lebih kuat|battle|duel|head to head)\b/.test(editorialSignals);
-const analysisSignal = /\b(analisis|analysis|bedah|membedah|teori|lore|makna|fakta|mitos|misteri|asal usul|asal-usul|kisah nyata|urban legend)\b/.test(editorialSignals);
+// Mode manual menang. Dalam auto, arah editorial (niche) menjadi sinyal utama.
+// Kata kunci dipakai jika niche tidak menyebut format secara spesifik.
+const detectEditorialSignals = value => {
+  const text = String(value || "").toLowerCase();
+  return {
+    comparison: /\\b(vs|versus|perbandingan|perbandingkan|dibandingkan|pilih mana|lebih baik)\\b/.test(text),
+    analysis: /\\b(analisis|analysis|bedah|membedah|mengapa|kenapa|dampak|risiko|menganalisis)\\b/.test(text),
+    pov: /\\b(pov|sudut pandang|bayangkan kamu|ketika kamu|seandainya kamu|cerita kehidupan)\\b/.test(text)
+  };
+};
+const selectDetectedMode = signals => {
+  const active = Object.entries(signals).filter(([, enabled]) => enabled).map(([key]) => key);
+  return active.length !== 1 ? "auto" : ({ comparison: "comparison", analysis: "life_analysis", pov: "life_pov" })[active[0]];
+};
+const nicheSignals = detectEditorialSignals(niche);
+const querySignals = detectEditorialSignals(queries.join(" "));
+const detectedFromNiche = selectDetectedMode(nicheSignals);
+const detectedFromQueries = selectDetectedMode(querySignals);
 const editorialMode = requestedEditorialMode !== "auto"
   ? requestedEditorialMode
-  : comparisonSignal && !analysisSignal
-    ? "comparison"
-    : analysisSignal && !comparisonSignal
-      ? "horror_analysis"
-      : "auto";
+  : detectedFromNiche !== "auto" ? detectedFromNiche : detectedFromQueries;
 console.log("[strategy-lab] Mode editorial:", editorialMode, "| diminta:", requestedEditorialMode);
 const apiKey = process.env.YOUTUBE_API_KEY;
 const geminiKey = process.env.GEMINI_API_KEY;
@@ -175,34 +184,39 @@ function parseJson(raw) {
   }
 }
 const sourceData = { niche, region: "Indonesia", windowDays: days, collectedAt: now.toISOString(), videos: topVideos };
-const prompt = `Anda adalah YouTube strategist untuk channel faceless Indonesia Ruang Cerita Indonesia.
-MODE EDITORIAL: ${editorialMode}. Jika auto, buat ide dari DUA jalur: VS/perbandingan (mis. karakter horor, urban legend, entitas folklor, fenomena misteri atau teori populer) dan analisis horor (bedah simbol, motif, pola cerita, worldbuilding, atau perbedaan fakta/mitos). Ide yang diprioritaskan boleh dari salah satu jalur, tetapi hasilkan variasi ide dari kedua jalur. Jika comparison, seluruh ide harus berupa VS/perbandingan yang punya dasar pembanding dan kriteria setara. Jika horror_analysis, seluruh ide harus berupa analisis horor, bukan sekadar menceritakan ulang plot.
-Jangan menganggap tokoh fiksi, legenda, dan kejadian nyata sebagai hal yang sama. Untuk perbandingan fiksi/legenda, sebutkan universe/sumber versi yang dibandingkan dan jangan menciptakan kemampuan/atribut yang tidak didukung. Untuk analisis, tandai dengan jelas interpretasi, teori penggemar, fakta produksi, legenda, dan klaim yang belum terverifikasi.
+const prompt = `Anda adalah YouTube strategist untuk channel Indonesia Ruang Cerita Indonesia yang membahas kegalauan dan keputusan kehidupan sehari-hari.
+ARAH CHANNEL WAJIB: kehidupan nyata yang dekat dengan penonton Indonesia: rumah dan tempat tinggal, KPR vs ngontrak, beli mobil vs beli rumah, keuangan keluarga, utang dan tabungan, pekerjaan dan karier, resign atau bertahan, pernikahan, hubungan, menjadi orang tua, sandwich generation, biaya hidup, pendidikan, merawat orang tua, dan pilihan sulit saat dewasa. Jangan kembali ke horor, monster, urban legend, pertarungan karakter fiksi, atau misteri supernatural.
+MODE EDITORIAL: ${editorialMode}.
+- comparison: lima ide berupa perbandingan dua pilihan hidup nyata. Bandingkan dengan kriteria setara dan simpulkan berdasarkan kondisi orang yang berbeda, bukan pemenang mutlak.
+- life_analysis: lima ide analisis masalah kehidupan, finansial, keluarga, karier, relasi, dan dampak keputusan. Berikan sudut pandang seimbang, sebab-akibat, risiko, dan pilihan praktis.
+- life_pov: lima ide storytelling POV orang kedua yang menempatkan penonton dalam dilema sehari-hari. Penonton menjadi pusat pengalaman; gunakan situasi realistis dan keputusan yang punya konsekuensi.
+- auto: buat tepat 5 ide campuran yang mencakup minimal satu comparison, satu life_analysis, dan satu life_pov. Pilih ide dengan daya tarik kuat dan relevansi nyata untuk penonton Indonesia.
+Jangan membuat klaim finansial/hukum/medis seolah nasihat profesional. Angka biaya, cicilan, bunga, pajak, gaji, atau simulasi harus punya sumber atau dinyatakan sebagai contoh asumsi yang transparan. Jangan mengarang data, survei, kutipan, atau pengalaman pribadi. Hindari menghakimi pilihan hidup penonton; jelaskan kondisi kapan tiap pilihan masuk akal.
 
-Analisis data video YouTube dan RIWAYAT PRODUKSI CHANNEL yang terlampir. Riwayat produksi adalah sumber utama untuk mencegah pengulangan tema; data video YouTube dipakai untuk membaca tren. Data video berisi video yang ditemukan lewat kata kunci niche dan statistik publik; ini bukan keseluruhan YouTube. ViewsPerDay adalah views dibagi umur video dalam hari, bukan kecepatan real-time. Jangan mengklaim data retention, CTR, traffic source, atau apakah video benar-benar faceless karena metrik itu tidak tersedia.
-Buat laporan dalam Bahasa Indonesia dengan JSON valid dan struktur. Sebelum menulis ide, bandingkan tema, konflik, pesan utama, premis, dan sudut pandang dengan setiap entri RIWAYAT PRODUKSI. Jangan mengulang ide yang sudah pernah diproduksi meskipun judul, tokoh, atau latarnya berbeda. Jika ada kemiripan substansial, buang dan ganti dengan konsep yang benar-benar berbeda. Riwayat produksi bukan inspirasi untuk didaur ulang. Urutkan tepat 5 ide dari prioritas produksi tertinggi ke terendah; ide pertama adalah pilihan otomatis untuk diproduksi tanpa approval manual:
+Analisis data video YouTube dan RIWAYAT PRODUKSI CHANNEL yang terlampir. Riwayat produksi adalah sumber utama untuk mencegah pengulangan tema; data video YouTube dipakai untuk membaca tren. Data video berisi video yang ditemukan lewat kata kunci niche dan statistik publik; ini bukan keseluruhan YouTube. ViewsPerDay adalah views dibagi umur video dalam hari, bukan kecepatan real-time. Jangan mengklaim data retention, CTR, traffic source, atau metrik yang tidak tersedia.
+Buat laporan Bahasa Indonesia dengan JSON valid. Bandingkan tema, konflik, pesan, premis, dan sudut pandang dengan riwayat produksi; jangan mengulang ide lama dengan judul berbeda. Urutkan tepat 5 ide dari prioritas tertinggi; ide pertama diproduksi otomatis:
 {
  "executiveSummary":"...",
  "dataLimitations":["..."],
  "winningPatterns":{"themes":["..."],"titlePatterns":["..."],"thumbnailPatterns":["..."],"emotionalTriggers":["..."],"formatObservations":["..."]},
  "topVideoAnalysis":[{"videoId":"ID dari data","whyItMayWork":"...","titleMechanic":"...","thumbnailHypothesis":"...","caveat":"..."}],
- "ideas":[{"id":"idea-01","editorialType":"comparison atau horror_analysis","workingTitle":"...","premise":"...","uniqueAngle":"...","openingHook":"...","storyBeats":["..."],"comparisonCriteria":["..."],"sourceBasis":"...","factCheckNotes":["..."],"titleOptions":["...","...","...","...","..."],"thumbnailConcept":"...","thumbnailText":"maksimal 4 kata","emotionalTrigger":"...","whyItFits":"...","sourceVideoIds":["ID dari data"]}],
+ "ideas":[{"id":"idea-01","editorialType":"comparison atau life_analysis atau life_pov","workingTitle":"...","premise":"...","uniqueAngle":"...","openingHook":"...","storyBeats":["..."],"comparisonCriteria":["..."],"analysisFramework":["..."],"povScenario":"...","sourceBasis":"...","factCheckNotes":["..."],"titleOptions":["...","...","...","...","..."],"thumbnailConcept":"...","thumbnailText":"maksimal 4 kata","emotionalTrigger":"...","whyItFits":"...","sourceVideoIds":["ID dari data"]}],
  "calendar30Days":[{"day":1,"format":"long atau shorts","topic":"...","workingTitle":"...","oneLineDescription":"..."}],
  "nextActions":["..."]
 }
-Aturan:
-- Tepat 5 ide orisinal, tidak menyalin judul/plot video sumber.
-- Setiap ide wajib memiliki editorialType yang benar: comparison atau horror_analysis.
-- Perbandingan harus menilai dua sisi pada kriteria yang sama, menyebut versi/universe yang dibandingkan, dan tidak mengarang atribut atau hasil pertarungan.
-- Analisis harus memberi tesis/pertanyaan analitis, membedakan fakta dari interpretasi/teori, dan memberi caveat bila bukti tidak kuat.
-- Jika mode auto, minimal 2 dari 5 ide berasal dari comparison dan minimal 2 dari horror_analysis.
+ATURAN WAJIB:
+- Tepat 5 ide orisinal dan seluruhnya membahas pilihan atau dilema kehidupan nyata.
+- Setiap editorialType harus comparison, life_analysis, atau life_pov.
+- comparison: bandingkan dua pilihan nyata dengan kriteria sama (biaya awal, biaya bulanan, risiko, fleksibilitas, dampak jangka panjang bila relevan); jangan mengarang angka.
+- life_analysis: sertakan tesis, sebab-akibat, beberapa sudut pandang, risiko, dan langkah praktis yang tidak menggurui.
+- life_pov: gunakan POV orang kedua, dilema realistis, pilihan, konsekuensi, dan refleksi.
+- Mode auto wajib mencakup minimal satu ide dari setiap tipe comparison, life_analysis, dan life_pov.
 - Jika mode tertentu dipilih, kelima ide harus sesuai mode tersebut.
-- Kalender 30 hari realistis dengan 2-3 konten per minggu (8-12 entri), hari diisi 1-30.
-- Judul-thumbnail harus saling melengkapi, bukan mengulang kalimat yang sama.
-- Ide harus cocok untuk channel faceless; jangan menyatakan kompetitor faceless jika tidak ada bukti.
+- Kalender 30 hari berisi 8-12 konten realistis.
+- Judul dan thumbnail saling melengkapi, bukan mengulang kalimat.
+- Hindari tema horor, monster, urban legend, supernatural, dan battle karakter.
 - Setiap sourceVideoIds wajib berisi videoId valid dari data. Jika bukti lemah, tulis caveat.
-- Jangan mengarang metrik. Jangan menjanjikan viral atau CTR tertentu.
-- Untuk video yang berpotensi kisah nyata, tandai kebutuhan verifikasi fakta.
+- Jangan mengarang metrik, survei, atau klaim viral.
 RIWAYAT PRODUKSI TERDAHULU (WAJIB DIPERIKSA, jangan diulang):
 ${JSON.stringify(productionHistory)}
 DATA RISET YOUTUBE:
@@ -233,12 +247,12 @@ for (const model of models) {
 if (!report) throw lastError || new Error("Semua model Gemini gagal.");
 if (!Array.isArray(report.ideas) || report.ideas.length !== 5) throw new Error("Laporan harus memiliki tepat 5 ide.");
 for (const idea of report.ideas) {
-  if (!["comparison", "horror_analysis"].includes(idea.editorialType)) throw new Error("Setiap ide harus memiliki editorialType comparison atau horror_analysis.");
+  if (!["comparison", "life_analysis", "life_pov"].includes(idea.editorialType)) throw new Error("Setiap ide harus memiliki editorialType comparison, life_analysis, atau life_pov.");
   if (editorialMode !== "auto" && idea.editorialType !== editorialMode) throw new Error("Ide tidak sesuai RC_EDITORIAL_MODE.");
 }
 if (editorialMode === "auto") {
   const types = new Set(report.ideas.map(idea => idea.editorialType));
-  if (!types.has("comparison") || !types.has("horror_analysis")) throw new Error("Mode auto wajib menghasilkan kedua jenis editorial.");
+  for (const requiredType of ["comparison", "life_analysis", "life_pov"]) { if (!types.has(requiredType)) throw new Error("Mode auto wajib menghasilkan tipe " + requiredType + "."); }
 }
 if (!Array.isArray(report.calendar30Days) || report.calendar30Days.length < 8 || report.calendar30Days.length > 12) throw new Error("Kalender harus berisi 8-12 konten dalam 30 hari.");
 
