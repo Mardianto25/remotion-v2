@@ -61,7 +61,7 @@ try {
   await run(["scripts/long-video-stage.js", "audio", "--output-id", outputId, "--duration", duration], "Generate narasi dan subtitle");
   await run(["scripts/long-video-stage.js", "thumbnail", "--output-id", outputId, "--duration", duration], "Generate thumbnail dan SEO");
   await run(["scripts/long-video-stage.js", "render", "--output-id", outputId, "--duration", duration], "Render video");
-  await run(["scripts/uploadLongVideo.js"], "Upload dan jadwalkan ke YouTube Ruang Cerita Indonesia", { LONG_VIDEO_ID: outputId });
+  await run(["scripts/uploadLongVideo.js"], "Upload dan jadwalkan ke YouTube Ruang Cerita Indonesia", { LONG_VIDEO_ID: outputId, TARGET_CHANNEL: "RC" });
   const uploadStatePath = path.join(projectRoot, "data", "long-video", outputId, "youtube-upload-RC.json");
   const uploadState = JSON.parse(await fs.readFile(uploadStatePath, "utf8"));
   if (uploadState.publicationStatus !== "scheduled_verified" || uploadState.privacyStatus !== "private" || !uploadState.actualPublishAt) {
