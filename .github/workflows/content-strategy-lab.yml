@@ -1,8 +1,8 @@
 name: 00 - 3n04 | Auto Content Strategy & Publish
 on:
-  # 19.00 WIB setiap hari (12.00 UTC), slot malam cocok untuk tema renungan Islam dan motivasi.
+  # 18.00 WIB setiap hari (11.00 UTC), slot malam cocok untuk tema renungan Islam dan motivasi.
   schedule:
-    - cron: '0 12 * * *'
+    - cron: '0 11 * * *'
   workflow_dispatch:
     inputs:
       niche:
@@ -142,6 +142,6 @@ jobs:
         run: |
           echo "## 3n04 Auto Content Strategy & Publish" >> "$GITHUB_STEP_SUMMARY"
           echo "- Research niche: ${{ inputs.niche || 'renungan Islam dan motivasi' }}" >> "$GITHUB_STEP_SUMMARY"
-          echo "- Daily schedule: 19.00 WIB (12.00 UTC); manual runs remain available." >> "$GITHUB_STEP_SUMMARY"
+          echo "- Daily schedule: 18.00 WIB (11.00 UTC); manual runs remain available." >> "$GITHUB_STEP_SUMMARY"
           echo "- Upload target: YouTube channel @3n04." >> "$GITHUB_STEP_SUMMARY"
           echo "- Check job logs and horror/data/long-video for the final publication state." >> "$GITHUB_STEP_SUMMARY"
