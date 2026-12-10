@@ -120,3 +120,28 @@ Semua data episode berada di data/seasons/<season-id>/episodes/episode-XX/. Gamb
 
 Workflow `99 - LEGACY | Season Planner` hanya dipertahankan untuk kompatibilitas dan tidak perlu digunakan. Gunakan workflow bernomor 01 untuk membuat season baru. Workflow lain yang tidak terkait (Instagram, CapCut, dan pipeline video panjang) tetap dipertahankan.
 
+
+
+## Ruang Cerita — Editorial Autopilot (Long Video)
+
+Workflow `00 - RC | Auto Editorial Strategy & Publish` terpisah dari workflow 3n04. Workflow berjalan harian pukul 17.00 WIB dan juga dapat dijalankan manual.
+
+Mode editorial:
+- `auto`: riset dan menyiapkan ide dari dua jalur, VS/perbandingan dan analisis horor. Ide dengan prioritas tertinggi diproduksi otomatis.
+- `comparison`: hanya menghasilkan format VS/perbandingan dengan sumber versi/universe dan kriteria penilaian yang setara.
+- `horror_analysis`: hanya membuat analisis horor, teori, simbol, motif, pola cerita, dan pembahasan legenda dengan pemisahan fakta/interpretasi.
+
+Pipeline menggunakan video panjang 16:9, narasi Laras, visual FLUX (fallback akun default → V2 → V3 → V4), thumbnail, render Remotion, dan upload terjadwal. Upload RC memiliki validasi handle untuk mencegah salah channel dan state upload terpisah `youtube-upload-RC.json`. Artefak dan data produksi menggunakan namespace `long-rc-`.
+
+GitHub Actions Secrets yang diperlukan untuk upload:
+- `YOUTUBE_CLIENT_ID_RC`
+- `YOUTUBE_CLIENT_SECRET_RC`
+- `YOUTUBE_REFRESH_TOKEN_RC`
+
+Opsional GitHub Actions Variable:
+- `YOUTUBE_CHANNEL_HANDLE_RC` (default: `ruangceritaindonesia`; isi dengan handle persis milik channel RC jika berbeda).
+
+Analytics RC (opsional agar analisis performa berjalan):
+- `YOUTUBE_ANALYTICS_REFRESH_TOKEN_RC`
+
+Pastikan credential RC benar-benar mengarah ke channel Ruang Cerita Indonesia sebelum mengaktifkan workflow. Jangan gunakan credential 3n04 untuk RC.
