@@ -114,7 +114,7 @@ if (stage === "story") {
  const story=await getStory(), audio=path.join(audioDir,"narration.mp3"), vtt=path.join(audioDir,"narration.vtt");
  const imageManifest=await readJson(path.join(dataDir,"image-manifest.json"));
  if(!imageManifest.length)throw new Error("Image manifest kosong. Jalankan tahap images terlebih dahulu.");
- const ttsProfile=getTtsProfile("arbo");
+ const ttsProfile=getTtsProfile("laras");
  const expectedVoice=String(ttsProfile.voice||"").toLowerCase();
  const expectedTier=ttsProfile.tier == null ? null : String(ttsProfile.tier).toLowerCase();
  const expectedSpeed=ttsProfile.speed == null ? null : Number(ttsProfile.speed);
@@ -130,7 +130,7 @@ if (stage === "story") {
    for(let i=0;i<imageManifest.length;i++){
     const beat=imageManifest[i],part=path.join(temp,"beat-"+String(i+1).padStart(4,"0")+".mp3"),partVtt=path.join(temp,"beat-"+String(i+1).padStart(4,"0")+".vtt");
     console.log("[audio] Generate beat",i+1,"/",imageManifest.length,beat.narration);
-    await generateTts(beat.narration,part,partVtt,{defaultProvider:"arbo"});
+    await generateTts(beat.narration,part,partVtt,{defaultProvider:"laras"});
     const beatDuration=await durationOf(part);
     beatTimings.push({id:beat.id,fileName:beat.fileName,start:offset,end:offset+beatDuration,duration:beatDuration,narration:beat.narration});
     const cues=parseVtt(await fs.readFile(partVtt,"utf8"));
