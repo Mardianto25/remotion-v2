@@ -25,7 +25,6 @@ const genre = idea.editorialType === "comparison" ? "comparison" : "mystery";
 if (idea.editorialType === "comparison" && !Array.isArray(idea.comparisonCriteria)) throw new Error("Ide comparison wajib memiliki comparisonCriteria.");
 if (idea.editorialType === "horror_analysis" && !idea.uniqueAngle) throw new Error("Ide horror_analysis wajib memiliki uniqueAngle.");
 const reportDir = path.dirname(reportPath);
-const genre = idea.editorialType === "comparison" ? "comparison" : "mystery";
 const selected = {
   selectedAt: new Date().toISOString(),
   selectionMode: "automatic",
