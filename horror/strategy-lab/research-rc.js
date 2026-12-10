@@ -3,26 +3,34 @@ import path from "node:path";
 
 const ROOT = process.cwd();
 const OUT_DIR = path.join(ROOT, "horror", "data", "strategy-lab-rc");
-const niche = String(process.env.STRATEGY_NICHE || "dilema kehidupan sehari-hari, keputusan finansial, keluarga, karier, hubungan, dan pilihan hidup").trim();
+const niche = String(process.env.STRATEGY_NICHE || "campuran VS pilihan hidup, analisis kehidupan, dan POV kehidupan sehari-hari").trim();
 const requestedEditorialMode = String(process.env.RC_EDITORIAL_MODE || "auto").toLowerCase();
 if (!["auto", "comparison", "life_analysis", "life_pov"].includes(requestedEditorialMode)) throw new Error("RC_EDITORIAL_MODE harus auto, comparison, life_analysis, atau life_pov.");
 const days = Number(process.env.STRATEGY_DAYS || 30);
 const queries = String(process.env.STRATEGY_QUERIES || "kontrak rumah vs KPR,beli mobil vs beli rumah,resign vs bertahan kerja,utang atau menabung,menikah atau mapan dulu,dilema sandwich generation,biaya hidup keluarga")
   .split(",").map(x => x.trim()).filter(Boolean).slice(0, 8);
 
-// Mode manual selalu menang. Dalam mode auto, arah editorial dan kata kunci
-// mendeteksi format pilihan hidup; sinyal campuran menghasilkan variasi semua format.
-const editorialSignals = (niche + " " + queries.join(" ")).toLowerCase();
-const comparisonSignal = /\b(vs|versus|perbandingan|perbandingkan|dibandingkan|pilih mana|lebih baik|atau)\b/.test(editorialSignals);
-const analysisSignal = /\b(analisis|analysis|bedah|membedah|mengapa|kenapa|dampak|risiko|keuangan|finansial|karier|keluarga|hubungan|kehidupan|dilema)\b/.test(editorialSignals);
-const povSignal = /\b(pov|sudut pandang|bayangkan kamu|ketika kamu|seandainya kamu|cerita kehidupan)\b/.test(editorialSignals);
-const detectedModes = [comparisonSignal, analysisSignal, povSignal].filter(Boolean).length;
+// Mode manual menang. Dalam auto, arah editorial (niche) menjadi sinyal utama.
+// Kata kunci dipakai jika niche tidak menyebut format secara spesifik.
+const detectEditorialSignals = value => {
+  const text = String(value || "").toLowerCase();
+  return {
+    comparison: /\\b(vs|versus|perbandingan|perbandingkan|dibandingkan|pilih mana|lebih baik)\\b/.test(text),
+    analysis: /\\b(analisis|analysis|bedah|membedah|mengapa|kenapa|dampak|risiko|menganalisis)\\b/.test(text),
+    pov: /\\b(pov|sudut pandang|bayangkan kamu|ketika kamu|seandainya kamu|cerita kehidupan)\\b/.test(text)
+  };
+};
+const selectDetectedMode = signals => {
+  const active = Object.entries(signals).filter(([, enabled]) => enabled).map(([key]) => key);
+  return active.length !== 1 ? "auto" : ({ comparison: "comparison", analysis: "life_analysis", pov: "life_pov" })[active[0]];
+};
+const nicheSignals = detectEditorialSignals(niche);
+const querySignals = detectEditorialSignals(queries.join(" "));
+const detectedFromNiche = selectDetectedMode(nicheSignals);
+const detectedFromQueries = selectDetectedMode(querySignals);
 const editorialMode = requestedEditorialMode !== "auto"
   ? requestedEditorialMode
-  : detectedModes > 1 ? "auto"
-    : comparisonSignal ? "comparison"
-      : povSignal ? "life_pov"
-        : analysisSignal ? "life_analysis" : "auto";
+  : detectedFromNiche !== "auto" ? detectedFromNiche : detectedFromQueries;
 console.log("[strategy-lab] Mode editorial:", editorialMode, "| diminta:", requestedEditorialMode);
 const apiKey = process.env.YOUTUBE_API_KEY;
 const geminiKey = process.env.GEMINI_API_KEY;
