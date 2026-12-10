@@ -16,7 +16,9 @@ This branch adds Laras as an **evaluation-only** provider. It does not change th
 3. Download the `laras-tts-cpu-sample` artifact after completion.
 4. Listen to `laras-sample.mp3` and inspect `laras-sample.vtt`.
 
-The workflow downloads the public Laras model and its Common Voice CC0 reference, starts the official CPU Docker image, and synthesizes one Indonesian sample. It uses one take to keep CI evaluation time reasonable; production quality should also be checked with Laras' default best-of-N setting.
+The workflow downloads the public Laras model, starts the official CPU Docker image, and synthesizes one Indonesian sample. By default it uses the Common Voice CC0 reference. To test a private voice reference without committing audio to the repository, add the repository Actions secret `LARAS_REFERENCE_AUDIO_B64` containing the single-line Base64 content of an MP3 file. The workflow decodes it into the runner's temporary directory and uses it as Laras' `REF_WAV`; the audio is not uploaded as an artifact. It uses one take to keep CI evaluation time reasonable; production quality should also be checked with Laras' default best-of-N setting.
+
+For the provided female sample, the recommended secret file is the optimized 24 kHz mono MP3. The supplied recording is about 6.9 seconds; Laras' upstream guidance recommends a clean 10–15 second reference for stronger voice similarity. A longer clean recording in the same voice can improve cloning consistency.
 
 ## Local run
 
