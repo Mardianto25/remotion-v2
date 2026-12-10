@@ -1,0 +1,47 @@
+{
+  "selectedAt": "2026-12-10T04:15:24.818Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 26,
+  "selectionRule": "Gemini mengurutkan lima ide dari prioritas tertinggi; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "workingTitle": "Sebelum Suara di Telepon Itu Hilang Selamanya: Renungan untuk Anak yang Terlalu Sibuk",
+    "premise": "Kisah refleksi tentang seorang anak rantau yang selalu menunda panggilan telepon orang tuanya dengan alasan rapat dan lembur, hingga tersadar bahwa setiap detik yang ia habiskan untuk mengejar dunia, ada orang tua di kampung yang rambutnya kian memutih dan langkahnya kian tertatih.",
+    "uniqueAngle": "Menyoroti 'rasa bersalah modern' pada generasi pekerja yang merasa telah cukup berbakti hanya dengan mengirimkan uang bulanan, padahal orang tua hanya merindukan kehadiran dan percakapan tulus.",
+    "openingHook": "Pernahkah kamu menyadari, kapan terakhir kali kamu mendengarkan cerita ibumu di telepon tanpa melihat jam dan terburu-buru mengakhirinya?",
+    "storyBeats": [
+      "Pemberitahuan panggilan tak terjawab dari 'Ibu' di layar ponsel saat sedang sibuk di kantor.",
+      "Rasionalisasi diri: 'Nanti malam kuhubungi lagi setelah urusan selesai', namun malam berganti lelah dan terlelap.",
+      "Ilustrasi kondisi orang tua di rumah: menunggu kabar, menatap pintu, memaklumi kesibukan anak dengan senyum getir.",
+      "Tinjauan hadis riwayat Al-Bukhari & Muslim mengenai pintu surga pertengahan yang bisa tertutup sewaktu-waktu.",
+      "Resolusi: Meletakkan ego kesibukan demi menelepon orang tua malam ini sebelum nomor tersebut tak lagi bersuara."
+    ],
+    "titleOptions": [
+      "Uang Bulananmu Tak Bisa Menggantikan Waktu Mereka yang Kian Habis",
+      "Sebelum Pintu Surga Itu Tertutup: Jangan Tunggu Rumah Itu Kosong",
+      "Sibuk Kejar Karier, Lupa Orang Tua Makin Renta: Renungan Anak Rantau",
+      "Kapan Terakhir Kali Mendengar Cerita Ibumu Tanpa Terburu-Buru?",
+      "Saat Sukses Akhirnya Tiba, Jangan Sampai Mereka Sudah Tiada"
+    ],
+    "thumbnailConcept": "Siluet lansia duduk sendiri di samping jendela temaram memegang telepon rumah jadul, dengan cahaya layar smartphone anak di sisi kontras.",
+    "thumbnailText": "MEREKA SEMAKIN TERTATIH",
+    "emotionalTrigger": "Nostalgia mendalam, rasa bersalah, dan urgensi untuk segera berbakti.",
+    "whyItFits": "Sepenuhnya orisinal dibanding riwayat produksi (belum pernah membahas bakti anak/orang tua), menyasar emosi terdalam masyarakat Indonesia, dan sangat mudah divisualisasikan dengan footage faceless sinematik.",
+    "sourceVideoIds": [
+      "sy3pUtN1deE",
+      "gmoeLJ1NuqA"
+    ]
+  },
+  "outputId": "long-3n04-48470212542-1",
+  "topic": "Sebelum Suara di Telepon Itu Hilang Selamanya: Renungan untuk Anak yang Terlalu Sibuk",
+  "targetChannel": "3N",
+  "targetHandle": "@3n04",
+  "durationMinutes": 6,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "islamic",
+  "status": "scheduled_verified",
+  "videoId": "DpfMxqNuy-U",
+  "videoUrl": "https://www.youtube.com/watch?v=DpfMxqNuy-U",
+  "publishAt": "2026-12-10T12:00:00Z"
+}
