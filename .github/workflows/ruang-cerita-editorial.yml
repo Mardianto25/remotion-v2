@@ -25,7 +25,7 @@ on:
       queries:
         description: Kata kunci dipisahkan koma
         required: false
-        default: "kontrak rumah vs KPR,beli mobil vs beli rumah,resign vs bertahan kerja,utang atau menabung,menikah atau mapan dulu,dilema sandwich generation,biaya hidup keluarga"
+        default: "kontrak rumah vs KPR,beli mobil vs beli rumah,resign vs bertahan kerja,utang atau menabung,menikah atau mapan dulu,dilema sandwich generation,analisis masalah keluarga,POV kehidupan sehari-hari"
         type: string
 permissions:
   contents: write
@@ -89,7 +89,7 @@ jobs:
           STRATEGY_NICHE: ${{ inputs.niche || 'dilema kehidupan sehari-hari, keputusan finansial, keluarga, karier, hubungan, dan pilihan hidup' }}
           RC_EDITORIAL_MODE: ${{ inputs.editorial_mode || 'auto' }}
           STRATEGY_DAYS: ${{ inputs.days || '30' }}
-          STRATEGY_QUERIES: ${{ inputs.queries || 'kontrak rumah vs KPR,beli mobil vs beli rumah,resign vs bertahan kerja,utang atau menabung,menikah atau mapan dulu,dilema sandwich generation,biaya hidup keluarga' }}
+          STRATEGY_QUERIES: ${{ inputs.queries || 'kontrak rumah vs KPR,beli mobil vs beli rumah,resign vs bertahan kerja,utang atau menabung,menikah atau mapan dulu,dilema sandwich generation,analisis masalah keluarga,POV kehidupan sehari-hari' }}
         run: node horror/strategy-lab/research-rc.js
       - name: Validate RC YouTube credential configuration
         env:
