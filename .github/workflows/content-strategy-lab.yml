@@ -41,24 +41,36 @@ jobs:
           cd horror
           npm install
           npm install googleapis
-      - name: Install ArboTTS (Indonesian narrator)
+      - name: Start Laras Indonesian CPU TTS (default voice)
+        timeout-minutes: 15
         run: |
-          git clone --depth 1 https://github.com/ARBO-TEAM/arboTTS.git /tmp/arboTTS
-          python -m pip install --upgrade pip
-          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
-          python -m pip install fastapi "uvicorn[standard]" python-multipart
-          python -m pip install -e /tmp/arboTTS
-      - name: Start ArboTTS API
-        run: |
-          nohup arbotts serve --port 8000 >/tmp/arbotts.log 2>&1 &
-          for i in $(seq 1 60); do
-            if curl -fsS http://127.0.0.1:8000/health >/dev/null 2>&1 || curl -fsS http://127.0.0.1:8000/ >/dev/null 2>&1; then
-              echo "ArboTTS API ready"
+          git clone --depth 1 https://github.com/Urdemonlord/laras-tts "$RUNNER_TEMP/laras-src"
+          mkdir -p "$RUNNER_TEMP/laras-data/onnx" "$RUNNER_TEMP/laras-data/ref"
+          "$RUNNER_TEMP/laras-src/scripts/unduh-model.sh" \
+            --dir "$RUNNER_TEMP/laras-data/onnx" \
+            --ref-dir "$RUNNER_TEMP/laras-data/ref"
+          cp "$RUNNER_TEMP/laras-data/ref/common_voice_id_19961910.mp3" \
+            "$RUNNER_TEMP/laras-data/ref/suara.mp3"
+          docker pull ghcr.io/urdemonlord/laras-tts:0.2.1
+          docker run -d --name laras-tts \
+            -p 127.0.0.1:8080:8080 \
+            -v "$RUNNER_TEMP/laras-data:/data" \
+            -e MODELS_DIR=/data/onnx \
+            -e REF_WAV=/data/ref/suara.mp3 \
+            -e LARAS_LANG=id \
+            -e TAKES=3 \
+            -e USE_ASR=1 \
+            -e CHUNK=1 \
+            ghcr.io/urdemonlord/laras-tts:0.2.1
+          for attempt in $(seq 1 120); do
+            if curl --fail --silent http://127.0.0.1:8080/health; then
+              echo
+              echo "Laras ready: Indonesian default CC0 reference voice."
               exit 0
             fi
             sleep 2
           done
-          cat /tmp/arbotts.log
+          docker logs laras-tts
           exit 1
       - name: Select Cloudflare image account (V2)
         env:
@@ -94,11 +106,10 @@ jobs:
           HORROR_VISUAL_STYLE: 3d-cinematic-animation
           HORROR_STRICT_VISUAL_STYLE: "true"
           CF_IMAGE_MODEL: "@cf/black-forest-labs/flux-1-schnell"
-          TTS_PROVIDER: ${{ vars.TTS_PROVIDER }}
-          ARBOTTS_URL: http://127.0.0.1:8000
-          ARBOTTS_VOICE: nina
-          ARBOTTS_TIER: nina
-          ARBOTTS_SPEED: "0.85"
+          TTS_PROVIDER: laras
+          LARAS_TTS_URL: http://127.0.0.1:8080
+          LARAS_TTS_TAKES: "3"
+          LARAS_TTS_TIMEOUT_MS: "300000"
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID_3N }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET_3N }}
           YOUTUBE_REFRESH_TOKEN_V2: ${{ secrets.YOUTUBE_REFRESH_TOKEN_3N }}
