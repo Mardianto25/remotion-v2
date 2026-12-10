@@ -151,16 +151,7 @@ jobs:
           path: |
             data/viral-shorts/${{ inputs.target_channel || '3N' }}/
             horror/data/shorts-publish-schedule-${{ inputs.target_channel || '3N' }}.json
-            horror/data/viral-shorts/${{ inputs.target_channel || '3N' }}/
-          retention-days: 30
-          if-no-files-found: warn
-
-      - name: Save rendered Shorts for upload-only workflow
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: viral-shorts-video-${{ inputs.target_channel || '3N' }}-${{ github.run_id }}
-          path: horror/data/viral-shorts/${{ inputs.target_channel || '3N' }}/
+            horror/data/viral-shorts-artifact/
           retention-days: 30
           if-no-files-found: warn
 
