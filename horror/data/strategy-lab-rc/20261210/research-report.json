@@ -1,0 +1,947 @@
+{
+  "schemaVersion": 1,
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 0,
+  "productionHistory": [],
+  "status": "production_failed",
+  "approvalRequired": false,
+  "niche": "campuran VS pilihan hidup, analisis kehidupan, dan POV kehidupan sehari-hari",
+  "requestedEditorialMode": "life_pov",
+  "editorialMode": "life_pov",
+  "days": 30,
+  "queries": [
+    "kontrak rumah vs KPR",
+    "beli mobil vs beli rumah",
+    "resign vs bertahan kerja",
+    "utang atau menabung",
+    "menikah atau mapan dulu",
+    "dilema sandwich generation",
+    "analisis masalah keluarga",
+    "POV kehidupan sehari-hari"
+  ],
+  "dateKey": "20261210",
+  "generatedAt": "2026-12-10T05:57:33.056Z",
+  "source": {
+    "platform": "YouTube Data API v3",
+    "region": "ID",
+    "publishedAfter": "2026-11-10T05:57:33.056Z",
+    "collectedVideos": 160,
+    "analyzedTopVideos": 40
+  },
+  "sourceVideos": [
+    {
+      "videoId": "F4iLuecPRaw",
+      "title": "#funny #memes #comedy #cooking #animation",
+      "channelTitle": "Grisset Dyser",
+      "publishedAt": "2026-11-17T10:44:52Z",
+      "duration": "PT31S",
+      "views": 32430126,
+      "likes": 167092,
+      "comments": 40,
+      "viewsPerDay": 1422344,
+      "engagementRate": 0.52,
+      "url": "https://www.youtube.com/watch?v=F4iLuecPRaw",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "-v5mR_d0XGM",
+      "title": "Ternyata Begini Hidup Tahun 1980 di Indonesia ",
+      "channelTitle": "ZamanEmas",
+      "publishedAt": "2026-11-15T11:15:31Z",
+      "duration": "PT36M26S",
+      "views": 3629914,
+      "likes": 14355,
+      "comments": 3206,
+      "viewsPerDay": 146490,
+      "engagementRate": 0.48,
+      "url": "https://www.youtube.com/watch?v=-v5mR_d0XGM",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "x0J7GNh41Q4",
+      "title": "POV: Kamu Hidup 40 Hari Tanpa Listrik",
+      "channelTitle": "Coba Bayangin",
+      "publishedAt": "2026-11-25T11:30:36Z",
+      "duration": "PT11M9S",
+      "views": 2005879,
+      "likes": 4818,
+      "comments": 114,
+      "viewsPerDay": 135819,
+      "engagementRate": 0.25,
+      "url": "https://www.youtube.com/watch?v=x0J7GNh41Q4",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "uX_OlL6aOlE",
+      "title": "#funny #comedy #mario #memes #gaming",
+      "channelTitle": "Grisset Dyser",
+      "publishedAt": "2026-11-19T10:36:56Z",
+      "duration": "PT31S",
+      "views": 2218448,
+      "likes": 13493,
+      "comments": 7,
+      "viewsPerDay": 106625,
+      "engagementRate": 0.61,
+      "url": "https://www.youtube.com/watch?v=uX_OlL6aOlE",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "vp_Oa3_8Lz0",
+      "title": "#funny #comedy #memes #spiderman #huggywuggy",
+      "channelTitle": "Grisset Dyser",
+      "publishedAt": "2026-11-26T09:45:31Z",
+      "duration": "PT31S",
+      "views": 1403299,
+      "likes": 8399,
+      "comments": 10,
+      "viewsPerDay": 101382,
+      "engagementRate": 0.6,
+      "url": "https://www.youtube.com/watch?v=vp_Oa3_8Lz0",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "P5y0bgeHxKU",
+      "title": "POV: 10 Tahun Ngontrak vs KPR, Siapa yang Lebih Kaya?",
+      "channelTitle": "Konglo",
+      "publishedAt": "2026-11-10T10:00:34Z",
+      "duration": "PT13M29S",
+      "views": 2082099,
+      "likes": 5099,
+      "comments": 804,
+      "viewsPerDay": 69796,
+      "engagementRate": 0.28,
+      "url": "https://www.youtube.com/watch?v=P5y0bgeHxKU",
+      "matchedQuery": "kontrak rumah vs KPR"
+    },
+    {
+      "videoId": "iJsijih5G6o",
+      "title": "Anak Muda India Lebih Pilih NGUTANG Daripada Nabung! Kenapa? Pemerintah Pusing! | LearningByGoogling",
+      "channelTitle": "Sepulang Sekolah",
+      "publishedAt": "2026-11-20T10:00:31Z",
+      "duration": "PT16M58S",
+      "views": 1261028,
+      "likes": 6887,
+      "comments": 923,
+      "viewsPerDay": 63588,
+      "engagementRate": 0.62,
+      "url": "https://www.youtube.com/watch?v=iJsijih5G6o",
+      "matchedQuery": "utang atau menabung"
+    },
+    {
+      "videoId": "08AvxO3Y9H0",
+      "title": "Pov kegiatan bapack bapack kalo istrinya tidur",
+      "channelTitle": "Olyvia Wahyuningsih",
+      "publishedAt": "2026-11-17T09:56:16Z",
+      "duration": "PT54S",
+      "views": 994220,
+      "likes": 11269,
+      "comments": 190,
+      "viewsPerDay": 43541,
+      "engagementRate": 1.15,
+      "url": "https://www.youtube.com/watch?v=08AvxO3Y9H0",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "ASUTnZXT-jk",
+      "title": "POV: Daily life girl💕🎉Lovelygirl Live stream periscope Girl #live #periscope #bigolive #lovely ",
+      "channelTitle": "GirlZone ID",
+      "publishedAt": "2026-12-07T21:06:11Z",
+      "duration": "PT3M23S",
+      "views": 78612,
+      "likes": 458,
+      "comments": 20,
+      "viewsPerDay": 33184,
+      "engagementRate": 0.61,
+      "url": "https://www.youtube.com/watch?v=ASUTnZXT-jk",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "qSoVmmx7d-g",
+      "title": "Warisan 300 Juta, Nekat Beli Mobil Padahal Belum Punya Rumah | Drama Animasi",
+      "channelTitle": "Kelutuk",
+      "publishedAt": "2026-11-11T11:00:34Z",
+      "duration": "PT21M8S",
+      "views": 947038,
+      "likes": 6017,
+      "comments": 570,
+      "viewsPerDay": 32895,
+      "engagementRate": 0.7,
+      "url": "https://www.youtube.com/watch?v=qSoVmmx7d-g",
+      "matchedQuery": "beli mobil vs beli rumah"
+    },
+    {
+      "videoId": "6sDqdq4Ja3o",
+      "title": "POV: Kamu Beli Mobil Bekas Tunai Rp90 Juta, Temanmu Kredit Mobil Baru Rp300 Juta",
+      "channelTitle": "Masmas Finansial",
+      "publishedAt": "2026-11-10T11:30:09Z",
+      "duration": "PT9M52S",
+      "views": 969355,
+      "likes": 2516,
+      "comments": 808,
+      "viewsPerDay": 32563,
+      "engagementRate": 0.34,
+      "url": "https://www.youtube.com/watch?v=6sDqdq4Ja3o",
+      "matchedQuery": "beli mobil vs beli rumah"
+    },
+    {
+      "videoId": "Ja3aRZzJvgU",
+      "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuación #historia",
+      "channelTitle": "Grisset Dyser",
+      "publishedAt": "2026-12-08T10:30:29Z",
+      "duration": "PT31S",
+      "views": 57170,
+      "likes": 311,
+      "comments": 4,
+      "viewsPerDay": 31578,
+      "engagementRate": 0.55,
+      "url": "https://www.youtube.com/watch?v=Ja3aRZzJvgU",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "smFJ3pvGukA",
+      "title": "POV: Lu Diremehin Karena Beli Mobil Bekas, Bukan Mobil Baru",
+      "channelTitle": "Konglo",
+      "publishedAt": "2026-11-20T11:00:03Z",
+      "duration": "PT15M2S",
+      "views": 537388,
+      "likes": 1641,
+      "comments": 80,
+      "viewsPerDay": 27155,
+      "engagementRate": 0.32,
+      "url": "https://www.youtube.com/watch?v=smFJ3pvGukA",
+      "matchedQuery": "beli mobil vs beli rumah"
+    },
+    {
+      "videoId": "LC0PGEjL1VM",
+      "title": "#funny #comedy #memes #humor",
+      "channelTitle": "Grisset Dyser",
+      "publishedAt": "2026-11-27T08:45:05Z",
+      "duration": "PT31S",
+      "views": 181740,
+      "likes": 1229,
+      "comments": 2,
+      "viewsPerDay": 14106,
+      "engagementRate": 0.68,
+      "url": "https://www.youtube.com/watch?v=LC0PGEjL1VM",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "kcew_yaHgzE",
+      "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuación #historia",
+      "channelTitle": "Grisset Dyser",
+      "publishedAt": "2026-12-07T10:15:12Z",
+      "duration": "PT31S",
+      "views": 38825,
+      "likes": 825,
+      "comments": 4,
+      "viewsPerDay": 13762,
+      "engagementRate": 2.14,
+      "url": "https://www.youtube.com/watch?v=kcew_yaHgzE",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "M2G4k5DwxaU",
+      "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuación #historia",
+      "channelTitle": "Grisset Dyser",
+      "publishedAt": "2026-12-06T10:45:20Z",
+      "duration": "PT31S",
+      "views": 51918,
+      "likes": 329,
+      "comments": 3,
+      "viewsPerDay": 13662,
+      "engagementRate": 0.64,
+      "url": "https://www.youtube.com/watch?v=M2G4k5DwxaU",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "phrjQKt4Tic",
+      "title": "#funny #comedy #food #cooking #memes",
+      "channelTitle": "Grisset Dyser",
+      "publishedAt": "2026-12-05T10:45:18Z",
+      "duration": "PT31S",
+      "views": 58357,
+      "likes": 478,
+      "comments": 4,
+      "viewsPerDay": 12157,
+      "engagementRate": 0.83,
+      "url": "https://www.youtube.com/watch?v=phrjQKt4Tic",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "x2dBJF7aygc",
+      "title": "Cewek gak tau malu😂😭 #pov #comedy #lucu #ngakak",
+      "channelTitle": "Mang Maski",
+      "publishedAt": "2026-12-08T05:15:18Z",
+      "duration": "PT29S",
+      "views": 22734,
+      "likes": 195,
+      "comments": 1,
+      "viewsPerDay": 11203,
+      "engagementRate": 0.86,
+      "url": "https://www.youtube.com/watch?v=x2dBJF7aygc",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "1OMErPqtVFE",
+      "title": "Si Nikah Muda vs Si Nikah Umur 30-an: Siapa yang Sebenarnya Menyesal?",
+      "channelTitle": "Story Stickman",
+      "publishedAt": "2026-11-12T11:06:46Z",
+      "duration": "PT9M19S",
+      "views": 299034,
+      "likes": 2100,
+      "comments": 232,
+      "viewsPerDay": 10762,
+      "engagementRate": 0.78,
+      "url": "https://www.youtube.com/watch?v=1OMErPqtVFE",
+      "matchedQuery": "menikah atau mapan dulu"
+    },
+    {
+      "videoId": "p2Dyy_578Uo",
+      "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuación #historia",
+      "channelTitle": "Grisset Dyser",
+      "publishedAt": "2026-12-09T10:43:28Z",
+      "duration": "PT31S",
+      "views": 9063,
+      "likes": 86,
+      "comments": 1,
+      "viewsPerDay": 9063,
+      "engagementRate": 0.96,
+      "url": "https://www.youtube.com/watch?v=p2Dyy_578Uo",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "yyzHUijE1Nw",
+      "title": "Aku menyesal 😭😂 #pov #comedy #lucu #ngakak",
+      "channelTitle": "Mang Maski",
+      "publishedAt": "2026-12-06T05:15:24Z",
+      "duration": "PT12S",
+      "views": 32104,
+      "likes": 93,
+      "comments": 1,
+      "viewsPerDay": 7968,
+      "engagementRate": 0.29,
+      "url": "https://www.youtube.com/watch?v=yyzHUijE1Nw",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "vCqg5PkiKSQ",
+      "title": "#funny #comedy #duet #momlife",
+      "channelTitle": "Grisset Dyser",
+      "publishedAt": "2026-11-23T10:15:19Z",
+      "duration": "PT31S",
+      "views": 133211,
+      "likes": 917,
+      "comments": 12,
+      "viewsPerDay": 7919,
+      "engagementRate": 0.7,
+      "url": "https://www.youtube.com/watch?v=vCqg5PkiKSQ",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "W4_GmW3UkSQ",
+      "title": "POV: When You See Your Ex 💀😂#ex #relatable #pov #everydaylife",
+      "channelTitle": "Crystal Eclipse",
+      "publishedAt": "2026-12-06T10:23:11Z",
+      "duration": "PT1M12S",
+      "views": 29857,
+      "likes": 1585,
+      "comments": 4,
+      "viewsPerDay": 7825,
+      "engagementRate": 5.32,
+      "url": "https://www.youtube.com/watch?v=W4_GmW3UkSQ",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "cP__GGFd8LA",
+      "title": "POV : Ditolak Calon Mertua, Tujuh Tahun Kemudian Bertemu Dalam Keadaan Berbeda!",
+      "channelTitle": "Dibalik Batu",
+      "publishedAt": "2026-11-29T13:37:11Z",
+      "duration": "PT18M35S",
+      "views": 75046,
+      "likes": 243,
+      "comments": 49,
+      "viewsPerDay": 7026,
+      "engagementRate": 0.39,
+      "url": "https://www.youtube.com/watch?v=cP__GGFd8LA",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "cr6hFH_Z1yA",
+      "title": "POV Kamu Hanya Penjual Es Cincau Tapi Punya Penghasilan 15 Juta Per Bulan",
+      "channelTitle": "Semisal Saja",
+      "publishedAt": "2026-11-28T12:00:10Z",
+      "duration": "PT16M30S",
+      "views": 82256,
+      "likes": 163,
+      "comments": 5,
+      "viewsPerDay": 7002,
+      "engagementRate": 0.2,
+      "url": "https://www.youtube.com/watch?v=cr6hFH_Z1yA",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "7ont-JTdgKM",
+      "title": "SIMULASI 20 TAHUN! Negara yang Rajin Menabung VS Negara yang Hobi Berutang",
+      "channelTitle": "Khaedaris Story",
+      "publishedAt": "2026-12-01T07:00:21Z",
+      "duration": "PT13M10S",
+      "views": 57742,
+      "likes": 166,
+      "comments": 12,
+      "viewsPerDay": 6447,
+      "engagementRate": 0.31,
+      "url": "https://www.youtube.com/watch?v=7ont-JTdgKM",
+      "matchedQuery": "utang atau menabung"
+    },
+    {
+      "videoId": "Lgc0DAVyIcs",
+      "title": "#funny #comedy #spiderman #memes #chucky",
+      "channelTitle": "Grisset Dyser",
+      "publishedAt": "2026-11-30T09:45:20Z",
+      "duration": "PT31S",
+      "views": 62656,
+      "likes": 487,
+      "comments": 2,
+      "viewsPerDay": 6366,
+      "engagementRate": 0.78,
+      "url": "https://www.youtube.com/watch?v=Lgc0DAVyIcs",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "EmQt-roCcOE",
+      "title": "#funny #comedy #food #chocolate",
+      "channelTitle": "Grisset Dyser",
+      "publishedAt": "2026-12-04T10:00:08Z",
+      "duration": "PT31S",
+      "views": 35785,
+      "likes": 470,
+      "comments": 0,
+      "viewsPerDay": 6136,
+      "engagementRate": 1.31,
+      "url": "https://www.youtube.com/watch?v=EmQt-roCcOE",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "7ZyQ48vSv6I",
+      "title": "#funny #comedy #relatable #food",
+      "channelTitle": "Grisset Dyser",
+      "publishedAt": "2026-11-18T10:44:32Z",
+      "duration": "PT30S",
+      "views": 87835,
+      "likes": 603,
+      "comments": 5,
+      "viewsPerDay": 4029,
+      "engagementRate": 0.69,
+      "url": "https://www.youtube.com/watch?v=7ZyQ48vSv6I",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "MLofcHFZG_k",
+      "title": "Nabung 30 Hari, Isinya Surat Utang Sekeluarga 😭🐔 #shorts",
+      "channelTitle": "Stik Receh",
+      "publishedAt": "2026-12-05T02:00:26Z",
+      "duration": "PT34S",
+      "views": 19940,
+      "likes": 104,
+      "comments": 4,
+      "viewsPerDay": 3861,
+      "engagementRate": 0.54,
+      "url": "https://www.youtube.com/watch?v=MLofcHFZG_k",
+      "matchedQuery": "utang atau menabung"
+    },
+    {
+      "videoId": "sDqdkc-9tBo",
+      "title": "KPR atau NGONTRAK, 10 Tahun kemudian siapa yang lebih untung",
+      "channelTitle": "Joko",
+      "publishedAt": "2026-11-26T04:03:01Z",
+      "duration": "PT14M9S",
+      "views": 49083,
+      "likes": 213,
+      "comments": 36,
+      "viewsPerDay": 3486,
+      "engagementRate": 0.51,
+      "url": "https://www.youtube.com/watch?v=sDqdkc-9tBo",
+      "matchedQuery": "kontrak rumah vs KPR"
+    },
+    {
+      "videoId": "frDikRooccY",
+      "title": "#comedy #funny #toys #nintendo #memes",
+      "channelTitle": "Grisset Dyser",
+      "publishedAt": "2026-11-16T10:33:32Z",
+      "duration": "PT31S",
+      "views": 81340,
+      "likes": 556,
+      "comments": 8,
+      "viewsPerDay": 3416,
+      "engagementRate": 0.69,
+      "url": "https://www.youtube.com/watch?v=frDikRooccY",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "DndfuUHuo14",
+      "title": "Apakah Menikah Harus Mapan Dulu? Anies Baswedan: Tak Harus Super Stabil, yang Penting Siap Berdua",
+      "channelTitle": "Anies Baswedan",
+      "publishedAt": "2026-12-07T10:00:00Z",
+      "duration": "PT55S",
+      "views": 9456,
+      "likes": 597,
+      "comments": 29,
+      "viewsPerDay": 3339,
+      "engagementRate": 6.62,
+      "url": "https://www.youtube.com/watch?v=DndfuUHuo14",
+      "matchedQuery": "menikah atau mapan dulu"
+    },
+    {
+      "videoId": "d14FlQqBZ1U",
+      "title": "#comedy #funny #skit #movie #relatable",
+      "channelTitle": "Grisset Dyser",
+      "publishedAt": "2026-11-20T10:42:08Z",
+      "duration": "PT31S",
+      "views": 54283,
+      "likes": 490,
+      "comments": 1,
+      "viewsPerDay": 2741,
+      "engagementRate": 0.9,
+      "url": "https://www.youtube.com/watch?v=d14FlQqBZ1U",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "JtG2YnPt8zs",
+      "title": "Your POV as i pass by #motivation #summerworkout #stitch #funny",
+      "channelTitle": "Zayn Domen Fan",
+      "publishedAt": "2026-12-05T05:44:56Z",
+      "duration": "PT6S",
+      "views": 13426,
+      "likes": 492,
+      "comments": 8,
+      "viewsPerDay": 2681,
+      "engagementRate": 3.72,
+      "url": "https://www.youtube.com/watch?v=JtG2YnPt8zs",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "DfB7PaC0jQU",
+      "title": "POV Sehari Bersama Gibran di Hari Terakhir Jadi Wapres, Wartawan Berdesakan - Relawan Menangis",
+      "channelTitle": "KOMPASTV",
+      "publishedAt": "2026-11-12T14:33:24Z",
+      "duration": "PT17M2S",
+      "views": 72783,
+      "likes": 405,
+      "comments": 72,
+      "viewsPerDay": 2633,
+      "engagementRate": 0.66,
+      "url": "https://www.youtube.com/watch?v=DfB7PaC0jQU",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "lrZ25RLsYzg",
+      "title": "Who's The Student Who Arrives Earliest 😅 #SchoolDrama #SliceOfLife #Pov #ArrivingEarly",
+      "channelTitle": "Layne Rey986",
+      "publishedAt": "2026-11-13T08:46:31Z",
+      "duration": "PT2M40S",
+      "views": 67631,
+      "likes": 1271,
+      "comments": 6,
+      "viewsPerDay": 2516,
+      "engagementRate": 1.89,
+      "url": "https://www.youtube.com/watch?v=lrZ25RLsYzg",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "MkwH084MOOc",
+      "title": "Mapan Dulu atau Menikah Dulu, Pak Habibie?  #quotes #katabijak",
+      "channelTitle": "TUTUR KAKEK",
+      "publishedAt": "2026-11-19T15:27:15Z",
+      "duration": "PT59S",
+      "views": 45242,
+      "likes": 964,
+      "comments": 16,
+      "viewsPerDay": 2196,
+      "engagementRate": 2.17,
+      "url": "https://www.youtube.com/watch?v=MkwH084MOOc",
+      "matchedQuery": "menikah atau mapan dulu"
+    },
+    {
+      "videoId": "7mU5iAOKLuM",
+      "title": "#funny #comedy #squishmallows #supermariobros",
+      "channelTitle": "Grisset Dyser",
+      "publishedAt": "2026-11-11T10:49:58Z",
+      "duration": "PT29S",
+      "views": 58701,
+      "likes": 409,
+      "comments": 2,
+      "viewsPerDay": 2038,
+      "engagementRate": 0.7,
+      "url": "https://www.youtube.com/watch?v=7mU5iAOKLuM",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "TZo2fVUnVvM",
+      "title": "POV: You Know How to Stay Warm Without Sacrificing Style ❄️ | Eddie Bauer #sponsored",
+      "channelTitle": "Lil Miss JB Style",
+      "publishedAt": "2026-12-04T20:45:34Z",
+      "duration": "PT23S",
+      "views": 10877,
+      "likes": 19,
+      "comments": 0,
+      "viewsPerDay": 2020,
+      "engagementRate": 0.17,
+      "url": "https://www.youtube.com/watch?v=TZo2fVUnVvM",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    }
+  ],
+  "strategy": {
+    "executiveSummary": "Analisis terhadap 40 video relevan menunjukkan tingginya minat audiens Indonesia terhadap konten berformat POV (Point of View) yang mengangkat dilema finansial dan relasi personal sehari-hari. Video dengan performa views per day tinggi pada niche relevan memanfaatkan premis kontras sosial yang tajam (seperti mobil vs rumah, KPR vs ngontrak, dan tekanan mertua/status). Untuk channel Ruang Cerita Indonesia dengan mode editorial life_pov, strategi difokuskan pada penuturan cerita orang kedua ('Kamu') yang membedah konsekuensi psikologis dan finansial nyata dari setiap pilihan hidup orang dewasa, tanpa menghakimi atau memberikan nasihat finansial mutlak.",
+    "dataLimitations": [
+      "Dataset mencakup video dengan metrik publik (views, likes, comments, viewsPerDay) yang ditarik per 10 Desember 2026, bukan data retensi real-time atau CTR internal YouTube Studio.",
+      "Banyak video bernilai views tinggi dalam query adalah konten komedi/meme non-naratif (misal kanal Grisset Dyser) yang tidak relevan dengan format narasi panjang kehidupan dewasa Indonesia.",
+      "Data tidak menyediakan rincian demografi penonton atau konversi subscriber spesifik per video."
+    ],
+    "winningPatterns": {
+      "themes": [
+        "Dilema status kepemilikan aset (KPR vs sewa, mobil bekas vs kredit baru)",
+        "Beban ekspektasi sosial dan relasi (restu calon mertua, perbandingan pencapaian sebaya)",
+        "Kecemasan finansial kelas pekerja (sandwich generation, utang keluarga, godaan gaya hidup)"
+      ],
+      "titlePatterns": [
+        "Struktur 'POV: Kamu [Melakukan Tindakan Tak Populer], Teman/Keluargamu [Pilihan Kontras]'",
+        "Framing jangka panjang: 'POV: [X] Tahun Kemudian Baru Terasa Bedanya'",
+        "Kombinasi nominal konkret dan realitas sosial: 'POV: Gaji [X Juta], Dipaksa [Tuntutan Sosial]'"
+      ],
+      "thumbnailPatterns": [
+        "Visual ekspresi dilematis/tertekan di lingkungan domestik (kamar kos, ruang tamu mertua, kemacetan)",
+        "Pemisahan kontras visual (dua jalur keputusan dengan tone warna hangat vs dingin)",
+        "Teks thumbnail pendek (2-4 kata) bernada kontemplatif atau benturan realitas"
+      ],
+      "emotionalTriggers": [
+        "Rasa takut tertinggal (FOMO) versus ketenangan finansial jangka panjang",
+        "Rasa bersalah anak dalam posisi sandwich generation",
+        "Kecemasan harga diri saat berhadapan dengan ekspektasi keluarga atau mertua"
+      ],
+      "formatObservations": [
+        "Video narasi berdurasi 9-18 menit mempertahankan engagement tinggi jika menyajikan simulasi konsekuensi bertahap tahun demi tahun.",
+        "Audiens Indonesia sangat responsif di kolom komentar saat cerita menyentuh topik yang mereka alami sendiri, menghasilkan percakapan organik yang intens."
+      ]
+    },
+    "topVideoAnalysis": [
+      {
+        "videoId": "P5y0bgeHxKU",
+        "whyItMayWork": "Membawa perdebatan klasik KPR vs ngontrak ke dalam simulasi longitudinal 10 tahun, membuat penonton memproyeksikan masa depan finansial mereka sendiri.",
+        "titleMechanic": "Format POV dipadukan rentang waktu konkret (10 Tahun) dan pertanyaan pemicu rasa penasaran ('Siapa yang Lebih Kaya?').",
+        "thumbnailHypothesis": "Menampilkan perbandingan visual dua kondisi rumah atau grafik tabungan yang kontras tajam.",
+        "caveat": "Bila perhitungan biaya perawatan atau inflasi tidak transparan, video rentan diperdebatkan secara bias di komentar."
+      },
+      {
+        "videoId": "6sDqdq4Ja3o",
+        "whyItMayWork": "Mengangkat konflik gengsi vs logika finansial yang sangat lumrah di kalangan pekerja muda urban Indonesia.",
+        "titleMechanic": "Kontras nominal gamblang (Rp90 Juta tunai vs Rp300 Juta kredit) langsung memvalidasi dua kelompok pilihan penonton.",
+        "thumbnailHypothesis": "Mobil tua fungsional berjejer dengan mobil baru berpelat nomor sementara, menonjolkan perbedaan beban pikiran pengendaranya.",
+        "caveat": "Perlu menjaga agar tidak meremehkan pembeli mobil baru yang memang butuh keandalan mesin untuk mobilitas tinggi."
+      },
+      {
+        "videoId": "cP__GGFd8LA",
+        "whyItMayWork": "Menyentuh luka emosional kolektif mengenai penolakan sosial atas dasar kemapanan materi sebelum pernikahan.",
+        "titleMechanic": "Plot balas dendam/pembalikan nasib emosional ('Ditolak Calon Mertua, Tujuh Tahun Kemudian...').",
+        "thumbnailHypothesis": "Potret tatapan mata canggung di sebuah acara keluarga dengan teks dramatis.",
+        "caveat": "Bisa terjebak menjadi drama melodramatis klise jika tidak diimbangi refleksi kedewasaan dan tanggung jawab finansial nyata."
+      }
+    ],
+    "ideas": [
+      {
+        "id": "idea-01",
+        "editorialType": "life_pov",
+        "workingTitle": "POV: Kamu Memilih Ngontrak Dekat Kantor, Temanmu Ambil KPR 25 Tahun di Pinggiran",
+        "premise": "Mengajak penonton merasakan langsung 5 tahun kehidupan seorang pekerja yang menolak KPR suburban demi mengontrak 15 menit dari kantor, berbanding terbalik dengan rekannya yang membeli rumah tapak di perbatasan kota.",
+        "uniqueAngle": "Fokus pada nilai tak kasat mata: waktu tidur, kesehatan mental, kelelahan komuter, dan fleksibilitas karier, bukan hanya akumulasi aset fisik.",
+        "openingHook": "Jam 6 pagi. Di saat kamu baru menyeduh kopi di kontrakan kecilmu, teman sekantormu sudah terjebak satu jam di gerbang tol pinggiran kota. Tapi apakah pilihanmu benar-benar lebih menang?",
+        "storyBeats": [
+          "Tahun ke-1: Keputusan diambil; kamu diejek karena 'buang uang sewa', sementara temanmu bangga memegang kunci rumah pertama.",
+          "Tahun ke-2: Realitas komuter 3-4 jam per hari mulai menggerus kesehatan mental temanmu; kamu punya waktu side-hustle tapi cemas harga tanah makin tak terkejar.",
+          "Tahun ke-3: Krisis promosi karier di kantor; kamu bisa lembur fleksibel dan pindah unit kontrakan saat kantor relokasi, sementara temanmu terkunci cicilan flat yang menyerap 45% gaji.",
+          "Tahun ke-5: Evaluasi portofolio tabungan vs kenaikan nilai properti pinggiran; menyadari bahwa tidak ada keputusan yang tanpa pengorbanan."
+        ],
+        "comparisonCriteria": [
+          "Biaya bulanan (sewa + operasional harian vs cicilan KPR + bensin/tol/servis)",
+          "Waktu tempuh dan energi harian",
+          "Fleksibilitas berpindah kerja dan adaptasi krisis",
+          "Kondisi psikologis dan akumulasi aset jangka 5 tahun"
+        ],
+        "analysisFramework": [
+          "Opportunity cost antara waktu luang produktif vs kepemilikan aset riil",
+          "Biaya tersembunyi komuter jarak jauh (depresiasi fisik, stres, biaya transportasi bertambah)"
+        ],
+        "povScenario": "Kamu adalah staf korporat usia 28 tahun di Jakarta/kota besar dengan tabungan DP terbatas, dihadapkan pada pilihan menyewa rusun dekat kantor atau akad KPR tipe 36 berjarak 35 km.",
+        "sourceBasis": "Terinspirasi oleh tingginya interaksi audiens pada video perbandingan KPR vs ngontrak dan realitas biaya komuter di perkotaan.",
+        "factCheckNotes": [
+          "Semua simulasi cicilan dan biaya sewa dinyatakan sebagai asumsi rata-rata kota besar tahun berjalan, bukan rekomendasi mutlak.",
+          "Biaya transport komuter suburban disimulasikan secara transparan menggunakan estimasi tarif KRL/tol dan BBM harian."
+        ],
+        "titleOptions": [
+          "POV: Kamu Memilih Ngontrak Dekat Kantor, Temanmu Ambil KPR 25 Tahun di Pinggiran",
+          "POV: 5 Tahun Ngontrak vs KPR di Ujung Kota, Siapa yang Sebenarnya Lelah?",
+          "POV: Kamu Diejek Karena Masih Ngontrak, Tapi Punya Tabungan dan Waktu Tidur",
+          "POV: Memilih Rumah Impian Jauh dari Kota Atau Kontrakan Sempit Tapi Dekat?",
+          "POV: Saat Gaji UMR Dipaksa KPR Pinggiran, Ini yang Terjadi pada Hidupmu"
+        ],
+        "thumbnailConcept": "Dua belahan layar: Sisi kiri kamu duduk santai sarapan di teras kontrakan teduh dekat gedung kantor; sisi kanan temanmu terjebak macet dengan mata lelah menatap dasbor mobil.",
+        "thumbnailText": "LEBIH NYAMAN MANA?",
+        "emotionalTrigger": "Kelelahan harian para pekerja komuter dan kecemasan status kepemilikan rumah.",
+        "whyItFits": "Relevan dengan dilema terbesar generasi pekerja muda urban di Indonesia yang terancam tidak mampu membeli rumah di pusat kota.",
+        "sourceVideoIds": [
+          "P5y0bgeHxKU",
+          "sDqdkc-9tBo"
+        ]
+      },
+      {
+        "id": "idea-02",
+        "editorialType": "life_pov",
+        "workingTitle": "POV: Kamu Jadi Anak Pertama yang Menolak Menyerahkan Seluruh Gaji ke Keluarga",
+        "premise": "Mengikuti pergulatan batin penonton sebagai anak tertua yang berani menetapkan batasan finansial sehat kepada orang tua dan adik-adiknya demi masa depan pribadi.",
+        "uniqueAngle": "Menyoroti bukan keegoisan, melainkan empati terukur: bagaimana menyelamatkan diri sendiri agar tidak ambruk bersama seluruh keluarga.",
+        "openingHook": "Pesan WhatsApp masuk tanggal 25 malam: 'Mas, uang kuliah adik kurang 4 juta, bapak juga mau servis motor.' Saldo rekeningmu baru saja terpotong sewa kos dan dana darurat yang belum seberapa.",
+        "storyBeats": [
+          "Fase Tuntutan: Ekspektasi keluarga besar bahwa anak tertua yang bekerja di kota otomatis menjadi penjamin seluruh kebutuhan rumah.",
+          "Fase Keberanian: Momen pertama kali kamu berkata 'Bulan ini cuma bisa bantu sekian', dan menghadapi tuduhan anak durhaka atau berubah sombong.",
+          "Fase Negosiasi: Menata ulang transparansi anggaran keluarga; membedakan kebutuhan darurat sakit dengan gaya hidup konsumtif adik.",
+          "Fase Hasil: 3 tahun kemudian, kamu berhasil mandiri dan adikmu terdorong bekerja paruh waktu, memutus rantai ketergantungan beracun."
+        ],
+        "comparisonCriteria": [
+          "Beban mental: rasa bersalah vs kebebasan mengatur masa depan",
+          "Kondisi kas darurat pribadi sebelum dan sesudah pasang batas",
+          "Dampak jangka panjang kemandirian adik dan keluarga"
+        ],
+        "analysisFramework": [
+          "Konsep 'Put the oxygen mask on yourself first' dalam keuangan keluarga",
+          "Diferensiasi antara bakti berdasar kemampuan vs pengorbanan tanpa batas yang merugikan semua pihak"
+        ],
+        "povScenario": "Kamu adalah pekerja usia 26 tahun, anak pertama dari keluarga kelas pekerja, yang mulai menyadari bahwa gajinya habis tiap bulan untuk kebutuhan orang lain tanpa menyisakan tabungan.",
+        "sourceBasis": "Tingginya keterikatan penonton pada isu sandwich generation, utang keluarga, dan dinamika menabung vs menanggung tanggungan keluarga.",
+        "factCheckNotes": [
+          "Tidak menyudutkan orang tua secara etika; narasi mengedepankan komunikasi asertif dan literasi anggaran rumah tangga sederhana.",
+          "Angka simulasi gaji dan alokasi bantuan dibuat proporsional dan ditegaskan sebagai studi kasus representatif."
+        ],
+        "titleOptions": [
+          "POV: Kamu Jadi Anak Pertama yang Berani Pasang Batas Finansial ke Keluarga",
+          "POV: Gaji Pertama Habis untuk Keluarga, Sampai Kapan Kamu Bertahan?",
+          "POV: Menolak Diperas Ekspektasi Keluarga: Apakah Kamu Anak yang Jahat?",
+          "POV: Keluar dari Jebakan Sandwich Generation Tanpa Memutus Tali Silaturahmi",
+          "POV: Hari Pertama Kamu Berkata 'Tidak Bisa Kirim Uang' ke Orang Tua"
+        ],
+        "thumbnailConcept": "Pria/wanita muda menatap layar ponsel di meja kerja malam hari dengan ekspresi berat, latar belakang siluet keluarga hangat yang tampak kontras.",
+        "thumbnailText": "BERANI BILANG TIDAK?",
+        "emotionalTrigger": "Beban rasa bersalah dan kelelahan mental anak sulung/tulang punggung keluarga.",
+        "whyItFits": "Isu sandwich generation adalah masalah struktural paling masif yang dialami penonton usia 20-35 tahun di Indonesia.",
+        "sourceVideoIds": [
+          "MLofcHFZG_k",
+          "iJsijih5G6o"
+        ]
+      },
+      {
+        "id": "idea-03",
+        "editorialType": "life_pov",
+        "workingTitle": "POV: Kamu Memilih Nikah Sederhana di KUA, Sahabatmu Resepsi Mewah Hasil Utang",
+        "premise": "Mengajak penonton menjalani keputusan pernikahan minimalis di KUA tanpa pesta besar demi modal rumah tangga, berhadapan dengan tekanan gengsi sosial keluarga dan teman sebaya.",
+        "uniqueAngle": "Membongkar apa yang terjadi setelah euforia pesta 6 jam berakhir: kehidupan nyata 365 hari kemudian saat tagihan dan cicilan mulai berdatangan.",
+        "openingHook": "Semua orang mengagumi pelaminan mewah sahabatmu akhir pekan lalu. Hari ini, kamu dan pasanganmu hanya duduk di ruang KUA dengan baju rapi sederhana. Siapa yang akan tersenyum setahun lagi?",
+        "storyBeats": [
+          "Hari Pernikahan: Kontras antara tepuk tangan tamu di gedung megah vs kesederhanaan ijab kabul di KUA yang disusul makan siang keluarga inti.",
+          "Bulan ke-3: Sahabatmu mulai ribut rumah tangga karena pusing mencicil pinjaman pesta, sementara kamu dan pasangan fokus mengisi perabotan rumah kontrakan.",
+          "Tahun ke-1: Kamu memiliki dana darurat untuk biaya melahirkan anak pertama tanpa cemas; sahabatmu terpaksa menunda rencana hidup karena gaji tersedot utang masa lalu.",
+          "Refleksi: Pernikahan adalah tentang akad dan kehidupan setelahnya, bukan validasi orang lain selama beberapa jam."
+        ],
+        "comparisonCriteria": [
+          "Pengeluaran awal (biaya KUA dan jamuan intim vs sewa gedung dan katering 500 porsi)",
+          "Tingkat stres finansial tahun pertama pernikahan",
+          "Kesiapan kas untuk kebutuhan pasca-nikah (sewa/beli rumah, kehamilan, biaya darurat)"
+        ],
+        "analysisFramework": [
+          "Distingsi antara upacara legal/sakral vs industri pesta pernikahan konsumtif",
+          "Analisis korelasi beban utang awal pernikahan terhadap konflik rumah tangga muda"
+        ],
+        "povScenario": "Kamu dan pasangan berpenghasilan pas-pasan, menghadapi tekanan keluarga besar yang menuntut pesta resepsi adat mewah, namun kalian sepakat berpegang teguh pada pernikahan intim.",
+        "sourceBasis": "Tingginya atensi pada video terkait pernikahan muda, kesiapan kemapanan, dan dampak utang konsumtif gaya hidup.",
+        "factCheckNotes": [
+          "Biaya nikah di KUA pada hari kerja secara regulasi resmi adalah Rp0 (bebas biaya) atau biaya transport resmi jika di luar kantor KUA sesuai aturan Kemenag.",
+          "Asumsi biaya resepsi dipaparkan dengan kisaran umum paket pernikahan menengah di kota besar."
+        ],
+        "titleOptions": [
+          "POV: Kamu Memilih Nikah Sederhana di KUA, Sahabatmu Resepsi Megah Berutang",
+          "POV: Menikah Tanpa Pesta Mewah: Satu Tahun Kemudian Baru Kerasa Efeknya",
+          "POV: Tekanan Calon Mertua Minta Pesta Mewah Saat Tabunganmu Pas-pasan",
+          "POV: Mengapa Menolak Gengsi Nikah Adalah Keputusan Finansial Terbaikmu",
+          "POV: Pesta 6 Jam vs Hidup Tenang 10 Tahun: Keputusan yang Mengubah Nasib"
+        ],
+        "thumbnailConcept": "Buku nikah hijau-cokelat di atas meja kayu sederhana berdampingan dengan saldo rekening stabil, berbanding tumpukan kuitansi tagihan vendor resepsi.",
+        "thumbnailText": "PESTA ATAU TABUNGAN?",
+        "emotionalTrigger": "Kecemasan akan penghakiman sosial saat melanggar norma resepsi mewah di masyarakat.",
+        "whyItFits": "Menyentuh keresahan utama calon pengantin di Indonesia yang terjebak antara tuntutan orang tua dan realitas dompet.",
+        "sourceVideoIds": [
+          "1OMErPqtVFE",
+          "DndfuUHuo14"
+        ]
+      },
+      {
+        "id": "idea-04",
+        "editorialType": "life_pov",
+        "workingTitle": "POV: Kamu Beli Mobil Bekas Tunai Rp80 Juta, Diremehkan Teman yang Kredit Mobil Baru",
+        "premise": "Mengalami langsung realitas psikologis saat memilih membeli city car bekas terawat secara tunai dibanding mengambil cicilan mobil baru demi gengsi pergaulan kantor.",
+        "uniqueAngle": "Membongkar ilusi status sosial: kenyamanan tidur tanpa beban cicilan bulanan vs prestise semu kendaraan baru yang terparkir di garasi kontrakan.",
+        "openingHook": "Teman kantormu tersenyum sinis melihat mobil tahun 2012 yang baru kamu beli: 'Bandel nggak tuh mesinnya? Mending ambil kredit baru, DP ringan kok.' Tapi dia tidak tahu apa isi rekening tabunganmu.",
+        "storyBeats": [
+          "Keputusan Pembelian: Mengabaikan aroma mobil baru demi kebebasan finansial tanpa ikatan kredit 5 tahun ke depan.",
+          "Ujian Mental: Saat nongkrong bersama rekan kerja yang membanggakan fitur canggih mobil barunya sementara kamu harus mengganti kaki-kaki mobil tua di bengkel lokal.",
+          "Bulan ke-12: Terjadi restrukturisasi atau pemotongan bonus di kantor; temanmu panik karena cicilan 5 juta per bulan macet, sementara kamu tetap tenang.",
+          "Kesimpulan Hidup: Nilai sebuah kendaraan sebagai alat transportasi untuk mengantar dari titik A ke titik B, bukan alat pengukur harga diri manusia."
+        ],
+        "comparisonCriteria": [
+          "Biaya depresiasi nilai mobil baru vs biaya perawatan preventif mobil bekas",
+          "Arus kas bulanan (bebas cicilan vs pengeluaran tetap 3-5 tahun)",
+          "Ketenangan psikologis saat menghadapi ketidakpastian karier"
+        ],
+        "analysisFramework": [
+          "Total Cost of Ownership (TCO) kendaraan: asuransi all-risk, bunga kredit, depresiasi vs biaya servis berkala",
+          "Psikologi status sosial konsumtif vs functional wealth"
+        ],
+        "povScenario": "Kamu adalah profesional muda usia 27 tahun yang membutuhkan mobil untuk mobilitas keluarga kecil, namun menolak tawaran kredit leasing berbunga tinggi demi membeli mobil bekas sehat tunai.",
+        "sourceBasis": "Dua video berkinerja kuat di data riset membuktikan tema mobil bekas tunai vs kredit baru sangat memicu debat penonton Indonesia.",
+        "factCheckNotes": [
+          "Perhitungan depresiasi mobil baru rata-rata 15-20% di tahun pertama adalah standar umum industri otomotif.",
+          "Angka anggaran perbaikan mobil bekas dinyatakan sebagai pos cadangan wajib, bukan asumsi mobil tanpa perawatan."
+        ],
+        "titleOptions": [
+          "POV: Kamu Beli Mobil Bekas Tunai, Diremehkan Teman yang Kredit Mobil Baru",
+          "POV: Setahun Mengendarai Mobil Tua Bebas Cicilan di Tengah Teman Gengsi",
+          "POV: Saat Kamu Tolak Kredit Mobil 5 Juta per Bulan Demi Ketenangan Hidup",
+          "POV: Mobil Tua Lunas vs Mobil Baru Kredit: Siapa yang Sebenarnya Merdeka?",
+          "POV: Menahan Gengsi Beli Mobil Mewah Demi Selamatkan Masa Depan Finansial"
+        ],
+        "thumbnailConcept": "Kamu tersenyum tenang di dalam mobil hatchback sederhana yang rapi, sementara di kaca spion terlihat mobil baru mewah dengan surat peringatan cicilan di dasbornya.",
+        "thumbnailText": "LUNAS LEBIH TENANG",
+        "emotionalTrigger": "Rasa minder yang bertransformasi menjadi kebanggaan atas kedewasaan finansial.",
+        "whyItFits": "Menjawab langsung fenomena tren gengsi kendaraan di kota-kota Indonesia yang sering menjerat finansial kelas menengah.",
+        "sourceVideoIds": [
+          "6sDqdq4Ja3o",
+          "smFJ3pvGukA"
+        ]
+      },
+      {
+        "id": "idea-05",
+        "editorialType": "life_pov",
+        "workingTitle": "POV: Kamu Memutuskan Bertahan di Gaji 6 Juta yang Tenang, Menolak Tawaran 12 Juta yang Toxic",
+        "premise": "Menempatkan penonton di persimpangan karier: memilih kenyamanan kerja dengan work-life balance dan kesehatan mental prima, atau melipatgandakan gaji di lingkungan kerja yang eksploitatif.",
+        "uniqueAngle": "Menilai harga sejati dari kesehatan mental dan waktu luang: berapa biaya berobat dan hilangnya waktu hidup saat mengejar kenaikan gaji gila-gilaan.",
+        "openingHook": "Di tangan kirimu ada surat promosi di kantor lama dengan jam kerja teratur jam 5 sore. Di tangan kananmu ada tawaran kerja gaji dua kali lipat, tapi mantan karyawannya berbisik: 'Jangan ke sini kalau mau hidup waras.'",
+        "storyBeats": [
+          "Dilema Penawaran: Godaan angka dua digit yang bisa mempercepat mimpi beli rumah dan bayar tanggungan keluarga.",
+          "Masa Penelusuran: Menghitung biaya tersembunyi gaji tinggi: makan malam delivery mahal, taksi larut malam, hingga biaya terapi/obat lambung akibat stres berkepanjangan.",
+          "Keputusan Berani: Memilih bertahan di kantor stabil sambil memanfaatkan jam pulang tepat waktu untuk membangun portofolio sampingan atau menikmati hidup bersama keluarga.",
+          "Evaluasi Satu Tahun: Menyadari bahwa kekayaan bukan hanya angka masuk tiap bulan, melainkan kemampuan tidur nyenyak tanpa dreading hari Senin."
+        ],
+        "comparisonCriteria": [
+          "Pendapatan bersih riil setelah dikurangi biaya penunjang stres (lifestyle inflation kompensatoris)",
+          "Waktu luang bersama keluarga dan jam istirahat",
+          "Keberlanjutan kesehatan fisik dan psikologis jangka panjang"
+        ],
+        "analysisFramework": [
+          "Net income vs Net wellbeing tradeoff model",
+          "Fenomena 'golden handcuffs' di lingkungan korporasi bertekanan tinggi"
+        ],
+        "povScenario": "Kamu adalah staf berpengalaman usia 29 tahun dengan kondisi fisik yang mulai rentan stres, dihadapkan pada tawaran pekerjaan bergaji dobel di industri bertekanan ekstrem.",
+        "sourceBasis": "Kegalauan karier pekerja Indonesia antara mengejar target finansial atau menjaga kewarasan hidup sehari-hari.",
+        "factCheckNotes": [
+          "Studi kasus tidak mempromosikan kemalasan, melainkan evaluasi realistis antara kapasitas fisik dan kompensasi yang ditawarkan.",
+          "Biaya stres (gastritis, insomnia, konsumsi kafein/rokok berlebih) diilustrasikan berdasarkan pengalaman umum kelas pekerja urban."
+        ],
+        "titleOptions": [
+          "POV: Kamu Memilih Gaji 6 Juta yang Tenang, Menolak Tawaran 12 Juta yang Toxic",
+          "POV: Menolak Naik Gaji Demi Waras: Keputusan Bodoh Atau Penyelamat Hidup?",
+          "POV: Saat Tubuhmu Menolak Lembur Ekstrem, Ini Pelajaran yang Kamu Dapat",
+          "POV: Gaji Dua Digit Tapi Setiap Hari Cemas vs Gaji Cukup Tapi Hati Damai",
+          "POV: Memilih Pulang Jam 5 Sore di Tengah Budaya Kerja Gila Kerja"
+        ],
+        "thumbnailConcept": "Sosok pekerja tersenyum lega berjalan santai keluar pintu kantor di sore hari yang cerah, sementara rekan di sampingnya menatap layar laptop dengan mata merah dan cangkir kopi menumpuk.",
+        "thumbnailText": "PILIH UANG ATAU WARAS?",
+        "emotionalTrigger": "Kelelahan ekstrem (burnout) dan kerinduan akan hidup yang tenang serta bermakna.",
+        "whyItFits": "Menjawab kegalauan generasi produktif Indonesia yang terjepit antara tuntutan mapan dan epidemi burnout di dunia kerja.",
+        "sourceVideoIds": [
+          "cr6hFH_Z1yA",
+          "qSoVmmx7d-g"
+        ]
+      }
+    ],
+    "calendar30Days": [
+      {
+        "day": 1,
+        "format": "long",
+        "topic": "Tempat Tinggal: Ngontrak vs KPR",
+        "workingTitle": "POV: Kamu Memilih Ngontrak Dekat Kantor, Temanmu Ambil KPR 25 Tahun di Pinggiran",
+        "oneLineDescription": "Eksplorasi emosional dan finansial 5 tahun kehidupan pekerja yang menukar status kepemilikan rumah dengan waktu luang dan kesehatan mental."
+      },
+      {
+        "day": 4,
+        "format": "shorts",
+        "topic": "Finansial Komuter",
+        "workingTitle": "POV: Jam 5 Pagi vs Jam 7 Pagi, Realitas Pekerja Pinggiran",
+        "oneLineDescription": "Kontras 40 detik rutinitas bangun pagi pekerja KPR pinggir kota vs pengontrak dekat kantor."
+      },
+      {
+        "day": 8,
+        "format": "long",
+        "topic": "Keluarga & Sandwich Generation",
+        "workingTitle": "POV: Kamu Jadi Anak Pertama yang Menolak Menyerahkan Seluruh Gaji ke Keluarga",
+        "oneLineDescription": "Dilema moral dan langkah praktis anak sulung yang menetapkan batas finansial sehat tanpa memutus ikatan keluarga."
+      },
+      {
+        "day": 11,
+        "format": "shorts",
+        "topic": "Batasan Finansial Keluarga",
+        "workingTitle": "POV: Cara Asertif Bilang 'Gak Punya Uang' ke Saudara",
+        "oneLineDescription": "Simulasi singkat dialog menolak pinjaman keluarga tanpa nada menghakimi."
+      },
+      {
+        "day": 15,
+        "format": "long",
+        "topic": "Pernikahan & Ekspektasi Sosial",
+        "workingTitle": "POV: Kamu Memilih Nikah Sederhana di KUA, Sahabatmu Resepsi Mewah Hasil Utang",
+        "oneLineDescription": "Menelusuri perbedaan kehidupan finansial dan keharmonisan pasangan satu tahun pasca-pernikahan."
+      },
+      {
+        "day": 18,
+        "format": "shorts",
+        "topic": "Biaya Pernikahan",
+        "workingTitle": "POV: Realitas Tabungan Setelah Pesta Nikah 6 Jam Selesai",
+        "oneLineDescription": "Momen menyadarkan tentang sisa saldo bank setelah euforia pelaminan berakhir."
+      },
+      {
+        "day": 22,
+        "format": "long",
+        "topic": "Gaya Hidup & Kepemilikan Kendaraan",
+        "workingTitle": "POV: Kamu Beli Mobil Bekas Tunai Rp80 Juta, Diremehkan Teman yang Kredit Mobil Baru",
+        "oneLineDescription": "Refleksi tentang harga diri vs kebebasan utang saat memilih mobil tua fungsional di tengah lingkungan gengsi."
+      },
+      {
+        "day": 25,
+        "format": "shorts",
+        "topic": "Depresiasi vs Ketenangan",
+        "workingTitle": "POV: Temanmu Pamer Fitur Mobil Baru, Kamu Cuma Senyum Pikirkan Tabungan",
+        "oneLineDescription": "Visualisasi cepat rasa lega saat tidak ada tagihan leasing di tanggal gajian."
+      },
+      {
+        "day": 29,
+        "format": "long",
+        "topic": "Karier & Kesehatan Mental",
+        "workingTitle": "POV: Kamu Memutuskan Bertahan di Gaji 6 Juta yang Tenang, Menolak Tawaran 12 Juta yang Toxic",
+        "oneLineDescription": "Kisah tentang menilai harga kesehatan fisik dan batin ketika dihadapkan pada godaan kompensasi dua digit."
+      }
+    ],
+    "nextActions": [
+      "Mulai pra-produksi naskah ide prioritas pertama (idea-01: Ngontrak vs KPR Pinggiran) dengan memetakan naskah suara orang kedua (POV) yang emosional dan detail sensorik kehidupan harian.",
+      "Siapkan aset visual B-roll realistis: suasana stasiun KRL padat, kemacetan jalan tol fajar hari, suasana kontrakan sederhana yang rapi, dan ekspresi lelah vs tenang.",
+      "Lakukan pengujian A/B testing untuk thumbnail idea-01 dengan fokus pada kontras ekspresi wajah dan teks singkat 3-4 kata.",
+      "Susun template interaksi kolom komentar untuk memancing penonton berbagi cerita komuter atau pengalaman ngontrak mereka sendiri guna meningkatkan retensi dan sinyal engagement."
+    ]
+  },
+  "selectedIdeaId": "idea-01",
+  "outputId": "long-rc-48483280148-1",
+  "productionError": "Render video gagal dengan exit code 1"
+}

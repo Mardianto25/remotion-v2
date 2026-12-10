@@ -1,9 +1,9 @@
 export const generatedLongStory = {
-  "assetPrefix": "long-video/long-3n04-48470212542-1",
-  "title": "POV: Sebelum Suara di Telepon Itu Hilang Selamanya",
-  "description": "Sebuah renungan mendalam tentang hubungan anak dan orang tua di tengah kesibukan kerja modern. Mengapa kita begitu mudah mengabaikan panggilan ibu demi pekerjaan, dan apa yang sebenarnya hilang saat kita menundanya?",
-  "disclaimer": "Kisah ini adalah refleksi dan dramatization situasi sehari-hari yang berakar pada nilai-nilai birrul walidain dalam Islam. Nama dan visualisasi karakter merupakan representasi ilustratif untuk tujuan perenungan moral.",
-  "durationInFrames": 10771,
+  "assetPrefix": "long-video/long-rc-48483280148-1",
+  "title": "POV: Kamu Memilih Ngontrak Dekat Kantor, Temanmu Ambil KPR 25 Tahun di Pinggiran",
+  "description": "Perbandingan hidup nyata antara menyewa hunian dekat kantor versus mengambil KPR 25 tahun di pinggiran kota. Menelusuri realitas 5 tahun tentang biaya komuter, energi, fleksibilitas karier, dan nilai waktu yang sebenarnya.",
+  "disclaimer": "Simulasi biaya, cicilan, dan estimasi waktu komuter dalam video ini merupakan ilustrasi asumsi rata-rata pekerja perkotaan di kota besar Indonesia untuk tujuan refleksi dan edukasi finansial, bukan rekomendasi keuangan mutlak.",
+  "durationInFrames": 9884,
   "fps": 30,
   "videoDirectionGuidance": "Use gentle varied Ken Burns motion per image: slow push-in for emotional close-ups, subtle pull-out for establishing shots, crop-safe horizontal drift for wide compositions, near-static motion for reflective moments, and controlled push-in for important reveals. Vary direction across consecutive beats. Add short, clean fades only where they do not create black gaps. Preserve exact image/audio beat timing, caption safe areas, character continuity, and target aspect ratio. Never use aggressive zoom, shake, random transitions, or decorative motion without story purpose.",
   "scenes": [
@@ -11,66 +11,122 @@ export const generatedLongStory = {
       "id": "beat-1",
       "fileName": "beat-001.jpg",
       "startFrame": 0,
-      "durationInFrames": 328,
-      "narration": "Layar ponselmu menyala di tengah tumpukan berkas kantor yang belum selesai. Nama Ibu muncul, bergetar di atas meja kerja yang dingin.",
-      "heading": "Ruang Kantor - Sore Hari",
-      "mood": "tense and hurried",
+      "durationInFrames": 354,
+      "narration": "Jam enam pagi. Di saat kamu baru menyeduh kopi hangat di kontrakan kecilmu, teman sekantormu sudah terjebak satu jam di gerbang tol pinggiran kota.",
+      "heading": "INT. KONTRAKAN SEDERHANA & JALAN TOL - PAGI",
+      "mood": "contemplative",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "pull-out",
         "direction": 1,
-        "intensity": 0.045
+        "intensity": 0.035
       },
       "audioCues": [
         {
-          "sound": "typing",
-          "action": "Jari mengetik cepat pada keyboard laptop di meja kerja",
+          "sound": "water",
+          "action": "Menyeduh air panas ke dalam cangkir kopi",
           "timing": "start",
-          "intensity": "medium"
+          "intensity": "low"
         },
         {
-          "sound": "phone-vibration",
-          "action": "Ponsel bergetar keras di atas permukaan meja kayu kantor",
+          "sound": "horn",
+          "action": "Klakson kendaraan bersahutan di kemacetan gerbang tol",
           "timing": "middle",
-          "intensity": "high"
+          "intensity": "medium"
         }
       ]
     },
     {
       "id": "beat-2",
       "fileName": "beat-002.jpg",
-      "startFrame": 328,
-      "durationInFrames": 394,
-      "narration": "Jari tanganmu bergerak cepat, lalu menggeser tombol merah ke samping. Kamu berkata dalam hati, cuma lima menit lagi, selesaikan tugas ini dulu baru telepon balik.",
-      "heading": "Ruang Kantor - Sore Hari",
-      "mood": "tense and hurried",
+      "startFrame": 354,
+      "durationInFrames": 366,
+      "narration": "Kamu bisa melangkah santai menuju kantor lima belas menit sebelum masuk kerja, sementara energinya sudah terkuras di jalan. Tapi apakah pilihanmu benar-benar lebih menang?",
+      "heading": "INT. KONTRAKAN SEDERHANA & JALAN TOL - PAGI",
+      "mood": "contemplative",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "pan",
         "direction": -1,
-        "intensity": 0.045
+        "intensity": 0.035
       },
       "audioCues": [
         {
-          "sound": "typing",
-          "action": "Jari mengetik cepat pada keyboard laptop di meja kerja",
+          "sound": "water",
+          "action": "Menyeduh air panas ke dalam cangkir kopi",
           "timing": "start",
-          "intensity": "medium"
+          "intensity": "low"
         },
         {
-          "sound": "phone-vibration",
-          "action": "Ponsel bergetar keras di atas permukaan meja kayu kantor",
+          "sound": "horn",
+          "action": "Klakson kendaraan bersahutan di kemacetan gerbang tol",
           "timing": "middle",
-          "intensity": "high"
+          "intensity": "medium"
         }
       ]
     },
     {
       "id": "beat-3",
       "fileName": "beat-003.jpg",
-      "startFrame": 722,
-      "durationInFrames": 199,
-      "narration": "Tapi lima menit itu berganti menjadi dua jam, lalu sore berubah jadi malam.",
-      "heading": "Kamar Kost / Rumah - Malam Hari",
-      "mood": "melancholic and tired",
+      "startFrame": 720,
+      "durationInFrames": 373,
+      "narration": "Lima tahun lalu, kalian diterima di kantor yang sama dengan gaji sekitar delapan juta rupiah per bulan. Senior di kantor menyarankan untuk segera membeli rumah pertama.",
+      "heading": "INT. KANTOR KORPORAT - SIANG (KILAS BALIK 5 TAHUN LALU)",
+      "mood": "nostalgic",
+      "cameraMotion": {
+        "movement": "pull-out",
+        "direction": 1,
+        "intensity": 0.035
+      },
+      "audioCues": [
+        {
+          "sound": "room-tone",
+          "action": "Suasana ruang kantor modern dan pendingin udara",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "paper-rustle",
+          "action": "Membuka lembaran berkas brosur perumahan KPR di meja",
+          "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-4",
+      "fileName": "beat-004.jpg",
+      "startFrame": 1093,
+      "durationInFrames": 316,
+      "narration": "Temanmu mantap mengambil akad KPR rumah tapak di perbatasan kota sejauh tiga puluh lima kilometer, mengunci cicilan tiga koma lima juta per bulan selama dua puluh lima tahun.",
+      "heading": "INT. KANTOR KORPORAT - SIANG (KILAS BALIK 5 TAHUN LALU)",
+      "mood": "nostalgic",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": -1,
+        "intensity": 0.035
+      },
+      "audioCues": [
+        {
+          "sound": "room-tone",
+          "action": "Suasana ruang kantor modern dan pendingin udara",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "paper-rustle",
+          "action": "Membuka lembaran berkas brosur perumahan KPR di meja",
+          "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-5",
+      "fileName": "beat-005.jpg",
+      "startFrame": 1409,
+      "durationInFrames": 364,
+      "narration": "Kamu memilih jalan sebaliknya. Kamu menyewa kontrakan sederhana berjarak satu koma lima kilometer dari kantor seharga dua juta rupiah per bulan, sudah termasuk listrik dan air.",
+      "heading": "EXT. GANG PERMUKIMAN DEKAT PUSAT KOTA - PAGI",
+      "mood": "peaceful",
       "cameraMotion": {
         "movement": "pull-out",
         "direction": 1,
@@ -79,88 +135,14 @@ export const generatedLongStory = {
       "audioCues": [
         {
           "sound": "door-close",
-          "action": "Pintu kamar ditutup perlahan dengan bunyi klik",
+          "action": "Menutup pintu kayu kontrakan bercat hijau lembut",
           "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "cloth-rustle",
-          "action": "Tubuh pria merebahkan diri ke kasur dengan lemas",
-          "timing": "middle",
           "intensity": "medium"
         },
         {
-          "sound": "clock",
-          "action": "Detak jam dinding berdentang sunyi di kamar sepi",
-          "timing": "end",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-4",
-      "fileName": "beat-004.jpg",
-      "startFrame": 921,
-      "durationInFrames": 220,
-      "narration": "Saat kamu tiba di kos atau rumah kontrakan, tubuhmu sudah terlalu letih bahkan untuk sekadar membuka sepatu.",
-      "heading": "Kamar Kost / Rumah - Malam Hari",
-      "mood": "melancholic and tired",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": -1,
-        "intensity": 0.035
-      },
-      "audioCues": [
-        {
-          "sound": "door-close",
-          "action": "Pintu kamar ditutup perlahan dengan bunyi klik",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "cloth-rustle",
-          "action": "Tubuh pria merebahkan diri ke kasur dengan lemas",
+          "sound": "footsteps",
+          "action": "Langkah kaki santai mengenakan sepatu kerja di jalan gang beraspal",
           "timing": "middle",
-          "intensity": "medium"
-        },
-        {
-          "sound": "clock",
-          "action": "Detak jam dinding berdentang sunyi di kamar sepi",
-          "timing": "end",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-5",
-      "fileName": "beat-005.jpg",
-      "startFrame": 1141,
-      "durationInFrames": 354,
-      "narration": "Kamu merebahkan diri di kasur, melihat riwayat panggilan tak terjawab tadi siang, lalu berbisik, besok pagi saja. Kamu merasa waktu masih sangat panjang.",
-      "heading": "Kamar Kost / Rumah - Malam Hari",
-      "mood": "melancholic and tired",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": 1,
-        "intensity": 0.045
-      },
-      "audioCues": [
-        {
-          "sound": "door-close",
-          "action": "Pintu kamar ditutup perlahan dengan bunyi klik",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "cloth-rustle",
-          "action": "Tubuh pria merebahkan diri ke kasur dengan lemas",
-          "timing": "middle",
-          "intensity": "medium"
-        },
-        {
-          "sound": "clock",
-          "action": "Detak jam dinding berdentang sunyi di kamar sepi",
-          "timing": "end",
           "intensity": "low"
         }
       ]
@@ -168,11 +150,11 @@ export const generatedLongStory = {
     {
       "id": "beat-6",
       "fileName": "beat-006.jpg",
-      "startFrame": 1495,
-      "durationInFrames": 260,
-      "narration": "Kita sering terjebak dalam ilusi bahwa orang tua kita akan selalu ada di sana, menunggu di ujung telepon kapan pun kita punya waktu luang.",
-      "heading": "Ruang Kerja Kantor - Siang Hari",
-      "mood": "restless and contrasting",
+      "startFrame": 1773,
+      "durationInFrames": 287,
+      "narration": "Teman-teman kantor mencibir keputusanmu, menganggap uang sewa sebagai pemborosan yang sia-sia karena tidak menghasilkan hak milik.",
+      "heading": "EXT. GANG PERMUKIMAN DEKAT PUSAT KOTA - PAGI",
+      "mood": "peaceful",
       "cameraMotion": {
         "movement": "pan",
         "direction": -1,
@@ -180,27 +162,83 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "room-tone",
-          "action": "Suasana ramai kantor dengan dengung pendingin ruangan dan bisik obrolan",
+          "sound": "door-close",
+          "action": "Menutup pintu kayu kontrakan bercat hijau lembut",
           "timing": "start",
-          "intensity": "low"
+          "intensity": "medium"
         },
         {
-          "sound": "notification",
-          "action": "Suara denting notifikasi pesan kerja bertubi-tubi dari laptop",
+          "sound": "footsteps",
+          "action": "Langkah kaki santai mengenakan sepatu kerja di jalan gang beraspal",
           "timing": "middle",
-          "intensity": "medium"
+          "intensity": "low"
         }
       ]
     },
     {
       "id": "beat-7",
       "fileName": "beat-007.jpg",
-      "startFrame": 1755,
-      "durationInFrames": 400,
-      "narration": "Di dunia kerja, kita berusaha keras membalas pesan atasan dalam hitungan detik. Kita takut dianggap tidak profesional jika terlambat merespons rekan bisnis.",
-      "heading": "Ruang Kerja Kantor - Siang Hari",
-      "mood": "restless and contrasting",
+      "startFrame": 2060,
+      "durationInFrames": 361,
+      "narration": "Sementara temanmu dipuji karena berani berinvestasi jangka panjang. Di tahun pertama, temanmu memang terlihat bangga saat memamerkan kunci rumah barunya di meja kerja.",
+      "heading": "INT. RUANG KUBIKAL KANTOR - SIANG",
+      "mood": "tense",
+      "cameraMotion": {
+        "movement": "pull-out",
+        "direction": 1,
+        "intensity": 0.035
+      },
+      "audioCues": [
+        {
+          "sound": "keys",
+          "action": "Gantungan kunci rumah berdenting saat diletakkan di meja kerja",
+          "timing": "start",
+          "intensity": "medium"
+        },
+        {
+          "sound": "alarm",
+          "action": "Dering alarm ponsel subuh berbunyi nyaring di kamar tidur",
+          "timing": "end",
+          "intensity": "high"
+        }
+      ]
+    },
+    {
+      "id": "beat-8",
+      "fileName": "beat-008.jpg",
+      "startFrame": 2421,
+      "durationInFrames": 218,
+      "narration": "Namun memasuki tahun kedua, kenyataan keras komuter pinggiran kota mulai menagih harga tak kasat mata.",
+      "heading": "INT. RUANG KUBIKAL KANTOR - SIANG",
+      "mood": "tense",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.045
+      },
+      "audioCues": [
+        {
+          "sound": "keys",
+          "action": "Gantungan kunci rumah berdenting saat diletakkan di meja kerja",
+          "timing": "start",
+          "intensity": "medium"
+        },
+        {
+          "sound": "alarm",
+          "action": "Dering alarm ponsel subuh berbunyi nyaring di kamar tidur",
+          "timing": "end",
+          "intensity": "high"
+        }
+      ]
+    },
+    {
+      "id": "beat-9",
+      "fileName": "beat-009.jpg",
+      "startFrame": 2639,
+      "durationInFrames": 263,
+      "narration": "Setiap hari kerja, alarm ponselnya berbunyi pukul empat lewat lima belas subuh demi mengejar kereta komuter pertama.",
+      "heading": "INT. RUANG KUBIKAL KANTOR - SIANG",
+      "mood": "tense",
       "cameraMotion": {
         "movement": "push-in",
         "direction": 1,
@@ -208,27 +246,27 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "room-tone",
-          "action": "Suasana ramai kantor dengan dengung pendingin ruangan dan bisik obrolan",
+          "sound": "keys",
+          "action": "Gantungan kunci rumah berdenting saat diletakkan di meja kerja",
           "timing": "start",
-          "intensity": "low"
+          "intensity": "medium"
         },
         {
-          "sound": "notification",
-          "action": "Suara denting notifikasi pesan kerja bertubi-tubi dari laptop",
-          "timing": "middle",
-          "intensity": "medium"
+          "sound": "alarm",
+          "action": "Dering alarm ponsel subuh berbunyi nyaring di kamar tidur",
+          "timing": "end",
+          "intensity": "high"
         }
       ]
     },
     {
-      "id": "beat-8",
-      "fileName": "beat-008.jpg",
-      "startFrame": 2155,
-      "durationInFrames": 368,
-      "narration": "Namun kepada orang yang merawat kita sejak rapuh, kita begitu mudah memberi sisa-sisa tenaga. Coba buka kembali riwayat obrolanmu dengan Ibu atau Ayah.",
-      "heading": "Ruang Kerja Kantor - Siang Hari",
-      "mood": "restless and contrasting",
+      "id": "beat-10",
+      "fileName": "beat-010.jpg",
+      "startFrame": 2902,
+      "durationInFrames": 260,
+      "narration": "Tiga hingga empat jam hidupnya setiap hari habis di jalanan, berdesakan di gerbong kereta atau terjebak di tengah kemacetan lampu merah.",
+      "heading": "INT. PERON STASIUN KERETA KOMUTER - SUBUH",
+      "mood": "heavy",
       "cameraMotion": {
         "movement": "pan",
         "direction": -1,
@@ -236,70 +274,14 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "room-tone",
-          "action": "Suasana ramai kantor dengan dengung pendingin ruangan dan bisik obrolan",
+          "sound": "crowd",
+          "action": "Keriuhan ratusan penumpang berdesakan di peron stasiun",
           "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "notification",
-          "action": "Suara denting notifikasi pesan kerja bertubi-tubi dari laptop",
-          "timing": "middle",
           "intensity": "medium"
-        }
-      ]
-    },
-    {
-      "id": "beat-9",
-      "fileName": "beat-009.jpg",
-      "startFrame": 2523,
-      "durationInFrames": 158,
-      "narration": "Perhatikan apa yang sebenarnya mereka tanyakan setiap kali menelepon.",
-      "heading": "Balkon Apartemen - Senja Hari",
-      "mood": "reflective and tender",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "paper-rustle",
-          "action": "Sentuhan jari menggeser layar kaca obrolan pesan di ponsel",
-          "timing": "start",
-          "intensity": "low"
         },
         {
           "sound": "breathing",
-          "action": "Helaan napas pelan pria saat menyadari pesan-pesan singkat ibunya",
-          "timing": "end",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-10",
-      "fileName": "beat-010.jpg",
-      "startFrame": 2681,
-      "durationInFrames": 409,
-      "narration": "Pertanyaannya selalu sama dan terdengar sangat sederhana: sudah makan belum, pulang jam berapa, atau badanmu sehat kan? Tidak ada urusan proyek besar, tidak ada tagihan bisnis.",
-      "heading": "Balkon Apartemen - Senja Hari",
-      "mood": "reflective and tender",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "paper-rustle",
-          "action": "Sentuhan jari menggeser layar kaca obrolan pesan di ponsel",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "breathing",
-          "action": "Helaan napas pelan pria saat menyadari pesan-pesan singkat ibunya",
+          "action": "Helaan napas berat karena kelelahan berdiri lama",
           "timing": "end",
           "intensity": "low"
         }
@@ -308,26 +290,26 @@ export const generatedLongStory = {
     {
       "id": "beat-11",
       "fileName": "beat-011.jpg",
-      "startFrame": 3090,
-      "durationInFrames": 184,
-      "narration": "Mereka hanya ingin mendengar suaramu barang sebentar untuk menenangkan hati mereka yang sepi.",
-      "heading": "Balkon Apartemen - Senja Hari",
-      "mood": "reflective and tender",
+      "startFrame": 3162,
+      "durationInFrames": 366,
+      "narration": "Kelelahan fisik mulai mengikis ketahanan tubuhnya secara perlahan. Hari-harinya diisi oleh rutinitas berangkat saat langit masih gelap dan pulang ke rumah ketika malam sudah larut.",
+      "heading": "INT. PERON STASIUN KERETA KOMUTER - SUBUH",
+      "mood": "heavy",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "pull-out",
         "direction": 1,
-        "intensity": 0.03
+        "intensity": 0.035
       },
       "audioCues": [
         {
-          "sound": "paper-rustle",
-          "action": "Sentuhan jari menggeser layar kaca obrolan pesan di ponsel",
+          "sound": "crowd",
+          "action": "Keriuhan ratusan penumpang berdesakan di peron stasiun",
           "timing": "start",
-          "intensity": "low"
+          "intensity": "medium"
         },
         {
           "sound": "breathing",
-          "action": "Helaan napas pelan pria saat menyadari pesan-pesan singkat ibunya",
+          "action": "Helaan napas berat karena kelelahan berdiri lama",
           "timing": "end",
           "intensity": "low"
         }
@@ -336,95 +318,39 @@ export const generatedLongStory = {
     {
       "id": "beat-12",
       "fileName": "beat-012.jpg",
-      "startFrame": 3274,
-      "durationInFrames": 311,
-      "narration": "Saat kita tumbuh dewasa dan dunia kita membesar dengan karier, teman, dan ambisi baru, dunia orang tua kita justru perlahan menyusut.",
-      "heading": "Ruang Tamu Rumah Kampung - Siang Hari",
-      "mood": "poignant and lonely",
+      "startFrame": 3528,
+      "durationInFrames": 366,
+      "narration": "Secara finansial, pengeluaran tersembunyi mulai membengkak. Biaya bensin, tol, tiket kereta, parkir harian, dan servis motor menyedot tambahan satu koma lima juta rupiah per bulan.",
+      "heading": "INT. KABIN MOBIL & MESIN TIKET TOL - SORE HUJAN",
+      "mood": "somber",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "push-in",
         "direction": -1,
-        "intensity": 0.035
+        "intensity": 0.03
       },
       "audioCues": [
         {
-          "sound": "clock",
-          "action": "Detik jam pendulum tua berdetak pelan dan sunyi di dinding rumah",
+          "sound": "vehicle",
+          "action": "Deru mesin mobil bergetar halus di antrean macet panjang",
           "timing": "start",
           "intensity": "medium"
         },
         {
-          "sound": "room-tone",
-          "action": "Suasana sunyi rumah pedesaan dengan semilir angin masuk lewat jendela",
+          "sound": "rain",
+          "action": "Hujan deras mengguyur kaca depan mobil diiringi suara wiper",
           "timing": "middle",
-          "intensity": "low"
+          "intensity": "medium"
         }
       ]
     },
     {
       "id": "beat-13",
       "fileName": "beat-013.jpg",
-      "startFrame": 3585,
-      "durationInFrames": 285,
-      "narration": "Lingkaran teman mereka berkurang, tenaga mereka merosot, dan anak-anak yang dulu meramaikan rumah kini terbang jauh mengejar mimpi.",
-      "heading": "Ruang Tamu Rumah Kampung - Siang Hari",
-      "mood": "poignant and lonely",
-      "cameraMotion": {
-        "movement": "pull-out",
-        "direction": 1,
-        "intensity": 0.035
-      },
-      "audioCues": [
-        {
-          "sound": "clock",
-          "action": "Detik jam pendulum tua berdetak pelan dan sunyi di dinding rumah",
-          "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "room-tone",
-          "action": "Suasana sunyi rumah pedesaan dengan semilir angin masuk lewat jendela",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-14",
-      "fileName": "beat-014.jpg",
-      "startFrame": 3870,
-      "durationInFrames": 241,
-      "narration": "Di rumah yang makin sunyi itu, dering ponsel dari anak mereka adalah peristiwa paling berharga dalam hari-hari mereka.",
-      "heading": "Ruang Tamu Rumah Kampung - Siang Hari",
-      "mood": "poignant and lonely",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.045
-      },
-      "audioCues": [
-        {
-          "sound": "clock",
-          "action": "Detik jam pendulum tua berdetak pelan dan sunyi di dinding rumah",
-          "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "room-tone",
-          "action": "Suasana sunyi rumah pedesaan dengan semilir angin masuk lewat jendela",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-15",
-      "fileName": "beat-015.jpg",
-      "startFrame": 4111,
-      "durationInFrames": 388,
-      "narration": "Dalam Islam, berbakti kepada orang tua bukan sekadar mengirimkan transfer uang setiap awal bulan. Rasulullah mengingatkan bahwa keridhaan Allah bergantung pada keridhaan orang tua.",
-      "heading": "Kamar Pribadi - Malam Hari",
-      "mood": "somber and introspective",
+      "startFrame": 3894,
+      "durationInFrames": 302,
+      "narration": "Total biaya hunian dan transportasinya mencapai lima juta rupiah per bulan, membuat ruang tabungan daruratnya menjadi sangat sempit di tengah cicilan panjang.",
+      "heading": "INT. KABIN MOBIL & MESIN TIKET TOL - SORE HUJAN",
+      "mood": "somber",
       "cameraMotion": {
         "movement": "pan",
         "direction": 1,
@@ -432,27 +358,83 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "notification",
-          "action": "Suara notifikasi transfer m-banking selesai berhasil",
+          "sound": "vehicle",
+          "action": "Deru mesin mobil bergetar halus di antrean macet panjang",
+          "timing": "start",
+          "intensity": "medium"
+        },
+        {
+          "sound": "rain",
+          "action": "Hujan deras mengguyur kaca depan mobil diiringi suara wiper",
+          "timing": "middle",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-14",
+      "fileName": "beat-014.jpg",
+      "startFrame": 4196,
+      "durationInFrames": 421,
+      "narration": "Di sisi lain, kamu menikmati keuntungan yang tak tertulis di neraca: waktu dan energi. Kamu bisa tidur pulas tujuh jam, sempat sarapan sehat, dan berjalan kaki santai ke kantor.",
+      "heading": "INT. RUANG BELAJAR KONTRAKAN - MALAM",
+      "mood": "calm",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": -1,
+        "intensity": 0.035
+      },
+      "audioCues": [
+        {
+          "sound": "clock",
+          "action": "Detik jam dinding berdetik teratur di kamar yang tenang",
           "timing": "start",
           "intensity": "low"
         },
         {
-          "sound": "wind",
-          "action": "Semilir angin malam berhembus lembut menggoyangkan tirai jendela",
-          "timing": "end",
+          "sound": "typing",
+          "action": "Jari mengetik dengan ritme lincah di keyboard laptop",
+          "timing": "middle",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-15",
+      "fileName": "beat-015.jpg",
+      "startFrame": 4617,
+      "durationInFrames": 282,
+      "narration": "Dua jam luang setiap malam kamu gunakan untuk mengerjakan proyek sampingan lepas yang menambah tabungan hingga tiga juta rupiah per bulan.",
+      "heading": "INT. RUANG BELAJAR KONTRAKAN - MALAM",
+      "mood": "calm",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": 1,
+        "intensity": 0.03
+      },
+      "audioCues": [
+        {
+          "sound": "clock",
+          "action": "Detik jam dinding berdetik teratur di kamar yang tenang",
+          "timing": "start",
           "intensity": "low"
+        },
+        {
+          "sound": "typing",
+          "action": "Jari mengetik dengan ritme lincah di keyboard laptop",
+          "timing": "middle",
+          "intensity": "medium"
         }
       ]
     },
     {
       "id": "beat-16",
       "fileName": "beat-016.jpg",
-      "startFrame": 4499,
-      "durationInFrames": 328,
-      "narration": "Uang yang kamu kirimkan memang bisa membeli makanan dan obat-obatan mereka, tetapi uang tidak pernah bisa memeluk kesepian mereka atau menggantikan kehadiran serta perhatian yang tulus.",
-      "heading": "Kamar Pribadi - Malam Hari",
-      "mood": "somber and introspective",
+      "startFrame": 4899,
+      "durationInFrames": 273,
+      "narration": "Meski begitu, keraguan batin sesekali datang menghampiri. Setiap kali membaca berita lonjakan harga properti tahunan, hatimu diliputi rasa cemas.",
+      "heading": "INT. KAMAR KONTRAKAN - MALAM",
+      "mood": "reflective",
       "cameraMotion": {
         "movement": "push-in",
         "direction": -1,
@@ -460,14 +442,14 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "notification",
-          "action": "Suara notifikasi transfer m-banking selesai berhasil",
+          "sound": "paper-rustle",
+          "action": "Menggulir artikel berita ekonomi di layar tablet",
           "timing": "start",
           "intensity": "low"
         },
         {
-          "sound": "wind",
-          "action": "Semilir angin malam berhembus lembut menggoyangkan tirai jendela",
+          "sound": "breathing",
+          "action": "Helaan napas cemas pelan menatap plafon kamar",
           "timing": "end",
           "intensity": "low"
         }
@@ -476,11 +458,11 @@ export const generatedLongStory = {
     {
       "id": "beat-17",
       "fileName": "beat-017.jpg",
-      "startFrame": 4827,
-      "durationInFrames": 361,
-      "narration": "Ingatkah kamu kapan terakhir kali kamu mendengarkan cerita Ibu tanpa memotongnya? Kapan terakhir kali kamu tidak buru-buru mematikan panggilan dengan alasan ada urusan lain?",
-      "heading": "Lorong Gedung Kantor - Sore Hari",
-      "mood": "regretful and evocative",
+      "startFrame": 5172,
+      "durationInFrames": 335,
+      "narration": "Kamu mulai bertanya-tanya dalam hati, apakah tabunganmu kelak mampu mengejar harga tanah yang melesat cepat, atau kamu selamanya hanya akan menjadi penyewa yang menumpang di kota orang.",
+      "heading": "INT. KAMAR KONTRAKAN - MALAM",
+      "mood": "reflective",
       "cameraMotion": {
         "movement": "pull-out",
         "direction": 1,
@@ -488,15 +470,15 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "footsteps",
-          "action": "Langkah sepatu pantofel mondar-mandir cepat dan gelisah di lorong",
+          "sound": "paper-rustle",
+          "action": "Menggulir artikel berita ekonomi di layar tablet",
           "timing": "start",
-          "intensity": "medium"
+          "intensity": "low"
         },
         {
           "sound": "breathing",
-          "action": "Napas tergesa-gesa saat berbicara di telepon sambil melirik jam tangan",
-          "timing": "middle",
+          "action": "Helaan napas cemas pelan menatap plafon kamar",
+          "timing": "end",
           "intensity": "low"
         }
       ]
@@ -504,11 +486,11 @@ export const generatedLongStory = {
     {
       "id": "beat-18",
       "fileName": "beat-018.jpg",
-      "startFrame": 5188,
-      "durationInFrames": 217,
-      "narration": "Sering kali kita merasa kesal saat Ibu menceritakan hal sepele tentang tanaman di halaman atau tetangga sebelah.",
-      "heading": "Lorong Gedung Kantor - Sore Hari",
-      "mood": "regretful and evocative",
+      "startFrame": 5507,
+      "durationInFrames": 266,
+      "narration": "Titik balik terjadi di tahun ketiga saat kantor mendadak merelokasi operasional ke kawasan bisnis lain sejauh lima belas kilometer.",
+      "heading": "INT. KONTRAKAN BARU DEKAT KAWASAN BISNIS - SIANG",
+      "mood": "uplifting",
       "cameraMotion": {
         "movement": "pan",
         "direction": -1,
@@ -516,14 +498,14 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "footsteps",
-          "action": "Langkah sepatu pantofel mondar-mandir cepat dan gelisah di lorong",
+          "sound": "door-open",
+          "action": "Membuka pintu unit kontrakan baru yang bersih dan terang",
           "timing": "start",
           "intensity": "medium"
         },
         {
-          "sound": "breathing",
-          "action": "Napas tergesa-gesa saat berbicara di telepon sambil melirik jam tangan",
+          "sound": "footsteps",
+          "action": "Membawa kardus pindahan ringan melangkah masuk ke ruangan",
           "timing": "middle",
           "intensity": "low"
         }
@@ -532,26 +514,26 @@ export const generatedLongStory = {
     {
       "id": "beat-19",
       "fileName": "beat-019.jpg",
-      "startFrame": 5405,
-      "durationInFrames": 424,
-      "narration": "Kita lupa, dulu ketika kita kecil dan berbicara terbata-bata tanpa makna, merekalah yang mendengarkan dengan penuh binar bangga. Perhatikan baik-baik nada suaranya sekarang.",
-      "heading": "Lorong Gedung Kantor - Sore Hari",
-      "mood": "regretful and evocative",
+      "startFrame": 5773,
+      "durationInFrames": 287,
+      "narration": "Karena statusmu penyewa, kamu dengan santai memindahkan kontrakan ke dekat lokasi baru dalam waktu dua minggu, tetap menjaga waktu tempuh harian di bawah lima belas menit.",
+      "heading": "INT. KONTRAKAN BARU DEKAT KAWASAN BISNIS - SIANG",
+      "mood": "uplifting",
       "cameraMotion": {
-        "movement": "pull-out",
+        "movement": "pan",
         "direction": 1,
-        "intensity": 0.035
+        "intensity": 0.03
       },
       "audioCues": [
         {
-          "sound": "footsteps",
-          "action": "Langkah sepatu pantofel mondar-mandir cepat dan gelisah di lorong",
+          "sound": "door-open",
+          "action": "Membuka pintu unit kontrakan baru yang bersih dan terang",
           "timing": "start",
           "intensity": "medium"
         },
         {
-          "sound": "breathing",
-          "action": "Napas tergesa-gesa saat berbicara di telepon sambil melirik jam tangan",
+          "sound": "footsteps",
+          "action": "Membawa kardus pindahan ringan melangkah masuk ke ruangan",
           "timing": "middle",
           "intensity": "low"
         }
@@ -560,11 +542,11 @@ export const generatedLongStory = {
     {
       "id": "beat-20",
       "fileName": "beat-020.jpg",
-      "startFrame": 5829,
-      "durationInFrames": 318,
-      "narration": "Suara yang dulu tegas menuntun langkahmu kini mulai bergetar dan terdengar pelan. Ada jeda napas yang lebih panjang di antara kalimat-kalimatnya.",
-      "heading": "Teras Rumah Ibu - Pagi Hari",
-      "mood": "fragile and tender",
+      "startFrame": 6060,
+      "durationInFrames": 258,
+      "narration": "Namun bagi temanmu, relokasi kantor menjadi pukulan berat. Waktu tempuh hariannya membengkak menjadi dua jam sekali jalan.",
+      "heading": "EXT. PERON STASIUN KERETA MALAM HARI - MALAM",
+      "mood": "tense",
       "cameraMotion": {
         "movement": "pan",
         "direction": -1,
@@ -572,55 +554,55 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "birds",
-          "action": "Kicau burung pagi hari di kejauhan di dahan pohon",
+          "sound": "clock",
+          "action": "Jam dinding stasiun berdetik di dekat jadwal kereta malam",
           "timing": "start",
-          "intensity": "low"
+          "intensity": "medium"
         },
         {
-          "sound": "breathing",
-          "action": "Tarikan napas pelan dan agak berat dari wanita tua yang berbicara",
-          "timing": "middle",
-          "intensity": "medium"
+          "sound": "vehicle",
+          "action": "Deru lokomotif kereta malam meluncur meninggalkan peron",
+          "timing": "end",
+          "intensity": "high"
         }
       ]
     },
     {
       "id": "beat-21",
       "fileName": "beat-021.jpg",
-      "startFrame": 6147,
-      "durationInFrames": 129,
-      "narration": "Mereka mulai menua lebih cepat dari yang kita sadari.",
-      "heading": "Teras Rumah Ibu - Pagi Hari",
-      "mood": "fragile and tender",
+      "startFrame": 6318,
+      "durationInFrames": 323,
+      "narration": "Rasa lelah berkepanjangan membuat konsentrasinya merosot; dia sering menolak lembur atau proyek mendadak karena terikat jadwal kereta komuter terakhir yang tidak bisa ditawar.",
+      "heading": "EXT. PERON STASIUN KERETA MALAM HARI - MALAM",
+      "mood": "tense",
       "cameraMotion": {
-        "movement": "pull-out",
+        "movement": "pan",
         "direction": 1,
-        "intensity": 0.035
+        "intensity": 0.03
       },
       "audioCues": [
         {
-          "sound": "birds",
-          "action": "Kicau burung pagi hari di kejauhan di dahan pohon",
+          "sound": "clock",
+          "action": "Jam dinding stasiun berdetik di dekat jadwal kereta malam",
           "timing": "start",
-          "intensity": "low"
+          "intensity": "medium"
         },
         {
-          "sound": "breathing",
-          "action": "Tarikan napas pelan dan agak berat dari wanita tua yang berbicara",
-          "timing": "middle",
-          "intensity": "medium"
+          "sound": "vehicle",
+          "action": "Deru lokomotif kereta malam meluncur meninggalkan peron",
+          "timing": "end",
+          "intensity": "high"
         }
       ]
     },
     {
       "id": "beat-22",
       "fileName": "beat-022.jpg",
-      "startFrame": 6276,
-      "durationInFrames": 277,
-      "narration": "Rambut yang memutih dan langkah kaki yang memelan adalah tanda nyata bahwa waktu pertemuan kita dengan mereka di dunia ini memiliki batas akhir.",
-      "heading": "Teras Rumah Ibu - Pagi Hari",
-      "mood": "fragile and tender",
+      "startFrame": 6641,
+      "durationInFrames": 146,
+      "narration": "Perbedaan energi itu tercermin langsung pada karier kalian.",
+      "heading": "INT. RUANG RAPAT EKSEKUTIF KANTOR - SIANG",
+      "mood": "inspiring",
       "cameraMotion": {
         "movement": "pan",
         "direction": -1,
@@ -628,14 +610,14 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "birds",
-          "action": "Kicau burung pagi hari di kejauhan di dahan pohon",
+          "sound": "typing",
+          "action": "Menekan tombol presentasi proyektor pada laptop di ruang rapat",
           "timing": "start",
           "intensity": "low"
         },
         {
-          "sound": "breathing",
-          "action": "Tarikan napas pelan dan agak berat dari wanita tua yang berbicara",
+          "sound": "cloth-rustle",
+          "action": "Berdiri tegak dengan kemeja rapi saat manajer menjabat tangan",
           "timing": "middle",
           "intensity": "medium"
         }
@@ -644,39 +626,39 @@ export const generatedLongStory = {
     {
       "id": "beat-23",
       "fileName": "beat-023.jpg",
-      "startFrame": 6553,
-      "durationInFrames": 376,
-      "narration": "Bayangkan jika suatu hari nanti, kamu menyelesaikan semua pekerjaanmu, mendapatkan promosi jabatan yang kamu kejar, lalu kamu akhirnya punya waktu luang untuk menelepon.",
-      "heading": "Lobi Kantor yang Kosong - Malam Larut",
-      "mood": "chilling and dread",
+      "startFrame": 6787,
+      "durationInFrames": 279,
+      "narration": "Dengan pikiran yang jernih dan fleksibilitas tinggi, kamu dipercaya memegang tanggung jawab strategis hingga meraih promosi kenaikan gaji.",
+      "heading": "INT. RUANG RAPAT EKSEKUTIF KANTOR - SIANG",
+      "mood": "inspiring",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "pull-out",
         "direction": 1,
-        "intensity": 0.055
+        "intensity": 0.035
       },
       "audioCues": [
         {
-          "sound": "phone-ringtone",
-          "action": "Nada sambung panggilan telepon monoton berulang tanpa ada yang mengangkat",
-          "timing": "middle",
-          "intensity": "medium"
+          "sound": "typing",
+          "action": "Menekan tombol presentasi proyektor pada laptop di ruang rapat",
+          "timing": "start",
+          "intensity": "low"
         },
         {
-          "sound": "wind-whistle",
-          "action": "Desau angin dingin bertiup hampa di luar jendela kaca gedung",
-          "timing": "end",
-          "intensity": "low"
+          "sound": "cloth-rustle",
+          "action": "Berdiri tegak dengan kemeja rapi saat manajer menjabat tangan",
+          "timing": "middle",
+          "intensity": "medium"
         }
       ]
     },
     {
       "id": "beat-24",
       "fileName": "beat-024.jpg",
-      "startFrame": 6929,
-      "durationInFrames": 275,
-      "narration": "Kamu mencari nomor itu, menekan tombol panggil, tetapi yang terdengar hanyalah nada sambung kosong atau nomor yang sudah tidak aktif.",
-      "heading": "Lobi Kantor yang Kosong - Malam Larut",
-      "mood": "chilling and dread",
+      "startFrame": 7066,
+      "durationInFrames": 321,
+      "narration": "Sementara itu, temanmu harus berjuang ekstra keras hanya untuk mempertahankan ritme kerja di tengah keletihan fisik yang menumpuk setiap hari.",
+      "heading": "INT. RUANG RAPAT EKSEKUTIF KANTOR - SIANG",
+      "mood": "inspiring",
       "cameraMotion": {
         "movement": "pan",
         "direction": -1,
@@ -684,49 +666,43 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "phone-ringtone",
-          "action": "Nada sambung panggilan telepon monoton berulang tanpa ada yang mengangkat",
-          "timing": "middle",
-          "intensity": "medium"
+          "sound": "typing",
+          "action": "Menekan tombol presentasi proyektor pada laptop di ruang rapat",
+          "timing": "start",
+          "intensity": "low"
         },
         {
-          "sound": "wind-whistle",
-          "action": "Desau angin dingin bertiup hampa di luar jendela kaca gedung",
-          "timing": "end",
-          "intensity": "low"
+          "sound": "cloth-rustle",
+          "action": "Berdiri tegak dengan kemeja rapi saat manajer menjabat tangan",
+          "timing": "middle",
+          "intensity": "medium"
         }
       ]
     },
     {
       "id": "beat-25",
       "fileName": "beat-025.jpg",
-      "startFrame": 7204,
-      "durationInFrames": 359,
-      "narration": "Suara lembut yang biasanya memanggil namamu tidak akan pernah menjawab lagi. Saat hari perpisahan itu tiba, semua pencapaian duniamu akan terasa sunyi seketika.",
-      "heading": "Pemakaman Muslim - Pagi Berkabut",
-      "mood": "heartbreaking and solemn",
+      "startFrame": 7387,
+      "durationInFrames": 239,
+      "narration": "Memasuki tahun kelima, kalian duduk bersama di kedai kopi untuk membandingkan kenyataan.",
+      "heading": "INT. KEDAI KOPI KOTA - SORE (TAHUN KE-5)",
+      "mood": "calm",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "pull-out",
         "direction": 1,
-        "intensity": 0.03
+        "intensity": 0.035
       },
       "audioCues": [
         {
-          "sound": "wind",
-          "action": "Angin dingin berhembus melalui rerumputan makam",
+          "sound": "water",
+          "action": "Dentingan sendok mengaduk cangkir kopi keramik",
           "timing": "start",
           "intensity": "low"
         },
         {
-          "sound": "crying",
-          "action": "Isak tangis tertahan seorang pria berlutut",
+          "sound": "paper-rustle",
+          "action": "Menyodorkan sertifikat tanah bersampul hijau di atas meja",
           "timing": "middle",
-          "intensity": "medium"
-        },
-        {
-          "sound": "heartbeat",
-          "action": "Denyut jantung pelan dan dalam di dada",
-          "timing": "end",
           "intensity": "low"
         }
       ]
@@ -734,33 +710,27 @@ export const generatedLongStory = {
     {
       "id": "beat-26",
       "fileName": "beat-026.jpg",
-      "startFrame": 7563,
-      "durationInFrames": 246,
-      "narration": "Kamu akan rela menukar semua uang lembur dan tabungan kariermu hanya untuk satu menit saja mendengar Ibu bertanya apakah kamu sudah makan.",
-      "heading": "Pemakaman Muslim - Pagi Berkabut",
-      "mood": "heartbreaking and solemn",
+      "startFrame": 7626,
+      "durationInFrames": 268,
+      "narration": "Di atas kertas, temanmu berhasil memiliki aset rumah tapak yang nilainya naik dari empat ratus juta menjadi hampir enam ratus juta rupiah.",
+      "heading": "INT. KEDAI KOPI KOTA - SORE (TAHUN KE-5)",
+      "mood": "calm",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "pan",
         "direction": -1,
-        "intensity": 0.03
+        "intensity": 0.035
       },
       "audioCues": [
         {
-          "sound": "wind",
-          "action": "Angin dingin berhembus melalui rerumputan makam",
+          "sound": "water",
+          "action": "Dentingan sendok mengaduk cangkir kopi keramik",
           "timing": "start",
           "intensity": "low"
         },
         {
-          "sound": "crying",
-          "action": "Isak tangis tertahan seorang pria berlutut",
+          "sound": "paper-rustle",
+          "action": "Menyodorkan sertifikat tanah bersampul hijau di atas meja",
           "timing": "middle",
-          "intensity": "medium"
-        },
-        {
-          "sound": "heartbeat",
-          "action": "Denyut jantung pelan dan dalam di dada",
-          "timing": "end",
           "intensity": "low"
         }
       ]
@@ -768,33 +738,27 @@ export const generatedLongStory = {
     {
       "id": "beat-27",
       "fileName": "beat-027.jpg",
-      "startFrame": 7809,
-      "durationInFrames": 304,
-      "narration": "Kamu akan menangis di samping nisan yang dingin, memohon kesempatan untuk membalas panggilan yang dulu sering kamu abaikan, namun pintu waktu sudah terkunci rapat.",
-      "heading": "Pemakaman Muslim - Pagi Berkabut",
-      "mood": "heartbreaking and solemn",
+      "startFrame": 7894,
+      "durationInFrames": 337,
+      "narration": "Ada kebanggaan nyata memiliki tempat berteduh milik pribadi untuk masa depan keluarganya. Di sisi lain, kamu belum memegang sertifikat tanah apa pun.",
+      "heading": "INT. KEDAI KOPI KOTA - SORE (TAHUN KE-5)",
+      "mood": "calm",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "pull-out",
         "direction": 1,
-        "intensity": 0.045
+        "intensity": 0.035
       },
       "audioCues": [
         {
-          "sound": "wind",
-          "action": "Angin dingin berhembus melalui rerumputan makam",
+          "sound": "water",
+          "action": "Dentingan sendok mengaduk cangkir kopi keramik",
           "timing": "start",
           "intensity": "low"
         },
         {
-          "sound": "crying",
-          "action": "Isak tangis tertahan seorang pria berlutut",
+          "sound": "paper-rustle",
+          "action": "Menyodorkan sertifikat tanah bersampul hijau di atas meja",
           "timing": "middle",
-          "intensity": "medium"
-        },
-        {
-          "sound": "heartbeat",
-          "action": "Denyut jantung pelan dan dalam di dada",
-          "timing": "end",
           "intensity": "low"
         }
       ]
@@ -802,11 +766,11 @@ export const generatedLongStory = {
     {
       "id": "beat-28",
       "fileName": "beat-028.jpg",
-      "startFrame": 8113,
-      "durationInFrames": 244,
-      "narration": "Selama napas mereka masih berhembus dan nomor kontak itu masih tersambung, Allah masih memberimu salah satu pintu surga paling lapang di dunia.",
-      "heading": "Masjid Tenang - Siang Hari",
-      "mood": "sacred and hopeful",
+      "startFrame": 8231,
+      "durationInFrames": 287,
+      "narration": "Namun selisih biaya hidup dan hasil proyek sampingan yang kamu simpan rapi di instrumen investasi kini mencapai lebih dari dua ratus juta rupiah.",
+      "heading": "INT. KEDAI KOPI KOTA - SORE",
+      "mood": "reflective",
       "cameraMotion": {
         "movement": "pan",
         "direction": -1,
@@ -814,15 +778,15 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "room-tone",
-          "action": "Gema lembut ketenangan di dalam ruang masjid yang luas",
-          "timing": "start",
+          "sound": "notification",
+          "action": "Denting nada notifikasi singkat portofolio reksa dana di ponsel",
+          "timing": "middle",
           "intensity": "low"
         },
         {
-          "sound": "wind",
-          "action": "Angin sejuk berhembus mengibarkan tirai pembatas masjid",
-          "timing": "middle",
+          "sound": "room-tone",
+          "action": "Suasana hangat kedai kopi dengan latar musik lembut",
+          "timing": "start",
           "intensity": "low"
         }
       ]
@@ -830,11 +794,11 @@ export const generatedLongStory = {
     {
       "id": "beat-29",
       "fileName": "beat-029.jpg",
-      "startFrame": 8357,
-      "durationInFrames": 155,
-      "narration": "Pintu surga itu tidak menuntut hal yang mustahil darimu.",
-      "heading": "Masjid Tenang - Siang Hari",
-      "mood": "sacred and hopeful",
+      "startFrame": 8518,
+      "durationInFrames": 177,
+      "narration": "Lebih penting lagi, tubuhmu tetap bugar tanpa riwayat stres komuter kronis.",
+      "heading": "INT. KEDAI KOPI KOTA - SORE",
+      "mood": "reflective",
       "cameraMotion": {
         "movement": "pull-out",
         "direction": 1,
@@ -842,15 +806,15 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "room-tone",
-          "action": "Gema lembut ketenangan di dalam ruang masjid yang luas",
-          "timing": "start",
+          "sound": "notification",
+          "action": "Denting nada notifikasi singkat portofolio reksa dana di ponsel",
+          "timing": "middle",
           "intensity": "low"
         },
         {
-          "sound": "wind",
-          "action": "Angin sejuk berhembus mengibarkan tirai pembatas masjid",
-          "timing": "middle",
+          "sound": "room-tone",
+          "action": "Suasana hangat kedai kopi dengan latar musik lembut",
+          "timing": "start",
           "intensity": "low"
         }
       ]
@@ -858,27 +822,27 @@ export const generatedLongStory = {
     {
       "id": "beat-30",
       "fileName": "beat-030.jpg",
-      "startFrame": 8512,
-      "durationInFrames": 290,
-      "narration": "Pintu itu hanya meminta kamu meluangkan sedikit perhatian, merendahkan egomu, dan meluangkan waktu nyata di tengah padatnya harimu.",
-      "heading": "Masjid Tenang - Siang Hari",
-      "mood": "sacred and hopeful",
+      "startFrame": 8695,
+      "durationInFrames": 323,
+      "narration": "Kamu menyadari menyewa hunian dekat kantor bukanlah membuang uang percuma, melainkan membeli waktu, ketenangan pikiran, dan keleluasaan mengembangkan karier saat usia produktif.",
+      "heading": "EXT. DUA SUDUT KOTA BERBEDA - SENJA",
+      "mood": "peaceful",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "push-in",
         "direction": -1,
-        "intensity": 0.035
+        "intensity": 0.055
       },
       "audioCues": [
         {
-          "sound": "room-tone",
-          "action": "Gema lembut ketenangan di dalam ruang masjid yang luas",
-          "timing": "start",
+          "sound": "birds",
+          "action": "Cicit burung senja di dahan pohon perumahan pinggiran",
+          "timing": "middle",
           "intensity": "low"
         },
         {
-          "sound": "wind",
-          "action": "Angin sejuk berhembus mengibarkan tirai pembatas masjid",
-          "timing": "middle",
+          "sound": "room-tone",
+          "action": "Desir angin senja kota yang damai",
+          "timing": "start",
           "intensity": "low"
         }
       ]
@@ -886,11 +850,11 @@ export const generatedLongStory = {
     {
       "id": "beat-31",
       "fileName": "beat-031.jpg",
-      "startFrame": 8802,
-      "durationInFrames": 275,
-      "narration": "Kesibukan mencari nafkah memang kewajiban mulia, tetapi jangan sampai berkah rezeki itu hilang karena kamu mengabaikan akar keberkahannya.",
-      "heading": "Meja Kerja Kantor - Senja Hari",
-      "mood": "resolute and warm",
+      "startFrame": 9018,
+      "durationInFrames": 333,
+      "narration": "Begitu pula KPR pinggiran, bukan kesalahan, melainkan bentuk tabungan paksa bagi mereka yang memprioritaskan kepastian tempat tinggal permanen sejak dini.",
+      "heading": "EXT. DUA SUDUT KOTA BERBEDA - SENJA",
+      "mood": "peaceful",
       "cameraMotion": {
         "movement": "pull-out",
         "direction": 1,
@@ -898,15 +862,15 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "paper-rustle",
-          "action": "Menutup map berkas kantor dan merapikan pena ke tepi meja",
-          "timing": "start",
+          "sound": "birds",
+          "action": "Cicit burung senja di dahan pohon perumahan pinggiran",
+          "timing": "middle",
           "intensity": "low"
         },
         {
-          "sound": "breathing",
-          "action": "Napas lega dan mantap keluar dari bibir pria",
-          "timing": "end",
+          "sound": "room-tone",
+          "action": "Desir angin senja kota yang damai",
+          "timing": "start",
           "intensity": "low"
         }
       ]
@@ -914,26 +878,26 @@ export const generatedLongStory = {
     {
       "id": "beat-32",
       "fileName": "beat-032.jpg",
-      "startFrame": 9077,
-      "durationInFrames": 232,
-      "narration": "Doa tulus seorang ibu di sepertiga malam adalah alasan mengapa langkahmu dimudahkan hingga sejauh ini.",
-      "heading": "Meja Kerja Kantor - Senja Hari",
-      "mood": "resolute and warm",
+      "startFrame": 9351,
+      "durationInFrames": 239,
+      "narration": "Tidak ada keputusan yang sempurna tanpa pengorbanan. Setiap kenyamanan selalu memiliki harga yang harus dibayar lunas.",
+      "heading": "EXT. PERSIMPANGAN JALAN KOTA METROPOLITAN - SENJA MENUJU MALAM",
+      "mood": "contemplative",
       "cameraMotion": {
-        "movement": "static",
+        "movement": "pan",
         "direction": -1,
-        "intensity": 0.008
+        "intensity": 0.035
       },
       "audioCues": [
         {
-          "sound": "paper-rustle",
-          "action": "Menutup map berkas kantor dan merapikan pena ke tepi meja",
-          "timing": "start",
+          "sound": "clock",
+          "action": "Detik jam konseptual berdetik lambat dan tenang",
+          "timing": "middle",
           "intensity": "low"
         },
         {
           "sound": "breathing",
-          "action": "Napas lega dan mantap keluar dari bibir pria",
+          "action": "Tarik napas dalam yang tenang menatap jalan ke depan",
           "timing": "end",
           "intensity": "low"
         }
@@ -942,67 +906,11 @@ export const generatedLongStory = {
     {
       "id": "beat-33",
       "fileName": "beat-033.jpg",
-      "startFrame": 9309,
-      "durationInFrames": 210,
-      "narration": "Jangan biarkan orang yang paling sering mendoakan kesuksesanmu menjadi orang yang paling sering kamu abaikan.",
-      "heading": "Meja Kerja Kantor - Senja Hari",
-      "mood": "resolute and warm",
-      "cameraMotion": {
-        "movement": "static",
-        "direction": 1,
-        "intensity": 0.008
-      },
-      "audioCues": [
-        {
-          "sound": "paper-rustle",
-          "action": "Menutup map berkas kantor dan merapikan pena ke tepi meja",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "breathing",
-          "action": "Napas lega dan mantap keluar dari bibir pria",
-          "timing": "end",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-34",
-      "fileName": "beat-034.jpg",
-      "startFrame": 9519,
-      "durationInFrames": 239,
-      "narration": "Malam ini, letakkan sejenak gengsimu dan tumpukan pekerjaan yang tidak pernah ada habisnya.",
-      "heading": "Taman Kota di Senja Hari",
-      "mood": "action-oriented and intimate",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": -1,
-        "intensity": 0.035
-      },
-      "audioCues": [
-        {
-          "sound": "phone-ringtone",
-          "action": "Denting nada tombol panggilan keluar ditekan sekali",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "heartbeat",
-          "action": "Satu detak jantung berdebar hangat penuh antisipasi",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-35",
-      "fileName": "beat-035.jpg",
-      "startFrame": 9758,
-      "durationInFrames": 222,
-      "narration": "Tatap kembali layar ponselmu, cari nama Ibu atau Ayah, lalu tekan tombol panggil sekarang juga.",
-      "heading": "Taman Kota di Senja Hari",
-      "mood": "action-oriented and intimate",
+      "startFrame": 9590,
+      "durationInFrames": 293,
+      "narration": "Jika hari ini kamu dihadapkan pada persimpangan yang sama, pertimbangkanlah dengan jujur: mata uang apa yang lebih rela kamu korbankan, nominal tabunganmu atau waktu hidupmu sehari-hari?",
+      "heading": "EXT. PERSIMPANGAN JALAN KOTA METROPOLITAN - SENJA MENUJU MALAM",
+      "mood": "contemplative",
       "cameraMotion": {
         "movement": "push-in",
         "direction": 1,
@@ -1010,99 +918,15 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "phone-ringtone",
-          "action": "Denting nada tombol panggilan keluar ditekan sekali",
-          "timing": "start",
+          "sound": "clock",
+          "action": "Detik jam konseptual berdetik lambat dan tenang",
+          "timing": "middle",
           "intensity": "low"
         },
         {
-          "sound": "heartbeat",
-          "action": "Satu detak jantung berdebar hangat penuh antisipasi",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-36",
-      "fileName": "beat-036.jpg",
-      "startFrame": 9980,
-      "durationInFrames": 283,
-      "narration": "Dengarkan suaranya, tanyakan kabarnya dengan lembut, dan biarkan mereka tahu bahwa anak yang mereka besarkan dengan susah payah ini tidak pernah lupa jalan pulang.",
-      "heading": "Taman Kota di Senja Hari",
-      "mood": "action-oriented and intimate",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": -1,
-        "intensity": 0.035
-      },
-      "audioCues": [
-        {
-          "sound": "phone-ringtone",
-          "action": "Denting nada tombol panggilan keluar ditekan sekali",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "heartbeat",
-          "action": "Satu detak jantung berdebar hangat penuh antisipasi",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-37",
-      "fileName": "beat-037.jpg",
-      "startFrame": 10263,
-      "durationInFrames": 239,
-      "narration": "Sebelum suara di telepon itu benar-benar hilang selamanya, selagi masih ada nada dering yang tersambung, sapalah mereka dengan cinta.",
-      "heading": "Dua Jendela Dunia - Malam Penuh Bintang",
-      "mood": "uplifting and profoundly emotional",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "wind",
-          "action": "Angin malam yang sejuk bertiup menyatukan suasana kedua tempat",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "laughter",
-          "action": "Suara tawa kecil bahagia seorang ibu terdengar samar di telepon",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-38",
-      "fileName": "beat-038.jpg",
-      "startFrame": 10502,
-      "durationInFrames": 269,
-      "narration": "Karena kesempatan berbakti di dunia ini singkat, dan penyesalan terbesar selalu datang saat suara yang paling menenangkan itu telah berpulang ke haribaan-Nya.",
-      "heading": "Dua Jendela Dunia - Malam Penuh Bintang",
-      "mood": "uplifting and profoundly emotional",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "wind",
-          "action": "Angin malam yang sejuk bertiup menyatukan suasana kedua tempat",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "laughter",
-          "action": "Suara tawa kecil bahagia seorang ibu terdengar samar di telepon",
-          "timing": "middle",
+          "sound": "breathing",
+          "action": "Tarik napas dalam yang tenang menatap jalan ke depan",
+          "timing": "end",
           "intensity": "low"
         }
       ]
@@ -1111,699 +935,589 @@ export const generatedLongStory = {
   "captions": [
     {
       "start": 0,
-      "end": 5.949,
-      "text": "Layar ponselmu menyala di tengah tumpukan berkas kantor yang belum selesai."
+      "end": 1.088,
+      "text": "Jam enam pagi."
     },
     {
-      "start": 5.949,
-      "end": 10.47,
-      "text": "Nama Ibu muncul, bergetar di atas meja kerja yang dingin."
+      "start": 1.088,
+      "end": 11.35,
+      "text": "Di saat kamu baru menyeduh kopi hangat di kontrakan kecilmu, teman sekantormu sudah terjebak satu jam di gerbang tol pinggiran kota."
     },
     {
-      "start": 10.92,
-      "end": 16.367,
-      "text": "Jari tanganmu bergerak cepat, lalu menggeser tombol merah ke samping."
+      "start": 11.8,
+      "end": 20.301,
+      "text": "Kamu bisa melangkah santai menuju kantor lima belas menit sebelum masuk kerja, sementara energinya sudah terkuras di jalan."
     },
     {
-      "start": 16.367,
-      "end": 23.63,
-      "text": "Kamu berkata dalam hati, cuma lima menit lagi, selesaikan tugas ini dulu baru telepon balik."
+      "start": 20.301,
+      "end": 23.55,
+      "text": "Tapi apakah pilihanmu benar-benar lebih menang?"
     },
     {
-      "start": 24.08,
-      "end": 30.24,
-      "text": "Tapi lima menit itu berganti menjadi dua jam, lalu sore berubah jadi malam."
+      "start": 24,
+      "end": 31.395,
+      "text": "Lima tahun lalu, kalian diterima di kantor yang sama dengan gaji sekitar delapan juta rupiah per bulan."
     },
     {
-      "start": 30.69,
-      "end": 37.57,
-      "text": "Saat kamu tiba di kos atau rumah kontrakan, tubuhmu sudah terlalu letih bahkan untuk sekadar membuka sepatu."
+      "start": 31.395,
+      "end": 35.99,
+      "text": "Senior di kantor menyarankan untuk segera membeli rumah pertama."
     },
     {
-      "start": 38.02,
-      "end": 46.458,
-      "text": "Kamu merebahkan diri di kasur, melihat riwayat panggilan tak terjawab tadi siang, lalu berbisik, besok pagi saja."
+      "start": 36.44,
+      "end": 46.52,
+      "text": "Temanmu mantap mengambil akad KPR rumah tapak di perbatasan kota sejauh tiga puluh lima kilometer, mengunci cicilan tiga koma lima juta per bulan selama dua puluh lima tahun."
     },
     {
-      "start": 46.458,
-      "end": 49.37,
-      "text": "Kamu merasa waktu masih sangat panjang."
+      "start": 46.97,
+      "end": 48.971,
+      "text": "Kamu memilih jalan sebaliknya."
     },
     {
-      "start": 49.82,
-      "end": 58.06,
-      "text": "Kita sering terjebak dalam ilusi bahwa orang tua kita akan selalu ada di sana, menunggu di ujung telepon kapan pun kita punya waktu luang."
+      "start": 48.971,
+      "end": 58.64,
+      "text": "Kamu menyewa kontrakan sederhana berjarak satu koma lima kilometer dari kantor seharga dua juta rupiah per bulan, sudah termasuk listrik dan air."
     },
     {
-      "start": 58.51,
-      "end": 65.07,
-      "text": "Di dunia kerja, kita berusaha keras membalas pesan atasan dalam hitungan detik."
+      "start": 59.09,
+      "end": 68.21,
+      "text": "Teman-teman kantor mencibir keputusanmu, menganggap uang sewa sebagai pemborosan yang sia-sia karena tidak menghasilkan hak milik."
     },
     {
-      "start": 65.07,
-      "end": 71.38,
-      "text": "Kita takut dianggap tidak profesional jika terlambat merespons rekan bisnis."
+      "start": 68.66,
+      "end": 73.338,
+      "text": "Sementara temanmu dipuji karena berani berinvestasi jangka panjang."
     },
     {
-      "start": 71.83,
-      "end": 79.165,
-      "text": "Namun kepada orang yang merawat kita sejak rapuh, kita begitu mudah memberi sisa-sisa tenaga."
+      "start": 73.338,
+      "end": 80.25,
+      "text": "Di tahun pertama, temanmu memang terlihat bangga saat memamerkan kunci rumah barunya di meja kerja."
     },
     {
-      "start": 79.165,
-      "end": 83.66,
-      "text": "Coba buka kembali riwayat obrolanmu dengan Ibu atau Ayah."
+      "start": 80.7,
+      "end": 87.5,
+      "text": "Namun memasuki tahun kedua, kenyataan keras komuter pinggiran kota mulai menagih harga tak kasat mata."
     },
     {
-      "start": 84.11,
-      "end": 88.91,
-      "text": "Perhatikan apa yang sebenarnya mereka tanyakan setiap kali menelepon."
+      "start": 87.95,
+      "end": 96.27,
+      "text": "Setiap hari kerja, alarm ponselnya berbunyi pukul empat lewat lima belas subuh demi mengejar kereta komuter pertama."
     },
     {
-      "start": 89.36,
-      "end": 98.329,
-      "text": "Pertanyaannya selalu sama dan terdengar sangat sederhana: sudah makan belum, pulang jam berapa, atau badanmu sehat kan?"
+      "start": 96.72,
+      "end": 104.96,
+      "text": "Tiga hingga empat jam hidupnya setiap hari habis di jalanan, berdesakan di gerbong kereta atau terjebak di tengah kemacetan lampu merah."
     },
     {
-      "start": 98.329,
-      "end": 102.55,
-      "text": "Tidak ada urusan proyek besar, tidak ada tagihan bisnis."
+      "start": 105.41,
+      "end": 109.742,
+      "text": "Kelelahan fisik mulai mengikis ketahanan tubuhnya secara perlahan."
     },
     {
-      "start": 103,
-      "end": 108.68,
-      "text": "Mereka hanya ingin mendengar suaramu barang sebentar untuk menenangkan hati mereka yang sepi."
+      "start": 109.742,
+      "end": 117.16,
+      "text": "Hari-harinya diisi oleh rutinitas berangkat saat langit masih gelap dan pulang ke rumah ketika malam sudah larut."
     },
     {
-      "start": 109.13,
-      "end": 119.05,
-      "text": "Saat kita tumbuh dewasa dan dunia kita membesar dengan karier, teman, dan ambisi baru, dunia orang tua kita justru perlahan menyusut."
+      "start": 117.61,
+      "end": 121.483,
+      "text": "Secara finansial, pengeluaran tersembunyi mulai membengkak."
     },
     {
-      "start": 119.5,
-      "end": 128.54,
-      "text": "Lingkaran teman mereka berkurang, tenaga mereka merosot, dan anak-anak yang dulu meramaikan rumah kini terbang jauh mengejar mimpi."
+      "start": 121.483,
+      "end": 129.36,
+      "text": "Biaya bensin, tol, tiket kereta, parkir harian, dan servis motor menyedot tambahan satu koma lima juta rupiah per bulan."
     },
     {
-      "start": 128.99,
-      "end": 136.59,
-      "text": "Di rumah yang makin sunyi itu, dering ponsel dari anak mereka adalah peristiwa paling berharga dalam hari-hari mereka."
+      "start": 129.81,
+      "end": 139.41,
+      "text": "Total biaya hunian dan transportasinya mencapai lima juta rupiah per bulan, membuat ruang tabungan daruratnya menjadi sangat sempit di tengah cicilan panjang."
     },
     {
-      "start": 137.04,
-      "end": 143.797,
-      "text": "Dalam Islam, berbakti kepada orang tua bukan sekadar mengirimkan transfer uang setiap awal bulan."
+      "start": 139.86,
+      "end": 146.501,
+      "text": "Di sisi lain, kamu menikmati keuntungan yang tak tertulis di neraca: waktu dan energi."
     },
     {
-      "start": 143.797,
-      "end": 149.51,
-      "text": "Rasulullah mengingatkan bahwa keridhaan Allah bergantung pada keridhaan orang tua."
+      "start": 146.501,
+      "end": 153.45,
+      "text": "Kamu bisa tidur pulas tujuh jam, sempat sarapan sehat, dan berjalan kaki santai ke kantor."
     },
     {
-      "start": 149.96,
-      "end": 160.44,
-      "text": "Uang yang kamu kirimkan memang bisa membeli makanan dan obat-obatan mereka, tetapi uang tidak pernah bisa memeluk kesepian mereka atau menggantikan kehadiran serta perhatian yang tulus."
+      "start": 153.9,
+      "end": 162.86,
+      "text": "Dua jam luang setiap malam kamu gunakan untuk mengerjakan proyek sampingan lepas yang menambah tabungan hingga tiga juta rupiah per bulan."
     },
     {
-      "start": 160.89,
-      "end": 166.348,
-      "text": "Ingatkah kamu kapan terakhir kali kamu mendengarkan cerita Ibu tanpa memotongnya?"
+      "start": 163.31,
+      "end": 166.73,
+      "text": "Meski begitu, keraguan batin sesekali datang menghampiri."
     },
     {
-      "start": 166.348,
-      "end": 172.48,
-      "text": "Kapan terakhir kali kamu tidak buru-buru mematikan panggilan dengan alasan ada urusan lain?"
+      "start": 166.73,
+      "end": 171.95,
+      "text": "Setiap kali membaca berita lonjakan harga properti tahunan, hatimu diliputi rasa cemas."
     },
     {
-      "start": 172.93,
-      "end": 179.73,
-      "text": "Sering kali kita merasa kesal saat Ibu menceritakan hal sepele tentang tanaman di halaman atau tetangga sebelah."
+      "start": 172.4,
+      "end": 183.12,
+      "text": "Kamu mulai bertanya-tanya dalam hati, apakah tabunganmu kelak mampu mengejar harga tanah yang melesat cepat, atau kamu selamanya hanya akan menjadi penyewa yang menumpang di kota orang."
     },
     {
-      "start": 180.18,
-      "end": 190.353,
-      "text": "Kita lupa, dulu ketika kita kecil dan berbicara terbata-bata tanpa makna, merekalah yang mendengarkan dengan penuh binar bangga."
+      "start": 183.57,
+      "end": 191.97,
+      "text": "Titik balik terjadi di tahun ketiga saat kantor mendadak merelokasi operasional ke kawasan bisnis lain sejauh lima belas kilometer."
     },
     {
-      "start": 190.353,
-      "end": 193.85,
-      "text": "Perhatikan baik-baik nada suaranya sekarang."
+      "start": 192.42,
+      "end": 201.54,
+      "text": "Karena statusmu penyewa, kamu dengan santai memindahkan kontrakan ke dekat lokasi baru dalam waktu dua minggu, tetap menjaga waktu tempuh harian di bawah lima belas menit."
     },
     {
-      "start": 194.3,
-      "end": 200.009,
-      "text": "Suara yang dulu tegas menuntun langkahmu kini mulai bergetar dan terdengar pelan."
+      "start": 201.99,
+      "end": 205.901,
+      "text": "Namun bagi temanmu, relokasi kantor menjadi pukulan berat."
     },
     {
-      "start": 200.009,
-      "end": 204.45,
-      "text": "Ada jeda napas yang lebih panjang di antara kalimat-kalimatnya."
+      "start": 205.901,
+      "end": 210.15,
+      "text": "Waktu tempuh hariannya membengkak menjadi dua jam sekali jalan."
     },
     {
-      "start": 204.9,
-      "end": 208.74,
-      "text": "Mereka mulai menua lebih cepat dari yang kita sadari."
+      "start": 210.6,
+      "end": 220.92,
+      "text": "Rasa lelah berkepanjangan membuat konsentrasinya merosot; dia sering menolak lembur atau proyek mendadak karena terikat jadwal kereta komuter terakhir yang tidak bisa ditawar."
     },
     {
-      "start": 209.19,
-      "end": 217.99,
-      "text": "Rambut yang memutih dan langkah kaki yang memelan adalah tanda nyata bahwa waktu pertemuan kita dengan mereka di dunia ini memiliki batas akhir."
+      "start": 221.37,
+      "end": 225.77,
+      "text": "Perbedaan energi itu tercermin langsung pada karier kalian."
     },
     {
-      "start": 218.44,
-      "end": 230.52,
-      "text": "Bayangkan jika suatu hari nanti, kamu menyelesaikan semua pekerjaanmu, mendapatkan promosi jabatan yang kamu kejar, lalu kamu akhirnya punya waktu luang untuk menelepon."
+      "start": 226.22,
+      "end": 235.1,
+      "text": "Dengan pikiran yang jernih dan fleksibilitas tinggi, kamu dipercaya memegang tanggung jawab strategis hingga meraih promosi kenaikan gaji."
     },
     {
-      "start": 230.97,
-      "end": 239.69,
-      "text": "Kamu mencari nomor itu, menekan tombol panggil, tetapi yang terdengar hanyalah nada sambung kosong atau nomor yang sudah tidak aktif."
+      "start": 235.55,
+      "end": 245.79,
+      "text": "Sementara itu, temanmu harus berjuang ekstra keras hanya untuk mempertahankan ritme kerja di tengah keletihan fisik yang menumpuk setiap hari."
     },
     {
-      "start": 240.14,
-      "end": 245.642,
-      "text": "Suara lembut yang biasanya memanggil namamu tidak akan pernah menjawab lagi."
+      "start": 246.24,
+      "end": 253.76,
+      "text": "Memasuki tahun kelima, kalian duduk bersama di kedai kopi untuk membandingkan kenyataan."
     },
     {
-      "start": 245.642,
-      "end": 251.65,
-      "text": "Saat hari perpisahan itu tiba, semua pencapaian duniamu akan terasa sunyi seketika."
+      "start": 254.21,
+      "end": 262.69,
+      "text": "Di atas kertas, temanmu berhasil memiliki aset rumah tapak yang nilainya naik dari empat ratus juta menjadi hampir enam ratus juta rupiah."
     },
     {
-      "start": 252.1,
-      "end": 259.86,
-      "text": "Kamu akan rela menukar semua uang lembur dan tabungan kariermu hanya untuk satu menit saja mendengar Ibu bertanya apakah kamu sudah makan."
+      "start": 263.14,
+      "end": 269.629,
+      "text": "Ada kebanggaan nyata memiliki tempat berteduh milik pribadi untuk masa depan keluarganya."
     },
     {
-      "start": 260.31,
-      "end": 269.99,
-      "text": "Kamu akan menangis di samping nisan yang dingin, memohon kesempatan untuk membalas panggilan yang dulu sering kamu abaikan, namun pintu waktu sudah terkunci rapat."
+      "start": 269.629,
+      "end": 273.93,
+      "text": "Di sisi lain, kamu belum memegang sertifikat tanah apa pun."
     },
     {
-      "start": 270.44,
-      "end": 278.12,
-      "text": "Selama napas mereka masih berhembus dan nomor kontak itu masih tersambung, Allah masih memberimu salah satu pintu surga paling lapang di dunia."
+      "start": 274.38,
+      "end": 283.5,
+      "text": "Namun selisih biaya hidup dan hasil proyek sampingan yang kamu simpan rapi di instrumen investasi kini mencapai lebih dari dua ratus juta rupiah."
     },
     {
-      "start": 278.57,
-      "end": 283.29,
-      "text": "Pintu surga itu tidak menuntut hal yang mustahil darimu."
+      "start": 283.95,
+      "end": 289.39,
+      "text": "Lebih penting lagi, tubuhmu tetap bugar tanpa riwayat stres komuter kronis."
     },
     {
-      "start": 283.74,
-      "end": 292.94,
-      "text": "Pintu itu hanya meminta kamu meluangkan sedikit perhatian, merendahkan egomu, dan meluangkan waktu nyata di tengah padatnya harimu."
+      "start": 289.84,
+      "end": 300.16,
+      "text": "Kamu menyadari menyewa hunian dekat kantor bukanlah membuang uang percuma, melainkan membeli waktu, ketenangan pikiran, dan keleluasaan mengembangkan karier saat usia produktif."
     },
     {
-      "start": 293.39,
-      "end": 302.11,
-      "text": "Kesibukan mencari nafkah memang kewajiban mulia, tetapi jangan sampai berkah rezeki itu hilang karena kamu mengabaikan akar keberkahannya."
+      "start": 300.61,
+      "end": 311.25,
+      "text": "Begitu pula KPR pinggiran, bukan kesalahan, melainkan bentuk tabungan paksa bagi mereka yang memprioritaskan kepastian tempat tinggal permanen sejak dini."
     },
     {
-      "start": 302.56,
-      "end": 309.84,
-      "text": "Doa tulus seorang ibu di sepertiga malam adalah alasan mengapa langkahmu dimudahkan hingga sejauh ini."
+      "start": 311.7,
+      "end": 315.042,
+      "text": "Tidak ada keputusan yang sempurna tanpa pengorbanan."
     },
     {
-      "start": 310.29,
-      "end": 316.85,
-      "text": "Jangan biarkan orang yang paling sering mendoakan kesuksesanmu menjadi orang yang paling sering kamu abaikan."
+      "start": 315.042,
+      "end": 319.22,
+      "text": "Setiap kenyamanan selalu memiliki harga yang harus dibayar lunas."
     },
     {
-      "start": 317.3,
-      "end": 324.82,
-      "text": "Malam ini, letakkan sejenak gengsimu dan tumpukan pekerjaan yang tidak pernah ada habisnya."
-    },
-    {
-      "start": 325.27,
-      "end": 332.23,
-      "text": "Tatap kembali layar ponselmu, cari nama Ibu atau Ayah, lalu tekan tombol panggil sekarang juga."
-    },
-    {
-      "start": 332.68,
-      "end": 341.64,
-      "text": "Dengarkan suaranya, tanyakan kabarnya dengan lembut, dan biarkan mereka tahu bahwa anak yang mereka besarkan dengan susah payah ini tidak pernah lupa jalan pulang."
-    },
-    {
-      "start": 342.09,
-      "end": 349.61,
-      "text": "Sebelum suara di telepon itu benar-benar hilang selamanya, selagi masih ada nada dering yang tersambung, sapalah mereka dengan cinta."
-    },
-    {
-      "start": 350.06,
-      "end": 359.02,
-      "text": "Karena kesempatan berbakti di dunia ini singkat, dan penyesalan terbesar selalu datang saat suara yang paling menenangkan itu telah berpulang ke haribaan-Nya."
+      "start": 319.67,
+      "end": 329.43,
+      "text": "Jika hari ini kamu dihadapkan pada persimpangan yang sama, pertimbangkanlah dengan jujur: mata uang apa yang lebih rela kamu korbankan, nominal tabunganmu atau waktu hidupmu sehari-hari?"
     }
   ],
-  "sfxPrefix": "long-video/long-3n04-48470212542-1/audio/sfx",
+  "sfxPrefix": "long-video/long-rc-48483280148-1/audio/sfx",
   "musicBed": {
-    "asset": "long-video/long-3n04-48470212542-1/audio/music-bed.wav",
+    "asset": "long-video/long-rc-48483280148-1/audio/music-bed.wav",
     "volume": 0.19,
     "style": "emotional-piano-pad"
   },
   "soundEffects": [
     {
-      "asset": "typing.wav",
+      "asset": "water.wav",
       "startFrame": 6,
+      "volume": 0.07
+    },
+    {
+      "asset": "horn.wav",
+      "startFrame": 177,
       "volume": 0.13
     },
     {
-      "asset": "phone-vibration.wav",
-      "startFrame": 164,
-      "volume": 0.22
-    },
-    {
-      "asset": "typing.wav",
-      "startFrame": 334,
-      "volume": 0.13
-    },
-    {
-      "asset": "phone-vibration.wav",
-      "startFrame": 525,
-      "volume": 0.22
-    },
-    {
-      "asset": "door-close.wav",
-      "startFrame": 728,
+      "asset": "water.wav",
+      "startFrame": 360,
       "volume": 0.07
     },
     {
-      "asset": "cloth-rustle.wav",
-      "startFrame": 822,
-      "volume": 0.13
-    },
-    {
-      "asset": "clock.wav",
-      "startFrame": 906,
-      "volume": 0.07
-    },
-    {
-      "asset": "door-close.wav",
-      "startFrame": 927,
-      "volume": 0.07
-    },
-    {
-      "asset": "cloth-rustle.wav",
-      "startFrame": 1031,
-      "volume": 0.13
-    },
-    {
-      "asset": "clock.wav",
-      "startFrame": 1126,
-      "volume": 0.07
-    },
-    {
-      "asset": "door-close.wav",
-      "startFrame": 1147,
-      "volume": 0.07
-    },
-    {
-      "asset": "cloth-rustle.wav",
-      "startFrame": 1318,
-      "volume": 0.13
-    },
-    {
-      "asset": "clock.wav",
-      "startFrame": 1480,
-      "volume": 0.07
-    },
-    {
-      "asset": "notification.wav",
-      "startFrame": 1625,
-      "volume": 0.13
-    },
-    {
-      "asset": "notification.wav",
-      "startFrame": 1955,
-      "volume": 0.13
-    },
-    {
-      "asset": "notification.wav",
-      "startFrame": 2339,
-      "volume": 0.13
-    },
-    {
-      "asset": "paper-rustle.wav",
-      "startFrame": 2529,
-      "volume": 0.07
-    },
-    {
-      "asset": "breathing.wav",
-      "startFrame": 2666,
-      "volume": 0.07
-    },
-    {
-      "asset": "paper-rustle.wav",
-      "startFrame": 2687,
-      "volume": 0.07
-    },
-    {
-      "asset": "breathing.wav",
-      "startFrame": 3075,
-      "volume": 0.07
-    },
-    {
-      "asset": "paper-rustle.wav",
-      "startFrame": 3096,
-      "volume": 0.07
-    },
-    {
-      "asset": "breathing.wav",
-      "startFrame": 3259,
-      "volume": 0.07
-    },
-    {
-      "asset": "clock.wav",
-      "startFrame": 3280,
-      "volume": 0.13
-    },
-    {
-      "asset": "clock.wav",
-      "startFrame": 3591,
-      "volume": 0.13
-    },
-    {
-      "asset": "clock.wav",
-      "startFrame": 3876,
-      "volume": 0.13
-    },
-    {
-      "asset": "notification.wav",
-      "startFrame": 4117,
-      "volume": 0.07
-    },
-    {
-      "asset": "notification.wav",
-      "startFrame": 4505,
-      "volume": 0.07
-    },
-    {
-      "asset": "footsteps.wav",
-      "startFrame": 4833,
-      "volume": 0.13
-    },
-    {
-      "asset": "breathing.wav",
-      "startFrame": 5008,
-      "volume": 0.07
-    },
-    {
-      "asset": "footsteps.wav",
-      "startFrame": 5194,
-      "volume": 0.13
-    },
-    {
-      "asset": "breathing.wav",
-      "startFrame": 5297,
-      "volume": 0.07
-    },
-    {
-      "asset": "footsteps.wav",
-      "startFrame": 5411,
-      "volume": 0.13
-    },
-    {
-      "asset": "breathing.wav",
-      "startFrame": 5617,
-      "volume": 0.07
-    },
-    {
-      "asset": "breathing.wav",
-      "startFrame": 5988,
-      "volume": 0.13
-    },
-    {
-      "asset": "breathing.wav",
-      "startFrame": 6212,
-      "volume": 0.13
-    },
-    {
-      "asset": "breathing.wav",
-      "startFrame": 6415,
+      "asset": "horn.wav",
+      "startFrame": 537,
       "volume": 0.13
     },
     {
       "asset": "footsteps.wav",
-      "startFrame": 6415,
+      "startFrame": 537,
       "volume": 0.09
     },
     {
-      "asset": "phone-ringtone.wav",
-      "startFrame": 6741,
-      "volume": 0.13
-    },
-    {
-      "asset": "wind-whistle.wav",
-      "startFrame": 6914,
-      "volume": 0.07
-    },
-    {
-      "asset": "phone-ringtone.wav",
-      "startFrame": 7067,
-      "volume": 0.13
-    },
-    {
-      "asset": "wind-whistle.wav",
-      "startFrame": 7189,
-      "volume": 0.07
-    },
-    {
-      "asset": "crying.wav",
-      "startFrame": 7384,
-      "volume": 0.13
-    },
-    {
-      "asset": "heartbeat.wav",
-      "startFrame": 7548,
-      "volume": 0.07
-    },
-    {
-      "asset": "crying.wav",
-      "startFrame": 7686,
-      "volume": 0.13
-    },
-    {
-      "asset": "heartbeat.wav",
-      "startFrame": 7794,
-      "volume": 0.07
-    },
-    {
-      "asset": "crying.wav",
-      "startFrame": 7961,
-      "volume": 0.13
-    },
-    {
-      "asset": "heartbeat.wav",
-      "startFrame": 8098,
+      "asset": "paper-rustle.wav",
+      "startFrame": 907,
       "volume": 0.07
     },
     {
       "asset": "paper-rustle.wav",
-      "startFrame": 8808,
+      "startFrame": 1251,
+      "volume": 0.07
+    },
+    {
+      "asset": "door-close.wav",
+      "startFrame": 1415,
+      "volume": 0.13
+    },
+    {
+      "asset": "footsteps.wav",
+      "startFrame": 1591,
+      "volume": 0.07
+    },
+    {
+      "asset": "door-close.wav",
+      "startFrame": 1779,
+      "volume": 0.13
+    },
+    {
+      "asset": "footsteps.wav",
+      "startFrame": 1917,
+      "volume": 0.07
+    },
+    {
+      "asset": "keys.wav",
+      "startFrame": 2066,
+      "volume": 0.13
+    },
+    {
+      "asset": "alarm.wav",
+      "startFrame": 2406,
+      "volume": 0.22
+    },
+    {
+      "asset": "keys.wav",
+      "startFrame": 2427,
+      "volume": 0.13
+    },
+    {
+      "asset": "alarm.wav",
+      "startFrame": 2624,
+      "volume": 0.22
+    },
+    {
+      "asset": "keys.wav",
+      "startFrame": 2645,
+      "volume": 0.13
+    },
+    {
+      "asset": "alarm.wav",
+      "startFrame": 2887,
+      "volume": 0.22
+    },
+    {
+      "asset": "breathing.wav",
+      "startFrame": 3147,
       "volume": 0.07
     },
     {
       "asset": "breathing.wav",
-      "startFrame": 9062,
+      "startFrame": 3513,
+      "volume": 0.07
+    },
+    {
+      "asset": "engine.wav",
+      "startFrame": 3534,
+      "volume": 0.13
+    },
+    {
+      "asset": "engine.wav",
+      "startFrame": 3900,
+      "volume": 0.13
+    },
+    {
+      "asset": "clock.wav",
+      "startFrame": 4202,
+      "volume": 0.07
+    },
+    {
+      "asset": "typing.wav",
+      "startFrame": 4407,
+      "volume": 0.13
+    },
+    {
+      "asset": "footsteps.wav",
+      "startFrame": 4407,
+      "volume": 0.09
+    },
+    {
+      "asset": "clock.wav",
+      "startFrame": 4623,
+      "volume": 0.07
+    },
+    {
+      "asset": "typing.wav",
+      "startFrame": 4758,
+      "volume": 0.13
+    },
+    {
+      "asset": "paper-rustle.wav",
+      "startFrame": 4905,
+      "volume": 0.07
+    },
+    {
+      "asset": "breathing.wav",
+      "startFrame": 5157,
       "volume": 0.07
     },
     {
       "asset": "paper-rustle.wav",
-      "startFrame": 9083,
+      "startFrame": 5178,
       "volume": 0.07
     },
     {
       "asset": "breathing.wav",
-      "startFrame": 9294,
+      "startFrame": 5492,
+      "volume": 0.07
+    },
+    {
+      "asset": "creak.wav",
+      "startFrame": 5513,
+      "volume": 0.13
+    },
+    {
+      "asset": "footsteps.wav",
+      "startFrame": 5640,
+      "volume": 0.07
+    },
+    {
+      "asset": "creak.wav",
+      "startFrame": 5779,
+      "volume": 0.13
+    },
+    {
+      "asset": "footsteps.wav",
+      "startFrame": 5917,
+      "volume": 0.07
+    },
+    {
+      "asset": "clock.wav",
+      "startFrame": 6066,
+      "volume": 0.13
+    },
+    {
+      "asset": "engine.wav",
+      "startFrame": 6303,
+      "volume": 0.22
+    },
+    {
+      "asset": "clock.wav",
+      "startFrame": 6324,
+      "volume": 0.13
+    },
+    {
+      "asset": "engine.wav",
+      "startFrame": 6626,
+      "volume": 0.22
+    },
+    {
+      "asset": "typing.wav",
+      "startFrame": 6647,
+      "volume": 0.07
+    },
+    {
+      "asset": "cloth-rustle.wav",
+      "startFrame": 6714,
+      "volume": 0.13
+    },
+    {
+      "asset": "typing.wav",
+      "startFrame": 6793,
+      "volume": 0.07
+    },
+    {
+      "asset": "cloth-rustle.wav",
+      "startFrame": 6927,
+      "volume": 0.13
+    },
+    {
+      "asset": "typing.wav",
+      "startFrame": 7072,
+      "volume": 0.07
+    },
+    {
+      "asset": "cloth-rustle.wav",
+      "startFrame": 7227,
+      "volume": 0.13
+    },
+    {
+      "asset": "water.wav",
+      "startFrame": 7393,
       "volume": 0.07
     },
     {
       "asset": "paper-rustle.wav",
-      "startFrame": 9315,
+      "startFrame": 7507,
+      "volume": 0.07
+    },
+    {
+      "asset": "water.wav",
+      "startFrame": 7632,
+      "volume": 0.07
+    },
+    {
+      "asset": "paper-rustle.wav",
+      "startFrame": 7760,
+      "volume": 0.07
+    },
+    {
+      "asset": "water.wav",
+      "startFrame": 7900,
+      "volume": 0.07
+    },
+    {
+      "asset": "paper-rustle.wav",
+      "startFrame": 8063,
+      "volume": 0.07
+    },
+    {
+      "asset": "notification.wav",
+      "startFrame": 8375,
+      "volume": 0.07
+    },
+    {
+      "asset": "notification.wav",
+      "startFrame": 8607,
+      "volume": 0.07
+    },
+    {
+      "asset": "clock.wav",
+      "startFrame": 9471,
       "volume": 0.07
     },
     {
       "asset": "breathing.wav",
-      "startFrame": 9504,
+      "startFrame": 9575,
       "volume": 0.07
     },
     {
-      "asset": "phone-ringtone.wav",
-      "startFrame": 9525,
+      "asset": "clock.wav",
+      "startFrame": 9737,
       "volume": 0.07
     },
     {
-      "asset": "heartbeat.wav",
-      "startFrame": 9639,
-      "volume": 0.07
-    },
-    {
-      "asset": "phone-ringtone.wav",
-      "startFrame": 9764,
-      "volume": 0.07
-    },
-    {
-      "asset": "heartbeat.wav",
-      "startFrame": 9869,
-      "volume": 0.07
-    },
-    {
-      "asset": "phone-ringtone.wav",
-      "startFrame": 9986,
-      "volume": 0.07
-    },
-    {
-      "asset": "heartbeat.wav",
-      "startFrame": 10122,
-      "volume": 0.07
-    },
-    {
-      "asset": "phone-ringtone.wav",
-      "startFrame": 10269,
-      "volume": 0.19
-    },
-    {
-      "asset": "laughter.wav",
-      "startFrame": 10383,
-      "volume": 0.07
-    },
-    {
-      "asset": "laughter.wav",
-      "startFrame": 10637,
+      "asset": "breathing.wav",
+      "startFrame": 9868,
       "volume": 0.07
     }
   ],
   "soundBeds": [
     {
       "asset": "room-tone.wav",
-      "startFrame": 1495,
+      "startFrame": 720,
+      "durationInFrames": 373,
+      "volume": 0.07
+    },
+    {
+      "asset": "room-tone.wav",
+      "startFrame": 1093,
+      "durationInFrames": 316,
+      "volume": 0.07
+    },
+    {
+      "asset": "crowd.wav",
+      "startFrame": 2902,
       "durationInFrames": 260,
+      "volume": 0.13
+    },
+    {
+      "asset": "crowd.wav",
+      "startFrame": 3162,
+      "durationInFrames": 366,
+      "volume": 0.13
+    },
+    {
+      "asset": "rain.wav",
+      "startFrame": 3528,
+      "durationInFrames": 366,
+      "volume": 0.13
+    },
+    {
+      "asset": "rain.wav",
+      "startFrame": 3894,
+      "durationInFrames": 302,
+      "volume": 0.13
+    },
+    {
+      "asset": "room-tone.wav",
+      "startFrame": 8231,
+      "durationInFrames": 287,
       "volume": 0.07
     },
     {
       "asset": "room-tone.wav",
-      "startFrame": 1755,
-      "durationInFrames": 400,
-      "volume": 0.07
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 2155,
-      "durationInFrames": 368,
-      "volume": 0.07
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 3274,
-      "durationInFrames": 311,
-      "volume": 0.07
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 3585,
-      "durationInFrames": 285,
-      "volume": 0.07
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 3870,
-      "durationInFrames": 241,
-      "volume": 0.07
-    },
-    {
-      "asset": "night-wind.wav",
-      "startFrame": 4111,
-      "durationInFrames": 388,
-      "volume": 0.07
-    },
-    {
-      "asset": "night-wind.wav",
-      "startFrame": 4499,
-      "durationInFrames": 328,
+      "startFrame": 8518,
+      "durationInFrames": 177,
       "volume": 0.07
     },
     {
       "asset": "birds.wav",
-      "startFrame": 5829,
-      "durationInFrames": 318,
+      "startFrame": 8695,
+      "durationInFrames": 323,
+      "volume": 0.07
+    },
+    {
+      "asset": "room-tone.wav",
+      "startFrame": 8695,
+      "durationInFrames": 323,
       "volume": 0.07
     },
     {
       "asset": "birds.wav",
-      "startFrame": 6147,
-      "durationInFrames": 129,
-      "volume": 0.07
-    },
-    {
-      "asset": "birds.wav",
-      "startFrame": 6276,
-      "durationInFrames": 277,
-      "volume": 0.07
-    },
-    {
-      "asset": "night-wind.wav",
-      "startFrame": 7204,
-      "durationInFrames": 359,
-      "volume": 0.07
-    },
-    {
-      "asset": "night-wind.wav",
-      "startFrame": 7563,
-      "durationInFrames": 246,
-      "volume": 0.07
-    },
-    {
-      "asset": "night-wind.wav",
-      "startFrame": 7809,
-      "durationInFrames": 304,
+      "startFrame": 9018,
+      "durationInFrames": 333,
       "volume": 0.07
     },
     {
       "asset": "room-tone.wav",
-      "startFrame": 8113,
-      "durationInFrames": 244,
-      "volume": 0.07
-    },
-    {
-      "asset": "night-wind.wav",
-      "startFrame": 8113,
-      "durationInFrames": 244,
-      "volume": 0.07
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 8357,
-      "durationInFrames": 155,
-      "volume": 0.07
-    },
-    {
-      "asset": "night-wind.wav",
-      "startFrame": 8357,
-      "durationInFrames": 155,
-      "volume": 0.07
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 8512,
-      "durationInFrames": 290,
-      "volume": 0.07
-    },
-    {
-      "asset": "night-wind.wav",
-      "startFrame": 8512,
-      "durationInFrames": 290,
-      "volume": 0.07
-    },
-    {
-      "asset": "night-wind.wav",
-      "startFrame": 10263,
-      "durationInFrames": 239,
-      "volume": 0.07
-    },
-    {
-      "asset": "night-wind.wav",
-      "startFrame": 10502,
-      "durationInFrames": 269,
+      "startFrame": 9018,
+      "durationInFrames": 333,
       "volume": 0.07
     }
   ]

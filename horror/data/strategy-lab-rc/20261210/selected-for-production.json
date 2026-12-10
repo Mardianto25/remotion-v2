@@ -1,0 +1,61 @@
+{
+  "selectedAt": "2026-12-10T05:58:48.086Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 0,
+  "selectionRule": "Gemini mengurutkan lima ide kehidupan dari prioritas tertinggi sesuai editorial; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "editorialType": "life_pov",
+    "workingTitle": "POV: Kamu Memilih Ngontrak Dekat Kantor, Temanmu Ambil KPR 25 Tahun di Pinggiran",
+    "premise": "Mengajak penonton merasakan langsung 5 tahun kehidupan seorang pekerja yang menolak KPR suburban demi mengontrak 15 menit dari kantor, berbanding terbalik dengan rekannya yang membeli rumah tapak di perbatasan kota.",
+    "uniqueAngle": "Fokus pada nilai tak kasat mata: waktu tidur, kesehatan mental, kelelahan komuter, dan fleksibilitas karier, bukan hanya akumulasi aset fisik.",
+    "openingHook": "Jam 6 pagi. Di saat kamu baru menyeduh kopi di kontrakan kecilmu, teman sekantormu sudah terjebak satu jam di gerbang tol pinggiran kota. Tapi apakah pilihanmu benar-benar lebih menang?",
+    "storyBeats": [
+      "Tahun ke-1: Keputusan diambil; kamu diejek karena 'buang uang sewa', sementara temanmu bangga memegang kunci rumah pertama.",
+      "Tahun ke-2: Realitas komuter 3-4 jam per hari mulai menggerus kesehatan mental temanmu; kamu punya waktu side-hustle tapi cemas harga tanah makin tak terkejar.",
+      "Tahun ke-3: Krisis promosi karier di kantor; kamu bisa lembur fleksibel dan pindah unit kontrakan saat kantor relokasi, sementara temanmu terkunci cicilan flat yang menyerap 45% gaji.",
+      "Tahun ke-5: Evaluasi portofolio tabungan vs kenaikan nilai properti pinggiran; menyadari bahwa tidak ada keputusan yang tanpa pengorbanan."
+    ],
+    "comparisonCriteria": [
+      "Biaya bulanan (sewa + operasional harian vs cicilan KPR + bensin/tol/servis)",
+      "Waktu tempuh dan energi harian",
+      "Fleksibilitas berpindah kerja dan adaptasi krisis",
+      "Kondisi psikologis dan akumulasi aset jangka 5 tahun"
+    ],
+    "analysisFramework": [
+      "Opportunity cost antara waktu luang produktif vs kepemilikan aset riil",
+      "Biaya tersembunyi komuter jarak jauh (depresiasi fisik, stres, biaya transportasi bertambah)"
+    ],
+    "povScenario": "Kamu adalah staf korporat usia 28 tahun di Jakarta/kota besar dengan tabungan DP terbatas, dihadapkan pada pilihan menyewa rusun dekat kantor atau akad KPR tipe 36 berjarak 35 km.",
+    "sourceBasis": "Terinspirasi oleh tingginya interaksi audiens pada video perbandingan KPR vs ngontrak dan realitas biaya komuter di perkotaan.",
+    "factCheckNotes": [
+      "Semua simulasi cicilan dan biaya sewa dinyatakan sebagai asumsi rata-rata kota besar tahun berjalan, bukan rekomendasi mutlak.",
+      "Biaya transport komuter suburban disimulasikan secara transparan menggunakan estimasi tarif KRL/tol dan BBM harian."
+    ],
+    "titleOptions": [
+      "POV: Kamu Memilih Ngontrak Dekat Kantor, Temanmu Ambil KPR 25 Tahun di Pinggiran",
+      "POV: 5 Tahun Ngontrak vs KPR di Ujung Kota, Siapa yang Sebenarnya Lelah?",
+      "POV: Kamu Diejek Karena Masih Ngontrak, Tapi Punya Tabungan dan Waktu Tidur",
+      "POV: Memilih Rumah Impian Jauh dari Kota Atau Kontrakan Sempit Tapi Dekat?",
+      "POV: Saat Gaji UMR Dipaksa KPR Pinggiran, Ini yang Terjadi pada Hidupmu"
+    ],
+    "thumbnailConcept": "Dua belahan layar: Sisi kiri kamu duduk santai sarapan di teras kontrakan teduh dekat gedung kantor; sisi kanan temanmu terjebak macet dengan mata lelah menatap dasbor mobil.",
+    "thumbnailText": "LEBIH NYAMAN MANA?",
+    "emotionalTrigger": "Kelelahan harian para pekerja komuter dan kecemasan status kepemilikan rumah.",
+    "whyItFits": "Relevan dengan dilema terbesar generasi pekerja muda urban di Indonesia yang terancam tidak mampu membeli rumah di pusat kota.",
+    "sourceVideoIds": [
+      "P5y0bgeHxKU",
+      "sDqdkc-9tBo"
+    ]
+  },
+  "outputId": "long-rc-48483280148-1",
+  "topic": "POV: Kamu Memilih Ngontrak Dekat Kantor, Temanmu Ambil KPR 25 Tahun di Pinggiran",
+  "targetChannel": "RC",
+  "targetHandle": "@ruangcerita3n",
+  "durationMinutes": 10,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "drama",
+  "status": "production_failed",
+  "error": "Render video gagal dengan exit code 1"
+}
