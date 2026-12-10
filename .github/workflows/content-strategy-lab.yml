@@ -1,5 +1,8 @@
 name: 00 - 3n04 | Auto Content Strategy & Publish
 on:
+  # 19.00 WIB setiap hari (12.00 UTC), slot malam cocok untuk tema renungan Islam dan motivasi.
+  schedule:
+    - cron: '0 12 * * *'
   workflow_dispatch:
     inputs:
       niche:
@@ -89,9 +92,9 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODELS: gemini-3.8-flash,gemini-3.5-flash
-          STRATEGY_NICHE: ${{ inputs.niche }}
-          STRATEGY_DAYS: ${{ inputs.days }}
-          STRATEGY_QUERIES: ${{ inputs.queries }}
+          STRATEGY_NICHE: ${{ inputs.niche || 'renungan Islam dan motivasi' }}
+          STRATEGY_DAYS: ${{ inputs.days || '30' }}
+          STRATEGY_QUERIES: ${{ inputs.queries || 'renungan Islam,motivasi Islami,kisah inspiratif Islam,ceramah singkat Islam,quotes Islami' }}
         run: node horror/strategy-lab/research.js
       - name: Automatically produce, render, and schedule on 3n04
         env:
@@ -138,7 +141,7 @@ jobs:
         if: always()
         run: |
           echo "## 3n04 Auto Content Strategy & Publish" >> "$GITHUB_STEP_SUMMARY"
-          echo "- Research niche: ${{ inputs.niche }}" >> "$GITHUB_STEP_SUMMARY"
-          echo "- Production and upload run without manual approval." >> "$GITHUB_STEP_SUMMARY"
+          echo "- Research niche: ${{ inputs.niche || 'renungan Islam dan motivasi' }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Daily schedule: 19.00 WIB (12.00 UTC); manual runs remain available." >> "$GITHUB_STEP_SUMMARY"
           echo "- Upload target: YouTube channel @3n04." >> "$GITHUB_STEP_SUMMARY"
           echo "- Check job logs and horror/data/long-video for the final publication state." >> "$GITHUB_STEP_SUMMARY"
