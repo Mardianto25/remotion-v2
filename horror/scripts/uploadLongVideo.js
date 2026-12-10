@@ -10,6 +10,19 @@ if(!id)throw new Error("LONG_VIDEO_ID wajib diisi.");
 const targetChannel=String(process.env.TARGET_CHANNEL||"RC").toUpperCase();
 if(!["3N","RC"].includes(targetChannel))throw new Error("TARGET_CHANNEL harus 3N atau RC.");
 const channelSuffix=targetChannel;
+
+// Safe OAuth diagnostics: report presence only; never print credential values.
+const credentialEnvNames = [
+  "YOUTUBE_CLIENT_ID_" + channelSuffix,
+  "YOUTUBE_CLIENT_SECRET_" + channelSuffix,
+  "YOUTUBE_REFRESH_TOKEN_" + channelSuffix
+];
+console.log("[youtube-upload] OAuth environment diagnostics:");
+for (const name of credentialEnvNames) {
+  console.log("[youtube-upload] " + name + ": " + (process.env[name] ? "AVAILABLE" : "MISSING"));
+}
+console.log("[youtube-upload] TARGET_CHANNEL: " + targetChannel);
+
 const credentialMap={
  YOUTUBE_CLIENT_ID:process.env["YOUTUBE_CLIENT_ID_"+channelSuffix],
  YOUTUBE_CLIENT_SECRET:process.env["YOUTUBE_CLIENT_SECRET_"+channelSuffix],
