@@ -125,6 +125,7 @@ jobs:
           echo "## 3n04 Auto Content Strategy & Publish" >> "$GITHUB_STEP_SUMMARY"
           echo "- Research niche: renungan Islam dan motivasi Indonesia" >> "$GITHUB_STEP_SUMMARY"
           echo "- Search keywords are predefined research seeds; Gemini ranks ideas from current YouTube data." >> "$GITHUB_STEP_SUMMARY"
+          echo "- Next run reuses the latest available 28-day channel analytics to refine audience hypotheses, topic pillars, hooks, and packaging." >> "$GITHUB_STEP_SUMMARY"
           echo "- Workflow starts daily at 15.00 WIB (08.00 UTC); publication target is 19.00 WIB." >> "$GITHUB_STEP_SUMMARY"
           echo "- Upload target: YouTube channel @3n04." >> "$GITHUB_STEP_SUMMARY"
           echo "- Check job logs and horror/data/long-video for the final publication state." >> "$GITHUB_STEP_SUMMARY"
