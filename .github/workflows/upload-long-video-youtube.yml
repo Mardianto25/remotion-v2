@@ -39,9 +39,9 @@ jobs:
         run: npm install && npm install googleapis
       - name: Upload standard landscape video to selected channel
         env:
-          YOUTUBE_CLIENT_ID: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_ID_3N || secrets.YOUTUBE_CLIENT_ID_RC }}
-          YOUTUBE_CLIENT_SECRET: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_SECRET_3N || secrets.YOUTUBE_CLIENT_SECRET_RC }}
-          YOUTUBE_REFRESH_TOKEN_V2: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_REFRESH_TOKEN_3N || secrets.YOUTUBE_REFRESH_TOKEN_RC }}
+          YOUTUBE_CLIENT_ID_${{ inputs.target_channel }}: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_ID_3N || secrets.YOUTUBE_CLIENT_ID_RC }}
+          YOUTUBE_CLIENT_SECRET_${{ inputs.target_channel }}: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_SECRET_3N || secrets.YOUTUBE_CLIENT_SECRET_RC }}
+          YOUTUBE_REFRESH_TOKEN_${{ inputs.target_channel }}: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_REFRESH_TOKEN_3N || secrets.YOUTUBE_REFRESH_TOKEN_RC }}
           YOUTUBE_CHANNEL_HANDLE: ${{ inputs.target_channel == '3N' && '3n04' || 'ruangcerita3n' }}
           LONG_VIDEO_ID: ${{ inputs.output_id }}
           LONG_VIDEO_UPLOAD_MODE: ${{ inputs.upload_mode }}
