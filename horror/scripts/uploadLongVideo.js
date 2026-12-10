@@ -7,7 +7,9 @@ import { LONG_DATA_DIR, LONG_OUT_DIR } from "../src/config.js";
 
 const id=String(process.env.LONG_VIDEO_ID||"").replace(/[^a-z0-9-]/gi,"");
 if(!id)throw new Error("LONG_VIDEO_ID wajib diisi.");
-const channelSuffix=targetChannel==="RC"?"RC":"3N";
+const targetChannel=String(process.env.TARGET_CHANNEL||"RC").toUpperCase();
+if(!["3N","RC"].includes(targetChannel))throw new Error("TARGET_CHANNEL harus 3N atau RC.");
+const channelSuffix=targetChannel;
 const credentialMap={
  YOUTUBE_CLIENT_ID:process.env["YOUTUBE_CLIENT_ID_"+channelSuffix],
  YOUTUBE_CLIENT_SECRET:process.env["YOUTUBE_CLIENT_SECRET_"+channelSuffix],
@@ -16,8 +18,6 @@ const credentialMap={
 for(const [key,value] of Object.entries(credentialMap))if(!value)throw new Error("GitHub Secret belum diatur untuk "+channelSuffix+": "+key);
 
 const dataDir=path.join(LONG_DATA_DIR,id),outDir=path.join(LONG_OUT_DIR,id);
-const targetChannel=String(process.env.TARGET_CHANNEL||"RC").toUpperCase();
-if(!["3N","RC"].includes(targetChannel))throw new Error("TARGET_CHANNEL harus 3N atau RC.");
 const videoPath=path.join(outDir,"long-video.mp4"),thumbnailPath=path.join(outDir,"youtube-thumbnail.jpg"),metadataPath=path.join(dataDir,"youtube-metadata.json"),statePath=path.join(dataDir,"youtube-upload-"+targetChannel+".json");
 for(const file of [videoPath,thumbnailPath,metadataPath])await fs.access(file);
 const metadata=JSON.parse(await fs.readFile(metadataPath,"utf8"));
