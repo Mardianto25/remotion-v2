@@ -7,7 +7,7 @@ const niche = String(process.env.STRATEGY_NICHE || "campuran VS pilihan hidup, a
 const requestedEditorialMode = String(process.env.RC_EDITORIAL_MODE || "auto").toLowerCase();
 if (!["auto", "comparison", "life_analysis", "life_pov"].includes(requestedEditorialMode)) throw new Error("RC_EDITORIAL_MODE harus auto, comparison, life_analysis, atau life_pov.");
 const days = Number(process.env.STRATEGY_DAYS || 30);
-const queries = String(process.env.STRATEGY_QUERIES || "kontrak rumah vs KPR,beli mobil vs beli rumah,resign vs bertahan kerja,utang atau menabung,menikah atau mapan dulu,dilema sandwich generation,biaya hidup keluarga")
+const queries = String(process.env.STRATEGY_QUERIES || "kontrak rumah vs KPR,beli mobil vs beli rumah,resign vs bertahan kerja,utang atau menabung,menikah atau mapan dulu,dilema sandwich generation,analisis masalah keluarga,POV kehidupan sehari-hari")
   .split(",").map(x => x.trim()).filter(Boolean).slice(0, 8);
 
 // Mode manual menang. Dalam auto, arah editorial (niche) menjadi sinyal utama.
