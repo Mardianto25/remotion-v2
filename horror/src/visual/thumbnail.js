@@ -9,7 +9,7 @@ const THUMBNAIL_CTR_SKILL_URL = new URL("../../../.agents/skills/thumbnail-ctr/S
 function loadThumbnailCtrSkill() {
   const markdown = readFileSync(THUMBNAIL_CTR_SKILL_URL, "utf8");
   const section = markdown.match(/## Runtime prompt rules\s+([\s\S]*?)(?:\n## |$)/);
-  return section ? section[1].trim() : markdown.replace(/^---\\r?\\n[\\s\\S]*?\\r?\\n---\\r?\\n/, "").trim();
+  return section ? section[1].trim() : markdown.replace(/^---\\r?\\n[\s\\S]*?\\r?\\n---\\r?\\n/, "").trim();
 }
 
 function cleanThumbnailLabel(value, fallback = "") {
@@ -248,9 +248,9 @@ export async function generateLongThumbnail(story, seo, topic, outputDir) {
   const longStyle = selectedStyle();
   const videoTitle = String(seo.title || story.title || topic).trim();
   const subject = String(seo.thumbnailPrompt || story.scenes?.[0]?.visualPrompt || videoTitle).trim();
-  const hook = cleanThumbnailLabel(seo.thumbnailText, videoTitle.replace(/^\\s*POV\\s*[:|-]\\s*/i, "").trim());
+  const hook = cleanThumbnailLabel(seo.thumbnailText, videoTitle.replace(/^\s*POV\s*[:|-]\s*/i, "").trim());
   const characters = Array.isArray(story.characters) ? story.characters.map(c => c.name + ": " + c.visualBible).join(" | ") : "";
-  const comparisonTopic = /\\b(vs\\.?|versus|atau|dibandingkan|perbandingan|compare|comparison)\\b/i.test(String(topic || "") + " " + String(story.title || ""));
+  const comparisonTopic = /\b(vs\\.?|versus|atau|dibandingkan|perbandingan|compare|comparison)\b/i.test(String(topic || "") + " " + String(story.title || ""));
   const composition = comparisonTopic
     ? "The story genuinely compares two choices. Create a balanced 50:50 split-screen composition: left side clearly represents the first choice, right side clearly represents the second choice, with distinct recognizable objects and environments on each side. Keep both sides equally prominent and visually easy to understand at a glance. Do not add labels to either side."
     : "Build one instantly understandable cinematic visual metaphor or dramatic story moment directly from the exact video title and premise. Show the central conflict, emotional stakes, and strongest recognizable object or action implied by the story. Use one large focal subject, expressive readable emotion, and strong foreground-background separation. Do not invent a different story premise.";
