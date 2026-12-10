@@ -180,7 +180,7 @@ export async function generateStory(topic, options = {}) {
     // Long-form uploads must end with an audience-facing question, not a generic subscribe line.
     const hasCommentCta = /(?:tulis|ceritakan|bagikan|sampaikan|jawab).{0,100}komentar|komentar.{0,100}(?:tulis|ceritakan|bagikan|sampaikan|jawab)/i.test(normalized.narration.slice(-700));
     if (!hasCommentCta) {
-      const question = String(normalized.endingQuestion || "").trim().replace(/[.\\s]+$/, "");
+      const question = String(normalized.endingQuestion || "").trim().replace(/[.\s]+$/, "");
       const cta = (question && /[?؟]$/.test(question) ? question : question ? question + "?" : "Kalau kamu berada di posisi ini, apa yang akan kamu lakukan?") + " Tulis jawabanmu di komentar.";
       normalized.narration = normalized.narration.trimEnd() + "\\n\\n" + cta;
       const lastScene = normalized.scenes[normalized.scenes.length - 1];
