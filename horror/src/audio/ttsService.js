@@ -13,7 +13,7 @@ const withCacheKey = profile => ({ ...profile, cacheKey: JSON.stringify(profile)
  */
 export function normalizeTtsText(text) {
   return String(text || "")
-    .replace(/\\b([\\p{L}]+)-\\1\\b/giu, "$1 $1")
+    .replace(/\b([\p{L}]+)-\1\b/giu, "$1 $1")
     .replace(/:/g, " ")
     .replace(/\\s+/g, " ")
     .trim();
@@ -58,7 +58,9 @@ export function getTtsProfile(defaultProvider = "laras") {
 }
 
 export async function generateTts(text, audioPath, subtitlePath, options = {}) {
-  const normalizedText = normalizeTtsText(text);\n  if (!normalizedText) throw new Error("Teks narasi kosong setelah normalisasi TTS.");\n  const profile = getTtsProfile(options.defaultProvider || "laras");
+  const normalizedText = normalizeTtsText(text);
+  if (!normalizedText) throw new Error("Teks narasi kosong setelah normalisasi TTS.");
+  const profile = getTtsProfile(options.defaultProvider || "laras");
   let result;
   switch (profile.provider) {
     case "arbo":
