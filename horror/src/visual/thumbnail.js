@@ -258,14 +258,15 @@ export async function generateLongThumbnail(story, seo, topic, outputDir) {
     "Create the COMPLETE finished YouTube thumbnail artwork, not a background plate. Landscape 16:9, 1280x720, premium professional Indonesian YouTube storytelling thumbnail.",
     style,
     longStyle.id === "2d-animation"
-      ? "Mandatory art direction: premium cinematic 2D animated story illustration, expressive characters with natural proportions, clean delicate linework, hand-painted detailed backgrounds and polished animation quality. Clearly illustrated, NOT 3D CGI, NOT photorealistic, NOT live action."
-      : "Mandatory art direction: premium cinematic 3D animated feature-film style, fully modeled fictional characters, natural human proportions, expressive but believable emotion, detailed physically based materials, richly modeled environments and polished cinematic lighting. Clearly animated, NOT real people, NOT photorealistic, NOT live action.",
-    "Story genre: " + String(story.genre || process.env.STORY_GENRE || "storytelling") + ". Exact video title and creative brief: " + videoTitle + ". Visual concept guidance: " + subject,
+      ? "Mandatory style: premium cinematic 2D animated illustration, expressive natural-proportion characters, clean linework, detailed hand-painted background. Clearly illustrated, NOT 3D, NOT photorealistic, NOT live action."
+      : "Mandatory style: premium cinematic 3D animated feature-film, fictional fully modeled characters, natural proportions, expressive believable emotion, detailed materials, rich environment, polished cinematic lighting. Clearly animated, NOT real people, NOT photorealistic, NOT live action.",
+    "Genre: " + String(story.genre || process.env.STORY_GENRE || "storytelling") + ". Video title: " + videoTitle.slice(0, 140) + ".",
+    "RENDER THIS EXACT INDONESIAN HOOK AS VISIBLE TYPOGRAPHY: \"" + hook + "\". Spell it letter-for-letter exactly. Do not translate, paraphrase, add words, repeat words, or invent other text.",
+    "Typography must be part of the generated image: large bold premium condensed sans-serif, crisp correctly formed letters, excellent kerning, high contrast white with restrained warm-yellow emphasis on one key word. Place in the upper-left or lower-left safe area, whichever does not cover the focal subject. Keep every letter fully inside the frame and readable at small mobile size.",
     composition,
-    characters ? "Character continuity: preserve these exact recurring character designs, faces, ages, hairstyles, proportions and signature clothing: " + characters : "",
-    "RENDER THIS EXACT INDONESIAN THUMBNAIL HOOK AS VISIBLE TYPOGRAPHY: \"" + hook + "\". The wording must be letter-for-letter exactly as provided, with correct Indonesian spelling. Do not translate, paraphrase, add words, repeat words, or invent any other text.",
-    "Typography is part of the generated image itself: large, bold, premium condensed sans-serif lettering, exceptionally legible at small mobile size, high contrast against a subtle darkened area, clean professional kerning, crisp correctly formed letters. Place the hook in the upper-left or lower-left safe area, whichever does not cover the main subject. Use tasteful white lettering with a restrained warm-yellow emphasis on one key word if it improves hierarchy. Keep every letter fully inside the frame.",
-    "The image must contain ONLY the exact hook text specified above. No other words, letters, numbers, captions, subtitles, labels, signs, logos, watermarks, UI, brand marks, or decorative pseudo-text. No overlay will be added by code afterward. No collage, no border, no poster mockup.",
+    "Visual concept: " + subject.slice(0, 420),
+    characters ? "Character continuity: preserve these designs: " + characters.slice(0, 320) : "",
+    "The image must contain ONLY the exact hook text specified above. No other words, letters, numbers, captions, subtitles, labels, signs, logos, watermarks, UI, brand marks, or pseudo-text. No text overlay will be added by code afterward. No collage, no border, no poster mockup.",
     longStyle.avoid
   ].filter(Boolean).join(" ");
   const buffer = await generateBackground(prompt, "Long Video thumbnail with generated typography");
