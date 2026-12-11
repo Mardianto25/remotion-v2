@@ -56,12 +56,27 @@ const splitVisualBeats = (text,maxChars=180) => {
 const durationOf = file => new Promise((resolve, reject) => { const p = spawn("ffprobe", ["-v","error","-show_entries","format=duration","-of","default=noprint_wrappers=1:nokey=1",file]); let out=""; p.stdout.on("data", c => out += c); p.on("error",reject); p.on("close",code => code === 0 ? resolve(Number(out.trim())) : reject(new Error("ffprobe gagal: "+file))); });
 const stamp = seconds => { const ms=Math.max(0,Math.round(Number(seconds)*1000)); const h=Math.floor(ms/3600000); const m=Math.floor((ms%3600000)/60000); const s=Math.floor((ms%60000)/1000); const milli=ms%1000; return String(h).padStart(2,"0")+":"+String(m).padStart(2,"0")+":"+String(s).padStart(2,"0")+"."+String(milli).padStart(3,"0"); };
 function parseVtt(vtt) {
- return vtt.replace(/\r/g,"").split(/\n\n+/).flatMap(block => {
+ const raw=vtt.replace(/\r/g,"").split(/\n\n+/).flatMap(block => {
   const lines=block.split("\n"), line=lines.find(x=>x.includes("-->")); if(!line)return [];
   const [start,end]=line.split("-->").map(x=>x.trim().split(" ")[0]);
   const seconds=v=>{const p=v.replace(",",".").split(":").map(Number);return p.length===3?p[0]*3600+p[1]*60+p[2]:p[0]*60+p[1];};
   const text=lines.slice(lines.indexOf(line)+1).join(" ").replace(/<[^>]+>/g,"").trim();
   return text?[{start:seconds(start),end:seconds(end),text}]:[];
+ });
+ return raw.flatMap(cue=>{
+  const words=cue.text.split(/\s+/).filter(Boolean), chunks=[];let line="";
+  for(const word of words){
+   if(line && (line+" "+word).length>42){chunks.push(line);line=word;}
+   else line=line?line+" "+word:word;
+  }
+  if(line)chunks.push(line);
+  const weights=chunks.map(chunk=>Math.max(1,chunk.split(/\s+/).length));
+  const total=weights.reduce((a,b)=>a+b,0);let elapsed=0;
+  return chunks.map((text,index)=>{
+   const start=cue.start+(cue.end-cue.start)*elapsed/total;elapsed+=weights[index];
+   const end=index===chunks.length-1?cue.end:cue.start+(cue.end-cue.start)*elapsed/total;
+   return {start:Number(start.toFixed(3)),end:Number(end.toFixed(3)),text};
+  });
  });
 }
 await Promise.all([dataDir,assetsDir,audioDir,outDir].map(p=>fs.mkdir(p,{recursive:true})));
@@ -182,7 +197,14 @@ if (stage === "story") {
    const nextStart=index<imageManifest.length-1?Number(audioManifest.beats[index+1].start):duration;
    const endFrame=Math.min(totalFrames,Math.max(startFrame+1,Math.round(nextStart*fps)));
    const sourceScene=story.scenes[Number(item.sceneIndex)||0]||{};
-   return {id:item.id,fileName:item.fileName,startFrame,durationInFrames:endFrame-startFrame,narration:item.narration,heading:sourceScene.heading||"",mood:sourceScene.mood||"",cameraMotion:createSceneDirection({...sourceScene,narration:item.narration},index),audioCues:Array.isArray(sourceScene.audioCues)?sourceScene.audioCues:[]};
+   const beatWords=new Set(String(item.narration||"").toLowerCase().match(/[\p{L}\p{N}]{3,}/gu)||[]);
+   const beatCues=(Array.isArray(sourceScene.audioCues)?sourceScene.audioCues:[]).filter(cue=>{
+     const actionWords=String(cue.action||"").toLowerCase().match(/[\p{L}\p{N}]{3,}/gu)||[];
+     if(!actionWords.length)return index===0 || Number(item.sceneIndex)!==Number(imageManifest[index-1]?.sceneIndex);
+     const overlap=actionWords.filter(word=>beatWords.has(word)).length;
+     return overlap>0 || actionWords.some(word=>String(item.narration||"").toLowerCase().includes(word));
+   });
+   return {id:item.id,fileName:item.fileName,startFrame,durationInFrames:endFrame-startFrame,narration:item.narration,heading:sourceScene.heading||"",mood:sourceScene.mood||"",cameraMotion:createSceneDirection({...sourceScene,narration:item.narration},index),audioCues:beatCues};
  });
  const audioDesign=await buildLongAudioDesign({id,scenes,durationSeconds:duration,genre:story.genre||story.category||"",fps,totalFrames});
  const manifest={assetPrefix:path.basename(LONG_PUBLIC_DIR)+"/"+id,title:story.title,description:story.description||"",disclaimer:story.disclaimer||"",durationInFrames:totalFrames,fps,videoDirectionGuidance:VIDEO_RUNTIME_RULES,scenes,captions:audioManifest.captions,...audioDesign};
