@@ -1,0 +1,47 @@
+{
+  "title": "Nikah Merintis dari Nol vs Tunggu Mapan Usia 30: Mana yang Lebih Siap?",
+  "contentId": "long-rc-48704109001-1",
+  "format": "long",
+  "titleAlternatives": [
+    "Nekat Nikah Pas-pasan atau Tunda Sampai Mapan? Realita yang Jarang Dibahas",
+    "Menikah Usia 20-an Sederhana vs Usia 30-an Mapan: Risiko Mana yang Sanggup Kamu Hadapi?",
+    "Kenapa Pasangan Mapan Usia 30-an Kadang Lebih Sulit Kompromi Dibanding yang Merintis?",
+    "Antara Berjuang Berdua dari Nol atau Menunggu Rekening Aman: Ujian Finansial Pernikahan"
+  ],
+  "selectionReason": "Judul utama langsung menaruh dua realitas hidup paling dilematis bagi dewasa muda secara berimbang, membangkitkan rasa penasaran komparatif tanpa memihak atau membocorkan kesimpulan, dan tetap ringkas terbaca jelas di layar ponsel.",
+  "description": "Menikah sederhana sambil merintis dari nol atau menunda pernikahan hingga finansial benar-benar mapan di usia 30-an sering menjadi perdebatan sengit. Mana sebenarnya jalan yang menuntut kesiapan mental dan ketahanan finansial lebih besar ketika badai rumah tangga mulai menghampiri?\n\nVideo ini membedah perbandingan realistis kedua skenario tersebut secara berimbang, mulai dari beban anggaran resepsi, dinamika adaptasi uang belanja di tahun-tahun awal, tekanan pengasuhan anak, hingga kompromi ego dan karier jangka panjang di perkotaan Indonesia.\n\nDisclaimer: Simulasi biaya, estimasi tabungan, dan rentang usia dalam video ini merupakan ilustrasi berbasis rata-rata kondisi perkotaan di Indonesia sebagai bahan pertimbangan hidup, bukan nasihat finansial atau hukum perkawinan resmi. Jangan lupa subscribe ke Ruang Cerita Indonesia dan tuliskan pengalaman atau sudut pandangmu di kolom komentar.\n\nSimulasi biaya, estimasi tabungan, dan rentang usia dalam video ini merupakan ilustrasi berbasis rata-rata kondisi perkotaan di Indonesia. Video ini bertujuan sebagai bahan pertimbangan hidup dan bukan nasihat finansial atau hukum perkawinan resmi.\n\nIkuti Ruang Cerita Indonesia untuk cerita dan konten menarik lainnya.\n\n#Pernikahan #FinansialKeluarga #PersiapanNikah #RuangCeritaIndonesia",
+  "hashtags": [
+    "#Pernikahan",
+    "#FinansialKeluarga",
+    "#PersiapanNikah",
+    "#RuangCeritaIndonesia"
+  ],
+  "tags": [
+    "nikah sederhana",
+    "nikah merintis",
+    "nikah usia 30",
+    "nikah muda vs mapan",
+    "kesiapan finansial nikah",
+    "biaya nikah realistis",
+    "keuangan rumah tangga",
+    "persiapan pernikahan",
+    "generasi sandwich",
+    "kompromi pernikahan",
+    "ruang cerita indonesia",
+    "realita pernikahan"
+  ],
+  "thumbnailText": "SIAP YANG MANA?",
+  "thumbnailPrompt": "A split-screen vertical 50:50 composition, 16:9 landscape aspect ratio. On the left half, a young Indonesian couple in their mid-20s wearing modest casual home clothes, sitting closely at a simple wooden table inside a cozy but cramped rental room with warm ambient light, thoughtfully looking over small cash notes. On the right half, a well-groomed Indonesian couple in their early 30s wearing sleek office-casual clothes, sitting in a modern minimalist apartment with high-end furniture, gazing contemplatively in slightly different directions with personal planners and laptops on the table. A subtle vertical dividing line down the exact center, high contrast, cinematic soft lighting, clean upper third background leaving negative space for text overlay, realistic photography style, completely clean of any text, numbers, or logos.",
+  "thumbnail": {
+    "version": "long-video-16x9-v6-curiosity-gap-right-subject-left-hook",
+    "format": "16:9",
+    "width": 1280,
+    "height": 720,
+    "youtube": "youtube-thumbnail.jpg",
+    "layout": "balanced-split-screen-comparison",
+    "hook": "SIAP YANG MANA",
+    "visualStyle": "3d-cinematic-animation",
+    "textRenderedBy": "sharp-svg-overlay",
+    "imagePromptStrategy": "story-grounded-emotional-conflict-curiosity-gap"
+  }
+}

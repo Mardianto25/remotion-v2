@@ -1,0 +1,62 @@
+{
+  "selectedAt": "2026-12-11T03:18:05.547Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 5,
+  "selectionRule": "Gemini mengurutkan lima ide kehidupan dari prioritas tertinggi sesuai editorial; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "editorialType": "comparison",
+    "workingTitle": "Menikah Sederhana Sambil Merintis vs Menunggu Mapan di Usia 30-an: Mana yang Lebih Siap?",
+    "premise": "Perbandingan realistis antara keputusan menikah di usia muda dengan modal bersahaja dan membangun finansial bersama, versus menunda pernikahan hingga kondisi keuangan pribadi benar-benar mapan di usia 30-an.",
+    "uniqueAngle": "Menilai kedua pilihan berdasarkan ketahanan mental, fleksibilitas mengelola keuangan bersama, beban utang resepsi, serta persiapan risiko masa depan tanpa menyalahkan salah satu pihak.",
+    "openingHook": "Mana yang lebih berisiko: mengarungi rumah tangga dari nol saat keuangan belum stabil, atau menunda pernikahan demi mengejar angka tabungan ideal hingga mengorbankan waktu?",
+    "storyBeats": [
+      "Pengenalan dua skenario pasangan dengan latar belakang kesiapan finansial yang berbeda.",
+      "Simulasi biaya resepsi dan dampaknya pada dana darurat awal pernikahan.",
+      "Ujian finansial tahun ke-3: beban cicilan, biaya anak, dan adaptasi komunikasi keuangan.",
+      "Perbandingan kondisi tabungan, tingkat stres, dan kedewasaan hubungan setelah 5 tahun.",
+      "Kesimpulan kondisi ideal kapan tiap pilihan paling masuk akal dijalankan."
+    ],
+    "comparisonCriteria": [
+      "Beban Biaya Awal Resepsi & Legalisasi",
+      "Pertumbuhan Dana Darurat & Tabungan Bersama",
+      "Tingkat Stres Komunikasi Finansial Pasangan",
+      "Fleksibilitas Karier & Risiko Finansial Tak Terduga"
+    ],
+    "analysisFramework": [],
+    "povScenario": "",
+    "sourceBasis": "Terinspirasi dari tingginya minat penonton pada isu kesiapan nikah vs kestabilan finansial di video 1OMErPqtVFE dan DndfuUHuo14.",
+    "factCheckNotes": [
+      "Biaya pernikahan dan estimasi tabungan dinyatakan sebagai simulasi dan contoh asumsi rata-rata urban Indonesia.",
+      "Tidak memberikan rekomendasi hukum atau penasihat pernikahan profesional."
+    ],
+    "titleOptions": [
+      "Menikah Sederhana Sambil Merintis vs Menunggu Mapan: Realitas Setelah 5 Tahun",
+      "Nikah Muda Modal Bersahaja vs Nikah Usia 30-an: Mana yang Lebih Siap Mental & Dompet?",
+      "Merintis Keuangan Berdua vs Mapan Sendiri Dulu: Dilema Besar Usia Dewasa",
+      "Menikah Tanpa Pesta Mewah vs Menunda Pernikahan Demi Tabungan: Mana Pilihanmu?",
+      "Nikah Sederhana vs Menunggu Mapan: Perbandingan Nyata Risiko dan Ketenangan"
+    ],
+    "thumbnailConcept": "Dua sisi kontras: Sisi kiri pasangan memegang buku nikah sederhana dengan grafik tabungan merangkak naik, sisi kanan pria/wanita di meja kerja dengan angka tabungan tinggi namun kalender usia melaju.",
+    "thumbnailText": "NIKAH MERINTIS VS MAPAN",
+    "emotionalTrigger": "Dilema antara tekanan usia, gengsi resepsi, dan kesiapan tabungan nyata.",
+    "whyItFits": "Sesuai dengan arahan channel tentang pernikahan dan pilihan sulit saat dewasa, tanpa mengulang riwayat produksi KPR atau mobil.",
+    "sourceVideoIds": [
+      "1OMErPqtVFE",
+      "DndfuUHuo14",
+      "MkwH084MOOc"
+    ]
+  },
+  "outputId": "long-rc-48704109001-1",
+  "topic": "Menikah Sederhana Sambil Merintis vs Menunggu Mapan di Usia 30-an: Mana yang Lebih Siap?",
+  "targetChannel": "RC",
+  "targetHandle": "@ruangcerita3n",
+  "durationMinutes": 10,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "comparison",
+  "status": "scheduled_verified",
+  "videoId": "BWKAnwslJw8",
+  "videoUrl": "https://www.youtube.com/watch?v=BWKAnwslJw8",
+  "publishAt": "2026-12-11T12:00:00Z"
+}
