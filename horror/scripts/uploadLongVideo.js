@@ -79,17 +79,18 @@ if(mode==="retry_thumbnail"){
  if(!state.videoId)throw new Error("Belum ada videoId untuk retry. Jalankan mode new_video terlebih dahulu.");
  await setThumbnail();console.log("Thumbnail berhasil diperbarui:",state.url);process.exit(0);
 }
-if(state.videoId && state.publicationStatus==="scheduled_verified"){
+if(state.videoId){
  const {data:existing}=await youtube.videos.list({part:["status","snippet"],id:state.videoId});
  const video=existing.items?.[0];
- if(video && video.status?.privacyStatus==="private" && video.status?.publishAt && Math.abs(Date.parse(video.status.publishAt)-Date.parse(state.actualPublishAt||state.scheduledPublishAt))<=60*1000){
-  state.actualPublishAt=video.status.publishAt;
+ const expectedPublishAt=state.actualPublishAt||state.scheduledPublishAt;
+ if(video && video.status?.privacyStatus==="private" && video.status?.publishAt && expectedPublishAt && Math.abs(Date.parse(video.status.publishAt)-Date.parse(expectedPublishAt))<=60*1000){
+  state.privacyStatus="private";state.actualPublishAt=video.status.publishAt;state.publicationStatus="scheduled_verified";
   if(!state.thumbnailUploaded)await setThumbnail();
   await save();
-  console.log("Video ini sudah terjadwal dan terverifikasi; melewati upload ulang:",state.url);
+  console.log("Video yang pernah di-upload sudah terverifikasi; melewati upload ulang:",state.url);
   process.exit(0);
  }
- throw new Error("State upload menyatakan scheduled_verified tetapi verifikasi YouTube tidak cocok. Upload ulang diblokir untuk mencegah duplikasi.");
+ throw new Error("State sudah memiliki videoId ("+state.videoId+") tetapi status YouTube belum dapat diverifikasi. Upload ulang diblokir untuk mencegah video duplikat; periksa video di YouTube Studio.");
 }
 const description=String(metadata.description||"").slice(0,4900);
 const schedule=nextJakartaPublishTime();
