@@ -1,0 +1,45 @@
+{
+  "selectedAt": "2026-12-11T22:16:10.020Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 34,
+  "selectionRule": "Gemini mengurutkan lima ide dari prioritas tertinggi; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "workingTitle": "Saat Hak Warisanmu Diambil Saudara: Kisah Diamnya Orang Terzalimi",
+    "premise": "Seorang anak yatim yang hak tanah warisan orang tuanya dikuasai secara sepihak oleh pamannya sendiri. Dibanding bertengkar dan memutus tali silaturahmi, ia memilih mengalah, pindah ke kontrakan kecil, dan memulai usahanya dari nol dengan terus mendoakan keberkahan bagi keluarga pamannya. Tahun berganti, janji Allah membuktikan keadilan-Nya.",
+    "uniqueAngle": "Menekankan bahwa mengalah demi menyambung silaturahmi bukan bentuk kelemahan, melainkan investasi ketenangan jiwa dan jalan pembuka rezeki tak terduga yang jauh lebih besar dari sekadar sebidang tanah.",
+    "openingHook": "Pernahkah kamu memilih diam saat hakmu dirampas oleh kerabat sendiri, bukan karena kamu takut, tapi karena kamu tidak ingin memutus tali darah yang diajarkan agama?",
+    "storyBeats": [
+      "Paman mengambil alih sertifikat tanah warisan secara sepihak setelah wafatnya sang ayah.",
+      "Dilema sang anak: menuntut ke pengadilan dan merusak keluarga, atau mengalah dengan dada sesak.",
+      "Keputusan mengalah dan kepindahan ke rumah kontrakan sempit sambil mulai jualan kecil-kecilan.",
+      "Momen titik balik: usaha kecilnya bertumbuh pesat karena keberkahan niat, sementara tanah warisan tersebut justru memicu perselisihan di keluarga sang paman.",
+      "Renungan spiritual tentang konsep 'Pertolongan Allah Bagi Yang Mengalah'."
+    ],
+    "titleOptions": [
+      "Saat Tanah Warisan Diambil Kerabat: Mengapa Mengalah Justru Membuatmu Kaya?",
+      "Dicurangi Saudara Sendiri? Ini Alasan Mengapa Kamu Tidak Perlu Balas Dendam",
+      "Kisah Yatim yang Haknya Dirampas: Mengalah di Dunia, Ditinggikan Allah",
+      "Ketika Hakmu Dimakan Kerabat: Rahasia Ketenangan Orang yang Terzalimi",
+      "Jangan Takut Masuk Miskin Saat Dicurangi: Janji Allah Pada Harta Halal"
+    ],
+    "thumbnailConcept": "Visual faceless sosok pria berdiri membelakangi kamera menatap rumah tua yang terbengkalai, dengan pencahayaan hangat fajar di sisinya.",
+    "thumbnailText": "HAKMU DIAMPIL SAUDARA?",
+    "emotionalTrigger": "Injustice & Peaceful Surrender (Rasa terzalimi yang diubah menjadi kepasrahan menenangkan).",
+    "whyItFits": "Menjawab kebutuhan emosional masyarakat Indonesia terkait konflik harta keluarga tanpa mengulang premis sedekah Rp 5.000 atau titipan uang teman meninggal dari riwayat produksi.",
+    "sourceVideoIds": [
+      "gKLHQ4AbRvI",
+      "CSRmUvZ8tjE"
+    ]
+  },
+  "outputId": "long-3n04-48885979168-1",
+  "topic": "Saat Hak Warisanmu Diambil Saudara: Kisah Diamnya Orang Terzalimi",
+  "targetChannel": "3N",
+  "targetHandle": "@3n04",
+  "durationMinutes": 10,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "islamic",
+  "status": "production_failed",
+  "error": "Generate narasi dan subtitle gagal dengan exit code 1"
+}
