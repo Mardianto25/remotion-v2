@@ -3,9 +3,9 @@ import path from "node:path";
 
 const ROOT = process.cwd();
 const OUT_DIR = path.join(ROOT, "horror", "data", "strategy-lab");
-const niche = String(process.env.STRATEGY_NICHE || "renungan Islam dan motivasi").trim();
+const niche = String(process.env.STRATEGY_NICHE || "cerita kehidupan keluarga Indonesia: ibu, ayah, pasangan, dan pejuang pekerjaan").trim();
 const days = Number(process.env.STRATEGY_DAYS || 30);
-const queries = String(process.env.STRATEGY_QUERIES || "renungan Islam,motivasi Islami,kisah inspiratif Islam,ceramah singkat Islam,quotes Islami")
+const queries = String(process.env.STRATEGY_QUERIES || "perjuangan ibu rumah tangga,perjuangan ayah mencari nafkah,masalah rumah tangga Indonesia,pejuang kerja gaji pas-pasan,sandwich generation Indonesia,utang dan kebutuhan keluarga,parenting keluarga Indonesia,kisah inspiratif kehidupan nyata")
   .split(",").map(x => x.trim()).filter(Boolean).slice(0, 8);
 const apiKey = process.env.YOUTUBE_API_KEY;
 const geminiKey = process.env.GEMINI_API_KEY;
@@ -184,13 +184,13 @@ Analisis data video YouTube, DATA PERFORMA CHANNEL SENDIRI (jika tersedia), dan 
 Prioritas sumber: (1) performa channel sendiri untuk memahami penonton yang benar-benar datang, (2) tren publik YouTube Indonesia sebagai sinyal permintaan eksternal, (3) riwayat produksi untuk menghindari pengulangan.
 Jika data performa channel kosong atau sedikit, nyatakan bahwa profil audiens masih hipotesis. Jangan menyimpulkan demografi, minat personal, atau kepuasan penonton yang tidak tersedia dalam data.
 Gunakan views, watch time, averageViewDuration, averageViewPercentage, subscribers gained/lost, impressions, dan CTR hanya jika tersedia. Jangan membandingkan video dengan umur/periode paparan berbeda tanpa caveat. Jangan menyamakan korelasi dengan sebab-akibat.
-Pilar editorial tetap: (1) ujian kehidupan, (2) rezeki dan masalah ekonomi, (3) keluarga dan hubungan, (4) hijrah dan taubat, (5) renungan dan ketenangan hati.
-Buat profil audiens berbasis bukti: kebutuhan/masalah yang tampak dari tema video yang berhasil, sinyal yang belum diketahui, dan hipotesis yang perlu diuji. Buat rekomendasi eksperimen konten berikutnya. Riwayat produksi adalah sumber utama untuk mencegah pengulangan tema; data video YouTube dipakai untuk membaca tren. Data video berisi video yang ditemukan lewat kata kunci niche dan statistik publik; ini bukan keseluruhan YouTube. ViewsPerDay adalah views dibagi umur video dalam hari, bukan kecepatan real-time. Jangan mengklaim data retention, CTR, traffic source, atau apakah video benar-benar faceless karena metrik itu tidak tersedia.
+Target audiens utama adalah ibu-ibu, bapak-bapak, pasangan suami istri, orang tua, pekerja, pencari nafkah, karyawan, pedagang, pekerja informal, dan pencari kerja di Indonesia. Jangan mengasumsikan demografi yang tidak tersedia. Pilar editorial: (1) perjuangan mencari nafkah dan dunia kerja, (2) kehidupan ibu, ayah, dan pengasuhan anak, (3) rumah tangga, pasangan, dan keluarga besar, (4) tekanan ekonomi dan keputusan hidup, (5) ketahanan diri, hubungan antargenerasi, dan hikmah kehidupan dengan nilai Islami yang alami bila relevan. Buat ide yang spesifik, empatik, realistis, tidak menghakimi, dan tidak selalu berakhir tragis.
+Buat profil audiens berbasis bukti: kebutuhan/masalah yang tampak dari tema video yang berhasil, sinyal yang belum diketahui, dan hipotesis yang perlu diuji. Pastikan ide relevan bagi ibu, ayah, pasangan, dan pejuang pekerjaan; variasikan protagonis dan jangan hanya membuat cerita dari sudut pandang ibu atau ayah. Buat rekomendasi eksperimen konten berikutnya. Riwayat produksi adalah sumber utama untuk mencegah pengulangan tema; data video YouTube dipakai untuk membaca tren. Data video berisi video yang ditemukan lewat kata kunci niche dan statistik publik; ini bukan keseluruhan YouTube. ViewsPerDay adalah views dibagi umur video dalam hari, bukan kecepatan real-time. Jangan mengklaim data retention, CTR, traffic source, atau apakah video benar-benar faceless karena metrik itu tidak tersedia.
 Buat laporan dalam Bahasa Indonesia dengan JSON valid dan struktur. Sebelum menulis ide, bandingkan tema, konflik, pesan utama, premis, dan sudut pandang dengan setiap entri RIWAYAT PRODUKSI. Jangan mengulang ide yang sudah pernah diproduksi meskipun judul, tokoh, atau latarnya berbeda. Jika ada kemiripan substansial, buang dan ganti dengan konsep yang benar-benar berbeda. Riwayat produksi bukan inspirasi untuk didaur ulang. Urutkan tepat 5 ide dari prioritas produksi tertinggi ke terendah; ide pertama adalah pilihan otomatis untuk diproduksi tanpa approval manual:
 {
  "executiveSummary":"...",
  "audienceProfile":{"evidenceBasedSignals":["..."],"audienceHypotheses":["..."],"unknowns":["..."],"corePromise":"..."},
- "pillarPerformance":[{"pillar":"ujian kehidupan|rezeki dan masalah ekonomi|keluarga dan hubungan|hijrah dan taubat|renungan dan ketenangan hati","evidence":"...","confidence":"high|medium|low","nextExperiment":"..."}],
+ "pillarPerformance":[{"pillar":"perjuangan kerja dan mencari nafkah|kehidupan ibu ayah dan pengasuhan|rumah tangga dan hubungan keluarga|tekanan ekonomi dan keputusan hidup|ketahanan diri dan hikmah kehidupan","evidence":"...","confidence":"high|medium|low","nextExperiment":"..."}],
  "retentionAndPackagingActions":{"hook":["..."],"story":["..."],"titleThumbnail":["..."],"nextVideoBridge":"..."},
  "dataLimitations":["..."],
  "winningPatterns":{"themes":["..."],"titlePatterns":["..."],"thumbnailPatterns":["..."],"emotionalTriggers":["..."],"formatObservations":["..."]},
