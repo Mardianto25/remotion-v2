@@ -8,7 +8,7 @@ const base = "https://raw.githubusercontent.com/Robj1925/free-sfx-library/main/"
 const files = {
   "doorbell.wav": "sounds/sfx-kit/everyday-props/props-doorbell.wav",
   "door-close.wav": "sounds/jinglescript-sfx/door-close-1.wav",
-  "creak.wav": "sounds/jinglescript-sfx/door-creak.wav",
+  "creak.wav": "sounds/plinkfx/mechanic/door-open-1.wav",
   "footsteps.wav": "sounds/jinglescript-sfx/footstep-concrete.wav",
   "footsteps-wood.wav": "sounds/jinglescript-sfx/footstep-wood-1.wav",
   "footsteps-gravel.wav": "sounds/jinglescript-sfx/footstep-concrete.wav",
@@ -22,9 +22,11 @@ const files = {
   "typing.wav": "sounds/sfx-kit/keyboard/keyboard-typing-quick-medium.wav",
   "knock.wav": "sounds/sfx-kit/notifications/notification-failure-knock.wav",
   "thunder.wav": "sounds/sfx-kit/cinematic-hits/cinematic-thunder-big.wav",
-  "rain.wav": "sounds/redeclipse-ambience/eerie_wind.ogg",
-  "night-wind.wav": "sounds/redeclipse-ambience/eerie_ambience.ogg",
-  "fire.wav": "sounds/redeclipse-ambience/fire_loop.ogg"
+  "rain.wav": "sounds/plinkfx/nature/rain-loop-1.wav",
+  "night-wind.wav": "sounds/redeclipse-ambience/eerie_wind.ogg",
+  "fire.wav": "sounds/redeclipse-ambience/fire_loop.ogg",
+  "breathing.wav": "sounds/lavender-cc0-sounds/BB_2HTC Samples Vol 4/Weird/2022-04-16 Triple-C THICCC - Heavy Breathing.wav",
+  "room-tone.wav": "sounds/barty-motion-graphics/ambience/fs-329533-room-tone-in-an-apartment-livi.ogg"
 };
 await fs.mkdir(outputDir, { recursive: true });
 const convert = (input, output) => new Promise((resolve, reject) => {
