@@ -41,5 +41,7 @@
   "visualStyle": "3d-cinematic-animation",
   "genre": "islamic",
   "status": "production_failed",
-  "error": "Generate narasi dan subtitle gagal dengan exit code 1"
+  "error": "Generate narasi dan subtitle gagal dengan exit code 1",
+  "resumedAt": "2026-12-11T22:43:02.884Z",
+  "resumeCount": 1
 }
