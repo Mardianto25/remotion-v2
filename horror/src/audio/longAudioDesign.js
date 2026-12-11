@@ -48,13 +48,20 @@ export async function buildLongAudioDesign({ id, scenes, durationSeconds, genre,
     const timingFrame = timing => timing === "end" ? start + scene.durationInFrames - Math.round(fps * 0.5) : timing === "middle" ? middle : start + Math.round(fps * 0.2);
     for (const cue of (Array.isArray(scene.audioCues) ? scene.audioCues : [])) {
       const asset = cueAssets[String(cue.sound || "").toLowerCase()];
-      if (!asset) continue;
+      if (!asset) {
+        console.warn("[audio] SFX cue tidak dikenal:", cue.sound, "| aksi:", cue.action || "(tanpa deskripsi)", "| scene:", scene.id);
+        continue;
+      }
       const intensity = String(cue.intensity || "medium").toLowerCase();
-      const volume = intensity === "high" ? 0.22 : intensity === "low" ? 0.07 : 0.13;
+      const volume = intensity === "high" ? 0.20 : intensity === "low" ? 0.055 : 0.11;
       if (asset === "rain.wav" || asset === "night-wind.wav" || asset === "birds.wav" || asset === "crowd.wav" || asset === "room-tone.wav" || asset === "fire.wav") {
         addBed(asset, start, scene.durationInFrames, volume);
       } else {
-        addSfx(asset, timingFrame(cue.timing), volume);
+        const explicitOffset = Number(cue.offsetSeconds);
+        const frame = Number.isFinite(explicitOffset) && explicitOffset >= 0
+          ? start + Math.min(explicitOffset, Math.max(0, scene.durationInFrames / fps - 0.15)) * fps
+          : timingFrame(cue.timing);
+        addSfx(asset, frame, volume);
       }
     }
     const cueSounds = new Set((Array.isArray(scene.audioCues) ? scene.audioCues : []).map(cue => String(cue.sound || "").toLowerCase()));
