@@ -24,7 +24,7 @@ jobs:
       - name: Install project dependencies and system tools
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg espeak-ng
+          sudo apt-get install -y ffmpeg espeak-ng pkg-config libavformat-dev libavcodec-dev libavdevice-dev libavutil-dev libavfilter-dev libswscale-dev libswresample-dev
           cd horror
           npm install
           npm install googleapis
