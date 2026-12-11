@@ -6,7 +6,10 @@ const root = process.cwd();
 const projectRoot = path.join(root, "horror");
 const strategyRoot = path.join(projectRoot, "data", "strategy-lab");
 const dateKey = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Jakarta" }).format(new Date()).replaceAll("-", "");
-const reportPath = path.join(strategyRoot, dateKey, "research-report.json");
+const resumePending = process.env.RESUME_PENDING === "true";
+const reportDate = resumePending ? String(process.env.RESUME_DATE || "") : dateKey;
+if (resumePending && !/^\\d{8}$/.test(reportDate)) throw new Error("RESUME_DATE tidak valid.");
+const reportPath = path.join(strategyRoot, reportDate, "research-report.json");
 const report = JSON.parse(await fs.readFile(reportPath, "utf8"));
 if (report.productionHistoryChecked !== true || !Array.isArray(report.productionHistory)) {
   throw new Error("Riwayat tema belum diperiksa. Produksi dihentikan untuk mencegah konten berulang.");
@@ -14,16 +17,18 @@ if (report.productionHistoryChecked !== true || !Array.isArray(report.production
 if (!Array.isArray(report.strategy?.ideas) || report.strategy.ideas.length !== 5) {
   throw new Error("Laporan riset tidak memiliki tepat lima ide.");
 }
-const idea = report.strategy.ideas[0];
-const topic = String(idea.workingTitle || idea.titleOptions?.[0] || "").trim();
-if (!topic) throw new Error("Ide prioritas pertama tidak memiliki judul/topik.");
+const existingSelection = resumePending ? JSON.parse(await fs.readFile(path.join(path.dirname(reportPath), "selected-for-production.json"), "utf8")) : null;
+const idea = resumePending ? existingSelection.idea : report.strategy.ideas[0];
+const topic = String(resumePending ? (process.env.RESUME_TOPIC || existingSelection.topic) : (idea.workingTitle || idea.titleOptions?.[0] || "")).trim();
+if (!topic) throw new Error("Ide produksi tidak memiliki judul/topik.");
 const runId = String(process.env.GITHUB_RUN_ID || Date.now()).replace(/[^0-9]/g, "");
 const attempt = String(process.env.GITHUB_RUN_ATTEMPT || "1").replace(/[^0-9]/g, "");
-const outputId = ("long-3n04-" + runId + "-" + attempt).slice(0, 70);
-const duration = String(process.env.LONG_VIDEO_DURATION || "6");
+const outputId = resumePending ? String(process.env.RESUME_OUTPUT_ID || existingSelection.outputId) : ("long-3n04-" + runId + "-" + attempt).slice(0, 70);
+if (resumePending && outputId !== existingSelection.outputId) throw new Error("Output ID resume tidak cocok dengan checkpoint.");
+const duration = String(resumePending ? (process.env.RESUME_DURATION || existingSelection.durationMinutes || "10") : (process.env.LONG_VIDEO_DURATION || "6"));
 const genre = "islamic";
 const reportDir = path.dirname(reportPath);
-const selected = {
+const selected = resumePending ? { ...existingSelection, resumedAt: new Date().toISOString(), resumeCount: Number(existingSelection.resumeCount || 0) + 1 } : {
   selectedAt: new Date().toISOString(),
   selectionMode: "automatic",
   productionHistoryChecked: true,
@@ -38,11 +43,11 @@ const selected = {
   visualStyle: process.env.HORROR_VISUAL_STYLE || "3d-cinematic-animation",
   genre
 };
+if (!resumePending) {
+  await fs.writeFile(path.join(reportDir, "selected-for-production.json"), JSON.stringify(selected, null, 2) + "\n");
+  report.status = "auto_production_started"; report.approvalRequired = false; report.selectedIdeaId = idea.id || null; report.outputId = outputId;
+} else { selected.status = "auto_production_resumed"; selected.error = null; }
 await fs.writeFile(path.join(reportDir, "selected-for-production.json"), JSON.stringify(selected, null, 2) + "\n");
-report.status = "auto_production_started";
-report.approvalRequired = false;
-report.selectedIdeaId = idea.id || null;
-report.outputId = outputId;
 await fs.writeFile(reportPath, JSON.stringify(report, null, 2) + "\n");
 
 function run(args, label, extraEnv = {}) {
@@ -54,7 +59,11 @@ function run(args, label, extraEnv = {}) {
   });
 }
 try {
-  await run(["scripts/long-video-stage.js", "story", "--output-id", outputId, "--duration", duration, "--topic", topic], "Generate naskah");
+  const storyPath = path.join(projectRoot, "data", "long-video", outputId, "story.json");
+  let hasStory = false;
+  try { const saved = JSON.parse(await fs.readFile(storyPath, "utf8")); hasStory = Boolean(saved.narration && Array.isArray(saved.scenes) && saved.scenes.length); } catch {}
+  if (!hasStory) await run(["scripts/long-video-stage.js", "story", "--output-id", outputId, "--duration", duration, "--topic", topic], "Generate naskah");
+  else console.log("[3n04-autopilot] Resume: menggunakan story yang sudah tersimpan.");
   await run(["scripts/long-video-stage.js", "images", "--output-id", outputId, "--duration", duration], "Generate visual");
   await run(["scripts/long-video-stage.js", "audio", "--output-id", outputId, "--duration", duration], "Generate narasi dan subtitle");
   await run(["scripts/long-video-stage.js", "thumbnail", "--output-id", outputId, "--duration", duration], "Generate thumbnail dan SEO");
