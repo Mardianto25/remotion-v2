@@ -54,7 +54,7 @@ function fallbackSeo(story, topic, isLong = false) {
   ].join("\n").slice(0, 4900);
   return {
     title, contentId: story.contentId || null, format: isLong ? "long" : "shorts", titleAlternatives: [], selectionReason: "Metadata dibuat menggunakan template lokal karena Gemini API sedang mencapai kuota.",
-    description, hashtags, tags, thumbnailText: baseTitle.split(/\s+/).slice(0, 4).join(" ").slice(0, 28),
+    description, hashtags, tags, thumbnailText: String(story.thumbnailHook || story.openingHook || story.narration || baseTitle).split(/[.!?\n]/)[0].split(/\s+/).slice(0, 4).join(" ").slice(0, 28),
     thumbnailPrompt: "Cinematic " + genre + " story cover image, " + (isLong ? "landscape 16:9" : "portrait vertical 9:16") + ", visual style consistent with the selected episode style. " + (scenePrompt || title) + ". One clear focal subject, genre-appropriate atmosphere, dramatic cinematic lighting, empty space for thumbnail text, no text, no logo, no watermark."
   };
 }
