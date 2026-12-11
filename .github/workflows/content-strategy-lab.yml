@@ -59,10 +59,15 @@ jobs:
           done
           docker logs laras-tts
           exit 1
+      - name: Set up Python for WhisperX
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
       - name: Install CPU forced-alignment dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install whisperx
+          python -m pip install 'whisperx==3.2.0'
       - name: Research YouTube trends and create strategy
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
