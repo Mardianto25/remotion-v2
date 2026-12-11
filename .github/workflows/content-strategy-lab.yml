@@ -71,7 +71,11 @@ jobs:
           printf 'torch==2.5.1\ntorchaudio==2.5.1\n' > "$RUNNER_TEMP/whisperx-constraints.txt"
           python -m pip install --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.5.1" "torchaudio==2.5.1"
           python -m pip install -c "$RUNNER_TEMP/whisperx-constraints.txt" 'whisperx==3.2.0'
+      - name: Detect unfinished production
+        id: resume-check
+        run: node horror/strategy-lab/resume-check.js
       - name: Research YouTube trends and create strategy
+        if: steps.resume-check.outputs.pending != 'true'
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -120,6 +124,11 @@ jobs:
           LONG_VIDEO_DURATION: "10"
           GITHUB_RUN_ID: ${{ github.run_id }}
           GITHUB_RUN_ATTEMPT: ${{ github.run_attempt }}
+          RESUME_PENDING: ${{ steps.resume-check.outputs.pending }}
+          RESUME_DATE: ${{ steps.resume-check.outputs.date }}
+          RESUME_OUTPUT_ID: ${{ steps.resume-check.outputs.output_id }}
+          RESUME_TOPIC: ${{ steps.resume-check.outputs.topic }}
+          RESUME_DURATION: ${{ steps.resume-check.outputs.duration }}
         run: node horror/strategy-lab/produce.js
       - name: Analyze YouTube Analytics performance for 3n04
         if: success()
