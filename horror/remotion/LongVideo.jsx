@@ -8,9 +8,10 @@ const Caption = () => {
   const active = generatedLongStory.captions?.find(item => seconds >= item.start && seconds <= item.end);
   if (!active) return null;
   const captionText = String(active.text || "").trim();
+  const activeWord = Array.isArray(active.words) ? active.words.find(word => seconds >= word.start && seconds <= word.end) : null;
   const entrance = spring({ frame: Math.max(0, frame - Math.round(active.start * fps)), fps, config: { damping: 20, stiffness: 120 } });
-  return <div style={{ position: "absolute", left: 110, right: 110, bottom: 88, opacity: entrance, transform: "translateY(" + interpolate(entrance, [0, 1], [10, 0]) + "px)", display: "flex", justifyContent: "center", alignItems: "center", textAlign: "center", fontSize: 44, fontWeight: 850, lineHeight: 1.2, color: "#fff", letterSpacing: 0.2, WebkitTextStroke: "0.6px rgba(0,0,0,.45)", textShadow: "0 2px 5px rgba(0,0,0,.95), 0 0 12px rgba(0,0,0,.75)" }}>
-    <span>{captionText}</span>
+  return <div style={{ position: "absolute", left: 110, right: 110, bottom: 88, opacity: entrance, transform: "translateY(" + interpolate(entrance, [0, 1], [10, 0]) + "px)", display: "flex", justifyContent: "center", alignItems: "center", textAlign: "center", maxWidth: 1480, padding: "12px 24px", borderRadius: 12, background: "rgba(0,0,0,.38)", fontSize: 40, fontWeight: 800, lineHeight: 1.28, color: "#fff", letterSpacing: 0.15, WebkitTextStroke: "0.5px rgba(0,0,0,.5)", textShadow: "0 2px 5px rgba(0,0,0,.95)" }}>
+    <span>{Array.isArray(active.words) ? active.words.map((word,index) => <span key={index} style={{ color: activeWord === word ? "#ffd166" : "#fff", textShadow: activeWord === word ? "0 0 12px rgba(255,209,102,.65)" : "none" }}>{word.text}{index < active.words.length - 1 ? " " : ""}</span>) : captionText}</span>
   </div>;
 };
 const Scene = ({ scene }) => {

@@ -1,6 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { spawn } from "node:child_process";
+import { copyFile, stat } from "node:fs/promises";
 import { AUDIO_DIR } from "../config.js";
 
 const DEFAULT_OUTPUT_DIR = path.join(AUDIO_DIR, "sfx");
@@ -73,6 +74,18 @@ export async function generateSoundAssets({ outputDir = DEFAULT_OUTPUT_DIR } = {
   await fs.mkdir(outputDir, { recursive: true });
   for (const [name, source, filters] of assets) {
     const target = path.join(outputDir, name);
+    const realAssetDir = String(process.env.SFX_ASSET_DIR || "").trim();
+    if (realAssetDir) {
+      const supplied = path.join(realAssetDir, name);
+      try {
+        const info = await stat(supplied);
+        if (info.size > 2048) {
+          await copyFile(supplied, target);
+          console.log("[audio] Menggunakan SFX rekaman:", name);
+          continue;
+        }
+      } catch {}
+    }
     try { await fs.access(target); if (name !== "phone-ringtone.wav") continue; } catch {}
     await run(["-y", "-f", "lavfi", "-i", source, "-af", filters, "-ar", "44100", "-ac", "2", target]);
   }

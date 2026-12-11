@@ -56,12 +56,27 @@ const splitVisualBeats = (text,maxChars=180) => {
 const durationOf = file => new Promise((resolve, reject) => { const p = spawn("ffprobe", ["-v","error","-show_entries","format=duration","-of","default=noprint_wrappers=1:nokey=1",file]); let out=""; p.stdout.on("data", c => out += c); p.on("error",reject); p.on("close",code => code === 0 ? resolve(Number(out.trim())) : reject(new Error("ffprobe gagal: "+file))); });
 const stamp = seconds => { const ms=Math.max(0,Math.round(Number(seconds)*1000)); const h=Math.floor(ms/3600000); const m=Math.floor((ms%3600000)/60000); const s=Math.floor((ms%60000)/1000); const milli=ms%1000; return String(h).padStart(2,"0")+":"+String(m).padStart(2,"0")+":"+String(s).padStart(2,"0")+"."+String(milli).padStart(3,"0"); };
 function parseVtt(vtt) {
- return vtt.replace(/\r/g,"").split(/\n\n+/).flatMap(block => {
+ const raw=vtt.replace(/\r/g,"").split(/\n\n+/).flatMap(block => {
   const lines=block.split("\n"), line=lines.find(x=>x.includes("-->")); if(!line)return [];
   const [start,end]=line.split("-->").map(x=>x.trim().split(" ")[0]);
   const seconds=v=>{const p=v.replace(",",".").split(":").map(Number);return p.length===3?p[0]*3600+p[1]*60+p[2]:p[0]*60+p[1];};
   const text=lines.slice(lines.indexOf(line)+1).join(" ").replace(/<[^>]+>/g,"").trim();
   return text?[{start:seconds(start),end:seconds(end),text}]:[];
+ });
+ return raw.flatMap(cue=>{
+  const words=cue.text.split(/\s+/).filter(Boolean), chunks=[];let line="";
+  for(const word of words){
+   if(line && (line+" "+word).length>42){chunks.push(line);line=word;}
+   else line=line?line+" "+word:word;
+  }
+  if(line)chunks.push(line);
+  const weights=chunks.map(chunk=>Math.max(1,chunk.split(/\s+/).length));
+  const total=weights.reduce((a,b)=>a+b,0);let elapsed=0;
+  return chunks.map((text,index)=>{
+   const start=cue.start+(cue.end-cue.start)*elapsed/total;elapsed+=weights[index];
+   const end=index===chunks.length-1?cue.end:cue.start+(cue.end-cue.start)*elapsed/total;
+   return {start:Number(start.toFixed(3)),end:Number(end.toFixed(3)),text};
+  });
  });
 }
 await Promise.all([dataDir,assetsDir,audioDir,outDir].map(p=>fs.mkdir(p,{recursive:true})));
@@ -120,7 +135,7 @@ if (stage === "story") {
  const expectedSpeed=ttsProfile.speed == null ? null : Number(ttsProfile.speed);
  const previous=await readJson(path.join(dataDir,"audio-manifest.json")).catch(()=>null);
  const [audioStat,vttStat]=await Promise.all([fs.stat(audio).catch(()=>null),fs.stat(vtt).catch(()=>null)]);
- const valid=audioStat?.size>1024&&vttStat?.size>0&&previous?.alignmentMode==="one-audio-per-visual-beat"&&previous?.profileKey===ttsProfile.cacheKey&&previous?.provider===ttsProfile.provider&&String(previous?.voice||"").toLowerCase()===expectedVoice&&(expectedTier===null?previous?.tier==null:String(previous?.tier||"").toLowerCase()===expectedTier)&&(expectedSpeed===null?previous?.speed==null:Number(previous?.speed)===expectedSpeed)&&previous?.beatCount===imageManifest.length&&imageManifest.every((item,index)=>previous?.beats?.[index]?.fileName===item.fileName&&previous?.beats?.[index]?.narration===item.narration);
+ const valid=audioStat?.size>1024&&vttStat?.size>0&&previous?.alignmentMode==="whisperx-forced-word-level"&&previous?.profileKey===ttsProfile.cacheKey&&previous?.provider===ttsProfile.provider&&String(previous?.voice||"").toLowerCase()===expectedVoice&&(expectedTier===null?previous?.tier==null:String(previous?.tier||"").toLowerCase()===expectedTier)&&(expectedSpeed===null?previous?.speed==null:Number(previous?.speed)===expectedSpeed)&&previous?.beatCount===imageManifest.length&&imageManifest.every((item,index)=>previous?.beats?.[index]?.fileName===item.fileName&&previous?.beats?.[index]?.narration===item.narration);
  if(!valid){
   const temp=path.join(dataDir,".tmp-beat-audio-"+process.pid+"-"+Date.now());
   await fs.mkdir(temp,{recursive:true});
@@ -152,8 +167,25 @@ if (stage === "story") {
    await fs.writeFile(vtt,vttText,"utf8");
    const duration=await durationOf(audio);
    if(duration>930)throw new Error("Audio melebihi 15 menit 30 detik: "+duration.toFixed(1)+" detik.");
-   await writeJson(path.join(dataDir,"audio-manifest.json"),{durationSeconds:Number(duration.toFixed(3)),captions,beats:beatTimings,beatCount:imageManifest.length,alignmentMode:"one-audio-per-visual-beat",profileKey:ttsProfile.cacheKey,provider:ttsProfile.provider,model:ttsProfile.model||null,voice:expectedVoice,tier:expectedTier,speed:expectedSpeed,audio:"audio/narration.mp3",subtitles:"audio/narration.vtt"});
-   console.log("[audio] Selesai:",imageManifest.length,"beat audio tersinkronisasi,",duration.toFixed(1),"detik.");
+   const audioManifestPath=path.join(dataDir,"audio-manifest.json");
+   const audioManifest={durationSeconds:Number(duration.toFixed(3)),captions,beats:beatTimings,beatCount:imageManifest.length,alignmentMode:"one-audio-per-visual-beat",profileKey:ttsProfile.cacheKey,provider:ttsProfile.provider,model:ttsProfile.model||null,voice:expectedVoice,tier:expectedTier,speed:expectedSpeed,audio:"audio/narration.mp3",subtitles:"audio/narration.vtt"};
+   await writeJson(audioManifestPath,audioManifest);
+   const wordTimingPath=path.join(dataDir,"word-timings.json");
+   await run("python3",[path.join(ROOT,"scripts","align-indonesian-words.py"),audio,audioManifestPath,wordTimingPath]);
+   const aligned=await readJson(wordTimingPath);
+   const wordCaptions=[];
+   for(let i=0;i<aligned.words.length;i+=5){
+    const words=aligned.words.slice(i,i+5);
+    wordCaptions.push({start:words[0].start,end:words[words.length-1].end,text:words.map(w=>w.text).join(" "),words});
+   }
+   audioManifest.alignmentMode="whisperx-forced-word-level";
+   audioManifest.alignmentModel=aligned.model;
+   audioManifest.wordCount=aligned.words.length;
+   audioManifest.captions=wordCaptions;
+   await writeJson(audioManifestPath,audioManifest);
+   const alignedVtt="WEBVTT\\n\\n"+aligned.words.map(w=>stamp(w.start)+" --> "+stamp(w.end)+"\\n"+w.text).join("\\n\\n")+"\\n";
+   await fs.writeFile(vtt,alignedVtt,"utf8");
+   console.log("[audio] Laras + WhisperX:",aligned.words.length,"kata tersinkronisasi per kata,",duration.toFixed(1),"detik.");
   }finally{await fs.rm(temp,{recursive:true,force:true});}
  }else console.log("[audio] Reuse audio beat yang sudah sinkron.");
 } else if (stage === "thumbnail") {
@@ -172,7 +204,7 @@ if (stage === "story") {
 
  if(!imageManifest.length)throw new Error("Image manifest kosong.");
  const fps=30,duration=Number(audioManifest.durationSeconds),totalFrames=Math.ceil(duration*fps);
- if(audioManifest.alignmentMode!=="one-audio-per-visual-beat"||!Array.isArray(audioManifest.beats)||audioManifest.beats.length!==imageManifest.length){
+ if(audioManifest.alignmentMode!=="whisperx-forced-word-level"||!Array.isArray(audioManifest.beats)||audioManifest.beats.length!==imageManifest.length){
    throw new Error("Audio belum memiliki alignment per visual beat. Jalankan ulang workflow Audio & Subtitles setelah Images.");
  }
  const scenes=imageManifest.map((item,index)=>{
@@ -182,8 +214,16 @@ if (stage === "story") {
    const nextStart=index<imageManifest.length-1?Number(audioManifest.beats[index+1].start):duration;
    const endFrame=Math.min(totalFrames,Math.max(startFrame+1,Math.round(nextStart*fps)));
    const sourceScene=story.scenes[Number(item.sceneIndex)||0]||{};
-   return {id:item.id,fileName:item.fileName,startFrame,durationInFrames:endFrame-startFrame,narration:item.narration,heading:sourceScene.heading||"",mood:sourceScene.mood||"",cameraMotion:createSceneDirection({...sourceScene,narration:item.narration},index),audioCues:Array.isArray(sourceScene.audioCues)?sourceScene.audioCues:[]};
+   const beatWords=new Set(String(item.narration||"").toLowerCase().match(/[\p{L}\p{N}]{3,}/gu)||[]);
+   const beatCues=(Array.isArray(sourceScene.audioCues)?sourceScene.audioCues:[]).filter(cue=>{
+     const actionWords=String(cue.action||"").toLowerCase().match(/[\p{L}\p{N}]{3,}/gu)||[];
+     if(!actionWords.length)return index===0 || Number(item.sceneIndex)!==Number(imageManifest[index-1]?.sceneIndex);
+     const overlap=actionWords.filter(word=>beatWords.has(word)).length;
+     return overlap>0 || actionWords.some(word=>String(item.narration||"").toLowerCase().includes(word));
+   });
+   return {id:item.id,fileName:item.fileName,startFrame,durationInFrames:endFrame-startFrame,narration:item.narration,heading:sourceScene.heading||"",mood:sourceScene.mood||"",cameraMotion:createSceneDirection({...sourceScene,narration:item.narration},index),audioCues:beatCues};
  });
+ await run("node",[path.join(ROOT,"scripts","download-free-sfx.js"),id]);
  const audioDesign=await buildLongAudioDesign({id,scenes,durationSeconds:duration,genre:story.genre||story.category||"",fps,totalFrames});
  const manifest={assetPrefix:path.basename(LONG_PUBLIC_DIR)+"/"+id,title:story.title,description:story.description||"",disclaimer:story.disclaimer||"",durationInFrames:totalFrames,fps,videoDirectionGuidance:VIDEO_RUNTIME_RULES,scenes,captions:audioManifest.captions,...audioDesign};
  await fs.writeFile(path.join(ROOT,"remotion","generatedLongStory.js"),"export const generatedLongStory = "+JSON.stringify(manifest,null,2)+";\n");

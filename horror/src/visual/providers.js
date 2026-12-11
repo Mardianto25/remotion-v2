@@ -27,18 +27,18 @@ const VISUAL_STYLES = {
   "traditional-folklore": "premium Indonesian folklore visual art, refined wayang and batik-inspired motifs integrated into realistic cinematic environments, intricate traditional patterns, solemn mystical atmosphere"
 };
 function buildCharacterContinuityPrompt(prompt, characters = []) {
-  const source = String(prompt || "");
+  const source = String(prompt || "").trim();
   const lower = source.toLowerCase();
   const matched = characters.filter(character => {
     const name = String(character.name || "").trim().toLowerCase();
-    return name && lower.includes(name);
+    return name && (lower.includes(name) || lower.includes(String(character.visualBible || "").trim().toLowerCase()));
   });
   if (!matched.length) return source;
   const canon = matched.map(character =>
-    character.name + " (FIXED CHARACTER DESIGN): " + String(character.visualBible || "").trim()
+    String(character.name || "Recurring character") + " (FIXED CHARACTER DESIGN): " + String(character.visualBible || "").trim()
   ).filter(item => !item.endsWith(":")).join(". ");
-  return source + ". RECURRING CHARACTER CANON — follow exactly, do not redesign: " + canon +
-    ". Preserve each named character's same face, age, skin tone, hairstyle, body proportions and signature clothing in every scene.";
+  return source + ". CHARACTER CONTINUITY LOCK — follow exactly; do not redesign or reinterpret: " + canon +
+    ". The same recurring character must retain the identical face shape, apparent age, skin tone, hairstyle, hair length, body proportions, signature outfit, clothing colors and accessories in every appearance. Only pose, facial expression and camera angle may change when the story beat requires it. Do not create a lookalike or alternate costume.";
 }
 function buildVisualPrompt(prompt, aspectRatio = "9:16") {
   const selectedStyle = (process.env.HORROR_VISUAL_STYLE || "cinematic-3d").toLowerCase();
@@ -59,11 +59,10 @@ function buildVisualPrompt(prompt, aspectRatio = "9:16") {
   const mood = moodByGenre[genre] || "genre-appropriate cinematic visual storytelling";
   const orientation = aspectRatio === "16:9" ? "Landscape horizontal 16:9 cinematic composition for standard YouTube video" : "Portrait vertical 9:16 composition for mobile video";
   const styleGuard = styleKey === "cinematic-3d" ? " Strong stylized animation art direction in every scene: visibly animated 3D cartoon characters, expressive designed faces, slightly exaggerated proportions; absolutely avoid photorealistic humans, live-action appearance, real-person skin pores or documentary photography." : styleKey === "2d-animation" ? " Maintain a consistent 2D illustrated animation look in every scene: visible clean linework, hand-painted backgrounds, expressive drawn characters, soft painterly shading, warm storybook color palette. Never switch to 3D CGI, photorealism or live action." : "";
-  const suffix = ". " + IMAGE_RUNTIME_RULES + ". " + style + styleGuard + ". " + mood + ". " + orientation + ", no text, no logo, no watermark.";
-  const base = String(prompt || "A cinematic scene with a clear central subject")
-    .replace(/\\b(photorealistic|cinematic)\\b/gi, "")
-    .trim();
-  // FLUX.1 schnell accepts prompts up to 2048 characters.
+  const continuityLock = " SERIES-WIDE VISUAL BIBLE: every scene belongs to the same premium 3D animated feature film. Keep one unified character-design language, consistent facial stylization, natural but slightly stylized human proportions, consistent material quality, coherent environment detail, and the same cinematic color-grading pipeline. Use rich but controlled colors, soft realistic global illumination, motivated key lighting, gentle rim light, dimensional shadows, subtle depth of field, and polished high-end 3D CGI rendering. This is stylized 3D animation, not live action, not photography, not 2D illustration, not anime, not low-poly game art.";
+  const suffix = ". " + IMAGE_RUNTIME_RULES + ". " + style + styleGuard + continuityLock + ". " + mood + ". " + orientation + ". One scene, one decisive story moment, one clear focal subject. No text, captions, letters, numbers, logos, watermarks, UI, collage or split panels.";
+  const base = String(prompt || "A cinematic scene with a clear central subject").trim();
+  // Keep story-specific action and character details first; reserve prompt space for the shared visual bible.
   return base.slice(0, Math.max(1, 2048 - suffix.length)) + suffix;
 }
 async function saveCloudflareImage(response, destination) {
