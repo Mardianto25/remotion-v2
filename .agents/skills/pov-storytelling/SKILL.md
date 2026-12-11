@@ -42,8 +42,8 @@ Avoid claiming a shocking event will happen unless it genuinely occurs in the st
 
 ### First 5–10 seconds
 
-Open inside the most compelling moment, dilemma, or consequence. Do not begin with:
-- Greetings, channel introductions, or "pernahkah kamu".
+Open inside the most compelling moment, dilemma, or consequence. The first spoken sentence must be a concrete event, decision, message, missed call, bill, or consequence—not a general question. Aim for 15–25 spoken words in the first 5–10 seconds. Do not begin with:
+- Greetings, channel introductions, or generic openers such as "pernahkah kamu".
 - A long explanation of the topic.
 - Generic philosophical statements.
 - A slow description of weather, scenery, or a character's biography.
