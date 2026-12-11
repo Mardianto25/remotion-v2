@@ -162,6 +162,10 @@ if (stage === "story") {
     const beat=imageManifest[i],part=path.join(temp,"beat-"+String(i+1).padStart(4,"0")+".mp3"),partVtt=path.join(temp,"beat-"+String(i+1).padStart(4,"0")+".vtt");
     console.log("[audio] Generate beat",i+1,"/",imageManifest.length,beat.narration);
     await generateTts(beat.narration,part,partVtt,{defaultProvider:"laras"});
+    // Laras output was perceived as too fast; slow narration slightly before measuring and aligning.
+    const pacedPart=path.join(temp,"paced-"+String(i+1).padStart(4,"0")+".mp3");
+    await run("ffmpeg",["-y","-i",part,"-filter:a","atempo=0.88","-c:a","libmp3lame","-b:a","192k",pacedPart]);
+    await fs.rename(pacedPart,part);
     const beatDuration=await durationOf(part);
     beatTimings.push({id:beat.id,fileName:beat.fileName,start:offset,end:offset+beatDuration,duration:beatDuration,narration:beat.narration});
     const cues=parseVtt(await fs.readFile(partVtt,"utf8"));
