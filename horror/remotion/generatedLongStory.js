@@ -1,9 +1,9 @@
 export const generatedLongStory = {
-  "assetPrefix": "long-video-rc/long-rc-48704109001-1",
-  "title": "Menikah Sederhana Sambil Merintis vs Menunggu Mapan di Usia 30-an: Mana yang Lebih Siap?",
-  "description": "Perbandingan realistis antara keputusan menikah di usia muda dengan modal bersahaja dan membangun finansial bersama, versus menunda pernikahan hingga kondisi keuangan benar-benar mapan di usia 30-an. Dibedah dari sudut pandang beban awal resepsi, adaptasi finansial, kesiapan mental, dan risiko masa depan.",
-  "disclaimer": "Simulasi biaya, estimasi tabungan, dan rentang usia dalam video ini merupakan ilustrasi berbasis rata-rata kondisi perkotaan di Indonesia. Video ini bertujuan sebagai bahan pertimbangan hidup dan bukan nasihat finansial atau hukum perkawinan resmi.",
-  "durationInFrames": 13719,
+  "assetPrefix": "long-video/long-3n04-48758462297-1",
+  "title": "POV: Rekan Kerjamu Meninggal dan Meninggalkan Titipan Uang Tanpa Bukti...",
+  "description": "Sebuah kisah perenungan mendalam tentang kejujuran, ujian amanah, dan keberkahan harta. Apa yang akan kamu lakukan jika memegang uang titipan rekan kerja yang meninggal dunia tanpa ada kuitansi atau saksi?",
+  "disclaimer": "Kisah ini adalah ilustrasi perenungan moral dan nilai-nilai keislaman tentang menjaga amanah. Karakter dan nama digunakan untuk kepentingan edukasi spiritual.",
+  "durationInFrames": 16102,
   "fps": 30,
   "videoDirectionGuidance": "Use gentle varied Ken Burns motion per image: slow push-in for emotional close-ups, subtle pull-out for establishing shots, crop-safe horizontal drift for wide compositions, near-static motion for reflective moments, and controlled push-in for important reveals. Vary direction across consecutive beats. Add short, clean fades only where they do not create black gaps. Preserve exact image/audio beat timing, caption safe areas, character continuity, and target aspect ratio. Never use aggressive zoom, shake, random transitions, or decorative motion without story purpose.",
   "scenes": [
@@ -11,10 +11,460 @@ export const generatedLongStory = {
       "id": "beat-1",
       "fileName": "beat-001.jpg",
       "startFrame": 0,
-      "durationInFrames": 294,
-      "narration": "Mana yang lebih berisiko: mengarungi rumah tangga dari nol saat keuangan belum stabil, atau menunda pernikahan demi mengejar angka tabungan ideal hingga mengorbankan waktu?",
-      "heading": "Dilema Dua Pilihan",
-      "mood": "reflective",
+      "durationInFrames": 349,
+      "narration": "Bayangkan kamu sedang duduk sendirian di kamar, memegang sebuah amplop cokelat tebal berisi uang puluhan juta rupiah. Uang itu bukan milikmu.",
+      "heading": "Kamar Tidur Utama - Malam Hari",
+      "mood": "dramatic",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": 1,
+        "intensity": 0.03
+      },
+      "audioCues": [
+        {
+          "sound": "paper-rustle",
+          "action": "Jari-jari memegang dan meremas pelan pinggiran amplop cokelat tebal",
+          "timing": "start",
+          "intensity": "medium"
+        },
+        {
+          "sound": "room-tone",
+          "action": "Suasana kamar tidur yang sangat sunyi di malam hari",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-2",
+      "fileName": "beat-002.jpg",
+      "startFrame": 349,
+      "durationInFrames": 292,
+      "narration": "Kemarin sore, rekan kerjamu menyerahkannya kepadamu secara langsung tanpa ada kuitansi, saksi, atau pesan tertulis sedikit pun.",
+      "heading": "Kamar Tidur Utama - Malam Hari",
+      "mood": "dramatic",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.045
+      },
+      "audioCues": [
+        {
+          "sound": "paper-rustle",
+          "action": "Jari-jari memegang dan meremas pelan pinggiran amplop cokelat tebal",
+          "timing": "start",
+          "intensity": "medium"
+        },
+        {
+          "sound": "room-tone",
+          "action": "Suasana kamar tidur yang sangat sunyi di malam hari",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-3",
+      "fileName": "beat-003.jpg",
+      "startFrame": 641,
+      "durationInFrames": 218,
+      "narration": "Dan tadi pagi, kabar duka itu datang: rekan kerjamu meninggal dunia secara mendadak. Sekarang, uang itu ada di tanganmu.",
+      "heading": "Kamar Tidur Utama - Malam Hari",
+      "mood": "dramatic",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": 1,
+        "intensity": 0.045
+      },
+      "audioCues": [
+        {
+          "sound": "paper-rustle",
+          "action": "Jari-jari memegang dan meremas pelan pinggiran amplop cokelat tebal",
+          "timing": "start",
+          "intensity": "medium"
+        },
+        {
+          "sound": "room-tone",
+          "action": "Suasana kamar tidur yang sangat sunyi di malam hari",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-4",
+      "fileName": "beat-004.jpg",
+      "startFrame": 859,
+      "durationInFrames": 373,
+      "narration": "Tidak ada satu orang pun di dunia ini yang tahu bahwa uang tersebut ada padamu. Istrinya tidak tahu, atasan di kantor tidak tahu, dan tidak ada catatan di ponselnya.",
+      "heading": "Kamar Tidur Utama - Keheningan",
+      "mood": "tense",
+      "cameraMotion": {
+        "movement": "static",
+        "direction": -1,
+        "intensity": 0.008
+      },
+      "audioCues": [
+        {
+          "sound": "room-tone",
+          "action": "Dengung sunyi ruangan berpencahayaan temaram",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-5",
+      "fileName": "beat-005.jpg",
+      "startFrame": 1232,
+      "durationInFrames": 251,
+      "narration": "Pilihan sepenuhnya ada di tanganmu: menyimpannya untuk kebutuhanmu sendiri tanpa ada yang menagih, atau mengembalikannya kepada keluarganya.",
+      "heading": "Kamar Tidur Utama - Keheningan",
+      "mood": "tense",
+      "cameraMotion": {
+        "movement": "static",
+        "direction": 1,
+        "intensity": 0.008
+      },
+      "audioCues": [
+        {
+          "sound": "room-tone",
+          "action": "Dengung sunyi ruangan berpencahayaan temaram",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-6",
+      "fileName": "beat-006.jpg",
+      "startFrame": 1483,
+      "durationInFrames": 364,
+      "narration": "Kejadiannya bermula beberapa hari yang lalu saat jam istirahat kantor. Rekan kerjamu, sebut saja Mas Budi, mengajakmu berbicara di sudut ruangan yang sepi.",
+      "heading": "Koridor Kantor - Siang Hari (Kilas Balik)",
+      "mood": "mysterious",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": -1,
+        "intensity": 0.035
+      },
+      "audioCues": [
+        {
+          "sound": "crowd",
+          "action": "Suara samar-samar aktivitas kantor dari kejauhan",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "paper-rustle",
+          "action": "Mas Budi menyerahkan amplop cokelat",
+          "timing": "middle",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-7",
+      "fileName": "beat-007.jpg",
+      "startFrame": 1847,
+      "durationInFrames": 186,
+      "narration": "Wajahnya terlihat cemas namun lega saat menyodorkan amplop tersebut.",
+      "heading": "Koridor Kantor - Siang Hari (Kilas Balik)",
+      "mood": "mysterious",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": 1,
+        "intensity": 0.045
+      },
+      "audioCues": [
+        {
+          "sound": "crowd",
+          "action": "Suara samar-samar aktivitas kantor dari kejauhan",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "paper-rustle",
+          "action": "Mas Budi menyerahkan amplop cokelat",
+          "timing": "middle",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-8",
+      "fileName": "beat-008.jpg",
+      "startFrame": 2033,
+      "durationInFrames": 244,
+      "narration": "Dia bilang, uang itu adalah tabungan pribadi yang ingin dia titipkan sejenak karena dia harus keluar kota selama beberapa hari.",
+      "heading": "Koridor Kantor - Siang Hari (Kilas Balik)",
+      "mood": "mysterious",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": -1,
+        "intensity": 0.035
+      },
+      "audioCues": [
+        {
+          "sound": "crowd",
+          "action": "Suara samar-samar aktivitas kantor dari kejauhan",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "paper-rustle",
+          "action": "Mas Budi menyerahkan amplop cokelat",
+          "timing": "middle",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-9",
+      "fileName": "beat-009.jpg",
+      "startFrame": 2277,
+      "durationInFrames": 337,
+      "narration": "\"Tolong simpan dulu ya, besok Senin aku ambil lagi,\" katanya singkat sambil tersenyum tenang. Kamu mengangguk tanpa curiga dan memasukkan amplop itu ke dalam tas kerja.",
+      "heading": "Koridor Kantor - Momen Perpisahan",
+      "mood": "nostalgic",
+      "cameraMotion": {
+        "movement": "pull-out",
+        "direction": 1,
+        "intensity": 0.035
+      },
+      "audioCues": [
+        {
+          "sound": "footsteps-wood",
+          "action": "Langkah kaki perlahan saat berjalan meninggalkan koridor",
+          "timing": "end",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-10",
+      "fileName": "beat-010.jpg",
+      "startFrame": 2614,
+      "durationInFrames": 129,
+      "narration": "Kertasnya agak lusuh, diikat karet gelang rapi.",
+      "heading": "Koridor Kantor - Momen Perpisahan",
+      "mood": "nostalgic",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": -1,
+        "intensity": 0.035
+      },
+      "audioCues": [
+        {
+          "sound": "footsteps-wood",
+          "action": "Langkah kaki perlahan saat berjalan meninggalkan koridor",
+          "timing": "end",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-11",
+      "fileName": "beat-011.jpg",
+      "startFrame": 2743,
+      "durationInFrames": 246,
+      "narration": "Kamu tidak pernah membayangkan bahwa percakapan sederhana di koridor kantor itu akan menjadi interaksi terakhirmu bersamanya di dunia ini.",
+      "heading": "Koridor Kantor - Momen Perpisahan",
+      "mood": "nostalgic",
+      "cameraMotion": {
+        "movement": "pull-out",
+        "direction": 1,
+        "intensity": 0.035
+      },
+      "audioCues": [
+        {
+          "sound": "footsteps-wood",
+          "action": "Langkah kaki perlahan saat berjalan meninggalkan koridor",
+          "timing": "end",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-12",
+      "fileName": "beat-012.jpg",
+      "startFrame": 2989,
+      "durationInFrames": 241,
+      "narration": "Hari Minggu malam, ponselmu berdering nyaring di atas meja. Sebuah pesan singkat di grup kantor mengubah segalanya dalam sekejap.",
+      "heading": "Kamar Tidur - Malam Hari (Pesan Berita Duka)",
+      "mood": "shocking",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.045
+      },
+      "audioCues": [
+        {
+          "sound": "phone-ringtone",
+          "action": "Ponsel berdering nyaring di atas meja kayu",
+          "timing": "start",
+          "intensity": "high"
+        },
+        {
+          "sound": "breathing",
+          "action": "Napas terengah kaget melihat berita di ponsel",
+          "timing": "end",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-13",
+      "fileName": "beat-013.jpg",
+      "startFrame": 3230,
+      "durationInFrames": 175,
+      "narration": "Mas Budi mengalami kecelakaan hebat saat perjalanan pulang dan tidak tertolong.",
+      "heading": "Kamar Tidur - Malam Hari (Pesan Berita Duka)",
+      "mood": "shocking",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": 1,
+        "intensity": 0.045
+      },
+      "audioCues": [
+        {
+          "sound": "phone-ringtone",
+          "action": "Ponsel berdering nyaring di atas meja kayu",
+          "timing": "start",
+          "intensity": "high"
+        },
+        {
+          "sound": "breathing",
+          "action": "Napas terengah kaget melihat berita di ponsel",
+          "timing": "end",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-14",
+      "fileName": "beat-014.jpg",
+      "startFrame": 3405,
+      "durationInFrames": 256,
+      "narration": "Kamu tertegun di tepi tempat tidur, memandangi layar ponsel dengan tangan gemetaran dan dada yang berhembus kencang.",
+      "heading": "Kamar Tidur - Malam Hari (Pesan Berita Duka)",
+      "mood": "shocking",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.045
+      },
+      "audioCues": [
+        {
+          "sound": "phone-ringtone",
+          "action": "Ponsel berdering nyaring di atas meja kayu",
+          "timing": "start",
+          "intensity": "high"
+        },
+        {
+          "sound": "breathing",
+          "action": "Napas terengah kaget melihat berita di ponsel",
+          "timing": "end",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-15",
+      "fileName": "beat-015.jpg",
+      "startFrame": 3661,
+      "durationInFrames": 265,
+      "narration": "Pikiranmu langsung tertuju pada amplop cokelat yang tersimpan rapi di dalam laci mejamu. Keheningan malam mendadak terasa begitu menekan.",
+      "heading": "Kamar Tidur - Memandang Laci Meja",
+      "mood": "suspenseful",
+      "cameraMotion": {
+        "movement": "static",
+        "direction": 1,
+        "intensity": 0.008
+      },
+      "audioCues": [
+        {
+          "sound": "heartbeat",
+          "action": "Detak jantung berdegup kencang karena panik",
+          "timing": "start",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-16",
+      "fileName": "beat-016.jpg",
+      "startFrame": 3926,
+      "durationInFrames": 227,
+      "narration": "Uang puluhan juta rupiah itu kini menjadi misteri yang hanya diketahui olehmu dan sosok yang baru saja berpulang.",
+      "heading": "Kamar Tidur - Memandang Laci Meja",
+      "mood": "suspenseful",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.03
+      },
+      "audioCues": [
+        {
+          "sound": "heartbeat",
+          "action": "Detak jantung berdegup kencang karena panik",
+          "timing": "start",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-17",
+      "fileName": "beat-017.jpg",
+      "startFrame": 4153,
+      "durationInFrames": 179,
+      "narration": "Rasa tidak percaya berbaur dengan kepanikan yang perlahan mulai menjalar ke dada.",
+      "heading": "Kamar Tidur - Memandang Laci Meja",
+      "mood": "suspenseful",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": 1,
+        "intensity": 0.03
+      },
+      "audioCues": [
+        {
+          "sound": "heartbeat",
+          "action": "Detak jantung berdegup kencang karena panik",
+          "timing": "start",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-18",
+      "fileName": "beat-018.jpg",
+      "startFrame": 4332,
+      "durationInFrames": 371,
+      "narration": "Saat kamu membuka laci dan menyentuh amplop itu, bisikan-bisikan halus mulai bermunculan di benakmu. Kamu teringat pada beban finansialmu sendiri yang sedang menumpuk.",
+      "heading": "Meja Kerja Kamar - Membuka Laci",
+      "mood": "conflicted",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.03
+      },
+      "audioCues": [
+        {
+          "sound": "paper-rustle",
+          "action": "Tangan menyentuh amplop cokelat di dalam laci terbuka",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-19",
+      "fileName": "beat-019.jpg",
+      "startFrame": 4703,
+      "durationInFrames": 261,
+      "narration": "Cicilan rumah yang tertunggak, biaya berobat orang tua, atau kebutuhan mendesak keluarga yang selama ini membuatmu pusing setiap akhir bulan.",
+      "heading": "Meja Kerja Kamar - Membuka Laci",
+      "mood": "conflicted",
       "cameraMotion": {
         "movement": "pull-out",
         "direction": 1,
@@ -23,546 +473,30 @@ export const generatedLongStory = {
       "audioCues": [
         {
           "sound": "paper-rustle",
-          "action": "Hands picking up a wedding invitation and sliding a notebook on table",
-          "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "clock",
-          "action": "Soft mechanical wall clock ticking in background",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-2",
-      "fileName": "beat-002.jpg",
-      "startFrame": 294,
-      "durationInFrames": 239,
-      "narration": "Di satu sisi, kamu melihat teman-temanmu berani mengikat janji di usia pertengahan dua puluhan dengan modal sederhana.",
-      "heading": "Kenyataan Sosial",
-      "mood": "introspective",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "room-tone",
-          "action": "Quiet room atmosphere with distant street murmurs",
+          "action": "Tangan menyentuh amplop cokelat di dalam laci terbuka",
           "timing": "start",
           "intensity": "low"
-        },
-        {
-          "sound": "notification",
-          "action": "Chime from smartphone on table displaying wedding photo post",
-          "timing": "middle",
-          "intensity": "medium"
-        }
-      ]
-    },
-    {
-      "id": "beat-3",
-      "fileName": "beat-003.jpg",
-      "startFrame": 533,
-      "durationInFrames": 326,
-      "narration": "Di sisi lain, kamu menyaksikan mereka yang memilih bertahan melajang hingga usia tiga puluhan demi memastikan karier dan tabungan pribadi benar-benar kokoh sebelum memikul tanggung jawab baru.",
-      "heading": "Kenyataan Sosial",
-      "mood": "introspective",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "room-tone",
-          "action": "Quiet room atmosphere with distant street murmurs",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "notification",
-          "action": "Chime from smartphone on table displaying wedding photo post",
-          "timing": "middle",
-          "intensity": "medium"
-        }
-      ]
-    },
-    {
-      "id": "beat-4",
-      "fileName": "beat-004.jpg",
-      "startFrame": 859,
-      "durationInFrames": 340,
-      "narration": "Kedua jalan ini sering kali saling menghakimi. Yang satu dituduh terburu-buru dan nekat, sementara yang lain dicap terlalu pemilih dan takut berkomitmen.",
-      "heading": "Dua Sudut Pandang",
-      "mood": "serious",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "cloth-rustle",
-          "action": "Character shifting posture thoughtfully in chair",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "car-pass",
-          "action": "Muffled sound of motorcycle passing by outside window",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-5",
-      "fileName": "beat-005.jpg",
-      "startFrame": 1199,
-      "durationInFrames": 191,
-      "narration": "Padahal, setiap keputusan membawa harga dan konsekuensi finansial yang sangat nyata.",
-      "heading": "Dua Sudut Pandang",
-      "mood": "serious",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "cloth-rustle",
-          "action": "Character shifting posture thoughtfully in chair",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "car-pass",
-          "action": "Muffled sound of motorcycle passing by outside window",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-6",
-      "fileName": "beat-006.jpg",
-      "startFrame": 1390,
-      "durationInFrames": 239,
-      "narration": "Mari kita bayangkan dua skenario hidup yang sering kamu temui di sekitar kita dengan asumsi biaya hidup rata-rata perkotaan.",
-      "heading": "Dua Skenario Nyata",
-      "mood": "warm",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": -1,
-        "intensity": 0.035
-      },
-      "audioCues": [
-        {
-          "sound": "paper-rustle",
-          "action": "Turning pages of a clean budget notebook",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "door-close",
-          "action": "Soft wooden door shutting in a quiet municipal office",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-7",
-      "fileName": "beat-007.jpg",
-      "startFrame": 1629,
-      "durationInFrames": 359,
-      "narration": "Pilihan pertama adalah menikah sederhana di usia dua puluh lima tahun dengan penghasilan bersama pas-pasan, memilih akad di KUA atau syukuran bersahaja tanpa pesta mewah.",
-      "heading": "Dua Skenario Nyata",
-      "mood": "warm",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "paper-rustle",
-          "action": "Turning pages of a clean budget notebook",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "door-close",
-          "action": "Soft wooden door shutting in a quiet municipal office",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-8",
-      "fileName": "beat-008.jpg",
-      "startFrame": 1988,
-      "durationInFrames": 349,
-      "narration": "Pilihan kedua adalah fokus berkarier hingga usia tiga puluh dua tahun, mengumpulkan portofolio tabungan yang matang, baru kemudian merencanakan pernikahan dengan kesiapan penuh.",
-      "heading": "Pilihan Menunggu Mapan",
-      "mood": "focused",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.045
-      },
-      "audioCues": [
-        {
-          "sound": "typing",
-          "action": "Rhythmic mechanical keyboard keystrokes in modern office",
-          "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "room-tone",
-          "action": "Air conditioning gentle hum in corporate interior",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-9",
-      "fileName": "beat-009.jpg",
-      "startFrame": 2337,
-      "durationInFrames": 151,
-      "narration": "Dari titik awal pesta, perbedaannya langsung terasa di dompetmu.",
-      "heading": "Kriteria 1 - Biaya Awal Resepsi",
-      "mood": "modest",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "crowd",
-          "action": "Muffled gentle chatter of family members in a living room",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "cloth-rustle",
-          "action": "Hands adjusting tablecloth and serving simple food trays",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-10",
-      "fileName": "beat-010.jpg",
-      "startFrame": 2488,
-      "durationInFrames": 260,
-      "narration": "Pasangan yang memilih merintis biasanya hanya menghabiskan biaya legalitas dan syukuran kecil sekitar lima belas hingga dua puluh lima juta rupiah.",
-      "heading": "Kriteria 1 - Biaya Awal Resepsi",
-      "mood": "modest",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "crowd",
-          "action": "Muffled gentle chatter of family members in a living room",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "cloth-rustle",
-          "action": "Hands adjusting tablecloth and serving simple food trays",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-11",
-      "fileName": "beat-011.jpg",
-      "startFrame": 2748,
-      "durationInFrames": 299,
-      "narration": "Mereka pulang dari hari pernikahan tanpa sisa utang resepsi, meski sisa saldo di tabungan darurat mereka mungkin hanya cukup untuk bertahan tiga bulan ke depan.",
-      "heading": "Dampak Hari Pertama Merintis",
-      "mood": "hopeful",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "keys",
-          "action": "Jingle of small brass house keys opening padlock",
-          "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "door-open",
-          "action": "Old wooden door creaking gently open",
-          "timing": "start",
-          "intensity": "medium"
-        }
-      ]
-    },
-    {
-      "id": "beat-12",
-      "fileName": "beat-012.jpg",
-      "startFrame": 3047,
-      "durationInFrames": 283,
-      "narration": "Sebaliknya, saat kamu menunggu hingga usia tiga puluhan, standar pesta dan ekspektasi lingkungan sosial sering kali ikut melambung.",
-      "heading": "Ekspektasi Pesta Usia 30-an",
-      "mood": "grand",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "crowd",
-          "action": "Lively ballroom ambient buzz with clinking glasses",
-          "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "whoosh",
-          "action": "Subtle camera pan across decorated grand floral stage",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-13",
-      "fileName": "beat-013.jpg",
-      "startFrame": 3330,
-      "durationInFrames": 239,
-      "narration": "Anggaran pernikahan bisa dengan mudah menyentuh angka seratus hingga seratus lima puluh juta rupiah.",
-      "heading": "Ekspektasi Pesta Usia 30-an",
-      "mood": "grand",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "crowd",
-          "action": "Lively ballroom ambient buzz with clinking glasses",
-          "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "whoosh",
-          "action": "Subtle camera pan across decorated grand floral stage",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-14",
-      "fileName": "beat-014.jpg",
-      "startFrame": 3569,
-      "durationInFrames": 301,
-      "narration": "Walaupun tabunganmu cukup tanpa harus berutang, pengeluaran besar itu tetap saja memotong modal investasi atau uang muka rumah yang sudah kamu kumpulkan bertahun-tahun.",
-      "heading": "Konsekuensi Finansial Pesta",
-      "mood": "serious",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": -1,
-        "intensity": 0.035
-      },
-      "audioCues": [
-        {
-          "sound": "paper-rustle",
-          "action": "Flipping bank statement page displaying large balance deduction",
-          "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "breathing",
-          "action": "Subtle deep exhale of reflection",
-          "timing": "end",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-15",
-      "fileName": "beat-015.jpg",
-      "startFrame": 3870,
-      "durationInFrames": 184,
-      "narration": "Masalah sesungguhnya baru dimulai pada tahun pertama setelah cincin melingkar di jari.",
-      "heading": "Kriteria 2 - Adaptasi Finansial Awal",
-      "mood": "humble",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "motorcycle",
-          "action": "Distant sound of scooter passing on alleyway outside",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "water-drip",
-          "action": "Slow rhythmic water drip from small kitchen faucet",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-16",
-      "fileName": "beat-016.jpg",
-      "startFrame": 4054,
-      "durationInFrames": 215,
-      "narration": "Pasangan yang merintis dari bawah terbiasa tinggal di rumah kontrakan sederhana petakan atau kamar kos bertingkat.",
-      "heading": "Kriteria 2 - Adaptasi Finansial Awal",
-      "mood": "humble",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": -1,
-        "intensity": 0.035
-      },
-      "audioCues": [
-        {
-          "sound": "motorcycle",
-          "action": "Distant sound of scooter passing on alleyway outside",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "water-drip",
-          "action": "Slow rhythmic water drip from small kitchen faucet",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-17",
-      "fileName": "beat-017.jpg",
-      "startFrame": 4269,
-      "durationInFrames": 283,
-      "narration": "Karena keterbatasan anggaran bulanan, setiap pengeluaran untuk beras, token listrik, dan bensin motor harus dicatat secara transparan di atas meja makan.",
-      "heading": "Komunikasi Receh dan Kejujuran",
-      "mood": "intimate",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "paper-rustle",
-          "action": "Small grocery receipts sorted on wooden table",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "typing",
-          "action": "Clicking smartphone calculator buttons",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-18",
-      "fileName": "beat-018.jpg",
-      "startFrame": 4552,
-      "durationInFrames": 368,
-      "narration": "Keadaan yang serba pas-pasan ini memaksa mereka belajar menurunkan ego sejak awal. Mereka harus segera terbiasa berdialog tentang uang receh tanpa rasa gengsi.",
-      "heading": "Komunikasi Receh dan Kejujuran",
-      "mood": "intimate",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "paper-rustle",
-          "action": "Small grocery receipts sorted on wooden table",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "typing",
-          "action": "Clicking smartphone calculator buttons",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-19",
-      "fileName": "beat-019.jpg",
-      "startFrame": 4920,
-      "durationInFrames": 179,
-      "narration": "Namun kelemahan skenario merintis adalah kerentanan terhadap guncangan mendadak.",
-      "heading": "Kerentanan Menikah Merintis",
-      "mood": "tense",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "impact",
-          "action": "Wrench tapping on broken motorbike exhaust pipe",
-          "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "rain",
-          "action": "Sudden heavy rain shower tapping on corrugated tin roof",
-          "timing": "middle",
-          "intensity": "medium"
         }
       ]
     },
     {
       "id": "beat-20",
       "fileName": "beat-020.jpg",
-      "startFrame": 5099,
-      "durationInFrames": 266,
-      "narration": "Jika motor mogok, salah satu jatuh sakit, atau terjadi pemutusan kerja, kepanikan mudah sekali memicu pertengkaran rumah tangga.",
-      "heading": "Kerentanan Menikah Merintis",
+      "startFrame": 4964,
+      "durationInFrames": 301,
+      "narration": "Pikiran jahat menyusup pelan: \"Toh tidak ada bukti tertulis. Kalau kamu pakai uang ini, tidak akan ada orang yang tahu atau menuduhmu.",
+      "heading": "Kamar Tidur - Bisikan Kebatinan",
       "mood": "tense",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "push-in",
         "direction": -1,
-        "intensity": 0.035
+        "intensity": 0.055
       },
       "audioCues": [
         {
-          "sound": "impact",
-          "action": "Wrench tapping on broken motorbike exhaust pipe",
+          "sound": "clock",
+          "action": "Detak jam dinding yang terdengar jelas di keheningan malam",
           "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "rain",
-          "action": "Sudden heavy rain shower tapping on corrugated tin roof",
-          "timing": "middle",
           "intensity": "medium"
         }
       ]
@@ -570,11 +504,11 @@ export const generatedLongStory = {
     {
       "id": "beat-21",
       "fileName": "beat-021.jpg",
-      "startFrame": 5365,
-      "durationInFrames": 229,
-      "narration": "Sebaliknya, bayangkan kamu yang menikah di usia tiga puluhan dengan gaji bulanan yang sudah mapan.",
-      "heading": "Kenyamanan Fisik Menikah Mapan",
-      "mood": "peaceful",
+      "startFrame": 5265,
+      "durationInFrames": 445,
+      "narration": "Bukankah ini pertolongan tak terduga untuk kesulitanmu?\" Namun pada saat yang sama, nuranimu terhentak keras. Kamu sadar betul, ini bukan uang temuan, melainkan harta titipan.",
+      "heading": "Kamar Tidur - Bisikan Kebatinan",
+      "mood": "tense",
       "cameraMotion": {
         "movement": "pan",
         "direction": 1,
@@ -582,42 +516,30 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "door-open",
-          "action": "Smooth electronic door lock chime and door opening",
+          "sound": "clock",
+          "action": "Detak jam dinding yang terdengar jelas di keheningan malam",
           "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "room-tone",
-          "action": "Quiet comfortable indoor silence of modern home",
-          "timing": "middle",
-          "intensity": "low"
+          "intensity": "medium"
         }
       ]
     },
     {
       "id": "beat-22",
       "fileName": "beat-022.jpg",
-      "startFrame": 5594,
-      "durationInFrames": 225,
-      "narration": "Kamu dan pasanganmu mampu menyewa apartemen nyaman atau langsung mencicil rumah di kluster yang tenang.",
-      "heading": "Kenyamanan Fisik Menikah Mapan",
-      "mood": "peaceful",
+      "startFrame": 5710,
+      "durationInFrames": 287,
+      "narration": "Keraguan lain muncul menyiksa batinmu. Bagaimana jika kamu berniat baik mengembalikannya, tetapi keluarga almarhum justru curiga?",
+      "heading": "Kamar Tidur - Rasa Takut Dituduh",
+      "mood": "anxious",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "push-in",
         "direction": -1,
-        "intensity": 0.035
+        "intensity": 0.03
       },
       "audioCues": [
         {
-          "sound": "door-open",
-          "action": "Smooth electronic door lock chime and door opening",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "room-tone",
-          "action": "Quiet comfortable indoor silence of modern home",
+          "sound": "breathing",
+          "action": "Helaan napas berat dan cemas",
           "timing": "middle",
           "intensity": "low"
         }
@@ -626,11 +548,11 @@ export const generatedLongStory = {
     {
       "id": "beat-23",
       "fileName": "beat-023.jpg",
-      "startFrame": 5819,
-      "durationInFrames": 232,
-      "narration": "Uang belanja bulanan tidak lagi menjadi sumber perdebatan harian karena masing-masing memiliki dana darurat yang mencukupi.",
-      "heading": "Kenyamanan Fisik Menikah Mapan",
-      "mood": "peaceful",
+      "startFrame": 5997,
+      "durationInFrames": 205,
+      "narration": "Bagaimana kalau mereka mengira kamu menyembunyikan sebagian, atau malah dituduh mengada-ada cerita?",
+      "heading": "Kamar Tidur - Rasa Takut Dituduh",
+      "mood": "anxious",
       "cameraMotion": {
         "movement": "pan",
         "direction": 1,
@@ -638,14 +560,8 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "door-open",
-          "action": "Smooth electronic door lock chime and door opening",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "room-tone",
-          "action": "Quiet comfortable indoor silence of modern home",
+          "sound": "breathing",
+          "action": "Helaan napas berat dan cemas",
           "timing": "middle",
           "intensity": "low"
         }
@@ -654,26 +570,20 @@ export const generatedLongStory = {
     {
       "id": "beat-24",
       "fileName": "beat-024.jpg",
-      "startFrame": 6051,
-      "durationInFrames": 251,
-      "narration": "Namun tantangan pasangan mapan justru terletak pada kebiasaan gaya hidup yang sudah mengkristal selama bertahun-tahun hidup sendiri.",
-      "heading": "Ego Finansial Usia Tiga Puluhan",
-      "mood": "contemplative",
+      "startFrame": 6202,
+      "durationInFrames": 264,
+      "narration": "Ketakutan akan salah paham membuat langkahmu terasa sangat berat saat hendak mengambil keputusan. Malam itu kamu tidak bisa tidur nyenyak.",
+      "heading": "Kamar Tidur - Rasa Takut Dituduh",
+      "mood": "anxious",
       "cameraMotion": {
         "movement": "push-in",
         "direction": -1,
-        "intensity": 0.045
+        "intensity": 0.03
       },
       "audioCues": [
         {
-          "sound": "cloth-rustle",
-          "action": "Folding high-end brand garments into wardrobe",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "notification",
-          "action": "Credit card digital transaction sound on phone",
+          "sound": "breathing",
+          "action": "Helaan napas berat dan cemas",
           "timing": "middle",
           "intensity": "low"
         }
@@ -682,67 +592,55 @@ export const generatedLongStory = {
     {
       "id": "beat-25",
       "fileName": "beat-025.jpg",
-      "startFrame": 6302,
-      "durationInFrames": 337,
-      "narration": "Di usia tiga puluhan, kamu sudah terbiasa memiliki kendali penuh atas caramu menghabiskan uang, memilih merek belanjaan, hingga menentukan jadwal liburan pribadi.",
-      "heading": "Ego Finansial Usia Tiga Puluhan",
-      "mood": "contemplative",
+      "startFrame": 6466,
+      "durationInFrames": 322,
+      "narration": "Detak jarum jam di dinding terdengar seperti detakan jantungmu sendiri. Dalam ajaran Islam, titipan atau amanah adalah tanggung jawab yang sangat berat.",
+      "heading": "Kamar Tidur - Perenungan Malam",
+      "mood": "somber",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "static",
         "direction": 1,
-        "intensity": 0.03
+        "intensity": 0.008
       },
       "audioCues": [
         {
-          "sound": "cloth-rustle",
-          "action": "Folding high-end brand garments into wardrobe",
+          "sound": "clock",
+          "action": "Detak jam dinding bergema teratur",
           "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "notification",
-          "action": "Credit card digital transaction sound on phone",
-          "timing": "middle",
-          "intensity": "low"
+          "intensity": "high"
         }
       ]
     },
     {
       "id": "beat-26",
       "fileName": "beat-026.jpg",
-      "startFrame": 6639,
-      "durationInFrames": 263,
-      "narration": "Ketika harus menyatukan dua kepala yang sama-sama mapan dan mandiri, kompromi finansial sering kali jauh lebih alot dan sarat pertarungan prinsip.",
-      "heading": "Pertarungan Prinsip Finansial",
-      "mood": "tense",
+      "startFrame": 6788,
+      "durationInFrames": 278,
+      "narration": "Amanah bukan sekadar perjanjian di atas kertas bermaterai, melainkan sumpah tak tertulis di hadapan Allah yang Mahamelihat setiap gerak-gerik hamba-Nya.",
+      "heading": "Kamar Tidur - Perenungan Malam",
+      "mood": "somber",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "static",
         "direction": -1,
-        "intensity": 0.03
+        "intensity": 0.008
       },
       "audioCues": [
         {
           "sound": "clock",
-          "action": "Sharp persistent ticking of modern wall clock",
+          "action": "Detak jam dinding bergema teratur",
           "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "breathing",
-          "action": "Tense quiet silence between two individuals",
-          "timing": "middle",
-          "intensity": "low"
+          "intensity": "high"
         }
       ]
     },
     {
       "id": "beat-27",
       "fileName": "beat-027.jpg",
-      "startFrame": 6902,
-      "durationInFrames": 251,
-      "narration": "Ujian besar berikutnya datang sekitar tahun ketiga pernikahan, yaitu ketika biaya kehadiran anak mulai menyapa.",
-      "heading": "Kriteria 3 - Ujian Hadirnya Anak",
-      "mood": "tender",
+      "startFrame": 7066,
+      "durationInFrames": 325,
+      "narration": "Kamu mengingat janji Allah dalam Al-Qur'an bahwa setiap harta yang bukan hak kita, jika dimakan atau disimpan, kelak akan menjadi bara api yang membakar ketenangan hidup.",
+      "heading": "Kamar Tidur - Keberkahan Harta",
+      "mood": "reflective",
       "cameraMotion": {
         "movement": "pan",
         "direction": 1,
@@ -750,14 +648,8 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "crying",
-          "action": "Soft muffled newborn infant crying in cradle",
-          "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "footsteps",
-          "action": "Gentle bare footsteps on bedroom floor",
+          "sound": "wind",
+          "action": "Desir angin malam lembut membelai jendela kamar",
           "timing": "middle",
           "intensity": "low"
         }
@@ -766,11 +658,11 @@ export const generatedLongStory = {
     {
       "id": "beat-28",
       "fileName": "beat-028.jpg",
-      "startFrame": 7153,
-      "durationInFrames": 218,
-      "narration": "Bagi pasangan yang merintis, kehadiran anak menuntut perombakan total gaya hidup hingga tingkat paling hemat.",
-      "heading": "Kriteria 3 - Ujian Hadirnya Anak",
-      "mood": "tender",
+      "startFrame": 7391,
+      "durationInFrames": 309,
+      "narration": "Harta haram tidak pernah membawa keutamaan, melainkan merusak keberkahan rezeki keluarga dan meninggalkan kegelisahan yang tak pernah usai sepanjang hayat.",
+      "heading": "Kamar Tidur - Keberkahan Harta",
+      "mood": "reflective",
       "cameraMotion": {
         "movement": "push-in",
         "direction": -1,
@@ -778,14 +670,8 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "crying",
-          "action": "Soft muffled newborn infant crying in cradle",
-          "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "footsteps",
-          "action": "Gentle bare footsteps on bedroom floor",
+          "sound": "wind",
+          "action": "Desir angin malam lembut membelai jendela kamar",
           "timing": "middle",
           "intensity": "low"
         }
@@ -794,27 +680,27 @@ export const generatedLongStory = {
     {
       "id": "beat-29",
       "fileName": "beat-029.jpg",
-      "startFrame": 7371,
-      "durationInFrames": 273,
-      "narration": "Mereka sering kali harus mengorbankan waktu istirahat untuk mengambil pekerjaan sampingan demi membayar biaya persalinan dan imunisasi.",
-      "heading": "Merintis dan Adaptasi Anak",
-      "mood": "heartwarming",
+      "startFrame": 7700,
+      "durationInFrames": 254,
+      "narration": "Keesokan harinya, kamu memberanikan diri melangkah menuju rumah duka. Suasana di sana penuh dengan kepedihan.",
+      "heading": "Halaman Rumah Duka - Pagi Hari",
+      "mood": "sad",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "pull-out",
         "direction": 1,
-        "intensity": 0.03
+        "intensity": 0.035
       },
       "audioCues": [
         {
-          "sound": "laughter",
-          "action": "Quiet gentle baby giggle during comforting",
-          "timing": "middle",
-          "intensity": "low"
+          "sound": "footsteps-gravel",
+          "action": "Langkah kaki berjalan di atas kerikil di depan rumah duka",
+          "timing": "start",
+          "intensity": "medium"
         },
         {
-          "sound": "room-tone",
-          "action": "Gentle hum of stand fan oscillating in bedroom",
-          "timing": "start",
+          "sound": "wind",
+          "action": "Angin berembus mengibarkan bendera kuning di depan pagar",
+          "timing": "middle",
           "intensity": "low"
         }
       ]
@@ -822,27 +708,27 @@ export const generatedLongStory = {
     {
       "id": "beat-30",
       "fileName": "beat-030.jpg",
-      "startFrame": 7644,
-      "durationInFrames": 292,
-      "narration": "Kelebihannya, mereka masih memiliki stamina fisik usia muda yang prima untuk begadang merawat bayi sambil tetap fleksibel beradaptasi dengan kondisi sempit.",
-      "heading": "Merintis dan Adaptasi Anak",
-      "mood": "heartwarming",
+      "startFrame": 7954,
+      "durationInFrames": 217,
+      "narration": "Bendera kuning berkibar pelan di depan pagar, dan suara lantunan ayat suci menggema di dalam ruangan.",
+      "heading": "Halaman Rumah Duka - Pagi Hari",
+      "mood": "sad",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "pan",
         "direction": -1,
-        "intensity": 0.03
+        "intensity": 0.035
       },
       "audioCues": [
         {
-          "sound": "laughter",
-          "action": "Quiet gentle baby giggle during comforting",
-          "timing": "middle",
-          "intensity": "low"
+          "sound": "footsteps-gravel",
+          "action": "Langkah kaki berjalan di atas kerikil di depan rumah duka",
+          "timing": "start",
+          "intensity": "medium"
         },
         {
-          "sound": "room-tone",
-          "action": "Gentle hum of stand fan oscillating in bedroom",
-          "timing": "start",
+          "sound": "wind",
+          "action": "Angin berembus mengibarkan bendera kuning di depan pagar",
+          "timing": "middle",
           "intensity": "low"
         }
       ]
@@ -850,11 +736,11 @@ export const generatedLongStory = {
     {
       "id": "beat-31",
       "fileName": "beat-031.jpg",
-      "startFrame": 7936,
-      "durationInFrames": 313,
-      "narration": "Sementara bagi pasangan yang menunggu usia matang, biaya rumah sakit terbaik dan perlengkapan bayi berkualitas tinggi bukan lagi beban yang mencemaskan rekening.",
-      "heading": "Kesiapan Fasilitas Pasangan Mapan",
-      "mood": "peaceful",
+      "startFrame": 8171,
+      "durationInFrames": 225,
+      "narration": "Kamu melihat istri almarhum duduk bersimpuh dengan mata sembab, mengelus kepala anaknya yang masih kecil.",
+      "heading": "Halaman Rumah Duka - Pagi Hari",
+      "mood": "sad",
       "cameraMotion": {
         "movement": "push-in",
         "direction": 1,
@@ -862,15 +748,15 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "notification",
-          "action": "Gentle tablet chime showing insurance confirmation",
-          "timing": "middle",
-          "intensity": "low"
+          "sound": "footsteps-gravel",
+          "action": "Langkah kaki berjalan di atas kerikil di depan rumah duka",
+          "timing": "start",
+          "intensity": "medium"
         },
         {
-          "sound": "paper-rustle",
-          "action": "Filing clean medical records binder",
-          "timing": "start",
+          "sound": "wind",
+          "action": "Angin berembus mengibarkan bendera kuning di depan pagar",
+          "timing": "middle",
           "intensity": "low"
         }
       ]
@@ -878,26 +764,20 @@ export const generatedLongStory = {
     {
       "id": "beat-32",
       "fileName": "beat-032.jpg",
-      "startFrame": 8249,
-      "durationInFrames": 218,
-      "narration": "Asuransi kesehatan dan dana tabungan pendidikan anak sudah terencana rapi di dalam pembukuan keluarga.",
-      "heading": "Kesiapan Fasilitas Pasangan Mapan",
-      "mood": "peaceful",
+      "startFrame": 8396,
+      "durationInFrames": 241,
+      "narration": "Di sudut ruangan, kamu mendengar kerabatnya berbisik pelan tentang kebaikan almarhum semasa hidupnya.",
+      "heading": "Ruang Tamu Rumah Duka - Duka Keluarga",
+      "mood": "touching",
       "cameraMotion": {
         "movement": "push-in",
         "direction": -1,
-        "intensity": 0.03
+        "intensity": 0.045
       },
       "audioCues": [
         {
-          "sound": "notification",
-          "action": "Gentle tablet chime showing insurance confirmation",
-          "timing": "middle",
-          "intensity": "low"
-        },
-        {
-          "sound": "paper-rustle",
-          "action": "Filing clean medical records binder",
+          "sound": "crowd",
+          "action": "Gumam pelan para pelayat yang duduk bersimpuh di ruang tamu",
           "timing": "start",
           "intensity": "low"
         }
@@ -906,39 +786,33 @@ export const generatedLongStory = {
     {
       "id": "beat-33",
       "fileName": "beat-033.jpg",
-      "startFrame": 8467,
-      "durationInFrames": 193,
-      "narration": "Namun tantangannya bergeser pada faktor kelelahan fisik dan beban psikologis karier.",
-      "heading": "Tantangan Fisik dan Mental Karier Mapan",
-      "mood": "tense",
+      "startFrame": 8637,
+      "durationInFrames": 273,
+      "narration": "Namun di saat yang sama, terselip kekhawatiran tentang bagaimana sang istri akan melanjutkan hidup dan menyelesaikan tanggungan yang ditinggalkan.",
+      "heading": "Ruang Tamu Rumah Duka - Duka Keluarga",
+      "mood": "touching",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "pull-out",
         "direction": 1,
-        "intensity": 0.045
+        "intensity": 0.035
       },
       "audioCues": [
         {
-          "sound": "phone-vibration",
-          "action": "Work phone buzzing continuously on bedside nightstand",
+          "sound": "crowd",
+          "action": "Gumam pelan para pelayat yang duduk bersimpuh di ruang tamu",
           "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "breathing",
-          "action": "Tired sigh while massaging temples",
-          "timing": "middle",
-          "intensity": "medium"
+          "intensity": "low"
         }
       ]
     },
     {
       "id": "beat-34",
       "fileName": "beat-034.jpg",
-      "startFrame": 8660,
-      "durationInFrames": 354,
-      "narration": "Mengasuh balita di usia pertengahan tiga puluhan, di tengah tanggung jawab pekerjaan manajerial yang sedang menuntut performa puncak, menciptakan tingkat stres fisik dan mental yang tidak kalah berat.",
-      "heading": "Tantangan Fisik dan Mental Karier Mapan",
-      "mood": "tense",
+      "startFrame": 8910,
+      "durationInFrames": 172,
+      "narration": "Pemandangan itu seperti tamparan keras yang membuka matamu lebar-lebar.",
+      "heading": "Ruang Tamu Rumah Duka - Duka Keluarga",
+      "mood": "touching",
       "cameraMotion": {
         "movement": "push-in",
         "direction": -1,
@@ -946,42 +820,30 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "phone-vibration",
-          "action": "Work phone buzzing continuously on bedside nightstand",
+          "sound": "crowd",
+          "action": "Gumam pelan para pelayat yang duduk bersimpuh di ruang tamu",
           "timing": "start",
-          "intensity": "medium"
-        },
-        {
-          "sound": "breathing",
-          "action": "Tired sigh while massaging temples",
-          "timing": "middle",
-          "intensity": "medium"
+          "intensity": "low"
         }
       ]
     },
     {
       "id": "beat-35",
       "fileName": "beat-035.jpg",
-      "startFrame": 9014,
-      "durationInFrames": 175,
-      "narration": "Bagaimana dengan fleksibilitas karier dan peluang masa depan dalam jangka panjang?",
-      "heading": "Kriteria 4 - Fleksibilitas Karier dan Ikatan",
-      "mood": "inspirational",
+      "startFrame": 9082,
+      "durationInFrames": 280,
+      "narration": "Kamu membayangkan jika posisi itu dibalik: bagaimana jika kamu yang meninggal dunia, dan rezeki anak istrimu ditahan oleh orang lain hanya karena tidak ada saksi mata?",
+      "heading": "Sudut Ruang Tamu - Keputusan Bulat",
+      "mood": "emotional",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "push-in",
         "direction": 1,
-        "intensity": 0.03
+        "intensity": 0.045
       },
       "audioCues": [
         {
-          "sound": "vehicle",
-          "action": "Pickup truck engine revving softly while moving boxes",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "laughter",
-          "action": "Couple laughing warmly together while taping carton box",
+          "sound": "heartbeat",
+          "action": "Detak jantung tenang mengiringi keputusan ketetapan hati",
           "timing": "middle",
           "intensity": "low"
         }
@@ -990,26 +852,20 @@ export const generatedLongStory = {
     {
       "id": "beat-36",
       "fileName": "beat-036.jpg",
-      "startFrame": 9189,
-      "durationInFrames": 328,
-      "narration": "Pasangan yang merintis memiliki keleluasaan waktu untuk mengambil risiko karier bersama, seperti berpindah kota atau membangun usaha rintisan dari nol selagi tanggungan belum terlalu rumit.",
-      "heading": "Kriteria 4 - Fleksibilitas Karier dan Ikatan",
-      "mood": "inspirational",
+      "startFrame": 9362,
+      "durationInFrames": 320,
+      "narration": "Rasa empati yang mendalam meluluhkan segala keraguan dan bisikan keegoisan yang sempat mampir di kepalamu semalam. Kamu tahu apa yang harus kamu lakukan.",
+      "heading": "Sudut Ruang Tamu - Keputusan Bulat",
+      "mood": "emotional",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "push-in",
         "direction": -1,
-        "intensity": 0.035
+        "intensity": 0.03
       },
       "audioCues": [
         {
-          "sound": "vehicle",
-          "action": "Pickup truck engine revving softly while moving boxes",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "laughter",
-          "action": "Couple laughing warmly together while taping carton box",
+          "sound": "heartbeat",
+          "action": "Detak jantung tenang mengiringi keputusan ketetapan hati",
           "timing": "middle",
           "intensity": "low"
         }
@@ -1018,291 +874,11 @@ export const generatedLongStory = {
     {
       "id": "beat-37",
       "fileName": "beat-037.jpg",
-      "startFrame": 9517,
-      "durationInFrames": 291,
-      "narration": "Jika mereka berhasil melewati lima tahun pertama yang penuh ujian, ikatan kemitraan mereka biasanya terbangun sangat solid karena pernah merasakan makan sepiring berdua.",
-      "heading": "Dua Sisi Mata Uang Merintis",
-      "mood": "emotional",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": 1,
-        "intensity": 0.045
-      },
-      "audioCues": [
-        {
-          "sound": "cloth-rustle",
-          "action": "Holding hands across dining table firmly",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "wind",
-          "action": "Subtle evening breeze stirring thin curtains",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-38",
-      "fileName": "beat-038.jpg",
-      "startFrame": 9808,
-      "durationInFrames": 309,
-      "narration": "Namun risiko terburuknya, jika salah satu pihak menyerah sebelum fondasi keuangan stabil, keletihan ekonomi yang menahun bisa meretakkan komitmen pernikahan.",
-      "heading": "Dua Sisi Mata Uang Merintis",
-      "mood": "emotional",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.045
-      },
-      "audioCues": [
-        {
-          "sound": "cloth-rustle",
-          "action": "Holding hands across dining table firmly",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "wind",
-          "action": "Subtle evening breeze stirring thin curtains",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-39",
-      "fileName": "beat-039.jpg",
-      "startFrame": 10117,
-      "durationInFrames": 254,
-      "narration": "Di sisi lain, pasangan yang menunggu usia tiga puluhan menikmati kepastian karier dan jejaring profesional yang sudah mapan.",
-      "heading": "Beban dan Waktu Pasangan Mapan",
-      "mood": "serious",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "paper-rustle",
-          "action": "Turning pages of a wall calendar",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "clock",
-          "action": "Echoing pendulum clock tick",
-          "timing": "middle",
-          "intensity": "medium"
-        }
-      ]
-    },
-    {
-      "id": "beat-40",
-      "fileName": "beat-040.jpg",
-      "startFrame": 10371,
-      "durationInFrames": 342,
-      "narration": "Mereka jarang menghadapi krisis bertahan hidup dasar, tetapi mereka membawa beban cicilan aset bernilai besar dan waktu persiapan pensiun yang semakin menyempit menjelang usia tua.",
-      "heading": "Beban dan Waktu Pasangan Mapan",
-      "mood": "serious",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "paper-rustle",
-          "action": "Turning pages of a wall calendar",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "clock",
-          "action": "Echoing pendulum clock tick",
-          "timing": "middle",
-          "intensity": "medium"
-        }
-      ]
-    },
-    {
-      "id": "beat-41",
-      "fileName": "beat-041.jpg",
-      "startFrame": 10713,
-      "durationInFrames": 249,
-      "narration": "Selain itu, ada risiko biologis dan tekanan usia yang membuat proses perencanaan keluarga terasa berkejaran dengan kalender.",
-      "heading": "Beban dan Waktu Pasangan Mapan",
-      "mood": "serious",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "paper-rustle",
-          "action": "Turning pages of a wall calendar",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "clock",
-          "action": "Echoing pendulum clock tick",
-          "timing": "middle",
-          "intensity": "medium"
-        }
-      ]
-    },
-    {
-      "id": "beat-42",
-      "fileName": "beat-042.jpg",
-      "startFrame": 10962,
-      "durationInFrames": 176,
-      "narration": "Dari seluruh perbandingan ini, jelas tidak ada pemenang mutlak di antara keduanya.",
-      "heading": "Kapan Memilih Merintis atau Mapan",
-      "mood": "reflective",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "room-tone",
-          "action": "Warm reflective ambient tone filling the room",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "birds",
-          "action": "Distant peaceful morning birds chirping outside",
-          "timing": "end",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-43",
-      "fileName": "beat-043.jpg",
-      "startFrame": 11138,
-      "durationInFrames": 503,
-      "narration": "Pilihan menikah sederhana sambil merintis sangat masuk akal jika kamu dan pasanganmu memiliki tujuan hidup yang serasi, daya tahan mental tinggi, serta kesiapan melepas gengsi sosial demi membangun fondasi bersama.",
-      "heading": "Kapan Memilih Merintis atau Mapan",
-      "mood": "reflective",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "room-tone",
-          "action": "Warm reflective ambient tone filling the room",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "birds",
-          "action": "Distant peaceful morning birds chirping outside",
-          "timing": "end",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-44",
-      "fileName": "beat-044.jpg",
-      "startFrame": 11641,
-      "durationInFrames": 560,
-      "narration": "Sebaliknya, pilihan menunggu hingga mapan jauh lebih tepat jika kamu masih memikul tanggung jawab sebagai generasi roti lapis untuk keluarga asal, membutuhkan kestabilan emosional pribadi, atau ingin memastikan anak lahir di lingkungan finansial yang sepenuhnya aman.",
-      "heading": "Kapan Memilih Merintis atau Mapan",
-      "mood": "reflective",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "room-tone",
-          "action": "Warm reflective ambient tone filling the room",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "birds",
-          "action": "Distant peaceful morning birds chirping outside",
-          "timing": "end",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-45",
-      "fileName": "beat-045.jpg",
-      "startFrame": 12201,
-      "durationInFrames": 256,
-      "narration": "Menikah bukanlah perlombaan cepat-cepatan siapa yang lebih dulu naik pelaminan, bukan pula adu gengsi siapa yang memiliki pesta paling megah.",
-      "heading": "Kesimpulan dan Diskusi Penonton",
-      "mood": "warm",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "door-open",
-          "action": "Warm wooden house door opening to a bright sunlit morning garden",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "cloth-rustle",
-          "action": "Character turning toward viewer with friendly open gesture",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-46",
-      "fileName": "beat-046.jpg",
-      "startFrame": 12457,
-      "durationInFrames": 534,
-      "narration": "Kesiapan sejati sebuah pernikahan tidak ditentukan semata-mata oleh usia atau besarnya saldo rekening di hari akad, melainkan oleh kesamaan visi realistis, keterbukaan komunikasi finansial, dan kedewasaan mengelola risiko bersama.",
-      "heading": "Kesimpulan dan Diskusi Penonton",
-      "mood": "warm",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.045
-      },
-      "audioCues": [
-        {
-          "sound": "door-open",
-          "action": "Warm wooden house door opening to a bright sunlit morning garden",
-          "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "cloth-rustle",
-          "action": "Character turning toward viewer with friendly open gesture",
-          "timing": "middle",
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-47",
-      "fileName": "beat-047.jpg",
-      "startFrame": 12991,
-      "durationInFrames": 344,
-      "narration": "Kestabilan angka tabungan bisa dikejar bersama atau ditabung sendiri, tapi kemampuan bertoleransi menghadapi badai hidup adalah modal yang harus disiapkan sebelum pintu rumah tangga dibuka.",
-      "heading": "Kesimpulan dan Diskusi Penonton",
-      "mood": "warm",
+      "startFrame": 9682,
+      "durationInFrames": 213,
+      "narration": "Setelah acara takziyah mulai lengang, kamu mendekati istri almarhum dengan perlahan.",
+      "heading": "Ruang Tamu Rumah Duka - Penyerahan Amanah",
+      "mood": "respectful",
       "cameraMotion": {
         "movement": "pull-out",
         "direction": 1,
@@ -1310,15 +886,247 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "door-open",
-          "action": "Warm wooden house door opening to a bright sunlit morning garden",
+          "sound": "footsteps",
+          "action": "Langkah kaki mendekati meja tamu",
           "timing": "start",
           "intensity": "low"
         },
         {
-          "sound": "cloth-rustle",
-          "action": "Character turning toward viewer with friendly open gesture",
-          "timing": "middle",
+          "sound": "paper-rustle",
+          "action": "Meletakkan amplop cokelat di atas meja kayu",
+          "timing": "end",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-38",
+      "fileName": "beat-038.jpg",
+      "startFrame": 9895,
+      "durationInFrames": 232,
+      "narration": "Dengan napas teratur dan tangan yang sedikit gemetar, kamu merogoh tas kerjamu dan mengeluarkan amplop cokelat tersebut.",
+      "heading": "Ruang Tamu Rumah Duka - Penyerahan Amanah",
+      "mood": "respectful",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.045
+      },
+      "audioCues": [
+        {
+          "sound": "footsteps",
+          "action": "Langkah kaki mendekati meja tamu",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "paper-rustle",
+          "action": "Meletakkan amplop cokelat di atas meja kayu",
+          "timing": "end",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-39",
+      "fileName": "beat-039.jpg",
+      "startFrame": 10127,
+      "durationInFrames": 232,
+      "narration": "Suasana di ruang tamu yang tenang mendadak terasa begitu khidmat saat kamu meletakkannya dengan penuh rasa hormat di atas meja.",
+      "heading": "Ruang Tamu Rumah Duka - Penyerahan Amanah",
+      "mood": "respectful",
+      "cameraMotion": {
+        "movement": "pull-out",
+        "direction": 1,
+        "intensity": 0.035
+      },
+      "audioCues": [
+        {
+          "sound": "footsteps",
+          "action": "Langkah kaki mendekati meja tamu",
+          "timing": "start",
+          "intensity": "low"
+        },
+        {
+          "sound": "paper-rustle",
+          "action": "Meletakkan amplop cokelat di atas meja kayu",
+          "timing": "end",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-40",
+      "fileName": "beat-040.jpg",
+      "startFrame": 10359,
+      "durationInFrames": 176,
+      "narration": "\"Mbak, ini ada amanah dari Mas Budi,\" ucapmu dengan suara lembut namun tegas.",
+      "heading": "Ruang Tamu Rumah Duka - Penjelasan Jujur",
+      "mood": "heartwarming",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": -1,
+        "intensity": 0.035
+      },
+      "audioCues": [
+        {
+          "sound": "room-tone",
+          "action": "Keheningan khidmat di dalam ruangan",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-41",
+      "fileName": "beat-041.jpg",
+      "startFrame": 10535,
+      "durationInFrames": 292,
+      "narration": "Kamu menceritakan sejujurnya kapan uang itu dititipkan, berapa jumlahnya, dan apa pesan terakhir almarhum tanpa menambah atau mengurangi satu kata pun.",
+      "heading": "Ruang Tamu Rumah Duka - Penjelasan Jujur",
+      "mood": "heartwarming",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": 1,
+        "intensity": 0.045
+      },
+      "audioCues": [
+        {
+          "sound": "room-tone",
+          "action": "Keheningan khidmat di dalam ruangan",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-42",
+      "fileName": "beat-042.jpg",
+      "startFrame": 10827,
+      "durationInFrames": 184,
+      "narration": "Kamu bersaksi demi Allah bahwa uang tersebut utuh tanpa tersentuh sedikit pun.",
+      "heading": "Ruang Tamu Rumah Duka - Penjelasan Jujur",
+      "mood": "heartwarming",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": -1,
+        "intensity": 0.035
+      },
+      "audioCues": [
+        {
+          "sound": "room-tone",
+          "action": "Keheningan khidmat di dalam ruangan",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-43",
+      "fileName": "beat-043.jpg",
+      "startFrame": 11011,
+      "durationInFrames": 385,
+      "narration": "Istri almarhum terdiam terpaku, memandangi amplop di atas meja dengan derai air mata yang tak terbendung. Dia memegang dadanya dan bersujud syukur di depanmu.",
+      "heading": "Ruang Tamu Rumah Duka - Air Mata Syukur",
+      "mood": "emotional",
+      "cameraMotion": {
+        "movement": "static",
+        "direction": 1,
+        "intensity": 0.008
+      },
+      "audioCues": [
+        {
+          "sound": "crying",
+          "action": "Tangisan haru dan bisikan doa bersyukur dari istri almarhum",
+          "timing": "start",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-44",
+      "fileName": "beat-044.jpg",
+      "startFrame": 11396,
+      "durationInFrames": 323,
+      "narration": "Dengan suara terbata-bata, dia bercerita bahwa beberapa hari sebelum wafat, suaminya memang sempat berencana menyimpan dana darurat untuk biaya sekolah anak mereka.",
+      "heading": "Ruang Tamu Rumah Duka - Air Mata Syukur",
+      "mood": "emotional",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.045
+      },
+      "audioCues": [
+        {
+          "sound": "crying",
+          "action": "Tangisan haru dan bisikan doa bersyukur dari istri almarhum",
+          "timing": "start",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-45",
+      "fileName": "beat-045.jpg",
+      "startFrame": 11719,
+      "durationInFrames": 84,
+      "narration": "\"Terima kasih banyak... Kami sama sekali tidak tahu tentang uang ini,\" bisiknya penuh rasa haru.",
+      "heading": "Ruang Tamu Rumah Duka - Doa Kebaikan",
+      "mood": "inspiring",
+      "cameraMotion": {
+        "movement": "static",
+        "direction": 1,
+        "intensity": 0.008
+      },
+      "audioCues": [
+        {
+          "sound": "room-tone",
+          "action": "Suasana hangat dan penuh haru mengalir di dalam ruangan",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-46",
+      "fileName": "beat-046.jpg",
+      "startFrame": 11803,
+      "durationInFrames": 253,
+      "narration": "Tidak ada kecurigaan, tidak ada tuduhan, yang ada hanyalah doa kebaikan yang tulus mengalir dari bibirnya untukmu.",
+      "heading": "Ruang Tamu Rumah Duka - Doa Kebaikan",
+      "mood": "inspiring",
+      "cameraMotion": {
+        "movement": "static",
+        "direction": -1,
+        "intensity": 0.008
+      },
+      "audioCues": [
+        {
+          "sound": "room-tone",
+          "action": "Suasana hangat dan penuh haru mengalir di dalam ruangan",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-47",
+      "fileName": "beat-047.jpg",
+      "startFrame": 12056,
+      "durationInFrames": 266,
+      "narration": "Rasa lega yang luar biasa mendadak memenuhi seluruh relung dadamu, mengalahkan semua ketakutan yang kamu bayangkan sebelumnya.",
+      "heading": "Ruang Tamu Rumah Duka - Doa Kebaikan",
+      "mood": "inspiring",
+      "cameraMotion": {
+        "movement": "static",
+        "direction": 1,
+        "intensity": 0.008
+      },
+      "audioCues": [
+        {
+          "sound": "room-tone",
+          "action": "Suasana hangat dan penuh haru mengalir di dalam ruangan",
+          "timing": "start",
           "intensity": "low"
         }
       ]
@@ -1326,11 +1134,155 @@ export const generatedLongStory = {
     {
       "id": "beat-48",
       "fileName": "beat-048.jpg",
-      "startFrame": 13335,
-      "durationInFrames": 285,
-      "narration": "Kalau kamu berada di persimpangan ini, apakah kamu lebih memilih berjuang merintis bersama sejak awal, atau memantapkan finansial sendiri dulu baru melangkah?",
-      "heading": "Kesimpulan dan Diskusi Penonton",
-      "mood": "warm",
+      "startFrame": 12322,
+      "durationInFrames": 358,
+      "narration": "Saat melangkah keluar dari rumah duka menuju kendaraanmu, angin sore berembus sejuk menatap wajahmu. Beban berat yang tadinya mengimpit dadamu seketika sirna.",
+      "heading": "Luar Rumah Duka - Angin Sore",
+      "mood": "peaceful",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.045
+      },
+      "audioCues": [
+        {
+          "sound": "footsteps-gravel",
+          "action": "Langkah kaki ringan melangkah di halaman luar",
+          "timing": "start",
+          "intensity": "medium"
+        },
+        {
+          "sound": "wind",
+          "action": "Angin sore berembus sejuk menerpa pepohonan",
+          "timing": "middle",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-49",
+      "fileName": "beat-049.jpg",
+      "startFrame": 12680,
+      "durationInFrames": 405,
+      "narration": "Kamu menyadari satu hal penting: kejujuran mungkin tidak selalu membuat kita kaya secara materi dalam semalam, tetapi kejujuran memberikan kedamaian jiwa yang tidak bisa dibeli dengan uang berapa pun.",
+      "heading": "Luar Rumah Duka - Angin Sore",
+      "mood": "peaceful",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": 1,
+        "intensity": 0.055
+      },
+      "audioCues": [
+        {
+          "sound": "footsteps-gravel",
+          "action": "Langkah kaki ringan melangkah di halaman luar",
+          "timing": "start",
+          "intensity": "medium"
+        },
+        {
+          "sound": "wind",
+          "action": "Angin sore berembus sejuk menerpa pepohonan",
+          "timing": "middle",
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-50",
+      "fileName": "beat-050.jpg",
+      "startFrame": 13085,
+      "durationInFrames": 208,
+      "narration": "Kisah ini menjadi pengingat berharga bagi kita semua tentang hakikat harta dan ujian amanah.",
+      "heading": "Taman Kota - Pemandangan Sore",
+      "mood": "inspirational",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": -1,
+        "intensity": 0.035
+      },
+      "audioCues": [
+        {
+          "sound": "birds",
+          "action": "Kicau burung berkicau tenang di pepohonan taman",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-51",
+      "fileName": "beat-051.jpg",
+      "startFrame": 13293,
+      "durationInFrames": 426,
+      "narration": "Dalam kehidupan sehari-hari, sering kali ujian kejujuran tidak datang saat ada kamera pengawas atau saksi mata, melainkan saat kita sendirian dalam kegelapan dan hanya Allah yang menjadi saksi atas pilihan yang kita ambil.",
+      "heading": "Taman Kota - Pemandangan Sore",
+      "mood": "inspirational",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": 1,
+        "intensity": 0.045
+      },
+      "audioCues": [
+        {
+          "sound": "birds",
+          "action": "Kicau burung berkicau tenang di pepohonan taman",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-52",
+      "fileName": "beat-052.jpg",
+      "startFrame": 13719,
+      "durationInFrames": 186,
+      "narration": "Mengembalikan amanah tanpa bukti adalah bukti nyata kualitas iman seseorang.",
+      "heading": "Taman Kota - Nilai Kejujuran",
+      "mood": "uplifting",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.055
+      },
+      "audioCues": [
+        {
+          "sound": "wind-whistle",
+          "action": "Siulan angin sejuk berembus lembut di antara ranting pohon",
+          "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-53",
+      "fileName": "beat-053.jpg",
+      "startFrame": 13905,
+      "durationInFrames": 584,
+      "narration": "Ketika kamu memilih takut kepada Allah daripada tergiur oleh keuntungan sesaat, Allah akan mengganti setiap kejujuranmu dengan keberkahan rezeki yang tak disangka-sangka, ketenangan pikiran, dan pertolongan di saat kamu paling membutuhkannya.",
+      "heading": "Taman Kota - Nilai Kejujuran",
+      "mood": "uplifting",
+      "cameraMotion": {
+        "movement": "pull-out",
+        "direction": 1,
+        "intensity": 0.035
+      },
+      "audioCues": [
+        {
+          "sound": "wind-whistle",
+          "action": "Siulan angin sejuk berembus lembut di antara ranting pohon",
+          "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-54",
+      "fileName": "beat-054.jpg",
+      "startFrame": 14489,
+      "durationInFrames": 160,
+      "narration": "Jangan pernah tergiur oleh harta yang bukan hakmu, sekecil apa pun itu.",
+      "heading": "Ruang Kerja - Kilauan Cahaya",
+      "mood": "reflective",
       "cameraMotion": {
         "movement": "push-in",
         "direction": -1,
@@ -1338,27 +1290,21 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "door-open",
-          "action": "Warm wooden house door opening to a bright sunlit morning garden",
+          "sound": "room-tone",
+          "action": "Keheningan ruang kerja yang hangat dan terang",
           "timing": "start",
-          "intensity": "low"
-        },
-        {
-          "sound": "cloth-rustle",
-          "action": "Character turning toward viewer with friendly open gesture",
-          "timing": "middle",
           "intensity": "low"
         }
       ]
     },
     {
-      "id": "beat-49",
-      "fileName": "beat-049.jpg",
-      "startFrame": 13620,
-      "durationInFrames": 99,
-      "narration": "Tulis alasanmu di komentar.",
-      "heading": "Kesimpulan dan Diskusi Penonton",
-      "mood": "warm",
+      "id": "beat-55",
+      "fileName": "beat-055.jpg",
+      "startFrame": 14649,
+      "durationInFrames": 253,
+      "narration": "Sebab rezeki yang halal walau sedikit akan membawa kedamaian, sedangkan harta haram sebanyak apa pun hanya akan menjadi beban berat di dunia dan akhirat.",
+      "heading": "Ruang Kerja - Kilauan Cahaya",
+      "mood": "reflective",
       "cameraMotion": {
         "movement": "pan",
         "direction": 1,
@@ -1366,15 +1312,119 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "door-open",
-          "action": "Warm wooden house door opening to a bright sunlit morning garden",
+          "sound": "room-tone",
+          "action": "Keheningan ruang kerja yang hangat dan terang",
           "timing": "start",
           "intensity": "low"
-        },
+        }
+      ]
+    },
+    {
+      "id": "beat-56",
+      "fileName": "beat-056.jpg",
+      "startFrame": 14902,
+      "durationInFrames": 180,
+      "narration": "Jagalah amanah orang lain sebagaimana kamu ingin amanahmu dijaga oleh orang lain.",
+      "heading": "Ruang Kerja - Kilauan Cahaya",
+      "mood": "reflective",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.03
+      },
+      "audioCues": [
         {
-          "sound": "cloth-rustle",
-          "action": "Character turning toward viewer with friendly open gesture",
+          "sound": "room-tone",
+          "action": "Keheningan ruang kerja yang hangat dan terang",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-57",
+      "fileName": "beat-057.jpg",
+      "startFrame": 15082,
+      "durationInFrames": 251,
+      "narration": "Semoga kita selalu diberi kekuatan batin untuk menjaga setiap titipan dan menjauhi godaan harta yang bukan milik kita.",
+      "heading": "Pemandangan Alam - Sunset horizon",
+      "mood": "majestic",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": 1,
+        "intensity": 0.03
+      },
+      "audioCues": [
+        {
+          "sound": "birds",
+          "action": "Suara burung terbang melintas langit sore",
           "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-58",
+      "fileName": "beat-058.jpg",
+      "startFrame": 15333,
+      "durationInFrames": 366,
+      "narration": "Kepercayaan adalah perhiasan jiwa yang sangat berharga; sekali kita merusaknya karena ketakutan atau keserakahan, sulit untuk mengembalikannya utuh seperti semula di hadapan Sang Pencipta.",
+      "heading": "Pemandangan Alam - Sunset horizon",
+      "mood": "majestic",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.03
+      },
+      "audioCues": [
+        {
+          "sound": "birds",
+          "action": "Suara burung terbang melintas langit sore",
+          "timing": "middle",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-59",
+      "fileName": "beat-059.jpg",
+      "startFrame": 15699,
+      "durationInFrames": 268,
+      "narration": "Jika kamu berada di posisi seperti ini, memegang uang titipan almarhum tanpa bukti sama sekali, apa yang akan kamu lakukan pertama kali?",
+      "heading": "Taman Kota - Penutup dan Diskusi",
+      "mood": "warm",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": 1,
+        "intensity": 0.055
+      },
+      "audioCues": [
+        {
+          "sound": "wind",
+          "action": "Angin sore lembut berembus saat karakter menatap ke arah kamera dengan hangat",
+          "timing": "start",
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-60",
+      "fileName": "beat-060.jpg",
+      "startFrame": 15967,
+      "durationInFrames": 135,
+      "narration": "Tulis jawaban dan pengalamanmu di kolom komentar di bawah.",
+      "heading": "Taman Kota - Penutup dan Diskusi",
+      "mood": "warm",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.055
+      },
+      "audioCues": [
+        {
+          "sound": "wind",
+          "action": "Angin sore lembut berembus saat karakter menatap ke arah kamera dengan hangat",
+          "timing": "start",
           "intensity": "low"
         }
       ]
@@ -1383,265 +1433,400 @@ export const generatedLongStory = {
   "captions": [
     {
       "start": 0,
-      "end": 9.36,
-      "text": "Mana yang lebih berisiko mengarungi rumah tangga dari nol saat keuangan belum stabil, atau menunda pernikahan demi mengejar angka tabungan ideal hingga mengorbankan waktu?"
+      "end": 9.352,
+      "text": "Bayangkan kamu sedang duduk sendirian di kamar, memegang sebuah amplop cokelat tebal berisi uang puluhan juta rupiah."
     },
     {
-      "start": 9.81,
-      "end": 17.33,
-      "text": "Di satu sisi, kamu melihat teman-temanmu berani mengikat janji di usia pertengahan dua puluhan dengan modal sederhana."
+      "start": 9.352,
+      "end": 11.19,
+      "text": "Uang itu bukan milikmu."
     },
     {
-      "start": 17.78,
-      "end": 28.18,
-      "text": "Di sisi lain, kamu menyaksikan mereka yang memilih bertahan melajang hingga usia tiga puluhan demi memastikan karier dan tabungan pribadi benar benar kokoh sebelum memikul tanggung jawab baru."
+      "start": 11.64,
+      "end": 20.92,
+      "text": "Kemarin sore, rekan kerjamu menyerahkannya kepadamu secara langsung tanpa ada kuitansi, saksi, atau pesan tertulis sedikit pun."
     },
     {
-      "start": 28.63,
-      "end": 31.92,
-      "text": "Kedua jalan ini sering kali saling menghakimi."
+      "start": 21.37,
+      "end": 26.153,
+      "text": "Dan tadi pagi, kabar duka itu datang rekan kerjamu meninggal dunia secara mendadak."
     },
     {
-      "start": 31.92,
-      "end": 39.5,
-      "text": "Yang satu dituduh terburu-buru dan nekat, sementara yang lain dicap terlalu pemilih dan takut berkomitmen."
+      "start": 26.153,
+      "end": 28.17,
+      "text": "Sekarang, uang itu ada di tanganmu."
     },
     {
-      "start": 39.95,
-      "end": 45.87,
-      "text": "Padahal, setiap keputusan membawa harga dan konsekuensi finansial yang sangat nyata."
+      "start": 28.62,
+      "end": 34.396,
+      "text": "Tidak ada satu orang pun di dunia ini yang tahu bahwa uang tersebut ada padamu."
     },
     {
-      "start": 46.32,
-      "end": 53.84,
-      "text": "Mari kita bayangkan dua skenario hidup yang sering kamu temui di sekitar kita dengan asumsi biaya hidup rata rata perkotaan."
+      "start": 34.396,
+      "end": 40.61,
+      "text": "Istrinya tidak tahu, atasan di kantor tidak tahu, dan tidak ada catatan di ponselnya."
     },
     {
-      "start": 54.29,
-      "end": 65.81,
-      "text": "Pilihan pertama adalah menikah sederhana di usia dua puluh lima tahun dengan penghasilan bersama pas-pasan, memilih akad di KUA atau syukuran bersahaja tanpa pesta mewah."
+      "start": 41.06,
+      "end": 48.98,
+      "text": "Pilihan sepenuhnya ada di tanganmu menyimpannya untuk kebutuhanmu sendiri tanpa ada yang menagih, atau mengembalikannya kepada keluarganya."
     },
     {
-      "start": 66.26,
-      "end": 77.46,
-      "text": "Pilihan kedua adalah fokus berkarier hingga usia tiga puluh dua tahun, mengumpulkan portofolio tabungan yang matang, baru kemudian merencanakan pernikahan dengan kesiapan penuh."
+      "start": 49.43,
+      "end": 54.735,
+      "text": "Kejadiannya bermula beberapa hari yang lalu saat jam istirahat kantor."
     },
     {
-      "start": 77.91,
-      "end": 82.47,
-      "text": "Dari titik awal pesta, perbedaannya langsung terasa di dompetmu."
+      "start": 54.735,
+      "end": 61.1,
+      "text": "Rekan kerjamu, sebut saja Mas Budi, mengajakmu berbicara di sudut ruangan yang sepi."
     },
     {
-      "start": 82.92,
-      "end": 91.16,
-      "text": "Pasangan yang memilih merintis biasanya hanya menghabiskan biaya legalitas dan syukuran kecil sekitar lima belas hingga dua puluh lima juta rupiah."
+      "start": 61.55,
+      "end": 67.31,
+      "text": "Wajahnya terlihat cemas namun lega saat menyodorkan amplop tersebut."
     },
     {
-      "start": 91.61,
-      "end": 101.13,
-      "text": "Mereka pulang dari hari pernikahan tanpa sisa utang resepsi, meski sisa saldo di tabungan darurat mereka mungkin hanya cukup untuk bertahan tiga bulan ke depan."
+      "start": 67.76,
+      "end": 75.44,
+      "text": "Dia bilang, uang itu adalah tabungan pribadi yang ingin dia titipkan sejenak karena dia harus keluar kota selama beberapa hari."
     },
     {
-      "start": 101.58,
-      "end": 110.54,
-      "text": "Sebaliknya, saat kamu menunggu hingga usia tiga puluhan, standar pesta dan ekspektasi lingkungan sosial sering kali ikut melambung."
+      "start": 75.89,
+      "end": 81.899,
+      "text": "\"Tolong simpan dulu ya, besok Senin aku ambil lagi,\" katanya singkat sambil tersenyum tenang."
     },
     {
-      "start": 110.99,
-      "end": 118.51,
-      "text": "Anggaran pernikahan bisa dengan mudah menyentuh angka seratus hingga seratus lima puluh juta rupiah."
+      "start": 81.899,
+      "end": 86.68,
+      "text": "Kamu mengangguk tanpa curiga dan memasukkan amplop itu ke dalam tas kerja."
     },
     {
-      "start": 118.96,
-      "end": 128.56,
-      "text": "Walaupun tabunganmu cukup tanpa harus berutang, pengeluaran besar itu tetap saja memotong modal investasi atau uang muka rumah yang sudah kamu kumpulkan bertahun-tahun."
+      "start": 87.13,
+      "end": 90.97,
+      "text": "Kertasnya agak lusuh, diikat karet gelang rapi."
     },
     {
-      "start": 129.01,
-      "end": 134.69,
-      "text": "Masalah sesungguhnya baru dimulai pada tahun pertama setelah cincin melingkar di jari."
+      "start": 91.42,
+      "end": 99.18,
+      "text": "Kamu tidak pernah membayangkan bahwa percakapan sederhana di koridor kantor itu akan menjadi interaksi terakhirmu bersamanya di dunia ini."
     },
     {
-      "start": 135.14,
-      "end": 141.86,
-      "text": "Pasangan yang merintis dari bawah terbiasa tinggal di rumah kontrakan sederhana petakan atau kamar kos bertingkat."
+      "start": 99.63,
+      "end": 103.133,
+      "text": "Hari Minggu malam, ponselmu berdering nyaring di atas meja."
     },
     {
-      "start": 142.31,
-      "end": 151.27,
-      "text": "Karena keterbatasan anggaran bulanan, setiap pengeluaran untuk beras, token listrik, dan bensin motor harus dicatat secara transparan di atas meja makan."
+      "start": 103.133,
+      "end": 107.23,
+      "text": "Sebuah pesan singkat di grup kantor mengubah segalanya dalam sekejap."
     },
     {
-      "start": 151.72,
-      "end": 157.86,
-      "text": "Keadaan yang serba pas-pasan ini memaksa mereka belajar menurunkan ego sejak awal."
+      "start": 107.68,
+      "end": 113.04,
+      "text": "Mas Budi mengalami kecelakaan hebat saat perjalanan pulang dan tidak tertolong."
     },
     {
-      "start": 157.86,
-      "end": 163.55,
-      "text": "Mereka harus segera terbiasa berdialog tentang uang receh tanpa rasa gengsi."
+      "start": 113.49,
+      "end": 121.57,
+      "text": "Kamu tertegun di tepi tempat tidur, memandangi layar ponsel dengan tangan gemetaran dan dada yang berhembus kencang."
     },
     {
-      "start": 164,
-      "end": 169.52,
-      "text": "Namun kelemahan skenario merintis adalah kerentanan terhadap guncangan mendadak."
+      "start": 122.02,
+      "end": 127.455,
+      "text": "Pikiranmu langsung tertuju pada amplop cokelat yang tersimpan rapi di dalam laci mejamu."
     },
     {
-      "start": 169.97,
-      "end": 178.37,
-      "text": "Jika motor mogok, salah satu jatuh sakit, atau terjadi pemutusan kerja, kepanikan mudah sekali memicu pertengkaran rumah tangga."
+      "start": 127.455,
+      "end": 130.42,
+      "text": "Keheningan malam mendadak terasa begitu menekan."
     },
     {
-      "start": 178.82,
-      "end": 186.02,
-      "text": "Sebaliknya, bayangkan kamu yang menikah di usia tiga puluhan dengan gaji bulanan yang sudah mapan."
+      "start": 130.87,
+      "end": 137.99,
+      "text": "Uang puluhan juta rupiah itu kini menjadi misteri yang hanya diketahui olehmu dan sosok yang baru saja berpulang."
     },
     {
-      "start": 186.47,
-      "end": 193.51,
-      "text": "Kamu dan pasanganmu mampu menyewa apartemen nyaman atau langsung mencicil rumah di kluster yang tenang."
+      "start": 138.44,
+      "end": 143.96,
+      "text": "Rasa tidak percaya berbaur dengan kepanikan yang perlahan mulai menjalar ke dada."
     },
     {
-      "start": 193.96,
-      "end": 201.24,
-      "text": "Uang belanja bulanan tidak lagi menjadi sumber perdebatan harian karena masing masing memiliki dana darurat yang mencukupi."
+      "start": 144.41,
+      "end": 151.585,
+      "text": "Saat kamu membuka laci dan menyentuh amplop itu, bisikan bisikan halus mulai bermunculan di benakmu."
     },
     {
-      "start": 201.69,
-      "end": 209.61,
-      "text": "Namun tantangan pasangan mapan justru terletak pada kebiasaan gaya hidup yang sudah mengkristal selama bertahun-tahun hidup sendiri."
+      "start": 151.585,
+      "end": 156.32,
+      "text": "Kamu teringat pada beban finansialmu sendiri yang sedang menumpuk."
     },
     {
-      "start": 210.06,
-      "end": 220.86,
-      "text": "Di usia tiga puluhan, kamu sudah terbiasa memiliki kendali penuh atas caramu menghabiskan uang, memilih merek belanjaan, hingga menentukan jadwal liburan pribadi."
+      "start": 156.77,
+      "end": 165.01,
+      "text": "Cicilan rumah yang tertunggak, biaya berobat orang tua, atau kebutuhan mendesak keluarga yang selama ini membuatmu pusing setiap akhir bulan."
     },
     {
-      "start": 221.31,
-      "end": 229.63,
-      "text": "Ketika harus menyatukan dua kepala yang sama sama mapan dan mandiri, kompromi finansial sering kali jauh lebih alot dan sarat pertarungan prinsip."
+      "start": 165.46,
+      "end": 169.746,
+      "text": "Pikiran jahat menyusup pelan \"Toh tidak ada bukti tertulis."
     },
     {
-      "start": 230.08,
-      "end": 238,
-      "text": "Ujian besar berikutnya datang sekitar tahun ketiga pernikahan, yaitu ketika biaya kehadiran anak mulai menyapa."
+      "start": 169.746,
+      "end": 175.05,
+      "text": "Kalau kamu pakai uang ini, tidak akan ada orang yang tahu atau menuduhmu."
     },
     {
-      "start": 238.45,
-      "end": 245.25,
-      "text": "Bagi pasangan yang merintis, kehadiran anak menuntut perombakan total gaya hidup hingga tingkat paling hemat."
+      "start": 175.5,
+      "end": 184.508,
+      "text": "Bukankah ini pertolongan tak terduga untuk kesulitanmu?\" Namun pada saat yang sama, nuranimu terhentak keras."
     },
     {
-      "start": 245.7,
-      "end": 254.34,
-      "text": "Mereka sering kali harus mengorbankan waktu istirahat untuk mengambil pekerjaan sampingan demi membayar biaya persalinan dan imunisasi."
+      "start": 184.508,
+      "end": 189.88,
+      "text": "Kamu sadar betul, ini bukan uang temuan, melainkan harta titipan."
     },
     {
-      "start": 254.79,
-      "end": 264.07,
-      "text": "Kelebihannya, mereka masih memiliki stamina fisik usia muda yang prima untuk begadang merawat bayi sambil tetap fleksibel beradaptasi dengan kondisi sempit."
+      "start": 190.33,
+      "end": 193.037,
+      "text": "Keraguan lain muncul menyiksa batinmu."
     },
     {
-      "start": 264.52,
-      "end": 274.52,
-      "text": "Sementara bagi pasangan yang menunggu usia matang, biaya rumah sakit terbaik dan perlengkapan bayi berkualitas tinggi bukan lagi beban yang mencemaskan rekening."
+      "start": 193.037,
+      "end": 199.45,
+      "text": "Bagaimana jika kamu berniat baik mengembalikannya, tetapi keluarga almarhum justru curiga?"
     },
     {
-      "start": 274.97,
-      "end": 281.77,
-      "text": "Asuransi kesehatan dan dana tabungan pendidikan anak sudah terencana rapi di dalam pembukuan keluarga."
+      "start": 199.9,
+      "end": 206.3,
+      "text": "Bagaimana kalau mereka mengira kamu menyembunyikan sebagian, atau malah dituduh mengada-ada cerita?"
     },
     {
-      "start": 282.22,
-      "end": 288.22,
-      "text": "Namun tantangannya bergeser pada faktor kelelahan fisik dan beban psikologis karier."
+      "start": 206.75,
+      "end": 212.641,
+      "text": "Ketakutan akan salah paham membuat langkahmu terasa sangat berat saat hendak mengambil keputusan."
     },
     {
-      "start": 288.67,
-      "end": 300.03,
-      "text": "Mengasuh balita di usia pertengahan tiga puluhan, di tengah tanggung jawab pekerjaan manajerial yang sedang menuntut performa puncak, menciptakan tingkat stres fisik dan mental yang tidak kalah berat."
+      "start": 212.641,
+      "end": 215.07,
+      "text": "Malam itu kamu tidak bisa tidur nyenyak."
     },
     {
-      "start": 300.48,
-      "end": 305.84,
-      "text": "Bagaimana dengan fleksibilitas karier dan peluang masa depan dalam jangka panjang?"
+      "start": 215.52,
+      "end": 220.368,
+      "text": "Detak jarum jam di dinding terdengar seperti detakan jantungmu sendiri."
     },
     {
-      "start": 306.29,
-      "end": 316.77,
-      "text": "Pasangan yang merintis memiliki keleluasaan waktu untuk mengambil risiko karier bersama, seperti berpindah kota atau membangun usaha rintisan dari nol selagi tanggungan belum terlalu rumit."
+      "start": 220.368,
+      "end": 225.83,
+      "text": "Dalam ajaran Islam, titipan atau amanah adalah tanggung jawab yang sangat berat."
     },
     {
-      "start": 317.22,
-      "end": 326.5,
-      "text": "Jika mereka berhasil melewati lima tahun pertama yang penuh ujian, ikatan kemitraan mereka biasanya terbangun sangat solid karena pernah merasakan makan sepiring berdua."
+      "start": 226.28,
+      "end": 235.08,
+      "text": "Amanah bukan sekadar perjanjian di atas kertas bermaterai, melainkan sumpah tak tertulis di hadapan Allah yang Mahamelihat setiap gerak-gerik hamba-Nya."
     },
     {
-      "start": 326.95,
-      "end": 336.79,
-      "text": "Namun risiko terburuknya, jika salah satu pihak menyerah sebelum fondasi keuangan stabil, keletihan ekonomi yang menahun bisa meretakkan komitmen pernikahan."
+      "start": 235.53,
+      "end": 245.93,
+      "text": "Kamu mengingat janji Allah dalam Al-Qur'an bahwa setiap harta yang bukan hak kita, jika dimakan atau disimpan, kelak akan menjadi bara api yang membakar ketenangan hidup."
     },
     {
-      "start": 337.24,
-      "end": 345.24,
-      "text": "Di sisi lain, pasangan yang menunggu usia tiga puluhan menikmati kepastian karier dan jejaring profesional yang sudah mapan."
+      "start": 246.38,
+      "end": 256.22,
+      "text": "Harta haram tidak pernah membawa keutamaan, melainkan merusak keberkahan rezeki keluarga dan meninggalkan kegelisahan yang tak pernah usai sepanjang hayat."
     },
     {
-      "start": 345.69,
-      "end": 356.65,
-      "text": "Mereka jarang menghadapi krisis bertahan hidup dasar, tetapi mereka membawa beban cicilan aset bernilai besar dan waktu persiapan pensiun yang semakin menyempit menjelang usia tua."
+      "start": 256.67,
+      "end": 261.781,
+      "text": "Keesokan harinya, kamu memberanikan diri melangkah menuju rumah duka."
     },
     {
-      "start": 357.1,
-      "end": 364.94,
-      "text": "Selain itu, ada risiko biologis dan tekanan usia yang membuat proses perencanaan keluarga terasa berkejaran dengan kalender."
+      "start": 261.781,
+      "end": 264.67,
+      "text": "Suasana di sana penuh dengan kepedihan."
     },
     {
-      "start": 365.39,
-      "end": 370.83,
-      "text": "Dari seluruh perbandingan ini, jelas tidak ada pemenang mutlak di antara keduanya."
+      "start": 265.12,
+      "end": 271.92,
+      "text": "Bendera kuning berkibar pelan di depan pagar, dan suara lantunan ayat suci menggema di dalam ruangan."
     },
     {
-      "start": 371.28,
-      "end": 387.58,
-      "text": "Pilihan menikah sederhana sambil merintis sangat masuk akal jika kamu dan pasanganmu memiliki tujuan hidup yang serasi, daya tahan mental tinggi, serta kesiapan melepas gengsi sosial demi membangun fondasi bersama."
+      "start": 272.37,
+      "end": 279.41,
+      "text": "Kamu melihat istri almarhum duduk bersimpuh dengan mata sembab, mengelus kepala anaknya yang masih kecil."
     },
     {
-      "start": 388.03,
-      "end": 406.25,
-      "text": "Sebaliknya, pilihan menunggu hingga mapan jauh lebih tepat jika kamu masih memikul tanggung jawab sebagai generasi roti lapis untuk keluarga asal, membutuhkan kestabilan emosional pribadi, atau ingin memastikan anak lahir di lingkungan finansial yang sepenuhnya aman."
+      "start": 279.86,
+      "end": 287.46,
+      "text": "Di sudut ruangan, kamu mendengar kerabatnya berbisik pelan tentang kebaikan almarhum semasa hidupnya."
     },
     {
-      "start": 406.7,
-      "end": 414.78,
-      "text": "Menikah bukanlah perlombaan cepat-cepatan siapa yang lebih dulu naik pelaminan, bukan pula adu gengsi siapa yang memiliki pesta paling megah."
+      "start": 287.91,
+      "end": 296.55,
+      "text": "Namun di saat yang sama, terselip kekhawatiran tentang bagaimana sang istri akan melanjutkan hidup dan menyelesaikan tanggungan yang ditinggalkan."
     },
     {
-      "start": 415.23,
-      "end": 432.57,
-      "text": "Kesiapan sejati sebuah pernikahan tidak ditentukan semata-mata oleh usia atau besarnya saldo rekening di hari akad, melainkan oleh kesamaan visi realistis, keterbukaan komunikasi finansial, dan kedewasaan mengelola risiko bersama."
+      "start": 297,
+      "end": 302.28,
+      "text": "Pemandangan itu seperti tamparan keras yang membuka matamu lebar lebar."
     },
     {
-      "start": 433.02,
-      "end": 444.06,
-      "text": "Kestabilan angka tabungan bisa dikejar bersama atau ditabung sendiri, tapi kemampuan bertoleransi menghadapi badai hidup adalah modal yang harus disiapkan sebelum pintu rumah tangga dibuka."
+      "start": 302.73,
+      "end": 311.61,
+      "text": "Kamu membayangkan jika posisi itu dibalik bagaimana jika kamu yang meninggal dunia, dan rezeki anak istrimu ditahan oleh orang lain hanya karena tidak ada saksi mata?"
     },
     {
-      "start": 444.51,
-      "end": 453.55,
-      "text": "Kalau kamu berada di persimpangan ini, apakah kamu lebih memilih berjuang merintis bersama sejak awal, atau memantapkan finansial sendiri dulu baru melangkah?"
+      "start": 312.06,
+      "end": 319.733,
+      "text": "Rasa empati yang mendalam meluluhkan segala keraguan dan bisikan keegoisan yang sempat mampir di kepalamu semalam."
     },
     {
-      "start": 454,
-      "end": 457.28,
-      "text": "Tulis alasanmu di komentar."
+      "start": 319.733,
+      "end": 322.29,
+      "text": "Kamu tahu apa yang harus kamu lakukan."
+    },
+    {
+      "start": 322.74,
+      "end": 329.38,
+      "text": "Setelah acara takziyah mulai lengang, kamu mendekati istri almarhum dengan perlahan."
+    },
+    {
+      "start": 329.83,
+      "end": 337.11,
+      "text": "Dengan napas teratur dan tangan yang sedikit gemetar, kamu merogoh tas kerjamu dan mengeluarkan amplop cokelat tersebut."
+    },
+    {
+      "start": 337.56,
+      "end": 344.84,
+      "text": "Suasana di ruang tamu yang tenang mendadak terasa begitu khidmat saat kamu meletakkannya dengan penuh rasa hormat di atas meja."
+    },
+    {
+      "start": 345.29,
+      "end": 350.73,
+      "text": "\"Mbak, ini ada amanah dari Mas Budi,\" ucapmu dengan suara lembut namun tegas."
+    },
+    {
+      "start": 351.18,
+      "end": 360.46,
+      "text": "Kamu menceritakan sejujurnya kapan uang itu dititipkan, berapa jumlahnya, dan apa pesan terakhir almarhum tanpa menambah atau mengurangi satu kata pun."
+    },
+    {
+      "start": 360.91,
+      "end": 366.59,
+      "text": "Kamu bersaksi demi Allah bahwa uang tersebut utuh tanpa tersentuh sedikit pun."
+    },
+    {
+      "start": 367.04,
+      "end": 375.326,
+      "text": "Istri almarhum terdiam terpaku, memandangi amplop di atas meja dengan derai air mata yang tak terbendung."
+    },
+    {
+      "start": 375.326,
+      "end": 379.43,
+      "text": "Dia memegang dadanya dan bersujud syukur di depanmu."
+    },
+    {
+      "start": 379.88,
+      "end": 390.2,
+      "text": "Dengan suara terbata-bata, dia bercerita bahwa beberapa hari sebelum wafat, suaminya memang sempat berencana menyimpan dana darurat untuk biaya sekolah anak mereka."
+    },
+    {
+      "start": 390.65,
+      "end": 391.212,
+      "text": "\"Terima kasih banyak..."
+    },
+    {
+      "start": 391.212,
+      "end": 392.97,
+      "text": "Kami sama sekali tidak tahu tentang uang ini,\" bisiknya penuh rasa haru."
+    },
+    {
+      "start": 393.42,
+      "end": 401.42,
+      "text": "Tidak ada kecurigaan, tidak ada tuduhan, yang ada hanyalah doa kebaikan yang tulus mengalir dari bibirnya untukmu."
+    },
+    {
+      "start": 401.87,
+      "end": 410.27,
+      "text": "Rasa lega yang luar biasa mendadak memenuhi seluruh relung dadamu, mengalahkan semua ketakutan yang kamu bayangkan sebelumnya."
+    },
+    {
+      "start": 410.72,
+      "end": 418.051,
+      "text": "Saat melangkah keluar dari rumah duka menuju kendaraanmu, angin sore berembus sejuk menatap wajahmu."
+    },
+    {
+      "start": 418.051,
+      "end": 422.23,
+      "text": "Beban berat yang tadinya mengimpit dadamu seketika sirna."
+    },
+    {
+      "start": 422.68,
+      "end": 435.71,
+      "text": "Kamu menyadari satu hal penting kejujuran mungkin tidak selalu membuat kita kaya secara materi dalam semalam, tetapi kejujuran memberikan kedamaian jiwa yang tidak bisa dibeli dengan uang berapa pun."
+    },
+    {
+      "start": 436.16,
+      "end": 442.64,
+      "text": "Kisah ini menjadi pengingat berharga bagi kita semua tentang hakikat harta dan ujian amanah."
+    },
+    {
+      "start": 443.09,
+      "end": 456.84,
+      "text": "Dalam kehidupan sehari-hari, sering kali ujian kejujuran tidak datang saat ada kamera pengawas atau saksi mata, melainkan saat kita sendirian dalam kegelapan dan hanya Allah yang menjadi saksi atas pilihan yang kita ambil."
+    },
+    {
+      "start": 457.29,
+      "end": 463.05,
+      "text": "Mengembalikan amanah tanpa bukti adalah bukti nyata kualitas iman seseorang."
+    },
+    {
+      "start": 463.5,
+      "end": 482.52,
+      "text": "Ketika kamu memilih takut kepada Allah daripada tergiur oleh keuntungan sesaat, Allah akan mengganti setiap kejujuranmu dengan keberkahan rezeki yang tak disangka-sangka, ketenangan pikiran, dan pertolongan di saat kamu paling membutuhkannya."
+    },
+    {
+      "start": 482.97,
+      "end": 487.85,
+      "text": "Jangan pernah tergiur oleh harta yang bukan hakmu, sekecil apa pun itu."
+    },
+    {
+      "start": 488.3,
+      "end": 496.3,
+      "text": "Sebab rezeki yang halal walau sedikit akan membawa kedamaian, sedangkan harta haram sebanyak apa pun hanya akan menjadi beban berat di dunia dan akhirat."
+    },
+    {
+      "start": 496.75,
+      "end": 502.27,
+      "text": "Jagalah amanah orang lain sebagaimana kamu ingin amanahmu dijaga oleh orang lain."
+    },
+    {
+      "start": 502.72,
+      "end": 510.64,
+      "text": "Semoga kita selalu diberi kekuatan batin untuk menjaga setiap titipan dan menjauhi godaan harta yang bukan milik kita."
+    },
+    {
+      "start": 511.09,
+      "end": 522.85,
+      "text": "Kepercayaan adalah perhiasan jiwa yang sangat berharga; sekali kita merusaknya karena ketakutan atau keserakahan, sulit untuk mengembalikannya utuh seperti semula di hadapan Sang Pencipta."
+    },
+    {
+      "start": 523.3,
+      "end": 531.78,
+      "text": "Jika kamu berada di posisi seperti ini, memegang uang titipan almarhum tanpa bukti sama sekali, apa yang akan kamu lakukan pertama kali?"
+    },
+    {
+      "start": 532.23,
+      "end": 536.71,
+      "text": "Tulis jawaban dan pengalamanmu di kolom komentar di bawah."
     }
   ],
-  "sfxPrefix": "long-video-rc/long-rc-48704109001-1/audio/sfx",
+  "sfxPrefix": "long-video/long-3n04-48758462297-1/audio/sfx",
   "musicBed": {
-    "asset": "long-video-rc/long-rc-48704109001-1/audio/music-bed.wav",
+    "asset": "long-video/long-3n04-48758462297-1/audio/music-bed.wav",
     "volume": 0.19,
-    "style": "emotional-piano-pad"
+    "style": "cinematic-suspense"
   },
   "soundEffects": [
     {
@@ -1650,517 +1835,428 @@ export const generatedLongStory = {
       "volume": 0.13
     },
     {
-      "asset": "clock.wav",
-      "startFrame": 147,
-      "volume": 0.07
-    },
-    {
-      "asset": "notification.wav",
-      "startFrame": 414,
+      "asset": "paper-rustle.wav",
+      "startFrame": 355,
       "volume": 0.13
-    },
-    {
-      "asset": "notification.wav",
-      "startFrame": 696,
-      "volume": 0.13
-    },
-    {
-      "asset": "cloth-rustle.wav",
-      "startFrame": 865,
-      "volume": 0.07
-    },
-    {
-      "asset": "car-pass.wav",
-      "startFrame": 1029,
-      "volume": 0.07
-    },
-    {
-      "asset": "cloth-rustle.wav",
-      "startFrame": 1205,
-      "volume": 0.07
-    },
-    {
-      "asset": "car-pass.wav",
-      "startFrame": 1295,
-      "volume": 0.07
     },
     {
       "asset": "paper-rustle.wav",
-      "startFrame": 1396,
-      "volume": 0.07
-    },
-    {
-      "asset": "door-close.wav",
-      "startFrame": 1510,
-      "volume": 0.07
+      "startFrame": 647,
+      "volume": 0.13
     },
     {
       "asset": "paper-rustle.wav",
-      "startFrame": 1635,
-      "volume": 0.07
-    },
-    {
-      "asset": "door-close.wav",
-      "startFrame": 1809,
-      "volume": 0.07
-    },
-    {
-      "asset": "typing.wav",
-      "startFrame": 1994,
+      "startFrame": 1665,
       "volume": 0.13
-    },
-    {
-      "asset": "cloth-rustle.wav",
-      "startFrame": 2413,
-      "volume": 0.07
-    },
-    {
-      "asset": "cloth-rustle.wav",
-      "startFrame": 2618,
-      "volume": 0.07
-    },
-    {
-      "asset": "keys.wav",
-      "startFrame": 2754,
-      "volume": 0.13
-    },
-    {
-      "asset": "creak.wav",
-      "startFrame": 2754,
-      "volume": 0.13
-    },
-    {
-      "asset": "wind-hit.wav",
-      "startFrame": 3189,
-      "volume": 0.07
-    },
-    {
-      "asset": "wind-hit.wav",
-      "startFrame": 3450,
-      "volume": 0.07
     },
     {
       "asset": "paper-rustle.wav",
-      "startFrame": 3575,
+      "startFrame": 1940,
       "volume": 0.13
+    },
+    {
+      "asset": "paper-rustle.wav",
+      "startFrame": 2155,
+      "volume": 0.13
+    },
+    {
+      "asset": "footsteps-wood.wav",
+      "startFrame": 2599,
+      "volume": 0.07
+    },
+    {
+      "asset": "footsteps-wood.wav",
+      "startFrame": 2728,
+      "volume": 0.07
+    },
+    {
+      "asset": "footsteps-wood.wav",
+      "startFrame": 2974,
+      "volume": 0.07
+    },
+    {
+      "asset": "phone-ringtone.wav",
+      "startFrame": 2995,
+      "volume": 0.22
     },
     {
       "asset": "breathing.wav",
-      "startFrame": 3855,
-      "volume": 0.07
+      "startFrame": 3215,
+      "volume": 0.13
     },
     {
-      "asset": "motorcycle.wav",
-      "startFrame": 3876,
-      "volume": 0.07
+      "asset": "phone-ringtone.wav",
+      "startFrame": 3236,
+      "volume": 0.22
     },
     {
-      "asset": "water-drip.wav",
-      "startFrame": 3962,
-      "volume": 0.07
+      "asset": "breathing.wav",
+      "startFrame": 3390,
+      "volume": 0.13
     },
     {
-      "asset": "motorcycle.wav",
-      "startFrame": 4060,
-      "volume": 0.07
+      "asset": "phone-ringtone.wav",
+      "startFrame": 3411,
+      "volume": 0.22
     },
     {
-      "asset": "water-drip.wav",
-      "startFrame": 4162,
+      "asset": "breathing.wav",
+      "startFrame": 3646,
+      "volume": 0.13
+    },
+    {
+      "asset": "heartbeat.wav",
+      "startFrame": 3667,
+      "volume": 0.13
+    },
+    {
+      "asset": "heartbeat.wav",
+      "startFrame": 3932,
+      "volume": 0.13
+    },
+    {
+      "asset": "heartbeat.wav",
+      "startFrame": 4159,
+      "volume": 0.13
+    },
+    {
+      "asset": "paper-rustle.wav",
+      "startFrame": 4338,
       "volume": 0.07
     },
     {
       "asset": "paper-rustle.wav",
-      "startFrame": 4275,
-      "volume": 0.07
-    },
-    {
-      "asset": "typing.wav",
-      "startFrame": 4411,
-      "volume": 0.07
-    },
-    {
-      "asset": "paper-rustle.wav",
-      "startFrame": 4558,
-      "volume": 0.07
-    },
-    {
-      "asset": "typing.wav",
-      "startFrame": 4736,
-      "volume": 0.07
-    },
-    {
-      "asset": "impact.wav",
-      "startFrame": 4926,
-      "volume": 0.13
-    },
-    {
-      "asset": "impact.wav",
-      "startFrame": 5105,
-      "volume": 0.13
-    },
-    {
-      "asset": "creak.wav",
-      "startFrame": 5371,
-      "volume": 0.07
-    },
-    {
-      "asset": "creak.wav",
-      "startFrame": 5600,
-      "volume": 0.07
-    },
-    {
-      "asset": "creak.wav",
-      "startFrame": 5825,
-      "volume": 0.07
-    },
-    {
-      "asset": "cloth-rustle.wav",
-      "startFrame": 6057,
-      "volume": 0.07
-    },
-    {
-      "asset": "notification.wav",
-      "startFrame": 6177,
-      "volume": 0.07
-    },
-    {
-      "asset": "cloth-rustle.wav",
-      "startFrame": 6308,
-      "volume": 0.07
-    },
-    {
-      "asset": "notification.wav",
-      "startFrame": 6471,
+      "startFrame": 4709,
       "volume": 0.07
     },
     {
       "asset": "clock.wav",
-      "startFrame": 6645,
+      "startFrame": 4970,
+      "volume": 0.13
+    },
+    {
+      "asset": "clock.wav",
+      "startFrame": 5271,
       "volume": 0.13
     },
     {
       "asset": "breathing.wav",
-      "startFrame": 6771,
+      "startFrame": 5854,
       "volume": 0.07
     },
     {
-      "asset": "crying.wav",
-      "startFrame": 6908,
+      "asset": "breathing.wav",
+      "startFrame": 6100,
+      "volume": 0.07
+    },
+    {
+      "asset": "breathing.wav",
+      "startFrame": 6334,
+      "volume": 0.07
+    },
+    {
+      "asset": "clock.wav",
+      "startFrame": 6472,
+      "volume": 0.22
+    },
+    {
+      "asset": "clock.wav",
+      "startFrame": 6794,
+      "volume": 0.22
+    },
+    {
+      "asset": "footsteps-gravel.wav",
+      "startFrame": 7706,
       "volume": 0.13
     },
     {
       "asset": "footsteps.wav",
-      "startFrame": 7028,
-      "volume": 0.07
-    },
-    {
-      "asset": "crying.wav",
-      "startFrame": 7159,
-      "volume": 0.13
-    },
-    {
-      "asset": "footsteps.wav",
-      "startFrame": 7262,
-      "volume": 0.07
-    },
-    {
-      "asset": "laughter.wav",
-      "startFrame": 7508,
-      "volume": 0.07
-    },
-    {
-      "asset": "laughter.wav",
-      "startFrame": 7790,
-      "volume": 0.07
-    },
-    {
-      "asset": "paper-rustle.wav",
-      "startFrame": 7942,
-      "volume": 0.07
-    },
-    {
-      "asset": "notification.wav",
-      "startFrame": 8093,
-      "volume": 0.07
-    },
-    {
-      "asset": "paper-rustle.wav",
-      "startFrame": 8255,
-      "volume": 0.07
-    },
-    {
-      "asset": "notification.wav",
-      "startFrame": 8358,
-      "volume": 0.07
-    },
-    {
-      "asset": "phone-vibration.wav",
-      "startFrame": 8473,
-      "volume": 0.13
-    },
-    {
-      "asset": "breathing.wav",
-      "startFrame": 8564,
-      "volume": 0.13
-    },
-    {
-      "asset": "phone-vibration.wav",
-      "startFrame": 8666,
-      "volume": 0.13
-    },
-    {
-      "asset": "breathing.wav",
-      "startFrame": 8837,
-      "volume": 0.13
-    },
-    {
-      "asset": "engine.wav",
-      "startFrame": 9020,
-      "volume": 0.07
-    },
-    {
-      "asset": "laughter.wav",
-      "startFrame": 9102,
-      "volume": 0.07
-    },
-    {
-      "asset": "engine.wav",
-      "startFrame": 9195,
-      "volume": 0.07
-    },
-    {
-      "asset": "laughter.wav",
-      "startFrame": 9353,
-      "volume": 0.07
-    },
-    {
-      "asset": "cloth-rustle.wav",
-      "startFrame": 9523,
-      "volume": 0.07
-    },
-    {
-      "asset": "cloth-rustle.wav",
-      "startFrame": 9814,
-      "volume": 0.07
-    },
-    {
-      "asset": "paper-rustle.wav",
-      "startFrame": 10123,
-      "volume": 0.07
-    },
-    {
-      "asset": "clock.wav",
-      "startFrame": 10244,
-      "volume": 0.13
-    },
-    {
-      "asset": "paper-rustle.wav",
-      "startFrame": 10377,
-      "volume": 0.07
-    },
-    {
-      "asset": "clock.wav",
-      "startFrame": 10542,
-      "volume": 0.13
-    },
-    {
-      "asset": "paper-rustle.wav",
-      "startFrame": 10719,
-      "volume": 0.07
-    },
-    {
-      "asset": "clock.wav",
-      "startFrame": 10838,
-      "volume": 0.13
-    },
-    {
-      "asset": "creak.wav",
-      "startFrame": 12207,
-      "volume": 0.07
-    },
-    {
-      "asset": "cloth-rustle.wav",
-      "startFrame": 12329,
-      "volume": 0.07
-    },
-    {
-      "asset": "creak.wav",
-      "startFrame": 12463,
-      "volume": 0.07
-    },
-    {
-      "asset": "cloth-rustle.wav",
-      "startFrame": 12724,
-      "volume": 0.07
-    },
-    {
-      "asset": "creak.wav",
-      "startFrame": 12997,
-      "volume": 0.07
-    },
-    {
-      "asset": "cloth-rustle.wav",
-      "startFrame": 13163,
-      "volume": 0.07
-    },
-    {
-      "asset": "creak.wav",
-      "startFrame": 13341,
-      "volume": 0.07
-    },
-    {
-      "asset": "cloth-rustle.wav",
-      "startFrame": 13478,
-      "volume": 0.07
-    },
-    {
-      "asset": "footsteps.wav",
-      "startFrame": 13478,
+      "startFrame": 7827,
       "volume": 0.09
     },
     {
-      "asset": "creak.wav",
-      "startFrame": 13626,
+      "asset": "footsteps-gravel.wav",
+      "startFrame": 7960,
+      "volume": 0.13
+    },
+    {
+      "asset": "footsteps-gravel.wav",
+      "startFrame": 8177,
+      "volume": 0.13
+    },
+    {
+      "asset": "heartbeat.wav",
+      "startFrame": 9222,
       "volume": 0.07
     },
     {
-      "asset": "cloth-rustle.wav",
-      "startFrame": 13670,
+      "asset": "heartbeat.wav",
+      "startFrame": 9522,
+      "volume": 0.07
+    },
+    {
+      "asset": "footsteps.wav",
+      "startFrame": 9688,
+      "volume": 0.07
+    },
+    {
+      "asset": "paper-rustle.wav",
+      "startFrame": 9880,
+      "volume": 0.13
+    },
+    {
+      "asset": "footsteps.wav",
+      "startFrame": 9901,
+      "volume": 0.07
+    },
+    {
+      "asset": "paper-rustle.wav",
+      "startFrame": 10112,
+      "volume": 0.13
+    },
+    {
+      "asset": "footsteps.wav",
+      "startFrame": 10133,
+      "volume": 0.07
+    },
+    {
+      "asset": "paper-rustle.wav",
+      "startFrame": 10344,
+      "volume": 0.13
+    },
+    {
+      "asset": "crying.wav",
+      "startFrame": 11017,
+      "volume": 0.13
+    },
+    {
+      "asset": "crying.wav",
+      "startFrame": 11402,
+      "volume": 0.13
+    },
+    {
+      "asset": "footsteps-gravel.wav",
+      "startFrame": 12328,
+      "volume": 0.13
+    },
+    {
+      "asset": "footsteps.wav",
+      "startFrame": 12501,
+      "volume": 0.09
+    },
+    {
+      "asset": "footsteps-gravel.wav",
+      "startFrame": 12686,
+      "volume": 0.13
+    },
+    {
+      "asset": "wind-whistle.wav",
+      "startFrame": 13812,
+      "volume": 0.07
+    },
+    {
+      "asset": "wind-whistle.wav",
+      "startFrame": 14197,
       "volume": 0.07
     }
   ],
   "soundBeds": [
     {
       "asset": "room-tone.wav",
-      "startFrame": 294,
-      "durationInFrames": 239,
-      "volume": 0.07
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 533,
-      "durationInFrames": 326,
-      "volume": 0.07
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 1988,
+      "startFrame": 0,
       "durationInFrames": 349,
       "volume": 0.07
     },
     {
-      "asset": "crowd.wav",
-      "startFrame": 2337,
-      "durationInFrames": 151,
-      "volume": 0.07
-    },
-    {
-      "asset": "crowd.wav",
-      "startFrame": 2488,
-      "durationInFrames": 260,
-      "volume": 0.07
-    },
-    {
-      "asset": "crowd.wav",
-      "startFrame": 3047,
-      "durationInFrames": 283,
-      "volume": 0.13
-    },
-    {
-      "asset": "crowd.wav",
-      "startFrame": 3330,
-      "durationInFrames": 239,
-      "volume": 0.13
-    },
-    {
-      "asset": "rain.wav",
-      "startFrame": 4920,
-      "durationInFrames": 179,
-      "volume": 0.13
-    },
-    {
-      "asset": "rain.wav",
-      "startFrame": 5099,
-      "durationInFrames": 266,
-      "volume": 0.13
-    },
-    {
       "asset": "room-tone.wav",
-      "startFrame": 5365,
-      "durationInFrames": 229,
-      "volume": 0.07
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 5594,
-      "durationInFrames": 225,
-      "volume": 0.07
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 5819,
-      "durationInFrames": 232,
-      "volume": 0.07
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 7371,
-      "durationInFrames": 273,
-      "volume": 0.07
-    },
-    {
-      "asset": "room-tone.wav",
-      "startFrame": 7644,
+      "startFrame": 349,
       "durationInFrames": 292,
       "volume": 0.07
     },
     {
-      "asset": "night-wind.wav",
-      "startFrame": 9517,
-      "durationInFrames": 291,
+      "asset": "room-tone.wav",
+      "startFrame": 641,
+      "durationInFrames": 218,
+      "volume": 0.07
+    },
+    {
+      "asset": "room-tone.wav",
+      "startFrame": 859,
+      "durationInFrames": 373,
+      "volume": 0.07
+    },
+    {
+      "asset": "room-tone.wav",
+      "startFrame": 1232,
+      "durationInFrames": 251,
+      "volume": 0.07
+    },
+    {
+      "asset": "crowd.wav",
+      "startFrame": 1483,
+      "durationInFrames": 364,
+      "volume": 0.07
+    },
+    {
+      "asset": "crowd.wav",
+      "startFrame": 1847,
+      "durationInFrames": 186,
+      "volume": 0.07
+    },
+    {
+      "asset": "crowd.wav",
+      "startFrame": 2033,
+      "durationInFrames": 244,
       "volume": 0.07
     },
     {
       "asset": "night-wind.wav",
-      "startFrame": 9808,
+      "startFrame": 7066,
+      "durationInFrames": 325,
+      "volume": 0.07
+    },
+    {
+      "asset": "night-wind.wav",
+      "startFrame": 7391,
       "durationInFrames": 309,
       "volume": 0.07
     },
     {
+      "asset": "night-wind.wav",
+      "startFrame": 7700,
+      "durationInFrames": 254,
+      "volume": 0.07
+    },
+    {
+      "asset": "night-wind.wav",
+      "startFrame": 7954,
+      "durationInFrames": 217,
+      "volume": 0.07
+    },
+    {
+      "asset": "night-wind.wav",
+      "startFrame": 8171,
+      "durationInFrames": 225,
+      "volume": 0.07
+    },
+    {
+      "asset": "crowd.wav",
+      "startFrame": 8396,
+      "durationInFrames": 241,
+      "volume": 0.07
+    },
+    {
+      "asset": "crowd.wav",
+      "startFrame": 8637,
+      "durationInFrames": 273,
+      "volume": 0.07
+    },
+    {
+      "asset": "crowd.wav",
+      "startFrame": 8910,
+      "durationInFrames": 172,
+      "volume": 0.07
+    },
+    {
       "asset": "room-tone.wav",
-      "startFrame": 10962,
+      "startFrame": 10359,
       "durationInFrames": 176,
       "volume": 0.07
     },
     {
-      "asset": "birds.wav",
-      "startFrame": 10962,
-      "durationInFrames": 176,
+      "asset": "room-tone.wav",
+      "startFrame": 10535,
+      "durationInFrames": 292,
       "volume": 0.07
     },
     {
       "asset": "room-tone.wav",
-      "startFrame": 11138,
-      "durationInFrames": 503,
-      "volume": 0.07
-    },
-    {
-      "asset": "birds.wav",
-      "startFrame": 11138,
-      "durationInFrames": 503,
+      "startFrame": 10827,
+      "durationInFrames": 184,
       "volume": 0.07
     },
     {
       "asset": "room-tone.wav",
-      "startFrame": 11641,
-      "durationInFrames": 560,
+      "startFrame": 11719,
+      "durationInFrames": 84,
+      "volume": 0.07
+    },
+    {
+      "asset": "room-tone.wav",
+      "startFrame": 11803,
+      "durationInFrames": 253,
+      "volume": 0.07
+    },
+    {
+      "asset": "room-tone.wav",
+      "startFrame": 12056,
+      "durationInFrames": 266,
+      "volume": 0.07
+    },
+    {
+      "asset": "night-wind.wav",
+      "startFrame": 12322,
+      "durationInFrames": 358,
+      "volume": 0.13
+    },
+    {
+      "asset": "night-wind.wav",
+      "startFrame": 12680,
+      "durationInFrames": 405,
+      "volume": 0.13
+    },
+    {
+      "asset": "birds.wav",
+      "startFrame": 13085,
+      "durationInFrames": 208,
       "volume": 0.07
     },
     {
       "asset": "birds.wav",
-      "startFrame": 11641,
-      "durationInFrames": 560,
+      "startFrame": 13293,
+      "durationInFrames": 426,
+      "volume": 0.07
+    },
+    {
+      "asset": "room-tone.wav",
+      "startFrame": 14489,
+      "durationInFrames": 160,
+      "volume": 0.07
+    },
+    {
+      "asset": "room-tone.wav",
+      "startFrame": 14649,
+      "durationInFrames": 253,
+      "volume": 0.07
+    },
+    {
+      "asset": "room-tone.wav",
+      "startFrame": 14902,
+      "durationInFrames": 180,
+      "volume": 0.07
+    },
+    {
+      "asset": "birds.wav",
+      "startFrame": 15082,
+      "durationInFrames": 251,
+      "volume": 0.07
+    },
+    {
+      "asset": "birds.wav",
+      "startFrame": 15333,
+      "durationInFrames": 366,
+      "volume": 0.07
+    },
+    {
+      "asset": "night-wind.wav",
+      "startFrame": 15699,
+      "durationInFrames": 268,
+      "volume": 0.07
+    },
+    {
+      "asset": "night-wind.wav",
+      "startFrame": 15967,
+      "durationInFrames": 135,
       "volume": 0.07
     }
   ]

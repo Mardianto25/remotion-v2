@@ -1,0 +1,49 @@
+{
+  "selectedAt": "2026-12-11T09:58:06.970Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 31,
+  "selectionRule": "Gemini mengurutkan lima ide dari prioritas tertinggi; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "workingTitle": "Uang Titipan Rekan Kerja yang Meninggal: Disimpan atau Dikembalikan Tanpa Bukti?",
+    "premise": "Seorang pekerja pabrik menerima titipan uang tunai dari rekannya untuk disetorkan. Malamnya, rekan tersebut meninggal kecelakaan tanpa ada saksi lain. Di tengah himpitan utang berobat anak, ia diuji apakah akan menyimpan uang rahasia tersebut atau berjuang menemukan ahli warisnya. Catatan: Cerita ini adalah ilustrasi hikmah fabel/dramatisasi moral Islami, bukan berita nyata (Memerlukan disclaimer verifikasi fakta).",
+    "uniqueAngle": "Membahas konsep 'Amanah Tersembunyi'—bahwa kejujuran paling sejati diuji ketika tidak ada satu pun manusia di bumi yang tahu kebenarannya selain Allah.",
+    "openingHook": "Tidak ada kwitansi, tidak ada saksi. Uang sepuluh juta ini ada di tangannya, sementara pemiliknya baru saja dimakamkan tadi siang...",
+    "storyBeats": [
+      "Tokoh utama menerima amanah uang tunai dari temannya tanpa catat tertulis.",
+      "Berita duka tiba; teman tersebut meninggal dunia secara mendadak.",
+      "Keluarga tokoh utama sedang terdesak biaya rumah sakit anak, godaan menggunakan uang tersebut sangat kuat.",
+      "Pertentangan batin dan bisikan untuk menganggap uang itu sebagai 'jalan rezeki tak terduga'.",
+      "Ia teringat hadis tentang beratnya dosa membawa harta ghanimah/amanah yang bukan haknya.",
+      "Keputusan memberanikan diri mendatangi rumah duka dan menyerahkan seluruh uang titipan kepada janda almarhum.",
+      "Keajaiban batin dan pintu rezeki halal lain yang terbuka dengan cara tidak disangka."
+    ],
+    "titleOptions": [
+      "Uang Titipan Almarhum Teman: Simpan atau Kembalikan Tanpa Saksi?",
+      "Ketika Tak Ada yang Tahu, Akankah Kamu Mengambil Harta Ini?",
+      "Ujian Amanah Rahasia Saat Anak Butuh Biaya Berobat",
+      "Rahasia Uang Titipan Tanpa Kwitansi yang Menyentuh Hati",
+      "Jangan Ambil Hak Orang Mati: Ujian Kejujuran Terberat"
+    ],
+    "thumbnailConcept": "Ilustrasi sinematik tangan memegang amplop cokelat di depan rumah duka bernuansa redup syahdu.",
+    "thumbnailText": "AMANAH RAHASIA DIUJI",
+    "emotionalTrigger": "Integritas moral dan ketakutan akan hisab harta tidak halal.",
+    "whyItFits": "Sangat sesuai dengan pilar Rezeki & Masalah Ekonomi serta Ujian Kehidupan; benar-benar berbeda dari cerita kembalian 100rb di warung pada riwayat terdahulu.",
+    "sourceVideoIds": [
+      "gKLHQ4AbRvI",
+      "cBAQK7P09i8"
+    ]
+  },
+  "outputId": "long-3n04-48758462297-1",
+  "topic": "Uang Titipan Rekan Kerja yang Meninggal: Disimpan atau Dikembalikan Tanpa Bukti?",
+  "targetChannel": "3N",
+  "targetHandle": "@3n04",
+  "durationMinutes": 10,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "islamic",
+  "status": "scheduled_verified",
+  "videoId": "wY1XiZ4Enss",
+  "videoUrl": "https://www.youtube.com/watch?v=wY1XiZ4Enss",
+  "publishAt": "2026-12-11T12:00:00Z"
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "beat-1",
+    "fileName": "beat-001.jpg",
+    "narration": "Bayangkan kamu sedang duduk sendirian di kamar, memegang sebuah amplop cokelat tebal berisi uang puluhan juta rupiah. Uang itu bukan milikmu.",
+    "sceneIndex": 0
+  },
+  {
+    "id": "beat-2",
+    "fileName": "beat-002.jpg",
+    "narration": "Kemarin sore, rekan kerjamu menyerahkannya kepadamu secara langsung tanpa ada kuitansi, saksi, atau pesan tertulis sedikit pun.",
+    "sceneIndex": 0
+  },
+  {
+    "id": "beat-3",
+    "fileName": "beat-003.jpg",
+    "narration": "Dan tadi pagi, kabar duka itu datang: rekan kerjamu meninggal dunia secara mendadak. Sekarang, uang itu ada di tanganmu.",
+    "sceneIndex": 0
+  },
+  {
+    "id": "beat-4",
+    "fileName": "beat-004.jpg",
+    "narration": "Tidak ada satu orang pun di dunia ini yang tahu bahwa uang tersebut ada padamu. Istrinya tidak tahu, atasan di kantor tidak tahu, dan tidak ada catatan di ponselnya.",
+    "sceneIndex": 1
+  },
+  {
+    "id": "beat-5",
+    "fileName": "beat-005.jpg",
+    "narration": "Pilihan sepenuhnya ada di tanganmu: menyimpannya untuk kebutuhanmu sendiri tanpa ada yang menagih, atau mengembalikannya kepada keluarganya.",
+    "sceneIndex": 1
+  },
+  {
+    "id": "beat-6",
+    "fileName": "beat-006.jpg",
+    "narration": "Kejadiannya bermula beberapa hari yang lalu saat jam istirahat kantor. Rekan kerjamu, sebut saja Mas Budi, mengajakmu berbicara di sudut ruangan yang sepi.",
+    "sceneIndex": 2
+  },
+  {
+    "id": "beat-7",
+    "fileName": "beat-007.jpg",
+    "narration": "Wajahnya terlihat cemas namun lega saat menyodorkan amplop tersebut.",
+    "sceneIndex": 2
+  },
+  {
+    "id": "beat-8",
+    "fileName": "beat-008.jpg",
+    "narration": "Dia bilang, uang itu adalah tabungan pribadi yang ingin dia titipkan sejenak karena dia harus keluar kota selama beberapa hari.",
+    "sceneIndex": 2
+  },
+  {
+    "id": "beat-9",
+    "fileName": "beat-009.jpg",
+    "narration": "\"Tolong simpan dulu ya, besok Senin aku ambil lagi,\" katanya singkat sambil tersenyum tenang. Kamu mengangguk tanpa curiga dan memasukkan amplop itu ke dalam tas kerja.",
+    "sceneIndex": 3
+  },
+  {
+    "id": "beat-10",
+    "fileName": "beat-010.jpg",
+    "narration": "Kertasnya agak lusuh, diikat karet gelang rapi.",
+    "sceneIndex": 3
+  },
+  {
+    "id": "beat-11",
+    "fileName": "beat-011.jpg",
+    "narration": "Kamu tidak pernah membayangkan bahwa percakapan sederhana di koridor kantor itu akan menjadi interaksi terakhirmu bersamanya di dunia ini.",
+    "sceneIndex": 3
+  },
+  {
+    "id": "beat-12",
+    "fileName": "beat-012.jpg",
+    "narration": "Hari Minggu malam, ponselmu berdering nyaring di atas meja. Sebuah pesan singkat di grup kantor mengubah segalanya dalam sekejap.",
+    "sceneIndex": 4
+  },
+  {
+    "id": "beat-13",
+    "fileName": "beat-013.jpg",
+    "narration": "Mas Budi mengalami kecelakaan hebat saat perjalanan pulang dan tidak tertolong.",
+    "sceneIndex": 4
+  },
+  {
+    "id": "beat-14",
+    "fileName": "beat-014.jpg",
+    "narration": "Kamu tertegun di tepi tempat tidur, memandangi layar ponsel dengan tangan gemetaran dan dada yang berhembus kencang.",
+    "sceneIndex": 4
+  },
+  {
+    "id": "beat-15",
+    "fileName": "beat-015.jpg",
+    "narration": "Pikiranmu langsung tertuju pada amplop cokelat yang tersimpan rapi di dalam laci mejamu. Keheningan malam mendadak terasa begitu menekan.",
+    "sceneIndex": 5
+  },
+  {
+    "id": "beat-16",
+    "fileName": "beat-016.jpg",
+    "narration": "Uang puluhan juta rupiah itu kini menjadi misteri yang hanya diketahui olehmu dan sosok yang baru saja berpulang.",
+    "sceneIndex": 5
+  },
+  {
+    "id": "beat-17",
+    "fileName": "beat-017.jpg",
+    "narration": "Rasa tidak percaya berbaur dengan kepanikan yang perlahan mulai menjalar ke dada.",
+    "sceneIndex": 5
+  },
+  {
+    "id": "beat-18",
+    "fileName": "beat-018.jpg",
+    "narration": "Saat kamu membuka laci dan menyentuh amplop itu, bisikan-bisikan halus mulai bermunculan di benakmu. Kamu teringat pada beban finansialmu sendiri yang sedang menumpuk.",
+    "sceneIndex": 6
+  },
+  {
+    "id": "beat-19",
+    "fileName": "beat-019.jpg",
+    "narration": "Cicilan rumah yang tertunggak, biaya berobat orang tua, atau kebutuhan mendesak keluarga yang selama ini membuatmu pusing setiap akhir bulan.",
+    "sceneIndex": 6
+  },
+  {
+    "id": "beat-20",
+    "fileName": "beat-020.jpg",
+    "narration": "Pikiran jahat menyusup pelan: \"Toh tidak ada bukti tertulis. Kalau kamu pakai uang ini, tidak akan ada orang yang tahu atau menuduhmu.",
+    "sceneIndex": 7
+  },
+  {
+    "id": "beat-21",
+    "fileName": "beat-021.jpg",
+    "narration": "Bukankah ini pertolongan tak terduga untuk kesulitanmu?\" Namun pada saat yang sama, nuranimu terhentak keras. Kamu sadar betul, ini bukan uang temuan, melainkan harta titipan.",
+    "sceneIndex": 7
+  },
+  {
+    "id": "beat-22",
+    "fileName": "beat-022.jpg",
+    "narration": "Keraguan lain muncul menyiksa batinmu. Bagaimana jika kamu berniat baik mengembalikannya, tetapi keluarga almarhum justru curiga?",
+    "sceneIndex": 8
+  },
+  {
+    "id": "beat-23",
+    "fileName": "beat-023.jpg",
+    "narration": "Bagaimana kalau mereka mengira kamu menyembunyikan sebagian, atau malah dituduh mengada-ada cerita?",
+    "sceneIndex": 8
+  },
+  {
+    "id": "beat-24",
+    "fileName": "beat-024.jpg",
+    "narration": "Ketakutan akan salah paham membuat langkahmu terasa sangat berat saat hendak mengambil keputusan. Malam itu kamu tidak bisa tidur nyenyak.",
+    "sceneIndex": 8
+  },
+  {
+    "id": "beat-25",
+    "fileName": "beat-025.jpg",
+    "narration": "Detak jarum jam di dinding terdengar seperti detakan jantungmu sendiri. Dalam ajaran Islam, titipan atau amanah adalah tanggung jawab yang sangat berat.",
+    "sceneIndex": 9
+  },
+  {
+    "id": "beat-26",
+    "fileName": "beat-026.jpg",
+    "narration": "Amanah bukan sekadar perjanjian di atas kertas bermaterai, melainkan sumpah tak tertulis di hadapan Allah yang Mahamelihat setiap gerak-gerik hamba-Nya.",
+    "sceneIndex": 9
+  },
+  {
+    "id": "beat-27",
+    "fileName": "beat-027.jpg",
+    "narration": "Kamu mengingat janji Allah dalam Al-Qur'an bahwa setiap harta yang bukan hak kita, jika dimakan atau disimpan, kelak akan menjadi bara api yang membakar ketenangan hidup.",
+    "sceneIndex": 10
+  },
+  {
+    "id": "beat-28",
+    "fileName": "beat-028.jpg",
+    "narration": "Harta haram tidak pernah membawa keutamaan, melainkan merusak keberkahan rezeki keluarga dan meninggalkan kegelisahan yang tak pernah usai sepanjang hayat.",
+    "sceneIndex": 10
+  },
+  {
+    "id": "beat-29",
+    "fileName": "beat-029.jpg",
+    "narration": "Keesokan harinya, kamu memberanikan diri melangkah menuju rumah duka. Suasana di sana penuh dengan kepedihan.",
+    "sceneIndex": 11
+  },
+  {
+    "id": "beat-30",
+    "fileName": "beat-030.jpg",
+    "narration": "Bendera kuning berkibar pelan di depan pagar, dan suara lantunan ayat suci menggema di dalam ruangan.",
+    "sceneIndex": 11
+  },
+  {
+    "id": "beat-31",
+    "fileName": "beat-031.jpg",
+    "narration": "Kamu melihat istri almarhum duduk bersimpuh dengan mata sembab, mengelus kepala anaknya yang masih kecil.",
+    "sceneIndex": 11
+  },
+  {
+    "id": "beat-32",
+    "fileName": "beat-032.jpg",
+    "narration": "Di sudut ruangan, kamu mendengar kerabatnya berbisik pelan tentang kebaikan almarhum semasa hidupnya.",
+    "sceneIndex": 12
+  },
+  {
+    "id": "beat-33",
+    "fileName": "beat-033.jpg",
+    "narration": "Namun di saat yang sama, terselip kekhawatiran tentang bagaimana sang istri akan melanjutkan hidup dan menyelesaikan tanggungan yang ditinggalkan.",
+    "sceneIndex": 12
+  },
+  {
+    "id": "beat-34",
+    "fileName": "beat-034.jpg",
+    "narration": "Pemandangan itu seperti tamparan keras yang membuka matamu lebar-lebar.",
+    "sceneIndex": 12
+  },
+  {
+    "id": "beat-35",
+    "fileName": "beat-035.jpg",
+    "narration": "Kamu membayangkan jika posisi itu dibalik: bagaimana jika kamu yang meninggal dunia, dan rezeki anak istrimu ditahan oleh orang lain hanya karena tidak ada saksi mata?",
+    "sceneIndex": 13
+  },
+  {
+    "id": "beat-36",
+    "fileName": "beat-036.jpg",
+    "narration": "Rasa empati yang mendalam meluluhkan segala keraguan dan bisikan keegoisan yang sempat mampir di kepalamu semalam. Kamu tahu apa yang harus kamu lakukan.",
+    "sceneIndex": 13
+  },
+  {
+    "id": "beat-37",
+    "fileName": "beat-037.jpg",
+    "narration": "Setelah acara takziyah mulai lengang, kamu mendekati istri almarhum dengan perlahan.",
+    "sceneIndex": 14
+  },
+  {
+    "id": "beat-38",
+    "fileName": "beat-038.jpg",
+    "narration": "Dengan napas teratur dan tangan yang sedikit gemetar, kamu merogoh tas kerjamu dan mengeluarkan amplop cokelat tersebut.",
+    "sceneIndex": 14
+  },
+  {
+    "id": "beat-39",
+    "fileName": "beat-039.jpg",
+    "narration": "Suasana di ruang tamu yang tenang mendadak terasa begitu khidmat saat kamu meletakkannya dengan penuh rasa hormat di atas meja.",
+    "sceneIndex": 14
+  },
+  {
+    "id": "beat-40",
+    "fileName": "beat-040.jpg",
+    "narration": "\"Mbak, ini ada amanah dari Mas Budi,\" ucapmu dengan suara lembut namun tegas.",
+    "sceneIndex": 15
+  },
+  {
+    "id": "beat-41",
+    "fileName": "beat-041.jpg",
+    "narration": "Kamu menceritakan sejujurnya kapan uang itu dititipkan, berapa jumlahnya, dan apa pesan terakhir almarhum tanpa menambah atau mengurangi satu kata pun.",
+    "sceneIndex": 15
+  },
+  {
+    "id": "beat-42",
+    "fileName": "beat-042.jpg",
+    "narration": "Kamu bersaksi demi Allah bahwa uang tersebut utuh tanpa tersentuh sedikit pun.",
+    "sceneIndex": 15
+  },
+  {
+    "id": "beat-43",
+    "fileName": "beat-043.jpg",
+    "narration": "Istri almarhum terdiam terpaku, memandangi amplop di atas meja dengan derai air mata yang tak terbendung. Dia memegang dadanya dan bersujud syukur di depanmu.",
+    "sceneIndex": 16
+  },
+  {
+    "id": "beat-44",
+    "fileName": "beat-044.jpg",
+    "narration": "Dengan suara terbata-bata, dia bercerita bahwa beberapa hari sebelum wafat, suaminya memang sempat berencana menyimpan dana darurat untuk biaya sekolah anak mereka.",
+    "sceneIndex": 16
+  },
+  {
+    "id": "beat-45",
+    "fileName": "beat-045.jpg",
+    "narration": "\"Terima kasih banyak... Kami sama sekali tidak tahu tentang uang ini,\" bisiknya penuh rasa haru.",
+    "sceneIndex": 17
+  },
+  {
+    "id": "beat-46",
+    "fileName": "beat-046.jpg",
+    "narration": "Tidak ada kecurigaan, tidak ada tuduhan, yang ada hanyalah doa kebaikan yang tulus mengalir dari bibirnya untukmu.",
+    "sceneIndex": 17
+  },
+  {
+    "id": "beat-47",
+    "fileName": "beat-047.jpg",
+    "narration": "Rasa lega yang luar biasa mendadak memenuhi seluruh relung dadamu, mengalahkan semua ketakutan yang kamu bayangkan sebelumnya.",
+    "sceneIndex": 17
+  },
+  {
+    "id": "beat-48",
+    "fileName": "beat-048.jpg",
+    "narration": "Saat melangkah keluar dari rumah duka menuju kendaraanmu, angin sore berembus sejuk menatap wajahmu. Beban berat yang tadinya mengimpit dadamu seketika sirna.",
+    "sceneIndex": 18
+  },
+  {
+    "id": "beat-49",
+    "fileName": "beat-049.jpg",
+    "narration": "Kamu menyadari satu hal penting: kejujuran mungkin tidak selalu membuat kita kaya secara materi dalam semalam, tetapi kejujuran memberikan kedamaian jiwa yang tidak bisa dibeli dengan uang berapa pun.",
+    "sceneIndex": 18
+  },
+  {
+    "id": "beat-50",
+    "fileName": "beat-050.jpg",
+    "narration": "Kisah ini menjadi pengingat berharga bagi kita semua tentang hakikat harta dan ujian amanah.",
+    "sceneIndex": 19
+  },
+  {
+    "id": "beat-51",
+    "fileName": "beat-051.jpg",
+    "narration": "Dalam kehidupan sehari-hari, sering kali ujian kejujuran tidak datang saat ada kamera pengawas atau saksi mata, melainkan saat kita sendirian dalam kegelapan dan hanya Allah yang menjadi saksi atas pilihan yang kita ambil.",
+    "sceneIndex": 19
+  },
+  {
+    "id": "beat-52",
+    "fileName": "beat-052.jpg",
+    "narration": "Mengembalikan amanah tanpa bukti adalah bukti nyata kualitas iman seseorang.",
+    "sceneIndex": 20
+  },
+  {
+    "id": "beat-53",
+    "fileName": "beat-053.jpg",
+    "narration": "Ketika kamu memilih takut kepada Allah daripada tergiur oleh keuntungan sesaat, Allah akan mengganti setiap kejujuranmu dengan keberkahan rezeki yang tak disangka-sangka, ketenangan pikiran, dan pertolongan di saat kamu paling membutuhkannya.",
+    "sceneIndex": 20
+  },
+  {
+    "id": "beat-54",
+    "fileName": "beat-054.jpg",
+    "narration": "Jangan pernah tergiur oleh harta yang bukan hakmu, sekecil apa pun itu.",
+    "sceneIndex": 21
+  },
+  {
+    "id": "beat-55",
+    "fileName": "beat-055.jpg",
+    "narration": "Sebab rezeki yang halal walau sedikit akan membawa kedamaian, sedangkan harta haram sebanyak apa pun hanya akan menjadi beban berat di dunia dan akhirat.",
+    "sceneIndex": 21
+  },
+  {
+    "id": "beat-56",
+    "fileName": "beat-056.jpg",
+    "narration": "Jagalah amanah orang lain sebagaimana kamu ingin amanahmu dijaga oleh orang lain.",
+    "sceneIndex": 21
+  },
+  {
+    "id": "beat-57",
+    "fileName": "beat-057.jpg",
+    "narration": "Semoga kita selalu diberi kekuatan batin untuk menjaga setiap titipan dan menjauhi godaan harta yang bukan milik kita.",
+    "sceneIndex": 22
+  },
+  {
+    "id": "beat-58",
+    "fileName": "beat-058.jpg",
+    "narration": "Kepercayaan adalah perhiasan jiwa yang sangat berharga; sekali kita merusaknya karena ketakutan atau keserakahan, sulit untuk mengembalikannya utuh seperti semula di hadapan Sang Pencipta.",
+    "sceneIndex": 22
+  },
+  {
+    "id": "beat-59",
+    "fileName": "beat-059.jpg",
+    "narration": "Jika kamu berada di posisi seperti ini, memegang uang titipan almarhum tanpa bukti sama sekali, apa yang akan kamu lakukan pertama kali?",
+    "sceneIndex": 23
+  },
+  {
+    "id": "beat-60",
+    "fileName": "beat-060.jpg",
+    "narration": "Tulis jawaban dan pengalamanmu di kolom komentar di bawah.",
+    "sceneIndex": 23
+  }
+]
