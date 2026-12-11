@@ -36,8 +36,10 @@ Use scene heading, narration, mood, and structured `audioCues`. Prefer explicit 
 
 - Use only sounds justified by an action or environment in the story.
 - Match the sound to the material and setting: wood footsteps differ from gravel; a door knock differs from a doorbell.
-- Place transient effects at the action, not automatically at scene start.
-- Respect cue timing: `start`, `middle`, or `end`.
+- Place transient effects at the exact narrated/visible action, not automatically at scene start.
+- Prefer an explicit `offsetSeconds` from the beginning of the scene; use `start`, `middle`, or `end` only as a fallback.
+- Every cue must include an `action` description. During beat-based rendering, attach a cue only to the beat whose narration contains that action; never replay every scene cue on every image beat.
+- Log unknown cue IDs and missing assets; never silently discard a cue.
 - Map cue intensity conservatively: low for background detail, medium for clear action, high only for a major audible event.
 - Avoid repeating the same effect too frequently. Do not suppress distinct events simply because they use the same asset; deduplicate only accidental duplicates at nearly the same moment.
 - Never add a generic whoosh, impact, heartbeat, or wind hit to every scene.
@@ -59,7 +61,9 @@ Use scene heading, narration, mood, and structured `audioCues`. Prefer explicit 
 - Use the configured production voice consistently across the video unless the story explicitly requires another voice.
 - Keep pronunciation natural in Indonesian, with clear pacing and pauses.
 - Do not rewrite approved narration during audio rendering.
-- Keep subtitle timing aligned with the actual generated voice audio, not estimated text duration.
+- Keep subtitle timing aligned with the actual generated voice audio. If the provider does not expose phoneme/word alignment, label timing as estimated; do not claim word-level synchronization.
+- Break long captions into short readable chunks (roughly 42 characters maximum) and keep each cue inside the real audio duration.
+- Preserve the configured Laras voice and reference profile for this channel; do not silently switch provider or voice.
 - For beat-based generation, preserve exact narration order and one-to-one beat alignment.
 
 ## 6. Mix guidance
@@ -111,3 +115,8 @@ When asked to design audio, return:
 - Validation results and items requiring human listening.
 
 For the production runtime, preserve the repository's existing JSON and manifest contracts unless a deliberate migration is requested.
+
+
+## 10. External SFX recording overrides
+
+Production may provide licensed/owned WAV assets through `SFX_ASSET_DIR`. The directory must contain files using the exact manifest names (for example `doorbell.wav`, `footsteps-wood.wav`, `rain.wav`). When a valid supplied recording exists, it takes precedence over the procedural placeholder. Never describe procedural tone/noise approximations as realistic recordings. Keep attribution and license records for every external sound library used.
