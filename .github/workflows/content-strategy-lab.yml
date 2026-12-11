@@ -68,8 +68,8 @@ jobs:
           python -m pip install --upgrade pip
           # WhisperX 3.2.0 / pyannote.audio 3.1.1 still uses torchaudio.set_audio_backend.
           # Pin a compatible CPU-only PyTorch pair instead of pulling latest CUDA builds.
-          printf 'torch==2.5.1\ntorchaudio==2.5.1\n' > "$RUNNER_TEMP/whisperx-constraints.txt"
-          python -m pip install --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.5.1" "torchaudio==2.5.1"
+          printf 'torch==2.5.1\ntorchaudio==2.5.1\nnumpy==1.26.4\n' > "$RUNNER_TEMP/whisperx-constraints.txt"
+          python -m pip install --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.5.1" "torchaudio==2.5.1" "numpy==1.26.4"
           python -m pip install -c "$RUNNER_TEMP/whisperx-constraints.txt" 'whisperx==3.2.0'
       - name: Detect unfinished production
         id: resume-check
