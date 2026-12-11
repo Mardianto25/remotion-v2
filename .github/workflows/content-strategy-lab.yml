@@ -63,7 +63,6 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-          cache: pip
       - name: Install CPU forced-alignment dependencies
         run: |
           python -m pip install --upgrade pip
@@ -73,8 +72,6 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODELS: gemini-3.8-flash,gemini-3.5-flash
-          # Niche adalah arah channel; daftar ini hanya kata kunci awal untuk menemukan tren.
-          # Pemilihan 5 ide prioritas dilakukan otomatis oleh Gemini berdasarkan data riset.
           STRATEGY_NICHE: "renungan Islam dan motivasi Indonesia"
           STRATEGY_DAYS: "30"
           STRATEGY_QUERIES: "renungan Islam,motivasi Islami,kisah inspiratif Islam,masalah kehidupan dalam Islam,ujian hidup dan kesabaran,hijrah dan taubat,keluarga Islami,utang dan rezeki"
@@ -111,7 +108,6 @@ jobs:
           LARAS_TTS_URL: http://127.0.0.1:8080
           LARAS_TTS_TAKES: "3"
           LARAS_TTS_TIMEOUT_MS: "300000"
-          # Names must match uploadLongVideo.js credential lookup for TARGET_CHANNEL=3N.
           YOUTUBE_CLIENT_ID_3N: ${{ secrets.YOUTUBE_CLIENT_ID_3N }}
           YOUTUBE_CLIENT_SECRET_3N: ${{ secrets.YOUTUBE_CLIENT_SECRET_3N }}
           YOUTUBE_REFRESH_TOKEN_3N: ${{ secrets.YOUTUBE_REFRESH_TOKEN_3N }}
