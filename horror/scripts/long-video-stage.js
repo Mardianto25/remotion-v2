@@ -135,8 +135,24 @@ if (stage === "story") {
  const expectedSpeed=ttsProfile.speed == null ? null : Number(ttsProfile.speed);
  const previous=await readJson(path.join(dataDir,"audio-manifest.json")).catch(()=>null);
  const [audioStat,vttStat]=await Promise.all([fs.stat(audio).catch(()=>null),fs.stat(vtt).catch(()=>null)]);
- const valid=audioStat?.size>1024&&vttStat?.size>0&&previous?.alignmentMode==="whisperx-forced-word-level"&&previous?.profileKey===ttsProfile.cacheKey&&previous?.provider===ttsProfile.provider&&String(previous?.voice||"").toLowerCase()===expectedVoice&&(expectedTier===null?previous?.tier==null:String(previous?.tier||"").toLowerCase()===expectedTier)&&(expectedSpeed===null?previous?.speed==null:Number(previous?.speed)===expectedSpeed)&&previous?.beatCount===imageManifest.length&&imageManifest.every((item,index)=>previous?.beats?.[index]?.fileName===item.fileName&&previous?.beats?.[index]?.narration===item.narration);
- if(!valid){
+ const matchesBeats=previous?.beatCount===imageManifest.length&&imageManifest.every((item,index)=>previous?.beats?.[index]?.fileName===item.fileName&&previous?.beats?.[index]?.narration===item.narration);
+ const matchesProfile=previous?.profileKey===ttsProfile.cacheKey&&previous?.provider===ttsProfile.provider&&String(previous?.voice||"").toLowerCase()===expectedVoice&&(expectedTier===null?previous?.tier==null:String(previous?.tier||"").toLowerCase()===expectedTier)&&(expectedSpeed===null?previous?.speed==null:Number(previous?.speed)===expectedSpeed);
+ const valid=audioStat?.size>1024&&vttStat?.size>0&&previous?.alignmentMode==="whisperx-forced-word-level"&&matchesProfile&&matchesBeats;
+ const reusableNarration=audioStat?.size>1024&&vttStat?.size>0&&previous?.alignmentMode==="one-audio-per-visual-beat"&&matchesProfile&&matchesBeats;
+ if(!valid && reusableNarration){
+  console.log("[audio] Narasi Laras yang tersimpan valid; hanya mengulang WhisperX alignment.");
+  const audioManifest=previous;
+  const wordTimingPath=path.join(dataDir,"word-timings.json");
+  await run("python3",[path.join(ROOT,"scripts","align-indonesian-words.py"),audio,path.join(dataDir,"audio-manifest.json"),wordTimingPath]);
+  const aligned=await readJson(wordTimingPath);
+  if(!Array.isArray(aligned?.words)||!aligned.words.length)throw new Error("WhisperX tidak menghasilkan word timings.");
+  const wordCaptions=[];
+  for(let i=0;i<aligned.words.length;i+=5){const words=aligned.words.slice(i,i+5);wordCaptions.push({start:words[0].start,end:words[words.length-1].end,text:words.map(w=>w.text).join(" "),words});}
+  audioManifest.alignmentMode="whisperx-forced-word-level";audioManifest.alignmentModel=aligned.model;audioManifest.wordCount=aligned.words.length;audioManifest.captions=wordCaptions;
+  await writeJson(path.join(dataDir,"audio-manifest.json"),audioManifest);
+  const alignedVtt="WEBVTT\\n\\n"+aligned.words.map(w=>stamp(w.start)+" --> "+stamp(w.end)+"\\n"+w.text).join("\\n\\n")+"\\n";
+  await fs.writeFile(vtt,alignedVtt,"utf8");
+ } else if(!valid){
   const temp=path.join(dataDir,".tmp-beat-audio-"+process.pid+"-"+Date.now());
   await fs.mkdir(temp,{recursive:true});
   const concatParts=[],captions=[],beatTimings=[];
