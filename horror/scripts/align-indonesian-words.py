@@ -19,7 +19,7 @@ for beat in manifest.get("beats", []):
         segments.append({"start": float(beat["start"]), "end": float(beat["end"]), "text": text})
 if not segments:
     raise RuntimeError("No narration beat segments for forced alignment")
-result = whisperx.align(segments, model, metadata, audio, device, return_char_alignments=False)
+result = whisperx.align({"segments": segments, "language": "id"}, model, metadata, audio, device, return_char_alignments=False)
 words = []
 for segment in result.get("segments", []):
     for item in segment.get("words", []):
