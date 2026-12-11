@@ -9,7 +9,7 @@ const Caption = () => {
   if (!active) return null;
   const captionText = String(active.text || "").trim();
   const entrance = spring({ frame: Math.max(0, frame - Math.round(active.start * fps)), fps, config: { damping: 20, stiffness: 120 } });
-  return <div style={{ position: "absolute", left: 110, right: 110, bottom: 88, opacity: entrance, transform: "translateY(" + interpolate(entrance, [0, 1], [10, 0]) + "px)", display: "flex", justifyContent: "center", alignItems: "center", textAlign: "center", fontSize: 44, fontWeight: 850, lineHeight: 1.2, color: "#fff", letterSpacing: 0.2, WebkitTextStroke: "0.6px rgba(0,0,0,.45)", textShadow: "0 2px 5px rgba(0,0,0,.95), 0 0 12px rgba(0,0,0,.75)" }}>
+  return <div style={{ position: "absolute", left: 110, right: 110, bottom: 88, opacity: entrance, transform: "translateY(" + interpolate(entrance, [0, 1], [10, 0]) + "px)", display: "flex", justifyContent: "center", alignItems: "center", textAlign: "center", maxWidth: 1480, padding: "12px 24px", borderRadius: 12, background: "rgba(0,0,0,.38)", fontSize: 40, fontWeight: 800, lineHeight: 1.28, color: "#fff", letterSpacing: 0.15, WebkitTextStroke: "0.5px rgba(0,0,0,.5)", textShadow: "0 2px 5px rgba(0,0,0,.95)" }}>
     <span>{captionText}</span>
   </div>;
 };
