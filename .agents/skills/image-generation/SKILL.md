@@ -107,3 +107,21 @@ Do not change narration, reorder beats, or break the one-to-one mapping between 
 ## Runtime prompt rules
 
 Single clear subject and action; preserve recurring character appearance, clothing and signature colors exactly; depict the exact narration moment in a coherent Indonesian setting; use one deliberate camera framing and cinematic lighting; maintain the selected visual style without mixing styles; keep background secondary; landscape 16:9 or portrait 9:16 as requested; no text, captions, logos, watermarks, UI, collage, split panels, or multiple moments.
+
+
+## 10. Series-wide 3D cinematic consistency lock
+
+For the 3N04 long-form storytelling workflow, the default visual identity is premium stylized 3D cinematic animation. Do not switch to 2D, anime, photorealism, live action, low-poly game art, or unrelated illustration styles between scenes.
+
+Every individual image prompt must independently restate the shared visual identity because the image provider may not remember previous generations. Keep these visual anchors stable across the complete video:
+
+- **Character design:** same face shape, apparent age, skin tone, hairstyle, hair length, body proportions, signature outfit, clothing colors, and accessories for every recurring character. Repeat the complete character visual-bible description in each scene where that character appears; never rely on a character name alone.
+- **3D rendering:** consistent stylized 3D model quality, believable materials, detailed fabric and environment textures, natural anatomy with subtly stylized proportions, expressive but restrained facial acting.
+- **Lighting:** cinematic motivated key light, soft global illumination, controlled rim light, dimensional shadows, and subtle depth of field. Lighting direction and intensity may change to fit the scene, but must feel like the same film.
+- **Color grading:** one coherent cinematic palette across scenes. Use warm natural highlights, controlled shadows, realistic skin/clothing colors, and scene-specific accent colors without random saturation or filter changes.
+- **Environment continuity:** preserve room layout, architecture, weather, time of day, object placement, clothing condition, and screen direction when a scene continues the same location or moment.
+- **Shot variation:** change shot size, camera angle, pose, and composition to serve the narration. Consistency means the same film language, not repeating the same image or camera framing.
+- **Prompt priority:** describe the exact story action and visible subject first, then canonical character appearance, setting and props, camera composition, emotional behavior, and finally the shared 3D cinematic style and lighting.
+- **Negative constraints:** no typography, captions, letters, numbers, logos, watermarks, UI, split-screen, collage, extra limbs, duplicated people, face redesign, costume changes, or unrelated objects.
+
+A scene prompt must be independently understandable and specific. Never use vague instructions such as "same character as before" without repeating the actual visual-bible details. If a scene contains no recurring character, preserve the same 3D rendering, lighting, texture, and color-grading language anyway.
