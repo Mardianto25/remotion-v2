@@ -8,7 +8,7 @@ const strategyRoot = path.join(projectRoot, "data", "strategy-lab");
 const dateKey = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Jakarta" }).format(new Date()).replaceAll("-", "");
 const resumePending = process.env.RESUME_PENDING === "true";
 const reportDate = resumePending ? String(process.env.RESUME_DATE || "") : dateKey;
-if (resumePending && !/^\\d{8}$/.test(reportDate)) throw new Error("RESUME_DATE tidak valid.");
+if (resumePending && !/^\d{8}$/.test(reportDate)) throw new Error("RESUME_DATE tidak valid.");
 const reportPath = path.join(strategyRoot, reportDate, "research-report.json");
 const report = JSON.parse(await fs.readFile(reportPath, "utf8"));
 if (report.productionHistoryChecked !== true || !Array.isArray(report.productionHistory)) {
