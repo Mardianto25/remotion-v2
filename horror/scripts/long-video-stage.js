@@ -135,7 +135,7 @@ if (stage === "story") {
  const expectedSpeed=ttsProfile.speed == null ? null : Number(ttsProfile.speed);
  const previous=await readJson(path.join(dataDir,"audio-manifest.json")).catch(()=>null);
  const [audioStat,vttStat]=await Promise.all([fs.stat(audio).catch(()=>null),fs.stat(vtt).catch(()=>null)]);
- const valid=audioStat?.size>1024&&vttStat?.size>0&&previous?.alignmentMode==="one-audio-per-visual-beat"&&previous?.profileKey===ttsProfile.cacheKey&&previous?.provider===ttsProfile.provider&&String(previous?.voice||"").toLowerCase()===expectedVoice&&(expectedTier===null?previous?.tier==null:String(previous?.tier||"").toLowerCase()===expectedTier)&&(expectedSpeed===null?previous?.speed==null:Number(previous?.speed)===expectedSpeed)&&previous?.beatCount===imageManifest.length&&imageManifest.every((item,index)=>previous?.beats?.[index]?.fileName===item.fileName&&previous?.beats?.[index]?.narration===item.narration);
+ const valid=audioStat?.size>1024&&vttStat?.size>0&&previous?.alignmentMode==="whisperx-forced-word-level"&&previous?.profileKey===ttsProfile.cacheKey&&previous?.provider===ttsProfile.provider&&String(previous?.voice||"").toLowerCase()===expectedVoice&&(expectedTier===null?previous?.tier==null:String(previous?.tier||"").toLowerCase()===expectedTier)&&(expectedSpeed===null?previous?.speed==null:Number(previous?.speed)===expectedSpeed)&&previous?.beatCount===imageManifest.length&&imageManifest.every((item,index)=>previous?.beats?.[index]?.fileName===item.fileName&&previous?.beats?.[index]?.narration===item.narration);
  if(!valid){
   const temp=path.join(dataDir,".tmp-beat-audio-"+process.pid+"-"+Date.now());
   await fs.mkdir(temp,{recursive:true});
@@ -204,7 +204,7 @@ if (stage === "story") {
 
  if(!imageManifest.length)throw new Error("Image manifest kosong.");
  const fps=30,duration=Number(audioManifest.durationSeconds),totalFrames=Math.ceil(duration*fps);
- if(audioManifest.alignmentMode!=="one-audio-per-visual-beat"||!Array.isArray(audioManifest.beats)||audioManifest.beats.length!==imageManifest.length){
+ if(audioManifest.alignmentMode!=="whisperx-forced-word-level"||!Array.isArray(audioManifest.beats)||audioManifest.beats.length!==imageManifest.length){
    throw new Error("Audio belum memiliki alignment per visual beat. Jalankan ulang workflow Audio & Subtitles setelah Images.");
  }
  const scenes=imageManifest.map((item,index)=>{
