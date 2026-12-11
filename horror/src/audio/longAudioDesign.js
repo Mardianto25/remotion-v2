@@ -57,7 +57,8 @@ export async function buildLongAudioDesign({ id, scenes, durationSeconds, genre,
       if (asset === "rain.wav" || asset === "night-wind.wav" || asset === "birds.wav" || asset === "crowd.wav" || asset === "room-tone.wav" || asset === "fire.wav") {
         addBed(asset, start, scene.durationInFrames, volume);
       } else {
-        const explicitOffset = Number(cue.offsetSeconds);
+        const hasExplicitOffset = cue.offsetSeconds !== null && cue.offsetSeconds !== undefined && cue.offsetSeconds !== "";
+        const explicitOffset = hasExplicitOffset ? Number(cue.offsetSeconds) : NaN;
         const frame = Number.isFinite(explicitOffset) && explicitOffset >= 0
           ? start + Math.min(explicitOffset, Math.max(0, scene.durationInFrames / fps - 0.15)) * fps
           : timingFrame(cue.timing);
