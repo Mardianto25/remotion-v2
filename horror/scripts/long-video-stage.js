@@ -167,8 +167,25 @@ if (stage === "story") {
    await fs.writeFile(vtt,vttText,"utf8");
    const duration=await durationOf(audio);
    if(duration>930)throw new Error("Audio melebihi 15 menit 30 detik: "+duration.toFixed(1)+" detik.");
-   await writeJson(path.join(dataDir,"audio-manifest.json"),{durationSeconds:Number(duration.toFixed(3)),captions,beats:beatTimings,beatCount:imageManifest.length,alignmentMode:"one-audio-per-visual-beat",profileKey:ttsProfile.cacheKey,provider:ttsProfile.provider,model:ttsProfile.model||null,voice:expectedVoice,tier:expectedTier,speed:expectedSpeed,audio:"audio/narration.mp3",subtitles:"audio/narration.vtt"});
-   console.log("[audio] Selesai:",imageManifest.length,"beat audio tersinkronisasi,",duration.toFixed(1),"detik.");
+   const audioManifestPath=path.join(dataDir,"audio-manifest.json");
+   const audioManifest={durationSeconds:Number(duration.toFixed(3)),captions,beats:beatTimings,beatCount:imageManifest.length,alignmentMode:"one-audio-per-visual-beat",profileKey:ttsProfile.cacheKey,provider:ttsProfile.provider,model:ttsProfile.model||null,voice:expectedVoice,tier:expectedTier,speed:expectedSpeed,audio:"audio/narration.mp3",subtitles:"audio/narration.vtt"};
+   await writeJson(audioManifestPath,audioManifest);
+   const wordTimingPath=path.join(dataDir,"word-timings.json");
+   await run("python3",[path.join(ROOT,"scripts","align-indonesian-words.py"),audio,audioManifestPath,wordTimingPath]);
+   const aligned=await readJson(wordTimingPath);
+   const wordCaptions=[];
+   for(let i=0;i<aligned.words.length;i+=5){
+    const words=aligned.words.slice(i,i+5);
+    wordCaptions.push({start:words[0].start,end:words[words.length-1].end,text:words.map(w=>w.text).join(" "),words});
+   }
+   audioManifest.alignmentMode="whisperx-forced-word-level";
+   audioManifest.alignmentModel=aligned.model;
+   audioManifest.wordCount=aligned.words.length;
+   audioManifest.captions=wordCaptions;
+   await writeJson(audioManifestPath,audioManifest);
+   const alignedVtt="WEBVTT\\n\\n"+aligned.words.map(w=>stamp(w.start)+" --> "+stamp(w.end)+"\\n"+w.text).join("\\n\\n")+"\\n";
+   await fs.writeFile(vtt,alignedVtt,"utf8");
+   console.log("[audio] Laras + WhisperX:",aligned.words.length,"kata tersinkronisasi per kata,",duration.toFixed(1),"detik.");
   }finally{await fs.rm(temp,{recursive:true,force:true});}
  }else console.log("[audio] Reuse audio beat yang sudah sinkron.");
 } else if (stage === "thumbnail") {
@@ -206,6 +223,7 @@ if (stage === "story") {
    });
    return {id:item.id,fileName:item.fileName,startFrame,durationInFrames:endFrame-startFrame,narration:item.narration,heading:sourceScene.heading||"",mood:sourceScene.mood||"",cameraMotion:createSceneDirection({...sourceScene,narration:item.narration},index),audioCues:beatCues};
  });
+ await run("node",[path.join(ROOT,"scripts","download-free-sfx.js"),id]);
  const audioDesign=await buildLongAudioDesign({id,scenes,durationSeconds:duration,genre:story.genre||story.category||"",fps,totalFrames});
  const manifest={assetPrefix:path.basename(LONG_PUBLIC_DIR)+"/"+id,title:story.title,description:story.description||"",disclaimer:story.disclaimer||"",durationInFrames:totalFrames,fps,videoDirectionGuidance:VIDEO_RUNTIME_RULES,scenes,captions:audioManifest.captions,...audioDesign};
  await fs.writeFile(path.join(ROOT,"remotion","generatedLongStory.js"),"export const generatedLongStory = "+JSON.stringify(manifest,null,2)+";\n");
