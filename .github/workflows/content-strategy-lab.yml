@@ -79,6 +79,13 @@ jobs:
           OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL || 'openai/gpt-4o-mini' }}
           OPENROUTER_FALLBACK_MODELS: ${{ vars.OPENROUTER_FALLBACK_MODELS || 'qwen/qwen3-235b-a22a-2507,deepseek/deepseek-v3.2' }}
           STORY_GENRE: islamic
+          STORY_OPENING_HOOK_REQUIREMENT: |
+            Buka 5-10 detik pertama dengan kejadian konkret yang sedang berlangsung, bukan pertanyaan generik atau nasihat. Gunakan 1-2 kalimat pendek (sekitar 15-25 kata), tampilkan konflik dan konsekuensi yang belum terjawab.
+            Jangan mulai dengan salam, perkenalan channel, 'pernahkah kamu', 'bayangkan', definisi, atau pengantar. Kalimat hook wajib menjadi kalimat pertama narration dan scene pertama secara verbatim. Pastikan payoff menjawab janji hook.
+          THUMBNAIL_PACKAGING_REQUIREMENT: |
+            Thumbnail long-form 16:9 1280x720. Pilih satu momen konflik paling kuat dari naskah, bukan poster generik. Subjek utama besar di kanan 55-60%; sisi kiri 40-45% harus gelap, bersih, minim detail untuk teks overlay.
+            Gunakan satu focal point, ekspresi atau objek yang terbaca pada ukuran kecil, kontras tinggi, dan latar tidak ramai. Hook thumbnail 2-4 kata, spesifik, emosional, melengkapi judul dan tidak mengulangnya.
+            Jangan buat tulisan, huruf, angka, logo, watermark, signage, atau UI di gambar. Jangan mengarang kejadian, dalil, atau objek yang tidak ada di cerita.
           YOUTUBE_CHANNEL_NAME: 3n04
           HORROR_VISUAL_STYLE: 3d-cinematic-animation
           HORROR_STRICT_VISUAL_STYLE: "true"
