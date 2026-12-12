@@ -20,7 +20,7 @@ export function normalizeTtsText(text) {
     .trim();
 }
 
-export function resolveTtsProvider(defaultProvider = "laras") {
+export function resolveTtsProvider(defaultProvider = "elevenlabs") {
   const provider = String(process.env.TTS_PROVIDER || defaultProvider).trim().toLowerCase();
   if (!PROVIDERS.has(provider)) {
     throw new Error("TTS_PROVIDER tidak dikenal: " + provider + ". Pilih: " + [...PROVIDERS].join(", "));
@@ -28,7 +28,7 @@ export function resolveTtsProvider(defaultProvider = "laras") {
   return provider;
 }
 
-export function getTtsProfile(defaultProvider = "laras") {
+export function getTtsProfile(defaultProvider = "elevenlabs") {
   const provider = resolveTtsProvider(defaultProvider);
   if (provider === "arbo") return withCacheKey({
     provider, voice: process.env.ARBOTTS_VOICE || "nina",
@@ -46,7 +46,7 @@ export function getTtsProfile(defaultProvider = "laras") {
   });
   if (provider === "elevenlabs") return withCacheKey({
     provider, model: process.env.ELEVENLABS_TTS_MODEL || "eleven_v3",
-    voice: process.env.ELEVENLABS_VOICE_ID || "not-configured",
+    voice: process.env.ELEVENLABS_VOICE_ID || "m6elNOMAsoqePTs244dg",
     stability: Number(process.env.ELEVENLABS_STABILITY || "0.42"),
     style: Number(process.env.ELEVENLABS_STYLE || "0.35")
   });
@@ -67,7 +67,7 @@ export function getTtsProfile(defaultProvider = "laras") {
 export async function generateTts(text, audioPath, subtitlePath, options = {}) {
   const normalizedText = normalizeTtsText(text);
   if (!normalizedText) throw new Error("Teks narasi kosong setelah normalisasi TTS.");
-  const profile = getTtsProfile(options.defaultProvider || "laras");
+  const profile = getTtsProfile(options.defaultProvider || "elevenlabs");
   let result;
   switch (profile.provider) {
     case "arbo":
@@ -81,6 +81,9 @@ export async function generateTts(text, audioPath, subtitlePath, options = {}) {
       break;
     case "f5":
       result = await generateF5Narration(normalizedText, audioPath, subtitlePath);
+      break;
+    case "elevenlabs":
+      result = await generateElevenLabsNarration(normalizedText, audioPath, subtitlePath);
       break;
     case "laras":
       result = await generateLarasNarration(normalizedText, audioPath, subtitlePath);
