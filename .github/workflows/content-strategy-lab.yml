@@ -85,6 +85,7 @@ jobs:
           STRATEGY_QUERIES: "perjuangan ibu rumah tangga,perjuangan ayah mencari nafkah,masalah rumah tangga Indonesia,pejuang kerja gaji pas-pasan,sandwich generation Indonesia,utang dan kebutuhan keluarga,parenting keluarga Indonesia,kisah inspiratif kehidupan nyata"
         run: node horror/strategy-lab/research.js
       - name: Automatically produce, render, and schedule on 3n04
+        id: produce
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3.8-flash
@@ -139,7 +140,9 @@ jobs:
           RESUME_DURATION: ${{ steps.resume-check.outputs.duration }}
         run: node horror/strategy-lab/produce.js
       - name: Analyze YouTube Analytics performance for 3n04
-        if: success()
+        # Analytics is optional: a token error must not invalidate a successful production/upload.
+        if: steps.produce.outcome == 'success'
+        continue-on-error: true
         env:
           YOUTUBE_CLIENT_ID_3N: ${{ secrets.YOUTUBE_CLIENT_ID_3N }}
           YOUTUBE_CLIENT_SECRET_3N: ${{ secrets.YOUTUBE_CLIENT_SECRET_3N }}
