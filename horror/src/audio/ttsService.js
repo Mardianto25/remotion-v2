@@ -20,7 +20,7 @@ export function normalizeTtsText(text) {
     .trim();
 }
 
-export function resolveTtsProvider(defaultProvider = "elevenlabs") {
+export function resolveTtsProvider(defaultProvider = "gemini") {
   const provider = String(process.env.TTS_PROVIDER || defaultProvider).trim().toLowerCase();
   if (!PROVIDERS.has(provider)) {
     throw new Error("TTS_PROVIDER tidak dikenal: " + provider + ". Pilih: " + [...PROVIDERS].join(", "));
@@ -28,7 +28,7 @@ export function resolveTtsProvider(defaultProvider = "elevenlabs") {
   return provider;
 }
 
-export function getTtsProfile(defaultProvider = "elevenlabs") {
+export function getTtsProfile(defaultProvider = "gemini") {
   const provider = resolveTtsProvider(defaultProvider);
   if (provider === "arbo") return withCacheKey({
     provider, voice: process.env.ARBOTTS_VOICE || "nina",
@@ -67,7 +67,7 @@ export function getTtsProfile(defaultProvider = "elevenlabs") {
 export async function generateTts(text, audioPath, subtitlePath, options = {}) {
   const normalizedText = normalizeTtsText(text);
   if (!normalizedText) throw new Error("Teks narasi kosong setelah normalisasi TTS.");
-  const profile = getTtsProfile(options.defaultProvider || "elevenlabs");
+  const profile = getTtsProfile(options.defaultProvider || "gemini");
   let result;
   switch (profile.provider) {
     case "arbo":
@@ -77,7 +77,25 @@ export async function generateTts(text, audioPath, subtitlePath, options = {}) {
       result = await generateEdgeNarration(normalizedText, audioPath, subtitlePath);
       break;
     case "gemini":
-      result = await generateGeminiNarration(normalizedText, audioPath, subtitlePath);
+      try {
+        result = await generateGeminiNarration(normalizedText, audioPath, subtitlePath);
+      } catch (geminiError) {
+        console.warn("[tts] Gemini TTS gagal: " + geminiError.message + ". Mencoba Laras TTS.");
+        try {
+          result = await generateLarasNarration(normalizedText, audioPath, subtitlePath);
+          result = { ...result, fallbackReason: "gemini_unavailable" };
+        } catch (larasError) {
+          console.warn("[tts] Laras TTS gagal: " + larasError.message + ". Mencoba ArboTTS Nina.");
+          try {
+            result = await generateArboNarration(normalizedText, audioPath, subtitlePath);
+            result = { ...result, provider: "arbo", fallbackReason: "gemini_and_laras_unavailable" };
+          } catch (arboError) {
+            console.warn("[tts] ArboTTS Nina gagal: " + arboError.message + ". Beralih ke Edge TTS.");
+            result = await generateEdgeNarration(normalizedText, audioPath, subtitlePath);
+            result = { ...result, fallbackReason: "gemini_laras_and_arbo_unavailable" };
+          }
+        }
+      }
       break;
     case "f5":
       result = await generateF5Narration(normalizedText, audioPath, subtitlePath);
