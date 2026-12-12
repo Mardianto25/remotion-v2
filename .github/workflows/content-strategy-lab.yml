@@ -89,6 +89,8 @@ jobs:
           TTS_PROVIDER: elevenlabs
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_API_KEY_2: ${{ secrets.ELEVENLABS_API_KEY_2 }}
+          ELEVENLABS_API_KEY_3: ${{ secrets.ELEVENLABS_API_KEY_3 }}
+          ELEVENLABS_API_KEY_4: ${{ secrets.ELEVENLABS_API_KEY_4 }}
           ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID || 'm6elNOMAsoqePTs244dg' }}
           ELEVENLABS_TTS_MODEL: ${{ vars.ELEVENLABS_TTS_MODEL || 'eleven_v3' }}
           ELEVENLABS_STABILITY: ${{ vars.ELEVENLABS_STABILITY || '0.42' }}
