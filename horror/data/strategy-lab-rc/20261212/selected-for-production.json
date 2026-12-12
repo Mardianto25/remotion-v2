@@ -1,0 +1,53 @@
+{
+  "selectedAt": "2026-12-12T03:15:06.835Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 8,
+  "selectionRule": "Gemini mengurutkan lima ide kehidupan dari prioritas tertinggi sesuai editorial; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "editorialType": "life_pov",
+    "workingTitle": "POV: Kamu Memilih Membayar Kontrakan Sendiri Daripada Tinggal Gratis di Rumah Mertua",
+    "premise": "Sebagai pasangan muda, kamu memutuskan menyewa rumah kecil sederhana dengan biaya sendiri demi menjaga privasi dan kemandirian rumah tangga, meskipun harus menelan tuduhan tidak berbakti atau sombong karena menolak tawaran tinggal di rumah orang tua/mertua yang lebih luas.",
+    "uniqueAngle": "Menelusuri batasan halus antara kewajiban berbakti kepada orang tua dengan pentingnya membangun kesehatan mental serta kemandirian kepemimpinan dalam keluarga baru.",
+    "openingHook": "Tiga bulan setelah menikah, kunci kontrakan petakan ini ada di tanganmu. Ukurannya tak seberapa, tapi di sinilah kamu membayar harga sebuah ketenangan—sesuatu yang tak bisa dibeli saat tinggal di bawah atap orang lain.",
+    "storyBeats": [
+      "Keputusan diawali tawaran menempati kamar atas rumah orang tua/mertua dengan iming-iming hemat biaya hidup.",
+      "Gesekan kecil mulai muncul terkait pola pengasuhan, urusan dapur, dan kebebasan mengambil keputusan rumah tangga.",
+      "Keberanian untuk pindah ke rumah kontrakan sederhana meski diiringi sindiran kumpul keluarga.",
+      "Evaluasi setelah 2 tahun: meskipun ada biaya sewa bulanan, keharmonisan pasangan dan kebebasan berdiskusi meningkat pesat.",
+      "Refleksi tentang arti rumah sejati bagi pasangan yang baru membina rumah tangga."
+    ],
+    "comparisonCriteria": [],
+    "analysisFramework": [],
+    "povScenario": "Kamu adalah kepala keluarga/pasangan muda berpenghasilan UMR kota besar yang dihadapkan pada pilihan hemat biaya dengan menumpang di rumah orang tua vs mengalokasikan 20-25% gaji untuk menyewa rumah sendiri.",
+    "sourceBasis": "Terinspirasi dari dinamika hubungan keluarga dan keputusan hunian pada video K4sEqeGuNXQ.",
+    "factCheckNotes": [
+      "Simulasi alokasi biaya sewa rumah disarankan maksimal 20-30% dari total pendapatan bulanan keluarga sebagai standar asumsi perencanaan keuangan sehat.",
+      "Semua angka pengeluaran dinyatakan sebagai contoh ilustrasi perkotaan Indonesia."
+    ],
+    "titleOptions": [
+      "POV: Kamu Memilih Ngontrak Sendiri Daripada Tinggal Gratis di Rumah Mertua",
+      "Menolak Tinggal di Rumah Orang Tua Demi Mandiri: Pilihan Bebas atau Sombong?",
+      "POV: Bayar Kontrakan Tiap Bulan Demi Ketenangan Rumah Tangga Baru",
+      "Tinggal di Rumah Mertua vs Ngontrak Petakan: Mana yang Membayar Lebih Mahal?",
+      "POV: Ketika Ketenangan Rumah Tanggamu Harus Ditebus dengan Uang Sewa"
+    ],
+    "thumbnailConcept": "Visual terbelah dua: Sisi kiri rumah kontrakan kecil namun pasangan tersenyum tenang; sisi kanan rumah besar dengan bayangan ketegangan di meja makan.",
+    "thumbnailText": "BAYAR SEWA DEMI TENANG",
+    "emotionalTrigger": "Kecemasan akan kehilangan kemandirian dan konflik batas wilayah dalam keluarga besar.",
+    "whyItFits": "Sangat dekat dengan realitas pasangan muda Indonesia, belum pernah diangkat di channel ini yang sebelumnya hanya fokus pada topik Ngontrak vs KPR.",
+    "sourceVideoIds": [
+      "K4sEqeGuNXQ"
+    ]
+  },
+  "outputId": "long-rc-48923411701-1",
+  "topic": "POV: Kamu Memilih Membayar Kontrakan Sendiri Daripada Tinggal Gratis di Rumah Mertua",
+  "targetChannel": "RC",
+  "targetHandle": "@ruangcerita3n",
+  "durationMinutes": 10,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "drama",
+  "status": "production_failed",
+  "error": "Generate narasi dan subtitle gagal dengan exit code 1"
+}
