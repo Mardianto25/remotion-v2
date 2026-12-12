@@ -270,7 +270,7 @@
       "source": "long-video-metadata"
     }
   ],
-  "status": "production_failed",
+  "status": "production_success",
   "approvalRequired": false,
   "niche": "cerita kehidupan keluarga Indonesia: ibu, ayah, pasangan, dan pejuang pekerjaan; drama realistis, perjuangan ekonomi, hubungan, dan hikmah kehidupan",
   "days": 30,
@@ -1199,5 +1199,8 @@
   },
   "selectedIdeaId": "idea-01",
   "outputId": "long-3n04-48961463590-1",
-  "productionError": "Generate narasi dan subtitle gagal dengan exit code 1"
+  "productionError": "Generate narasi dan subtitle gagal dengan exit code 1",
+  "videoId": "f_1oJz6YpDs",
+  "videoUrl": "https://www.youtube.com/watch?v=f_1oJz6YpDs",
+  "publishAt": "2026-12-13T12:00:00Z"
 }

@@ -41,9 +41,12 @@
   "durationMinutes": 10,
   "visualStyle": "3d-cinematic-animation",
   "genre": "islamic",
-  "status": "production_failed",
-  "error": "Generate narasi dan subtitle gagal dengan exit code 1",
-  "resumedAt": "2026-12-12T11:18:01.294Z",
-  "resumeCount": 2,
-  "lastResumeRunId": "48967310417"
+  "status": "production_success",
+  "error": null,
+  "resumedAt": "2026-12-12T11:34:17.321Z",
+  "resumeCount": 3,
+  "lastResumeRunId": "48968788402",
+  "videoId": "f_1oJz6YpDs",
+  "videoUrl": "https://www.youtube.com/watch?v=f_1oJz6YpDs",
+  "publishAt": "2026-12-13T12:00:00Z"
 }
