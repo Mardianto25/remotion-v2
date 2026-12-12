@@ -2,7 +2,6 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { spawn } from "node:child_process";
 import { config } from "../config.js";
-import { generateNarration as generateEdgeNarration } from "./edgeTts.js";
 
 function run(command, args) {
   return new Promise((resolve, reject) => {
@@ -10,11 +9,6 @@ function run(command, args) {
     child.on("error", reject);
     child.on("close", code => code === 0 ? resolve() : reject(new Error(command + " exit code " + code)));
   });
-}
-
-function isQuotaError(error) {
-  const message = String(error?.message || error || "").toLowerCase();
-  return /resource_exhausted|quota|rate.?limit|too many requests|http\s*429|\b429\b|daily limit|per.?minute limit/.test(message);
 }
 
 function toVttTime(seconds) {
@@ -118,16 +112,7 @@ export async function generateNarration(text, audioPath, subtitlePath) {
     fs.mkdir(path.dirname(audioPath), { recursive: true }),
     fs.mkdir(path.dirname(subtitlePath), { recursive: true })
   ]);
-  try {
-    const result = await generateGeminiNarration(text, audioPath, subtitlePath);
-    console.log("[tts] Berhasil menggunakan Gemini TTS: " + result.model + " / " + result.voice);
-    return result;
-  } catch (error) {
-    if (!isQuotaError(error)) {
-      throw new Error("Gemini TTS gagal bukan karena limit, sehingga Edge TTS tidak dijalankan otomatis. " + error.message);
-    }
-    console.warn("[tts] Limit Gemini TTS terdeteksi. Fallback otomatis ke Edge TTS. Detail: " + error.message);
-    const result = await generateEdgeNarration(text, audioPath, subtitlePath);
-    return { ...result, provider: "edge", fallbackReason: "gemini_quota_or_rate_limit" };
-  }
+  const result = await generateGeminiNarration(text, audioPath, subtitlePath);
+  console.log("[tts] Berhasil menggunakan Gemini TTS: " + result.model + " / " + result.voice);
+  return result;
 }
