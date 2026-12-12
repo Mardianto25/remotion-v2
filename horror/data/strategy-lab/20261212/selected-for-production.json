@@ -1,47 +1,47 @@
 {
-  "selectedAt": "2026-12-11T22:16:10.020Z",
+  "selectedAt": "2026-12-12T01:32:06.581Z",
   "selectionMode": "automatic",
   "productionHistoryChecked": true,
-  "productionHistoryCount": 34,
+  "productionHistoryCount": 36,
   "selectionRule": "Gemini mengurutkan lima ide dari prioritas tertinggi; ide pertama diproduksi otomatis.",
   "idea": {
     "id": "idea-01",
-    "workingTitle": "Saat Hak Warisanmu Diambil Saudara: Kisah Diamnya Orang Terzalimi",
-    "premise": "Seorang anak yatim yang hak tanah warisan orang tuanya dikuasai secara sepihak oleh pamannya sendiri. Dibanding bertengkar dan memutus tali silaturahmi, ia memilih mengalah, pindah ke kontrakan kecil, dan memulai usahanya dari nol dengan terus mendoakan keberkahan bagi keluarga pamannya. Tahun berganti, janji Allah membuktikan keadilan-Nya.",
-    "uniqueAngle": "Menekankan bahwa mengalah demi menyambung silaturahmi bukan bentuk kelemahan, melainkan investasi ketenangan jiwa dan jalan pembuka rezeki tak terduga yang jauh lebih besar dari sekadar sebidang tanah.",
-    "openingHook": "Pernahkah kamu memilih diam saat hakmu dirampas oleh kerabat sendiri, bukan karena kamu takut, tapi karena kamu tidak ingin memutus tali darah yang diajarkan agama?",
+    "workingTitle": "Piring Terakhir di Dapur Mertua: Surat Rahasia Menantu yang Dianggap Menumpang",
+    "premise": "Rina dan suaminya terpaksa tinggal di rumah mertua setelah usaha bengkel suaminya bangkrut. Ibu mertua sering menyindir Rina sebagai beban yang menghabiskan beras. Alih-alih membantah atau pergi marah-marah, Rina diam-diam menjahit pesanan seragam hingga larut malam dan mencicil tebusan sertifikat rumah mertua yang hampir disita bank tanpa sepengetahuan siapa pun, hingga amplop pelunasan ditemukan di laci dapur.",
+    "uniqueAngle": "Menghindari klise menantu pendendam; menyajikan dinamika rasa lelah merawat rumah tangga dengan keikhlasan realistis yang menyadarkan mertua lewat fakta pengorbanan tanpa benturan verbal.",
+    "openingHook": "Pagi itu, bunyi piring seng yang dibanting di wastafel dapur terdengar lebih nyaring dari biasanya, diikuti kalimat mertua: 'Kalau cuma makan gratis, anak SD juga bisa.'",
     "storyBeats": [
-      "Paman mengambil alih sertifikat tanah warisan secara sepihak setelah wafatnya sang ayah.",
-      "Dilema sang anak: menuntut ke pengadilan dan merusak keluarga, atau mengalah dengan dada sesak.",
-      "Keputusan mengalah dan kepindahan ke rumah kontrakan sempit sambil mulai jualan kecil-kecilan.",
-      "Momen titik balik: usaha kecilnya bertumbuh pesat karena keberkahan niat, sementara tanah warisan tersebut justru memicu perselisihan di keluarga sang paman.",
-      "Renungan spiritual tentang konsep 'Pertolongan Allah Bagi Yang Mengalah'."
+      "Rina menerima sindiran harian di dapur rumah mertua sambil tetap menyiapkan sarapan dengan teliti.",
+      "Suami Rina bekerja lembur sebagai kurir pengiriman dan merasa tertekan melihat ketegangan di rumah namun tak sanggup menyewa kontrakan.",
+      "Rina menemukan surat somasi bank di meja makan mertua: rumah itu akan disita karena utang masa lalu mendiang ayah mertua.",
+      "Rina tidak mempermalukan ibu mertua; ia menjual cincin warisan ibunya sendiri dan menyatukan tabungan jahit malamnya demi menutup denda pokok.",
+      "Surat bukti pelunasan atas nama ibu mertua diletakkan di bawah toples beras; ibu mertua tersungkur menangis saat menyadari siapa yang sebenarnya menyelamatkan atap tempat mereka bernaung."
     ],
     "titleOptions": [
-      "Saat Tanah Warisan Diambil Kerabat: Mengapa Mengalah Justru Membuatmu Kaya?",
-      "Dicurangi Saudara Sendiri? Ini Alasan Mengapa Kamu Tidak Perlu Balas Dendam",
-      "Kisah Yatim yang Haknya Dirampas: Mengalah di Dunia, Ditinggikan Allah",
-      "Ketika Hakmu Dimakan Kerabat: Rahasia Ketenangan Orang yang Terzalimi",
-      "Jangan Takut Masuk Miskin Saat Dicurangi: Janji Allah Pada Harta Halal"
+      "Dikira Menumpang Gratis, Mertua Menangis Lihat Amplop di Bawah Toples Beras",
+      "Piring Terakhir di Dapur Mertua: Pengorbanan Senyap Menantu yang Diremehkan",
+      "Saat Menantu yang Dianggap Parasit Diam-Diam Menyelamatkan Rumah Mertua",
+      "Bukan Numpang Makan: Alasan Menantu Ini Menjahit Sampai Fajar di Rumah Mertua",
+      "Tangisan Ibu Mertua Usai Menemukan Surat Pelunasan Rumah di Bawah Tudung Saji"
     ],
-    "thumbnailConcept": "Visual faceless sosok pria berdiri membelakangi kamera menatap rumah tua yang terbengkalai, dengan pencahayaan hangat fajar di sisinya.",
-    "thumbnailText": "HAKMU DIAMPIL SAUDARA?",
-    "emotionalTrigger": "Injustice & Peaceful Surrender (Rasa terzalimi yang diubah menjadi kepasrahan menenangkan).",
-    "whyItFits": "Menjawab kebutuhan emosional masyarakat Indonesia terkait konflik harta keluarga tanpa mengulang premis sedekah Rp 5.000 atau titipan uang teman meninggal dari riwayat produksi.",
+    "thumbnailConcept": "Visual sudut dapur sederhana dengan toples beras terbuka, sepucuk surat pelunasan bank tergeletak, dan bayangan wanita menggendong anak kecil di kejauhan.",
+    "thumbnailText": "MERTUA BARU MENYESAL",
+    "emotionalTrigger": "Campuran rasa sesak karena dituduh parasit, berganti menjadi haru mendalam saat kebaikan tulus memulihkan martabat tanpa dendam.",
+    "whyItFits": "Menjawab tren tinggi ketertarikan penonton pada dinamika mertua-menantu (V0U75V-o_as, EOwgwqwoaP4) dengan pendekatan elegan dan berkelas tanpa racun sinetron.",
     "sourceVideoIds": [
-      "gKLHQ4AbRvI",
-      "CSRmUvZ8tjE"
+      "V0U75V-o_as",
+      "EOwgwqwoaP4"
     ]
   },
-  "outputId": "long-3n04-48885979168-1",
-  "topic": "Saat Hak Warisanmu Diambil Saudara: Kisah Diamnya Orang Terzalimi",
+  "outputId": "long-3n04-48911699695-1",
+  "topic": "Piring Terakhir di Dapur Mertua: Surat Rahasia Menantu yang Dianggap Menumpang",
   "targetChannel": "3N",
   "targetHandle": "@3n04",
   "durationMinutes": 10,
   "visualStyle": "3d-cinematic-animation",
   "genre": "islamic",
-  "status": "production_failed",
-  "error": "Generate visual gagal dengan exit code 1",
-  "resumedAt": "2026-12-12T00:31:11.545Z",
-  "resumeCount": 5
+  "status": "production_success",
+  "videoId": "FvwKxO8bEkM",
+  "videoUrl": "https://www.youtube.com/watch?v=FvwKxO8bEkM",
+  "publishAt": "2026-12-12T12:00:00Z"
 }
