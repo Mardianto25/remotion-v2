@@ -11,9 +11,9 @@ async function readJson(file) { return JSON.parse(await fs.readFile(file, "utf8"
 async function findResumeCheckpoint() {
   const requestedDate = String(process.env.RESUME_DATE || "").trim();
   const requestedId = String(process.env.RESUME_OUTPUT_ID || "").trim();
-  if (requestedDate && !/^\\d{8}$/.test(requestedDate)) throw new Error("RESUME_DATE harus YYYYMMDD.");
+  if (requestedDate && !/^\d{8}$/.test(requestedDate)) throw new Error("RESUME_DATE harus YYYYMMDD.");
   const dates = requestedDate ? [requestedDate] : (await fs.readdir(strategyRoot, { withFileTypes: true }))
-    .filter(entry => entry.isDirectory() && /^\\d{8}$/.test(entry.name)).map(entry => entry.name).sort().reverse();
+    .filter(entry => entry.isDirectory() && /^\d{8}$/.test(entry.name)).map(entry => entry.name).sort().reverse();
   for (const date of dates) {
     const selectedPath = path.join(strategyRoot, date, "selected-for-production.json");
     try {
