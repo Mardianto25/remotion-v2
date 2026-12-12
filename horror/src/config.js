@@ -26,6 +26,7 @@ export const config = {
   cloudflareApiToken: process.env.CF_API_TOKEN,
   cloudflareAccounts: [
     { profile: "default", accountId: process.env.CF_ACCOUNT_ID, apiToken: process.env.CF_API_TOKEN },
+    { profile: "v1", accountId: process.env.CF_ACCOUNT_ID_V1, apiToken: process.env.CF_API_TOKEN_V1 },
     { profile: "v2", accountId: process.env.CF_ACCOUNT_ID_V2, apiToken: process.env.CF_API_TOKEN_V2 },
     { profile: "v3", accountId: process.env.CF_ACCOUNT_ID_V3, apiToken: process.env.CF_API_TOKEN_V3 },
     { profile: "v4", accountId: process.env.CF_ACCOUNT_ID_V4, apiToken: process.env.CF_API_TOKEN_V4 }
