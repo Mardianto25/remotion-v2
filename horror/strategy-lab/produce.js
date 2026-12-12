@@ -19,7 +19,7 @@ async function findResumeCheckpoint() {
     try {
       const selected = await readJson(selectedPath);
       const matchesId = !requestedId || selected.outputId === requestedId;
-      if (matchesId && selected.status === "production_failed" && selected.outputId) return { date, selected };
+      if (matchesId && ["production_failed", "production_resuming"].includes(selected.status) && selected.outputId) return { date, selected };
     } catch {}
   }
   throw new Error("Tidak ditemukan checkpoint production_failed yang cocok. Pastikan tanggal/Output ID benar atau pilih New Content.");
