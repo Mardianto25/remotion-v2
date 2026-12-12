@@ -97,9 +97,15 @@ export async function generateTts(text, audioPath, subtitlePath, options = {}) {
             result = await generateLarasNarration(normalizedText, audioPath, subtitlePath);
             result = { ...result, fallbackReason: "elevenlabs_and_gemini_unavailable" };
           } catch (larasError) {
-            console.warn("[tts] Laras TTS gagal: " + larasError.message + ". Beralih ke Edge TTS (prioritas 4).");
-            result = await generateEdgeNarration(normalizedText, audioPath, subtitlePath);
-            result = { ...result, fallbackReason: "elevenlabs_gemini_and_laras_unavailable" };
+            console.warn("[tts] Laras TTS gagal: " + larasError.message + ". Mencoba ArboTTS Nina (prioritas 4).");
+            try {
+              result = await generateArboNarration(normalizedText, audioPath, subtitlePath);
+              result = { ...result, provider: "arbo", fallbackReason: "elevenlabs_gemini_and_laras_unavailable" };
+            } catch (arboError) {
+              console.warn("[tts] ArboTTS Nina gagal: " + arboError.message + ". Beralih ke Edge TTS (prioritas 5).");
+              result = await generateEdgeNarration(normalizedText, audioPath, subtitlePath);
+              result = { ...result, fallbackReason: "elevenlabs_gemini_laras_and_arbo_unavailable" };
+            }
           }
         }
       }
