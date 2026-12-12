@@ -132,7 +132,9 @@ export async function generateElevenLabsNarration(text, audioPath, subtitlePath)
         console.warn("[tts] ElevenLabs API key ke-" + (activeKeyIndex + 1) + " terkena HTTP 429; mencoba key berikutnya.");
         activeKeyIndex++;
         if (activeKeyIndex >= API_KEYS.length) {
-          throw new Error("Semua " + API_KEYS.length + " ElevenLabs API key terkena rate/quota limit pada chunk " + (i + 1) + ". Detail terakhir: " + detail.slice(0, 1000));
+          const error = new Error("Semua " + API_KEYS.length + " ElevenLabs API key terkena rate/quota limit pada chunk " + (i + 1) + ". Detail terakhir: " + detail.slice(0, 1000));
+          error.code = "ELEVENLABS_QUOTA_EXHAUSTED";
+          throw error;
         }
       }
       if (!response.ok) {
