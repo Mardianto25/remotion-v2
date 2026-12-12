@@ -64,22 +64,22 @@ jobs:
         run: |
           git clone --depth 1 https://github.com/Urdemonlord/laras-tts "$RUNNER_TEMP/laras-src"
           mkdir -p "$RUNNER_TEMP/laras-data/onnx" "$RUNNER_TEMP/laras-data/ref"
-          "$RUNNER_TEMP/laras-src/scripts/unduh-model.sh" \\
-            --dir "$RUNNER_TEMP/laras-data/onnx" \\
+          "$RUNNER_TEMP/laras-src/scripts/unduh-model.sh" \
+            --dir "$RUNNER_TEMP/laras-data/onnx" \
             --ref-dir "$RUNNER_TEMP/laras-data/ref"
           # Use Laras' bundled Indonesian Common Voice reference (default male voice).
-          cp "$RUNNER_TEMP/laras-data/ref/common_voice_id_19961910.mp3" \\
+          cp "$RUNNER_TEMP/laras-data/ref/common_voice_id_19961910.mp3" \
             "$RUNNER_TEMP/laras-data/ref/suara.mp3"
           docker pull ghcr.io/urdemonlord/laras-tts:0.2.1
-          docker run -d --name laras-tts \\
-            -p 127.0.0.1:8080:8080 \\
-            -v "$RUNNER_TEMP/laras-data:/data" \\
-            -e MODELS_DIR=/data/onnx \\
-            -e REF_WAV=/data/ref/suara.mp3 \\
-            -e LARAS_LANG=id \\
-            -e TAKES=3 \\
-            -e USE_ASR=1 \\
-            -e CHUNK=1 \\
+          docker run -d --name laras-tts \
+            -p 127.0.0.1:8080:8080 \
+            -v "$RUNNER_TEMP/laras-data:/data" \
+            -e MODELS_DIR=/data/onnx \
+            -e REF_WAV=/data/ref/suara.mp3 \
+            -e LARAS_LANG=id \
+            -e TAKES=3 \
+            -e USE_ASR=1 \
+            -e CHUNK=1 \
             ghcr.io/urdemonlord/laras-tts:0.2.1
           for attempt in $(seq 1 120); do
             if curl --fail --silent http://127.0.0.1:8080/health; then
