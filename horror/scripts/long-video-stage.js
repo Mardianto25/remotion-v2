@@ -122,6 +122,8 @@ if (stage === "story") {
   await getSceneImage(visualScene,i,assetsDir,story.characters||[],{aspectRatio:"16:9"});
   await fs.rename(path.join(assetsDir,"scene-"+String(i+1).padStart(3,"0")+".jpg"),file);
   manifest.push({id:"beat-"+(i+1),fileName,narration:beat.narration,sceneIndex:beat.sceneIndex});
+  // Persist every completed beat so a retry after a later visual failure reuses prior images.
+  await writeJson(path.join(dataDir,"image-manifest.json"),manifest);
   await writeJson(path.join(dataDir,"image-progress.json"),{completed:i+1,total:beats.length,updatedAt:new Date().toISOString()});
  }
  await writeJson(path.join(dataDir,"image-manifest.json"),manifest);
