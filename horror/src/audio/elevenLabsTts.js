@@ -4,8 +4,11 @@ import { spawn } from "node:child_process";
 
 const API_URL = "https://api.elevenlabs.io/v1/text-to-speech";
 const MODEL = process.env.ELEVENLABS_TTS_MODEL || "eleven_v3";
-const VOICE_ID = process.env.ELEVENLABS_VOICE_ID || "";
-const API_KEY = process.env.ELEVENLABS_API_KEY || "";
+const VOICE_ID = process.env.ELEVENLABS_VOICE_ID || "m6elNOMAsoqePTs244dg";
+const API_KEYS = [
+  process.env.ELEVENLABS_API_KEY,
+  process.env.ELEVENLABS_API_KEY_2
+].map(value => String(value || "").trim()).filter(Boolean);
 const MAX_CHARS = MODEL === "eleven_v3" ? 3000 : 10000;
 
 function run(command, args, capture = false) {
@@ -80,7 +83,7 @@ async function getDuration(file) {
 }
 
 export async function generateElevenLabsNarration(text, audioPath, subtitlePath) {
-  if (!API_KEY) throw new Error("ELEVENLABS_API_KEY belum dikonfigurasi sebagai GitHub Secret.");
+  if (!API_KEYS.length) throw new Error("ELEVENLABS_API_KEY atau ELEVENLABS_API_KEY_2 belum dikonfigurasi sebagai GitHub Secret.");
   if (!VOICE_ID) throw new Error("ELEVENLABS_VOICE_ID belum dikonfigurasi sebagai GitHub Variable.");
   const narration = String(text || "").trim();
   if (!narration) throw new Error("Teks narasi kosong; ElevenLabs TTS tidak dijalankan.");
@@ -93,14 +96,15 @@ export async function generateElevenLabsNarration(text, audioPath, subtitlePath)
   const tempDir = await fs.mkdtemp(path.join(path.dirname(audioPath), ".elevenlabs-"));
   const audioParts = [];
   let totalDuration = 0;
+  let activeKeyIndex = 0;
 
   try {
     for (let i = 0; i < chunks.length; i++) {
       const partPath = path.join(tempDir, "part-" + String(i + 1).padStart(3, "0") + ".mp3");
-      const response = await fetch(API_URL + "/" + encodeURIComponent(VOICE_ID) + "?output_format=mp3_44100_128", {
+      const request = key => fetch(API_URL + "/" + encodeURIComponent(VOICE_ID) + "?output_format=mp3_44100_128", {
         method: "POST",
         headers: {
-          "xi-api-key": API_KEY,
+          "xi-api-key": key,
           "Content-Type": "application/json",
           "Accept": "audio/mpeg"
         },
@@ -117,7 +121,18 @@ export async function generateElevenLabsNarration(text, audioPath, subtitlePath)
         }),
         signal: AbortSignal.timeout(Number(process.env.ELEVENLABS_TIMEOUT_MS || "180000"))
       });
-      if (!response.ok) {
+
+      let response = await request(API_KEYS[activeKeyIndex]);
+      if (response.status === 429 && activeKeyIndex === 0 && API_KEYS.length > 1) {
+        const primaryDetail = await response.text();
+        console.warn("[tts] ElevenLabs API key utama terkena rate/quota limit; beralih ke API key cadangan.");
+        activeKeyIndex = 1;
+        response = await request(API_KEYS[activeKeyIndex]);
+        if (!response.ok) {
+          const fallbackDetail = await response.text();
+          throw new Error("ElevenLabs API key cadangan gagal (HTTP " + response.status + ") pada chunk " + (i + 1) + ": " + fallbackDetail.slice(0, 1200) + (primaryDetail ? " | Key utama: " + primaryDetail.slice(0, 300) : ""));
+        }
+      } else if (!response.ok) {
         const detail = await response.text();
         throw new Error("ElevenLabs HTTP " + response.status + " pada chunk " + (i + 1) + ": " + detail.slice(0, 1200));
       }
