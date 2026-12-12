@@ -83,7 +83,14 @@ export async function generateTts(text, audioPath, subtitlePath, options = {}) {
       result = await generateF5Narration(normalizedText, audioPath, subtitlePath);
       break;
     case "elevenlabs":
-      result = await generateElevenLabsNarration(normalizedText, audioPath, subtitlePath);
+      try {
+        result = await generateElevenLabsNarration(normalizedText, audioPath, subtitlePath);
+      } catch (error) {
+        if (error?.code !== "ELEVENLABS_QUOTA_EXHAUSTED") throw error;
+        console.warn("[tts] Keempat API key ElevenLabs terkena limit. Beralih otomatis ke Gemini TTS.");
+        result = await generateGeminiNarration(normalizedText, audioPath, subtitlePath);
+        result = { ...result, fallbackReason: "all_elevenlabs_api_keys_quota_exhausted" };
+      }
       break;
     case "laras":
       result = await generateLarasNarration(normalizedText, audioPath, subtitlePath);
