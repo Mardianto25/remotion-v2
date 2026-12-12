@@ -131,7 +131,7 @@ if (stage === "story") {
  const story=await getStory(), audio=path.join(audioDir,"narration.mp3"), vtt=path.join(audioDir,"narration.vtt");
  const imageManifest=await readJson(path.join(dataDir,"image-manifest.json"));
  if(!imageManifest.length)throw new Error("Image manifest kosong. Jalankan tahap images terlebih dahulu.");
- const ttsProfile=getTtsProfile("laras");
+ const ttsProfile=getTtsProfile("gemini");
  const expectedVoice=String(ttsProfile.voice||"").toLowerCase();
  const expectedTier=ttsProfile.tier == null ? null : String(ttsProfile.tier).toLowerCase();
  const expectedSpeed=ttsProfile.speed == null ? null : Number(ttsProfile.speed);
@@ -142,7 +142,7 @@ if (stage === "story") {
  const valid=audioStat?.size>1024&&vttStat?.size>0&&previous?.alignmentMode==="whisperx-forced-word-level"&&matchesProfile&&matchesBeats;
  const reusableNarration=audioStat?.size>1024&&vttStat?.size>0&&previous?.alignmentMode==="one-audio-per-visual-beat"&&matchesProfile&&matchesBeats;
  if(!valid && reusableNarration){
-  console.log("[audio] Narasi Laras yang tersimpan valid; hanya mengulang WhisperX alignment.");
+  console.log("[audio] Narasi TTS yang tersimpan valid; hanya mengulang WhisperX alignment.");
   const audioManifest=previous;
   const wordTimingPath=path.join(dataDir,"word-timings.json");
   await run("python3",[path.join(ROOT,"scripts","align-indonesian-words.py"),audio,path.join(dataDir,"audio-manifest.json"),wordTimingPath]);
@@ -163,8 +163,8 @@ if (stage === "story") {
    for(let i=0;i<imageManifest.length;i++){
     const beat=imageManifest[i],part=path.join(temp,"beat-"+String(i+1).padStart(4,"0")+".mp3"),partVtt=path.join(temp,"beat-"+String(i+1).padStart(4,"0")+".vtt");
     console.log("[audio] Generate beat",i+1,"/",imageManifest.length,beat.narration);
-    await generateTts(beat.narration,part,partVtt,{defaultProvider:"laras"});
-    // Laras output was perceived as too fast; slow narration slightly before measuring and aligning.
+    await generateTts(beat.narration,part,partVtt,{defaultProvider:"gemini"});
+    // Normalize narration pacing slightly before measuring and aligning, regardless of selected TTS provider.
     const pacedPart=path.join(temp,"paced-"+String(i+1).padStart(4,"0")+".mp3");
     await run("ffmpeg",["-y","-i",part,"-filter:a","atempo=0.88","-c:a","libmp3lame","-b:a","192k",pacedPart]);
     await fs.rename(pacedPart,part);
@@ -207,7 +207,7 @@ if (stage === "story") {
    await writeJson(audioManifestPath,audioManifest);
    const alignedVtt="WEBVTT\\n\\n"+aligned.words.map(w=>stamp(w.start)+" --> "+stamp(w.end)+"\\n"+w.text).join("\\n\\n")+"\\n";
    await fs.writeFile(vtt,alignedVtt,"utf8");
-   console.log("[audio] Laras + WhisperX:",aligned.words.length,"kata tersinkronisasi per kata,",duration.toFixed(1),"detik.");
+   console.log("[audio] TTS + WhisperX:",aligned.words.length,"kata tersinkronisasi per kata,",duration.toFixed(1),"detik.");
   }finally{await fs.rm(temp,{recursive:true,force:true});}
  }else console.log("[audio] Reuse audio beat yang sudah sinkron.");
 } else if (stage === "thumbnail") {
