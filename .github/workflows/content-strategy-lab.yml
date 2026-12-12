@@ -117,7 +117,13 @@ jobs:
           CF_API_TOKEN_V3: ${{ secrets.CF_API_TOKEN_V3 }}
           CF_ACCOUNT_ID_V4: ${{ secrets.CF_ACCOUNT_ID_V4 }}
           CF_API_TOKEN_V4: ${{ secrets.CF_API_TOKEN_V4 }}
-          TTS_PROVIDER: laras
+          TTS_PROVIDER: ${{ vars.TTS_PROVIDER || 'laras' }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+          ELEVENLABS_TTS_MODEL: ${{ vars.ELEVENLABS_TTS_MODEL || 'eleven_v3' }}
+          ELEVENLABS_STABILITY: ${{ vars.ELEVENLABS_STABILITY || '0.42' }}
+          ELEVENLABS_SIMILARITY: ${{ vars.ELEVENLABS_SIMILARITY || '0.78' }}
+          ELEVENLABS_STYLE: ${{ vars.ELEVENLABS_STYLE || '0.35' }}
           LARAS_TTS_URL: http://127.0.0.1:8080
           LARAS_TTS_TAKES: "3"
           LARAS_TTS_TIMEOUT_MS: "300000"
