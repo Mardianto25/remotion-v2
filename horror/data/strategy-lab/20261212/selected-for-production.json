@@ -43,7 +43,7 @@
   "genre": "islamic",
   "status": "production_failed",
   "error": "Generate narasi dan subtitle gagal dengan exit code 1",
-  "resumedAt": "2026-12-12T10:55:28.144Z",
-  "resumeCount": 1,
-  "lastResumeRunId": "48965203855"
+  "resumedAt": "2026-12-12T11:18:01.294Z",
+  "resumeCount": 2,
+  "lastResumeRunId": "48967310417"
 }
