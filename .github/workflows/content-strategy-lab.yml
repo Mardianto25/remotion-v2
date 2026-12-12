@@ -3,8 +3,25 @@ on:
   # Riset dan produksi dimulai pukul 15.00 WIB (08.00 UTC); publikasi dijadwalkan pukul 19.00 WIB.
   schedule:
     - cron: '0 8 * * *'
-  # Bisa dijalankan manual tanpa mengisi niche atau kata kunci.
+  # Bisa dijalankan manual: produksi konten baru atau melanjutkan produksi yang gagal.
   workflow_dispatch:
+    inputs:
+      production_mode:
+        description: 'Pilih produksi konten baru atau resume checkpoint terakhir yang gagal.'
+        type: choice
+        required: true
+        default: new_content
+        options:
+          - new_content
+          - resume
+      resume_date:
+        description: 'Opsional: tanggal checkpoint YYYYMMDD. Kosong = cari checkpoint gagal terbaru.'
+        type: string
+        required: false
+      resume_output_id:
+        description: 'Opsional: Output ID tertentu yang ingin di-resume.'
+        type: string
+        required: false
 permissions:
   contents: write
 concurrency:
@@ -41,6 +58,7 @@ jobs:
           python -m pip install --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.5.1" "torchaudio==2.5.1" "numpy==1.26.4"
           python -m pip install -c "$RUNNER_TEMP/whisperx-constraints.txt" 'whisperx==3.2.0'
       - name: Research YouTube trends and create strategy
+        if: github.event_name != 'workflow_dispatch' || inputs.production_mode != 'resume'
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -113,6 +131,9 @@ jobs:
           LONG_VIDEO_DURATION: "10"
           GITHUB_RUN_ID: ${{ github.run_id }}
           GITHUB_RUN_ATTEMPT: ${{ github.run_attempt }}
+          RESUME_PENDING: ${{ github.event_name == 'workflow_dispatch' && inputs.production_mode == 'resume' && 'true' || 'false' }}
+          RESUME_DATE: ${{ inputs.resume_date }}
+          RESUME_OUTPUT_ID: ${{ inputs.resume_output_id }}
         run: node horror/strategy-lab/produce.js
       - name: Analyze YouTube Analytics performance for 3n04
         # Analytics is optional: a token error must not invalidate a successful production/upload.
