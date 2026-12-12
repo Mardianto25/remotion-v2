@@ -7,10 +7,10 @@ const MODEL = process.env.ELEVENLABS_TTS_MODEL || "eleven_v3";
 const VOICE_ID = process.env.ELEVENLABS_VOICE_ID || "m6elNOMAsoqePTs244dg";
 const API_KEYS = [
   process.env.ELEVENLABS_API_KEY,
+  process.env.ELEVENLABS_API_KEY_1,
   process.env.ELEVENLABS_API_KEY_2,
   process.env.ELEVENLABS_API_KEY_3,
-  process.env.ELEVENLABS_API_KEY_4,
-  process.env.ELEVENLABS_API_KEY_5
+  process.env.ELEVENLABS_API_KEY_4
 ].map(value => String(value || "").trim()).filter(Boolean);
 const MAX_CHARS = MODEL === "eleven_v3" ? 3000 : 10000;
 
@@ -86,7 +86,7 @@ async function getDuration(file) {
 }
 
 export async function generateElevenLabsNarration(text, audioPath, subtitlePath) {
-  if (!API_KEYS.length) throw new Error("Konfigurasikan minimal satu dari ELEVENLABS_API_KEY sampai ELEVENLABS_API_KEY_5 di GitHub Secrets.");
+  if (!API_KEYS.length) throw new Error("Konfigurasikan minimal satu dari ELEVENLABS_API_KEY dan ELEVENLABS_API_KEY_1 sampai ELEVENLABS_API_KEY_4 di GitHub Secrets.");
   if (!VOICE_ID) throw new Error("ELEVENLABS_VOICE_ID belum dikonfigurasi sebagai GitHub Variable.");
   const narration = String(text || "").trim();
   if (!narration) throw new Error("Teks narasi kosong; ElevenLabs TTS tidak dijalankan.");
