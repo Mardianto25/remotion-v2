@@ -7,7 +7,9 @@ const MODEL = process.env.ELEVENLABS_TTS_MODEL || "eleven_v3";
 const VOICE_ID = process.env.ELEVENLABS_VOICE_ID || "m6elNOMAsoqePTs244dg";
 const API_KEYS = [
   process.env.ELEVENLABS_API_KEY,
-  process.env.ELEVENLABS_API_KEY_2
+  process.env.ELEVENLABS_API_KEY_2,
+  process.env.ELEVENLABS_API_KEY_3,
+  process.env.ELEVENLABS_API_KEY_4
 ].map(value => String(value || "").trim()).filter(Boolean);
 const MAX_CHARS = MODEL === "eleven_v3" ? 3000 : 10000;
 
@@ -83,7 +85,7 @@ async function getDuration(file) {
 }
 
 export async function generateElevenLabsNarration(text, audioPath, subtitlePath) {
-  if (!API_KEYS.length) throw new Error("ELEVENLABS_API_KEY atau ELEVENLABS_API_KEY_2 belum dikonfigurasi sebagai GitHub Secret.");
+  if (!API_KEYS.length) throw new Error("Konfigurasikan minimal satu dari ELEVENLABS_API_KEY sampai ELEVENLABS_API_KEY_4 di GitHub Secrets.");
   if (!VOICE_ID) throw new Error("ELEVENLABS_VOICE_ID belum dikonfigurasi sebagai GitHub Variable.");
   const narration = String(text || "").trim();
   if (!narration) throw new Error("Teks narasi kosong; ElevenLabs TTS tidak dijalankan.");
@@ -122,17 +124,18 @@ export async function generateElevenLabsNarration(text, audioPath, subtitlePath)
         signal: AbortSignal.timeout(Number(process.env.ELEVENLABS_TIMEOUT_MS || "180000"))
       });
 
-      let response = await request(API_KEYS[activeKeyIndex]);
-      if (response.status === 429 && activeKeyIndex === 0 && API_KEYS.length > 1) {
-        const primaryDetail = await response.text();
-        console.warn("[tts] ElevenLabs API key utama terkena rate/quota limit; beralih ke API key cadangan.");
-        activeKeyIndex = 1;
+      let response;
+      while (activeKeyIndex < API_KEYS.length) {
         response = await request(API_KEYS[activeKeyIndex]);
-        if (!response.ok) {
-          const fallbackDetail = await response.text();
-          throw new Error("ElevenLabs API key cadangan gagal (HTTP " + response.status + ") pada chunk " + (i + 1) + ": " + fallbackDetail.slice(0, 1200) + (primaryDetail ? " | Key utama: " + primaryDetail.slice(0, 300) : ""));
+        if (response.status !== 429) break;
+        const detail = await response.text();
+        console.warn("[tts] ElevenLabs API key ke-" + (activeKeyIndex + 1) + " terkena HTTP 429; mencoba key berikutnya.");
+        activeKeyIndex++;
+        if (activeKeyIndex >= API_KEYS.length) {
+          throw new Error("Semua " + API_KEYS.length + " ElevenLabs API key terkena rate/quota limit pada chunk " + (i + 1) + ". Detail terakhir: " + detail.slice(0, 1000));
         }
-      } else if (!response.ok) {
+      }
+      if (!response.ok) {
         const detail = await response.text();
         throw new Error("ElevenLabs HTTP " + response.status + " pada chunk " + (i + 1) + ": " + detail.slice(0, 1200));
       }
