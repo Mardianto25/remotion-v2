@@ -57,6 +57,40 @@ jobs:
           printf 'torch==2.5.1\ntorchaudio==2.5.1\nnumpy==1.26.4\n' > "$RUNNER_TEMP/whisperx-constraints.txt"
           python -m pip install --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.5.1" "torchaudio==2.5.1" "numpy==1.26.4"
           python -m pip install -c "$RUNNER_TEMP/whisperx-constraints.txt" 'whisperx==3.2.0'
+          # Edge TTS remains the final fallback if Gemini, Laras, and ArboTTS fail.
+          python -m pip install edge-tts
+      - name: Start Laras Indonesian CPU TTS
+        timeout-minutes: 15
+        run: |
+          git clone --depth 1 https://github.com/Urdemonlord/laras-tts "$RUNNER_TEMP/laras-src"
+          mkdir -p "$RUNNER_TEMP/laras-data/onnx" "$RUNNER_TEMP/laras-data/ref"
+          "$RUNNER_TEMP/laras-src/scripts/unduh-model.sh" \\
+            --dir "$RUNNER_TEMP/laras-data/onnx" \\
+            --ref-dir "$RUNNER_TEMP/laras-data/ref"
+          # Use Laras' bundled Indonesian Common Voice reference (default male voice).
+          cp "$RUNNER_TEMP/laras-data/ref/common_voice_id_19961910.mp3" \\
+            "$RUNNER_TEMP/laras-data/ref/suara.mp3"
+          docker pull ghcr.io/urdemonlord/laras-tts:0.2.1
+          docker run -d --name laras-tts \\
+            -p 127.0.0.1:8080:8080 \\
+            -v "$RUNNER_TEMP/laras-data:/data" \\
+            -e MODELS_DIR=/data/onnx \\
+            -e REF_WAV=/data/ref/suara.mp3 \\
+            -e LARAS_LANG=id \\
+            -e TAKES=3 \\
+            -e USE_ASR=1 \\
+            -e CHUNK=1 \\
+            ghcr.io/urdemonlord/laras-tts:0.2.1
+          for attempt in $(seq 1 120); do
+            if curl --fail --silent http://127.0.0.1:8080/health; then
+              echo
+              echo "Laras TTS API ready"
+              exit 0
+            fi
+            sleep 2
+          done
+          docker logs laras-tts
+          exit 1
       - name: Research YouTube trends and create strategy
         if: github.event_name != 'workflow_dispatch' || inputs.production_mode != 'resume'
         env:
@@ -109,6 +143,9 @@ jobs:
           CF_ACCOUNT_ID_V4: ${{ secrets.CF_ACCOUNT_ID_V4 }}
           CF_API_TOKEN_V4: ${{ secrets.CF_API_TOKEN_V4 }}
           TTS_PROVIDER: gemini
+          LARAS_TTS_URL: http://127.0.0.1:8080
+          LARAS_TTS_TAKES: "3"
+          LARAS_TTS_TIMEOUT_MS: "300000"
           ARBOTTS_URL: ${{ vars.ARBOTTS_URL || 'http://127.0.0.1:8000' }}
           ARBOTTS_VOICE: nina
           ARBOTTS_TIER: nina
