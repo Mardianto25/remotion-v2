@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "productionHistoryChecked": true,
-  "productionHistoryCount": 36,
+  "productionHistoryCount": 38,
   "productionHistory": [
     {
       "title": "Rahasia Uang Rp 5.000 Terakhir yang Menyelamatkan Seorang Penjual Kerupuk",
@@ -32,9 +32,9 @@
       "source": "strategy-lab"
     },
     {
-      "title": "Saat Hak Warisanmu Diambil Saudara: Kisah Diamnya Orang Terzalimi",
-      "premise": "Seorang anak yatim yang hak tanah warisan orang tuanya dikuasai secara sepihak oleh pamannya sendiri. Dibanding bertengkar dan memutus tali silaturahmi, ia memilih mengalah, pindah ke kontrakan kecil, dan memulai usahanya dari nol dengan terus mendoakan keberkahan bagi keluarga pamannya. Tahun berganti, janji Allah membuktikan keadilan-Nya.",
-      "uniqueAngle": "Menekankan bahwa mengalah demi menyambung silaturahmi bukan bentuk kelemahan, melainkan investasi ketenangan jiwa dan jalan pembuka rezeki tak terduga yang jauh lebih besar dari sekadar sebidang tanah.",
+      "title": "Piring Terakhir di Dapur Mertua: Surat Rahasia Menantu yang Dianggap Menumpang",
+      "premise": "Rina dan suaminya terpaksa tinggal di rumah mertua setelah usaha bengkel suaminya bangkrut. Ibu mertua sering menyindir Rina sebagai beban yang menghabiskan beras. Alih-alih membantah atau pergi marah-marah, Rina diam-diam menjahit pesanan seragam hingga larut malam dan mencicil tebusan sertifikat rumah mertua yang hampir disita bank tanpa sepengetahuan siapa pun, hingga amplop pelunasan ditemukan di laci dapur.",
+      "uniqueAngle": "Menghindari klise menantu pendendam; menyajikan dinamika rasa lelah merawat rumah tangga dengan keikhlasan realistis yang menyadarkan mertua lewat fakta pengorbanan tanpa benturan verbal.",
       "genre": "islamic",
       "source": "strategy-lab"
     },
@@ -114,6 +114,20 @@
       "uniqueAngle": "Ketenangan hati dan keberkahan hidup tidak pernah datang dari harta yang diambil dengan merampas hak sesama saudara.",
       "genre": "islamic",
       "source": "long-video-story"
+    },
+    {
+      "title": "Piring Terakhir di Dapur Mertua: Surat Rahasia Menantu yang Dianggap Menumpang",
+      "premise": "Kisah kehidupan menyentuh tentang seorang menantu yang dicap menumpang dan tidak tahu diri di rumah mertua, namun diam-diam menanggung pengorbanan terbesar demi menyelamatkan atap keluarga.",
+      "uniqueAngle": "Surat di amplop cokelat membuktikan bahwa menantu yang dicap menumpang diam-diam melunasi seluruh utang sita rumah peninggalan almarhum mertua hingga lunas.",
+      "genre": "life",
+      "source": "long-video-story"
+    },
+    {
+      "title": "Dianggap Menantu Numpang, Surat di Meja Makan Ini Bikin Mertua Menangis Menyesal",
+      "premise": "Kisah kehidupan menyentuh tentang seorang menantu yang dicap menumpang dan menjadi beban di rumah mertua, padahal ia sedang memikul rahasia pengorbanan terbesar dalam hidupnya. Setiap hari ia menelan sindiran halus dan tatapan meremehkan tanpa membalas sepatah kata pun. Namun ketika batas waktu tiba dan dua kardus barang telah terkemas rapi, sebuah amplop cokelat di atas meja makan mengungkap pengorbanan tulus yang tak pernah diteriakkan kepada siapa pun. Disclaimer: Cerita ini merupakan karya fiksi dramatisasi yang diangkat dari potret realitas kehidupan rumah tangga sehari-hari untuk bahan renungan dan pembelajaran bersama. Jangan lupa subscribe channel 3n04 untuk video kisah kehidupan penuh makna berikutnya. Cerita ini merupakan karya fiksi dramatisasi yang diangkat dari potret realitas kehidupan rumah tangga sehari-hari untuk bahan renungan dan pembelajaran. Ikuti 3n04 untuk cerita dan konten menarik lainnya. #KisahKehidupan #DramaRumahTangga #MertuaDanMenantu #RenunganHidup",
+      "uniqueAngle": "",
+      "genre": "",
+      "source": "long-video-metadata"
     },
     {
       "title": "Bertahan atau Pergi? Cara Logis Menentukan Nasib Hubunganmu",
@@ -256,7 +270,7 @@
       "source": "long-video-metadata"
     }
   ],
-  "status": "production_success",
+  "status": "production_failed",
   "approvalRequired": false,
   "niche": "cerita kehidupan keluarga Indonesia: ibu, ayah, pasangan, dan pejuang pekerjaan; drama realistis, perjuangan ekonomi, hubungan, dan hikmah kehidupan",
   "days": 30,
@@ -271,27 +285,27 @@
     "kisah inspiratif kehidupan nyata"
   ],
   "dateKey": "20261212",
-  "generatedAt": "2026-12-12T01:30:14.669Z",
+  "generatedAt": "2026-12-12T10:13:24.297Z",
   "source": {
     "platform": "YouTube Data API v3",
     "region": "ID",
-    "publishedAfter": "2026-11-12T01:30:14.669Z",
-    "collectedVideos": 289,
+    "publishedAfter": "2026-11-12T10:13:24.297Z",
+    "collectedVideos": 288,
     "analyzedTopVideos": 40
   },
   "sourceVideos": [
     {
-      "videoId": "hHiLije9l74",
-      "title": "EXCLUSIVE: Vaibhav Sooryavanshi on fame, fans and his father's strict parenting",
-      "channelTitle": "Sports Today",
-      "publishedAt": "2026-12-07T12:27:46Z",
-      "duration": "PT8M46S",
-      "views": 511931,
-      "likes": 3008,
-      "comments": 111,
-      "viewsPerDay": 112676,
-      "engagementRate": 0.61,
-      "url": "https://www.youtube.com/watch?v=hHiLije9l74",
+      "videoId": "45qODXTfMlM",
+      "title": "Teen charged with murder in New York subway attack",
+      "channelTitle": "ABC News",
+      "publishedAt": "2026-12-05T14:27:32Z",
+      "duration": "PT1M48S",
+      "views": 4726305,
+      "likes": 34656,
+      "comments": 27762,
+      "viewsPerDay": 692649,
+      "engagementRate": 1.32,
+      "url": "https://www.youtube.com/watch?v=45qODXTfMlM",
       "matchedQuery": "perjuangan ayah mencari nafkah"
     },
     {
@@ -300,11 +314,11 @@
       "channelTitle": "Alam Cinemai",
       "publishedAt": "2026-12-01T07:05:21Z",
       "duration": "PT2M58S",
-      "views": 1187426,
-      "likes": 37427,
-      "comments": 2137,
-      "viewsPerDay": 110281,
-      "engagementRate": 3.33,
+      "views": 1207552,
+      "likes": 38230,
+      "comments": 2153,
+      "viewsPerDay": 108489,
+      "engagementRate": 3.34,
       "url": "https://www.youtube.com/watch?v=V0U75V-o_as",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
     },
@@ -314,10 +328,10 @@
       "channelTitle": "Lentera Malam",
       "publishedAt": "2026-11-22T14:00:20Z",
       "duration": "PT2H27S",
-      "views": 1547465,
-      "likes": 20467,
-      "comments": 3091,
-      "viewsPerDay": 79442,
+      "views": 1552654,
+      "likes": 20512,
+      "comments": 3094,
+      "viewsPerDay": 78249,
       "engagementRate": 1.52,
       "url": "https://www.youtube.com/watch?v=gb_Q39VfudY",
       "matchedQuery": "perjuangan ibu rumah tangga"
@@ -328,10 +342,10 @@
       "channelTitle": "Reelbuzz_official",
       "publishedAt": "2026-11-18T06:49:44Z",
       "duration": "PT1H13M57S",
-      "views": 1856272,
-      "likes": 9808,
-      "comments": 831,
-      "viewsPerDay": 78066,
+      "views": 1867503,
+      "likes": 9869,
+      "comments": 836,
+      "viewsPerDay": 77357,
       "engagementRate": 0.57,
       "url": "https://www.youtube.com/watch?v=p1-abSJ-GQE",
       "matchedQuery": "perjuangan ibu rumah tangga"
@@ -342,10 +356,10 @@
       "channelTitle": "MAS AL CHANNEL",
       "publishedAt": "2026-12-09T00:00:56Z",
       "duration": "PT48M57S",
-      "views": 192483,
-      "likes": 740,
+      "views": 198619,
+      "likes": 765,
       "comments": 63,
-      "viewsPerDay": 62861,
+      "viewsPerDay": 57985,
       "engagementRate": 0.42,
       "url": "https://www.youtube.com/watch?v=VVquVqETQCQ",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
@@ -356,10 +370,10 @@
       "channelTitle": "Gendul Story channel",
       "publishedAt": "2026-11-27T17:00:32Z",
       "duration": "PT1M39S",
-      "views": 807441,
+      "views": 807474,
       "likes": 7207,
       "comments": 240,
-      "viewsPerDay": 56252,
+      "viewsPerDay": 54866,
       "engagementRate": 0.92,
       "url": "https://www.youtube.com/watch?v=D1p9NZdueZ8",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
@@ -370,12 +384,26 @@
       "channelTitle": "DRAMAVelle",
       "publishedAt": "2026-12-01T01:00:32Z",
       "duration": "PT1M55S",
-      "views": 570275,
+      "views": 570300,
       "likes": 3227,
       "comments": 65,
-      "viewsPerDay": 51746,
+      "viewsPerDay": 50097,
       "engagementRate": 0.58,
       "url": "https://www.youtube.com/watch?v=qBtfB9F4tQM",
+      "matchedQuery": "kisah inspiratif kehidupan nyata"
+    },
+    {
+      "videoId": "zD1wyIHu8LQ",
+      "title": "Pentingnya Menghargai Orang lain 🥹 Kisah Inspirasi #drama #ai #kisahinspiratif",
+      "channelTitle": "Aidyl",
+      "publishedAt": "2026-11-29T09:42:51Z",
+      "duration": "PT2M30S",
+      "views": 649355,
+      "likes": 9271,
+      "comments": 68,
+      "viewsPerDay": 49869,
+      "engagementRate": 1.44,
+      "url": "https://www.youtube.com/watch?v=zD1wyIHu8LQ",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
     },
     {
@@ -384,11 +412,11 @@
       "channelTitle": "DR DRAMA",
       "publishedAt": "2026-12-05T06:58:49Z",
       "duration": "PT22M5S",
-      "views": 324211,
-      "likes": 804,
-      "comments": 197,
-      "viewsPerDay": 47876,
-      "engagementRate": 0.31,
+      "views": 338940,
+      "likes": 873,
+      "comments": 214,
+      "viewsPerDay": 47503,
+      "engagementRate": 0.32,
       "url": "https://www.youtube.com/watch?v=V-REd9WZp6A",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
     },
@@ -398,10 +426,10 @@
       "channelTitle": "FANG PRODUCTION",
       "publishedAt": "2026-11-18T11:30:30Z",
       "duration": "PT1H5M6S",
-      "views": 1123828,
-      "likes": 3158,
-      "comments": 288,
-      "viewsPerDay": 47654,
+      "views": 1134455,
+      "likes": 3198,
+      "comments": 290,
+      "viewsPerDay": 47375,
       "engagementRate": 0.31,
       "url": "https://www.youtube.com/watch?v=d8LIGnMwi7g",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
@@ -412,11 +440,11 @@
       "channelTitle": "Whup Animation",
       "publishedAt": "2026-12-06T04:00:37Z",
       "duration": "PT20M26S",
-      "views": 279468,
-      "likes": 3576,
-      "comments": 167,
-      "viewsPerDay": 47403,
-      "engagementRate": 1.34,
+      "views": 282395,
+      "likes": 3599,
+      "comments": 165,
+      "viewsPerDay": 45119,
+      "engagementRate": 1.33,
       "url": "https://www.youtube.com/watch?v=5AfFJasKnE8",
       "matchedQuery": "sandwich generation Indonesia"
     },
@@ -426,10 +454,10 @@
       "channelTitle": "KISAH PERJALANAN",
       "publishedAt": "2026-11-21T04:00:01Z",
       "duration": "PT25M30S",
-      "views": 945658,
-      "likes": 2784,
-      "comments": 86,
-      "viewsPerDay": 45255,
+      "views": 951663,
+      "likes": 2810,
+      "comments": 87,
+      "viewsPerDay": 44765,
       "engagementRate": 0.3,
       "url": "https://www.youtube.com/watch?v=BXkmISpxOQ8",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
@@ -440,11 +468,11 @@
       "channelTitle": "Rukun Indonesia",
       "publishedAt": "2026-12-10T06:30:25Z",
       "duration": "PT13S",
-      "views": 77968,
-      "likes": 243,
+      "views": 82528,
+      "likes": 254,
       "comments": 13,
-      "viewsPerDay": 43520,
-      "engagementRate": 0.33,
+      "viewsPerDay": 38299,
+      "engagementRate": 0.32,
       "url": "https://www.youtube.com/watch?v=uhP5Uoa2vqY",
       "matchedQuery": "parenting keluarga Indonesia"
     },
@@ -454,10 +482,10 @@
       "channelTitle": "Doracimin",
       "publishedAt": "2026-11-24T11:00:26Z",
       "duration": "PT6M31S",
-      "views": 628409,
-      "likes": 6732,
-      "comments": 741,
-      "viewsPerDay": 35697,
+      "views": 629792,
+      "likes": 6737,
+      "comments": 734,
+      "viewsPerDay": 35052,
       "engagementRate": 1.19,
       "url": "https://www.youtube.com/watch?v=vz0_AFKt8zE",
       "matchedQuery": "perjuangan ibu rumah tangga"
@@ -468,11 +496,11 @@
       "channelTitle": "Tentang Anak",
       "publishedAt": "2026-11-23T04:30:04Z",
       "duration": "PT11S",
-      "views": 634769,
-      "likes": 9573,
-      "comments": 142,
-      "viewsPerDay": 33630,
-      "engagementRate": 1.53,
+      "views": 655174,
+      "likes": 9969,
+      "comments": 149,
+      "viewsPerDay": 34055,
+      "engagementRate": 1.54,
       "url": "https://www.youtube.com/watch?v=t4p0z9vEHtM",
       "matchedQuery": "parenting keluarga Indonesia"
     },
@@ -482,11 +510,11 @@
       "channelTitle": "Alam Cinemai",
       "publishedAt": "2026-11-16T07:00:14Z",
       "duration": "PT2M58S",
-      "views": 837115,
-      "likes": 17989,
-      "comments": 2230,
-      "viewsPerDay": 32483,
-      "engagementRate": 2.42,
+      "views": 840483,
+      "likes": 18050,
+      "comments": 2232,
+      "viewsPerDay": 32160,
+      "engagementRate": 2.41,
       "url": "https://www.youtube.com/watch?v=L9ehIYt26tM",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
     },
@@ -496,27 +524,13 @@
       "channelTitle": "Gue Punya Cerita",
       "publishedAt": "2026-11-24T11:00:38Z",
       "duration": "PT17M27S",
-      "views": 570340,
-      "likes": 7461,
-      "comments": 163,
-      "viewsPerDay": 32399,
-      "engagementRate": 1.34,
+      "views": 572379,
+      "likes": 7476,
+      "comments": 161,
+      "viewsPerDay": 31857,
+      "engagementRate": 1.33,
       "url": "https://www.youtube.com/watch?v=0UKAnEYj0Ao",
       "matchedQuery": "sandwich generation Indonesia"
-    },
-    {
-      "videoId": "7-Qft7Da5JA",
-      "title": "Sabar Takperlu Membalas Karna Kebenaran Akan Bicara⁉️ #kisahinspirasiid #inspiratif #drama #shorts",
-      "channelTitle": "KISAH INSPIRASI ID",
-      "publishedAt": "2026-11-27T00:00:23Z",
-      "duration": "PT1M1S",
-      "views": 467271,
-      "likes": 2534,
-      "comments": 4,
-      "viewsPerDay": 31022,
-      "engagementRate": 0.54,
-      "url": "https://www.youtube.com/watch?v=7-Qft7Da5JA",
-      "matchedQuery": "kisah inspiratif kehidupan nyata"
     },
     {
       "videoId": "V9nW3hXLZH4",
@@ -524,12 +538,26 @@
       "channelTitle": "arini",
       "publishedAt": "2026-11-26T13:00:32Z",
       "duration": "PT2M31S",
-      "views": 481325,
-      "likes": 3190,
-      "comments": 10,
-      "viewsPerDay": 31012,
-      "engagementRate": 0.66,
+      "views": 498051,
+      "likes": 3352,
+      "comments": 11,
+      "viewsPerDay": 31356,
+      "engagementRate": 0.68,
       "url": "https://www.youtube.com/watch?v=V9nW3hXLZH4",
+      "matchedQuery": "kisah inspiratif kehidupan nyata"
+    },
+    {
+      "videoId": "7-Qft7Da5JA",
+      "title": "Sabar Takperlu Membalas Karna Kebenaran Akan Bicara⁉️ #kisahinspirasiid #inspiratif #drama #shorts",
+      "channelTitle": "KISAH INSPIRASI ID",
+      "publishedAt": "2026-11-27T00:00:23Z",
+      "duration": "PT1M1S",
+      "views": 467279,
+      "likes": 2534,
+      "comments": 4,
+      "viewsPerDay": 30292,
+      "engagementRate": 0.54,
+      "url": "https://www.youtube.com/watch?v=7-Qft7Da5JA",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
     },
     {
@@ -538,11 +566,11 @@
       "channelTitle": "arini",
       "publishedAt": "2026-11-28T12:00:21Z",
       "duration": "PT2M31S",
-      "views": 412201,
-      "likes": 4129,
+      "views": 412966,
+      "likes": 4148,
       "comments": 48,
-      "viewsPerDay": 30393,
-      "engagementRate": 1.01,
+      "viewsPerDay": 29655,
+      "engagementRate": 1.02,
       "url": "https://www.youtube.com/watch?v=SdFy73QGiq8",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
     },
@@ -552,10 +580,10 @@
       "channelTitle": "Alam Cinemai",
       "publishedAt": "2026-11-15T07:00:14Z",
       "duration": "PT2M59S",
-      "views": 744450,
-      "likes": 15282,
-      "comments": 1304,
-      "viewsPerDay": 27808,
+      "views": 745384,
+      "likes": 15298,
+      "comments": 1305,
+      "viewsPerDay": 27470,
       "engagementRate": 2.23,
       "url": "https://www.youtube.com/watch?v=SuGNImlIxSo",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
@@ -566,10 +594,10 @@
       "channelTitle": "KISAH PERJALANAN",
       "publishedAt": "2026-12-05T04:00:15Z",
       "duration": "PT23M24S",
-      "views": 168109,
-      "likes": 441,
+      "views": 170222,
+      "likes": 449,
       "comments": 10,
-      "viewsPerDay": 24378,
+      "viewsPerDay": 23449,
       "engagementRate": 0.27,
       "url": "https://www.youtube.com/watch?v=3DzL0e4aVu8",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
@@ -580,13 +608,27 @@
       "channelTitle": "Cerita Dulu",
       "publishedAt": "2026-11-29T11:40:38Z",
       "duration": "PT35M25S",
-      "views": 300949,
-      "likes": 1381,
-      "comments": 99,
-      "viewsPerDay": 23930,
+      "views": 302971,
+      "likes": 1393,
+      "comments": 102,
+      "viewsPerDay": 23415,
       "engagementRate": 0.49,
       "url": "https://www.youtube.com/watch?v=s9UXe7pTfPU",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
+    },
+    {
+      "videoId": "IoKE16M6BZs",
+      "title": "Dira Belajar Lipat Baju Sendiri",
+      "channelTitle": "RUANG KELUARGA ID",
+      "publishedAt": "2026-12-10T23:30:05Z",
+      "duration": "PT11S",
+      "views": 33137,
+      "likes": 102,
+      "comments": 3,
+      "viewsPerDay": 22904,
+      "engagementRate": 0.32,
+      "url": "https://www.youtube.com/watch?v=IoKE16M6BZs",
+      "matchedQuery": "parenting keluarga Indonesia"
     },
     {
       "videoId": "qQUyTbZ0vfw",
@@ -594,10 +636,10 @@
       "channelTitle": "Lentera Hikmah",
       "publishedAt": "2026-11-25T12:12:05Z",
       "duration": "PT2M59S",
-      "views": 363324,
-      "likes": 11897,
+      "views": 363504,
+      "likes": 11902,
       "comments": 737,
-      "viewsPerDay": 21947,
+      "viewsPerDay": 21487,
       "engagementRate": 3.48,
       "url": "https://www.youtube.com/watch?v=qQUyTbZ0vfw",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
@@ -608,27 +650,13 @@
       "channelTitle": "arini",
       "publishedAt": "2026-11-26T12:00:37Z",
       "duration": "PT2M31S",
-      "views": 339991,
+      "views": 340082,
       "likes": 2902,
       "comments": 31,
-      "viewsPerDay": 21847,
+      "viewsPerDay": 21354,
       "engagementRate": 0.86,
       "url": "https://www.youtube.com/watch?v=rRUDoWgvBi0",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
-    },
-    {
-      "videoId": "r7cNo1VYHtQ",
-      "title": "Sudah Sakit Masih Disuruh Kerja, Nasib Bapak Rumah Tangga!",
-      "channelTitle": "PRIA 1 TRULIUN",
-      "publishedAt": "2026-12-10T07:00:11Z",
-      "duration": "PT11S",
-      "views": 37945,
-      "likes": 237,
-      "comments": 2,
-      "viewsPerDay": 21427,
-      "engagementRate": 0.63,
-      "url": "https://www.youtube.com/watch?v=r7cNo1VYHtQ",
-      "matchedQuery": "perjuangan ayah mencari nafkah"
     },
     {
       "videoId": "Rd3gDfOae68",
@@ -636,10 +664,10 @@
       "channelTitle": "Souwi Music",
       "publishedAt": "2026-11-16T16:23:55Z",
       "duration": "PT1M16S",
-      "views": 509023,
+      "views": 509040,
       "likes": 2122,
       "comments": 23,
-      "viewsPerDay": 20057,
+      "viewsPerDay": 19774,
       "engagementRate": 0.42,
       "url": "https://www.youtube.com/watch?v=Rd3gDfOae68",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
@@ -650,27 +678,27 @@
       "channelTitle": "arini",
       "publishedAt": "2026-11-27T12:00:27Z",
       "duration": "PT3M",
-      "views": 284813,
-      "likes": 2282,
-      "comments": 20,
-      "viewsPerDay": 19558,
+      "views": 287616,
+      "likes": 2307,
+      "comments": 21,
+      "viewsPerDay": 19270,
       "engagementRate": 0.81,
       "url": "https://www.youtube.com/watch?v=xGExg8oVZgM",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
     },
     {
-      "videoId": "IoKE16M6BZs",
-      "title": "Dira Belajar Lipat Baju Sendiri",
-      "channelTitle": "RUANG KELUARGA ID",
-      "publishedAt": "2026-12-10T23:30:05Z",
+      "videoId": "r7cNo1VYHtQ",
+      "title": "Sudah Sakit Masih Disuruh Kerja, Nasib Bapak Rumah Tangga!",
+      "channelTitle": "PRIA 1 TRULIUN",
+      "publishedAt": "2026-12-10T07:00:11Z",
       "duration": "PT11S",
-      "views": 20847,
-      "likes": 84,
-      "comments": 0,
-      "viewsPerDay": 19241,
-      "engagementRate": 0.4,
-      "url": "https://www.youtube.com/watch?v=IoKE16M6BZs",
-      "matchedQuery": "parenting keluarga Indonesia"
+      "views": 38935,
+      "likes": 242,
+      "comments": 2,
+      "viewsPerDay": 18244,
+      "engagementRate": 0.63,
+      "url": "https://www.youtube.com/watch?v=r7cNo1VYHtQ",
+      "matchedQuery": "perjuangan ayah mencari nafkah"
     },
     {
       "videoId": "dKCdSrROaFw",
@@ -678,13 +706,41 @@
       "channelTitle": "arini",
       "publishedAt": "2026-11-30T12:00:26Z",
       "duration": "PT2M31S",
-      "views": 205527,
-      "likes": 1336,
+      "views": 205778,
+      "likes": 1338,
       "comments": 8,
-      "viewsPerDay": 17776,
+      "viewsPerDay": 17255,
       "engagementRate": 0.65,
       "url": "https://www.youtube.com/watch?v=dKCdSrROaFw",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
+    },
+    {
+      "videoId": "qR3QtiMIG-8",
+      "title": "KDM TERHARU! IBU PENJUAL LANGSAT INI BERJUANG DEMI ANAK BISA KULIAH #kangdedimulyadi #dedimulyadi",
+      "channelTitle": "eckho hamzah",
+      "publishedAt": "2026-12-11T03:00:27Z",
+      "duration": "PT2M54S",
+      "views": 21738,
+      "likes": 547,
+      "comments": 15,
+      "viewsPerDay": 16713,
+      "engagementRate": 2.59,
+      "url": "https://www.youtube.com/watch?v=qR3QtiMIG-8",
+      "matchedQuery": "kisah inspiratif kehidupan nyata"
+    },
+    {
+      "videoId": "iy44a6LBNaE",
+      "title": "SAHABATKU ADALAH ISTRI KEDUA SUAMIKU! Pengkhianatan yang Menghancurkan Rumah Tangga DRAMA INDONESIA",
+      "channelTitle": "DRAMA MEO",
+      "publishedAt": "2026-11-22T03:00:21Z",
+      "duration": "PT43M42S",
+      "views": 332666,
+      "likes": 914,
+      "comments": 108,
+      "viewsPerDay": 16387,
+      "engagementRate": 0.31,
+      "url": "https://www.youtube.com/watch?v=iy44a6LBNaE",
+      "matchedQuery": "perjuangan ibu rumah tangga"
     },
     {
       "videoId": "L97cMuVVdmg",
@@ -692,27 +748,13 @@
       "channelTitle": "RUANG KELUARGA ID",
       "publishedAt": "2026-12-10T05:15:04Z",
       "duration": "PT11S",
-      "views": 30805,
+      "views": 30816,
       "likes": 123,
       "comments": 0,
-      "viewsPerDay": 16707,
+      "viewsPerDay": 13962,
       "engagementRate": 0.4,
       "url": "https://www.youtube.com/watch?v=L97cMuVVdmg",
       "matchedQuery": "parenting keluarga Indonesia"
-    },
-    {
-      "videoId": "rdex1Akj1Zc",
-      "title": "Kisah Nenek 84 Tahun dan Mobil Studebaker Tua yang Menyimpan Rahasia Mengejutkan! 😢🚗#shortsfeed",
-      "channelTitle": "Nadia Cerita",
-      "publishedAt": "2026-12-06T17:08:02Z",
-      "duration": "PT2M51S",
-      "views": 73911,
-      "likes": 1396,
-      "comments": 0,
-      "viewsPerDay": 13818,
-      "engagementRate": 1.89,
-      "url": "https://www.youtube.com/watch?v=rdex1Akj1Zc",
-      "matchedQuery": "kisah inspiratif kehidupan nyata"
     },
     {
       "videoId": "7tnFA7ezgn0",
@@ -720,12 +762,26 @@
       "channelTitle": "Alam Cinemai",
       "publishedAt": "2026-11-24T07:00:09Z",
       "duration": "PT2M59S",
-      "views": 244817,
-      "likes": 6002,
-      "comments": 640,
-      "viewsPerDay": 13776,
+      "views": 244933,
+      "likes": 6003,
+      "comments": 639,
+      "viewsPerDay": 13507,
       "engagementRate": 2.71,
       "url": "https://www.youtube.com/watch?v=7tnFA7ezgn0",
+      "matchedQuery": "kisah inspiratif kehidupan nyata"
+    },
+    {
+      "videoId": "rdex1Akj1Zc",
+      "title": "Kisah Nenek 84 Tahun dan Mobil Studebaker Tua yang Menyimpan Rahasia Mengejutkan! 😢🚗#shortsfeed",
+      "channelTitle": "Nadia Cerita",
+      "publishedAt": "2026-12-06T17:08:02Z",
+      "duration": "PT2M51S",
+      "views": 74929,
+      "likes": 1403,
+      "comments": 0,
+      "viewsPerDay": 13118,
+      "engagementRate": 1.87,
+      "url": "https://www.youtube.com/watch?v=rdex1Akj1Zc",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
     },
     {
@@ -734,10 +790,10 @@
       "channelTitle": "CNN Indonesia",
       "publishedAt": "2026-11-30T00:36:17Z",
       "duration": "PT6M14S",
-      "views": 154750,
+      "views": 154834,
       "likes": 660,
       "comments": 176,
-      "viewsPerDay": 12856,
+      "viewsPerDay": 12486,
       "engagementRate": 0.54,
       "url": "https://www.youtube.com/watch?v=TqTIqYfiOIU",
       "matchedQuery": "sandwich generation Indonesia"
@@ -748,27 +804,13 @@
       "channelTitle": "Alam Cinemai",
       "publishedAt": "2026-11-13T06:30:36Z",
       "duration": "PT2M58S",
-      "views": 338692,
-      "likes": 8539,
+      "views": 338735,
+      "likes": 8543,
       "comments": 1093,
-      "viewsPerDay": 11764,
+      "viewsPerDay": 11619,
       "engagementRate": 2.84,
       "url": "https://www.youtube.com/watch?v=VQFfSZ3VLxg",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
-    },
-    {
-      "videoId": "tcD64mNK0lQ",
-      "title": "Hari Pertama Jadi Driver Online, Nasib Ayah Ini Langsung Apes #perjuanganseorangayah",
-      "channelTitle": "Risma Studio",
-      "publishedAt": "2026-11-12T08:00:24Z",
-      "duration": "PT13S",
-      "views": 343851,
-      "likes": 2149,
-      "comments": 17,
-      "viewsPerDay": 11566,
-      "engagementRate": 0.63,
-      "url": "https://www.youtube.com/watch?v=tcD64mNK0lQ",
-      "matchedQuery": "perjuangan ayah mencari nafkah"
     },
     {
       "videoId": "EOwgwqwoaP4",
@@ -776,11 +818,11 @@
       "channelTitle": "Kisah Sepanjang Usia",
       "publishedAt": "2026-11-22T04:00:12Z",
       "duration": "PT59M46S",
-      "views": 209043,
-      "likes": 2869,
-      "comments": 954,
-      "viewsPerDay": 10507,
-      "engagementRate": 1.83,
+      "views": 211161,
+      "likes": 2882,
+      "comments": 963,
+      "viewsPerDay": 10423,
+      "engagementRate": 1.82,
       "url": "https://www.youtube.com/watch?v=EOwgwqwoaP4",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
     },
@@ -790,10 +832,10 @@
       "channelTitle": "Fieed",
       "publishedAt": "2026-12-04T10:00:34Z",
       "duration": "PT14M45S",
-      "views": 78029,
-      "likes": 336,
-      "comments": 51,
-      "viewsPerDay": 10206,
+      "views": 78557,
+      "likes": 338,
+      "comments": 52,
+      "viewsPerDay": 9809,
       "engagementRate": 0.5,
       "url": "https://www.youtube.com/watch?v=KMYc0iRmoOE",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
@@ -804,383 +846,358 @@
       "channelTitle": "YOSKAY STORY",
       "publishedAt": "2026-12-05T02:00:02Z",
       "duration": "PT43M11S",
-      "views": 62692,
-      "likes": 561,
-      "comments": 140,
-      "viewsPerDay": 8983,
-      "engagementRate": 1.12,
+      "views": 65303,
+      "likes": 583,
+      "comments": 141,
+      "viewsPerDay": 8894,
+      "engagementRate": 1.11,
       "url": "https://www.youtube.com/watch?v=1zBKU9RXwKM",
-      "matchedQuery": "kisah inspiratif kehidupan nyata"
-    },
-    {
-      "videoId": "IOPDRMs-e6s",
-      "title": "Perjuangan bapak ini mencari nafkah menyentuh hati banyak orang #PerjuanganHidup #PedagangKecil",
-      "channelTitle": "Temu Hikmah",
-      "publishedAt": "2026-12-08T10:47:21Z",
-      "duration": "PT16S",
-      "views": 31116,
-      "likes": 1071,
-      "comments": 3,
-      "viewsPerDay": 8612,
-      "engagementRate": 3.45,
-      "url": "https://www.youtube.com/watch?v=IOPDRMs-e6s",
-      "matchedQuery": "perjuangan ayah mencari nafkah"
-    },
-    {
-      "videoId": "RPrM8RbUsj4",
-      "title": "Dia Menyimpan Lapar #kisahinspiratif #ceritainspiratif #pelajaranhidup #inspirasihidup",
-      "channelTitle": "arini",
-      "publishedAt": "2026-11-30T14:22:40Z",
-      "duration": "PT2M31S",
-      "views": 94154,
-      "likes": 1364,
-      "comments": 18,
-      "viewsPerDay": 8213,
-      "engagementRate": 1.47,
-      "url": "https://www.youtube.com/watch?v=RPrM8RbUsj4",
       "matchedQuery": "kisah inspiratif kehidupan nyata"
     }
   ],
   "strategy": {
-    "executiveSummary": "Analisis lanskap YouTube menunjukkan permintaan tinggi terhadap drama kehidupan keluarga yang menyentuh tema relasi mertua-menantu, generasi sandwich, dan perjuangan kepala keluarga menghadapi krisis nafkah. Data performa internal channel sendiri belum memuat metrik retensi/CTR kuantitatif, sehingga profil audiens saat ini dirumuskan sebagai hipotesis berbasis topik yang beresonansi di pasar penonton Indonesia. Lima ide cerita orisinal dirancang dengan fokus pada drama relasional yang manusiawi, menghindari klise sinetron ekstrem, serta menjauhi topik yang sudah pernah diproduksi di riwayat (seperti sedekah Rp 5.000, kembalian lebih, uang titipan almarhum, KPR vs ngontrak, nikah sederhana, dan birrul walidain telepon ibu).",
+    "executiveSummary": "Analisis performa channel menunjukkan bahwa data performa internal (views, retention, CTR, traffic source) belum tersedia, sehingga profil audiens saat ini dinyatakan sebagai hipotesis berbasis pilar niche. Untuk merespons tren YouTube Indonesia di kategori cerita drama kehidupan dan inspirasi realistis, rekomendasi berfokus pada penceritaan naratif imersif faceless yang kuat pada konflik emosional nyata (perjuangan nafkah, sandwich generation, dinamika rumah tangga, dan hubungan antargenerasi). Lima ide cerita orisinal dirancang dari sudut pandang protagonis yang bervariasi (ayah pejuang nafkah, ibu rumah tangga, pasangan muda, pekerja pabrik, dan anak rantau) dengan mengeliminasi seluruh tema yang pernah diproduksi sebelumnya.",
     "audienceProfile": {
       "evidenceBasedSignals": [
-        "Tingginya penayangan harian pada konten bertema 'Sandwich Generation' (5AfFJasKnE8, 0UKAnEYj0Ao) dan relasi menantu-mertua (V0U75V-o_as, EOwgwqwoaP4) menandakan keterikatan emosional penonton pada konflik riil rumah tangga Indonesia.",
-        "Kisah perjuangan kepala keluarga dan ayah pekerja informal (tcD64mNK0lQ, IOPDRMs-e6s, r7cNo1VYHtQ) menarik audiens pekerja yang mencari katarsis dan pengakuan atas beban hidup sehari-hari."
+        "Permintaan tinggi pada topik 'sandwich generation' dan dilema ekonomi keluarga (ditunjukkan oleh penonton pada konten animasi/berita bertema Sandwich Generation seperti video 5AfFJasKnE8 dan 0UKAnEYj0Ao).",
+        "Ketertarikan audiens publik Indonesia terhadap drama perjuangan kelas pekerja informal dan konflik penghargaan diri (ditunjukkan oleh engagement pada tema driver/buruh/pedagang kecil)."
       ],
       "audienceHypotheses": [
-        "Audiens didominasi oleh pasangan muda hingga paruh baya (pekerja, ibu rumah tangga, dan pencari nafkah) yang menghadapi beban ganda merawat anak sekaligus menyokong orang tua.",
-        "Penonton mencari konten reflektif yang tidak menggurui atau menghakimi, melainkan menghadirkan validasi emosional atas rasa lelah, cemas, dan cinta keluarga yang tak terucapkan."
+        "Audiens mayoritas adalah kelompok dewasa (24-45 tahun) terdiri dari pejuang nafkah, pasangan muda, dan orang tua yang mencari validasi emosional serta ketenangan batin atas himpitan ekonomi sehari-hari.",
+        "Penonton lebih tersentuh oleh cerita realistis di mana hikmah moral muncul secara alami dari pilihan karakter, daripada ceramah guruan mendikte."
       ],
       "unknowns": [
-        "Distribusi demografi pasti (usia, gender, geografi) channel sendiri belum tercatat karena data analitik bawaan tidak dilampirkan.",
-        "Tingkat Average View Duration (AVD) dan titik drop-off penonton faceless channel sendiri belum terukur."
+        "Demografi pasti (usia, gender, lokasi geografis) penonton setia channel sendiri.",
+        "Metrik retensi penonton (Audience Retention Rate), CTR thumbnail, dan sumber lalu lintas (Traffic Sources) internal channel.",
+        "Tingkat kepuasan dan minat personal spesifik audiens aktif channel saat ini."
       ],
-      "corePromise": "Menyuguhkan cermin kehidupan keluarga Indonesia yang autentik—menghadirkan kehangatan, pergulatan nurani, dan hikmah berharga tanpa khotbah seremonial."
+      "corePromise": "Menyajikan kisah drama kehidupan keluarga dan pejuang nafkah Indonesia yang jujur, emosional, dan menyentuh hati tanpa menggurui, menghadirkan cermin ketahanan diri dan hikmah kehidupan nyata."
     },
     "pillarPerformance": [
       {
-        "pillar": "tekanan ekonomi dan keputusan hidup",
-        "evidence": "Tingginya viewsPerDay pada topik sandwich generation (5AfFJasKnE8 mencapai 47k/hari, 0UKAnEYj0Ao mencapai 32k/hari) membuktikan topik keputusan finansial keluarga sangat dicari.",
+        "pillar": "perjuangan kerja dan mencari nafkah",
+        "evidence": "Topik pekerja informal dan perjuangan buruh (seperti video BXkmISpxOQ8 dan r7cNo1VYHtQ) mendapat ketertarikan publik yang stabil dalam tren YouTube Indonesia.",
         "confidence": "high",
-        "nextExperiment": "Eksplorasi cerita dilema alokasi dana mendesak antara biaya sekolah anak vs biaya darurat keluarga besar."
+        "nextExperiment": "Membuat kisah drama imersif dari sudut pandang kurir/driver malam yang menghadapi dilema kejujuran dan rasa hormat di mata anak."
+      },
+      {
+        "pillar": "tekanan ekonomi dan keputusan hidup",
+        "evidence": "Tema Sandwich Generation dan ujian finansial pernikahan (video 5AfFJasKnE8 dan 0UKAnEYj0Ao) konsisten menarik puluhan hingga ratusan ribu views dalam kurun waktu singkat.",
+        "confidence": "high",
+        "nextExperiment": "Mengangkat cerita batas emosional-finansial pasangan muda dalam mengelola tuntutan keluarga besar secara bijak."
       },
       {
         "pillar": "rumah tangga dan hubungan keluarga",
-        "evidence": "Topik dinamika menantu-mertua dan konflik domestik mendulang jutaan penayangan (V0U75V-o_as 1,18M views, p1-abSJ-GQE 1,85M views).",
-        "confidence": "high",
-        "nextExperiment": "Mengangkat kisah kompromi sehat antara suami-istri saat merawat mertua yang sakit tanpa menjadikannya antagonis kartun."
-      },
-      {
-        "pillar": "perjuangan kerja dan mencari nafkah",
-        "evidence": "Video driver online dan pekerja harian (tcD64mNK0lQ, IOPDRMs-e6s) mendapatkan engagement konsisten di kalangan audiens kelas pekerja.",
+        "evidence": "Drama konflik mertua-menantu dan perselisihan kerabat (video V0U75V-o_as dan L9ehIYt26tM) memiliki angka komentar dan engagement tinggi.",
         "confidence": "medium",
-        "nextExperiment": "Cerita seorang ayah yang dirumahkan tetapi tetap menjaga martabat dan ketenangan keluarganya."
+        "nextExperiment": "Menyajikan dinamika perselisihan kerabat dengan penyelesaian berbasis kedewasaan karakter tanpa dendam atau pembalasan tragis."
       },
       {
         "pillar": "kehidupan ibu ayah dan pengasuhan",
-        "evidence": "Dinamika pengasuhan anak dan pembagian peran ayah-ibu (uhP5Uoa2vqY, vz0_AFKt8zE) memiliki interaksi komentar yang hangat.",
+        "evidence": "Pentingnya figur ayah dan pengorbanan orang tua tua di desa (video xGExg8oVZgM dan rRUDoWgvBi0) memperoleh respon haru penonton.",
         "confidence": "medium",
-        "nextExperiment": "Kisah ibu pekerja yang bergulat dengan rasa bersalah (working mom guilt) saat anak jatuh sakit."
+        "nextExperiment": "Eksplorasi cerita empati intergenerasional antara anak kota dan ayah lansia di desa."
       },
       {
         "pillar": "ketahanan diri dan hikmah kehidupan",
-        "evidence": "Konten bernuansa ketabahan batin dan doa malam (L9ehIYt26tM, SuGNImlIxSo) memicu engagement rate di atas 2%.",
+        "evidence": "Kisah keteguhan moral pejuang kecil yang diremehkan (video V9nW3hXLZH4 dan d8LIGnMwi7g) membuktikan daya tarik cerita keberkahan kejujuran.",
         "confidence": "medium",
-        "nextExperiment": "Dramatisasi pergulatan moral pedagang kecil mempertahankan prinsip timbangan jujur di tengah kenaikan harga bahan pokok."
+        "nextExperiment": "Menyusun drama ketahanan buruh matang yang bangkit dari PHK sepihak tanpa menyerah pada takdir."
       }
     ],
     "retentionAndPackagingActions": {
       "hook": [
-        "Buka video langsung pada keputusan krusial atau peristiwa menegangkan dalam 10 detik pertama tanpa prolog panjang.",
-        "Gunakan suara instrumen hening sesaat sebelum dialog pemantik untuk menciptakan atmosfer intim."
+        "Buka video langsung di tengah puncak dilema karakter (in media res) dalam 5 detik pertama tanpa intro panjang.",
+        "Gunakan suara dialog karakter atau pertanyaan batin yang mewakili dilema moral utama cerita."
       ],
       "story": [
-        "Bangun karakter dengan motif abu-abu yang masuk akal; hindari membagi tokoh menjadi murni malaikat atau murni jahat.",
-        "Hadirkan titik balik emosional (turning point) di sepertiga akhir naskah melalui pembuktian tindakan nyata, bukan monolog khotbah."
+        "Gunakan struktur 3 Babak: Pengenalan Beban Hidup -> Puncak Konflik & Ujian Pilihan -> Konsekuensi Realistis & Hikmah Alami.",
+        "Jaga tempo penceritaan dengan perpaduan dialog karakter emosional dan narasi latar yang tenang namun menyentuh."
       ],
       "titleThumbnail": [
-        "Gunakan judul rasa penasaran berkonflik (curiosity gap) tanpa clickbait bohong.",
-        "Thumbnail menampilkan ekspresi gesture emosional atau simbol benda kontras dengan teks maksimal 4 kata yang mengusik nurani."
+        "Gunakan kombinasi judul emosional yang memicu rasa penasaran tanpa clickbait bohong.",
+        "Thumbnail wajib menampilkan elemen visual kontras (misal: gerobak tua di tengah hujan vs amplop lusuh) dengan teks maksimal 4 kata yang melengkapi judul."
       ],
-      "nextVideoBridge": "Tutup dengan pertanyaan perenungan terbuka yang memicu penonton berbagi kisah nyata serupa di kolom komentar."
+      "nextVideoBridge": "Tutup video dengan pertanyaan terbuka yang mengajak penonton membagikan pengalaman serupa di kolom komentar serta rekomendasi video bertema pilar terkait."
     },
     "dataLimitations": [
-      "Data riset terbatas pada sampel video publik dengan kata kunci tertentu dalam jendela 30 hari, bukan keseluruhan ekosistem YouTube Indonesia.",
-      "Data channel sendiri belum menyertakan CTR tayangan, traffic source, demografi retensi, maupun AVD aktual.",
-      "ViewsPerDay adalah rata-rata historis (total tayangan dibagi umur video) dan tidak mencerminkan lonjakan real-time terkini."
+      "Data performa internal channel sendiri tidak tersedia, sehingga seluruh analisis profil audiens bersifat hipotesis berdasarkan pilar konten.",
+      "Metrik krusial seperti CTR, durasi tonton rata-rata (AVD), persentase tayangan rata-rata (AVP), dan sumber trafik tidak dapat diukur dari data riset eksternal.",
+      "Metrik ViewsPerDay pada data riset publik adalah akumulasi total views dibagi umur video dalam hari, bukan indikator kecepatan penonton real-time saat ini."
     ],
     "winningPatterns": {
       "themes": [
-        "Dilema generasi sandwich yang menanggung dua generasi sekaligus.",
-        "Ketegangan mertua dan menantu seputar tempat tinggal dan nafkah.",
-        "Ketulusan pekerja kecil yang mempertahankan harga diri di tengah cemoohan sosial."
+        "Keteguhan moral pejuang nafkah kelas pekerja saat diremehkan atau diuji secara finansial.",
+        "Dilema generasi sandwich dalam menyeimbangkan kewajiban pada orang tua dan masa depan keluarga kecil.",
+        "Pengorbanan tak terucap orang tua tua yang baru disadari anak setelah jarak atau waktu memisahkan."
       ],
       "titlePatterns": [
-        "Pola kontras status ('Dikira Miskin... Ternyata...', 'Sakit Masih Disuruh Kerja').",
-        "Pola pertanyaan dilematik ('Sandwich Generation: Bayar Kebutuhan Siapa Dulu?')."
+        "Penggunaan kalimat konflik emosional langsung ('[Tindakan Karakter]: [Konsekuensi/Pilihan Realistis]').",
+        "Judul bertema keputusan sulit yang menyentuh empati dasar penonton."
       ],
       "thumbnailPatterns": [
-        "Visual ekspresi cemas/menunduk di meja makan atau ruang kontrakan.",
-        "Penggunaan teks tebal kontras kuning-putih dengan teks ringkas 2-4 kata."
+        "Visual fokus pada objek simbolis drama (jaket hujan basah, bekal makanan sederhana, amplop tagihan).",
+        "Teks thumbnail pendek (2-4 kata) yang mempertanyakan nasib atau pilihan karakter."
       ],
       "emotionalTriggers": [
-        "Rasa perih melihat orang tua/anak menderita demi menyembunyikan kenyataan pahit.",
-        "Katarsis keadilan ketika kesabaran tokoh utama terbukti membuahkan ketenangan batin.",
-        "Rasa bersalah dan kerinduan untuk memeluk pasangan atau orang tua."
+        "Rasa haru atas keikhlasan pejuang nafkah.",
+        "Rasa lelah yang tervalidasi pada pejuang generasi sandwich.",
+        "Kehangatan kedamaian batin saat memilih memaafkan ketidakadilan."
       ],
       "formatObservations": [
-        "Video panjang (15-40 menit) berformat cerita bergambar sinematik menarik penonton dewasa yang mendengarkan saat bekerja atau istirahat.",
-        "Format Shorts (10-60 detik) efektif menangkap kutipan drama emosional cepat untuk pemicu penemuan audiens baru."
+        "Format durasi panjang (15-25 menit) efektif untuk cerita drama mendalam dengan resolusi memuaskan.",
+        "Format Shorts cocok untuk klip momen emosional puncak atau pengingat naratif singkat."
       ]
     },
     "topVideoAnalysis": [
       {
         "videoId": "5AfFJasKnE8",
-        "whyItMayWork": "Tema sandwich generation adalah realitas jutaan kelas pekerja muda Indonesia; visualisasi animasi memudahkan penonton berempati tanpa merasa terhakimi.",
-        "titleMechanic": "Huruf kapital penegas topik ('SANDWICH GENERATION!') diikuti kalimat inti masalah keluarga yang langsung terhubung ke kecemasan finansial.",
-        "thumbnailHypothesis": "Menampilkan sosok pekerja terjepit di antara orang tua dan anak kecil memvisualisasikan beban mental secara instan.",
-        "caveat": "Tingginya views animasi belum tentu otomatis terulang pada gaya faceless narasi suara realistis jika visual pendukung tidak kuat."
+        "whyItMayWork": "Mengangkat isu nyata 'Sandwich Generation' yang dialami banyak pekerja muda Indonesia dengan penyampaian drama visual yang relatable.",
+        "titleMechanic": "Menyebutkan istilah fenomena sosial utama ('SANDWICH GENERATION!') diikuti dampak langsungnya ('HARUS MEMBAYAR SEMUA KEBUTUHAN KELUARGA').",
+        "thumbnailHypothesis": "Kemungkinan menggunakan kontras visual antara karakter utama yang tertekan dengan beban keluarga di sekelilingnya.",
+        "caveat": "Video kompetitor menggunakan animasi; performa tinggi dipengaruhi oleh relevansi topik eksternal, bukan bukti langsung untuk format narasi teks/faceless channel ini."
+      },
+      {
+        "videoId": "BXkmISpxOQ8",
+        "whyItMayWork": "Eksplorasi kontras status sosial antara CEO dan Tukang Ojek yang menyentuh rasa harga diri pejuang nafkah.",
+        "titleMechanic": "Format pengujian tawaran uang miliaran vs keteguhan jawaban tukang ojek.",
+        "thumbnailHypothesis": "Menampilkan sosok pekerja sederhana di hadapan mobil mewah atau tawaran dana besar.",
+        "caveat": "Durasi 25 menit; kesuksesan views kumulatif tidak menjamin tingkat retensi di setiap menitnya."
       },
       {
         "videoId": "V0U75V-o_as",
-        "whyItMayWork": "Relasi menantu-mertua adalah pemicu emosi laten terbesar di ranah drama keluarga domestik Indonesia, memancing rasa gemas dan empati.",
-        "titleMechanic": "Formula pertentangan: karakter antagonis ('Mertua Galak Hobi Jelekan Menantu') dibalas dengan laku spiritual ('Doa Tengah Malam Berbuah Istana').",
-        "thumbnailHypothesis": "Wajah sedih menantu berhadapan dengan mertua sinis langsung mengaktifkan naluri perlindungan penonton.",
-        "caveat": "Pendekatan balasan instan 'menjadi miliarder/istana' berisiko terasa murahan dan tidak realistis jika diterapkan pada channel storytelling bereputasi hangat."
-      },
-      {
-        "videoId": "tcD64mNK0lQ",
-        "whyItMayWork": "Momen hari pertama bekerja sering kali penuh kerentanan emosional; rasa apes yang dialami ayah pejuang nafkah langsung memicu simpati mendalam.",
-        "titleMechanic": "Penceritaan berbasis kronologis ('Hari Pertama Jadi Driver Online, Nasib Ayah Ini Langsung Apes') membangkitkan rasa ingin tahu.",
-        "thumbnailHypothesis": "Potret pengemudi motor kehujanan memegang ponsel rusak menciptakan empati instan.",
-        "caveat": "Video Shorts memiliki retensi berbeda dengan video panjang dan membutuhkan pacing storytelling tersendiri."
+        "whyItMayWork": "Mengisi kebutuhan emosional penonton akan keadilan dan ketenangan batin saat menghadapi perlakuan buruk keluarga/mertua.",
+        "titleMechanic": "Menggabungkan konflik ('Mertua Galak Hobi Jelekan Menantu') dengan resolusi keteguhan doa ('Doa Tengah Malam Berbuah Istana').",
+        "thumbnailHypothesis": "Visual dramatis menampilkan momen kesedihan di ruang gelap vs bayangan kesuksesan.",
+        "caveat": "Judul menggunakan metafora hiperbolis ('Berbuah Istana') yang perlu disesuaikan agar tetap realistis dan tidak terkesan sinetron berlebihan."
       }
     ],
     "ideas": [
       {
         "id": "idea-01",
-        "workingTitle": "Piring Terakhir di Dapur Mertua: Surat Rahasia Menantu yang Dianggap Menumpang",
-        "premise": "Rina dan suaminya terpaksa tinggal di rumah mertua setelah usaha bengkel suaminya bangkrut. Ibu mertua sering menyindir Rina sebagai beban yang menghabiskan beras. Alih-alih membantah atau pergi marah-marah, Rina diam-diam menjahit pesanan seragam hingga larut malam dan mencicil tebusan sertifikat rumah mertua yang hampir disita bank tanpa sepengetahuan siapa pun, hingga amplop pelunasan ditemukan di laci dapur.",
-        "uniqueAngle": "Menghindari klise menantu pendendam; menyajikan dinamika rasa lelah merawat rumah tangga dengan keikhlasan realistis yang menyadarkan mertua lewat fakta pengorbanan tanpa benturan verbal.",
-        "openingHook": "Pagi itu, bunyi piring seng yang dibanting di wastafel dapur terdengar lebih nyaring dari biasanya, diikuti kalimat mertua: 'Kalau cuma makan gratis, anak SD juga bisa.'",
+        "workingTitle": "Orderan Terakhir Kurir Malam: Antara Kejujuran dan Susu Anak",
+        "premise": "Rahmat, seorang kurir paket malam berusia 34 tahun, menemukan amplop tebal berisi uang tunai di samping paket pelanggan yang baru saja membatalkan orderan secara sepihak dan memelototinya. Di rumah, bayinya membutuhkan biaya obat alergi yang menunggak. Rahmat diuji antara menggunakan uang tak bertuan itu atau memutar arah menembus hujan deras untuk mengembalikannya.",
+        "uniqueAngle": "Cerita difokuskan pada dinamika batin sang ayah pejuang malam dan interaksi jujur dengan rekannya sesama kurir, tanpa menghadirkan keajaiban kaya mendadak melainkan kehormatan diri yang menyelamatkan rumah tangganya.",
+        "openingHook": "Suara gerimis menetes di helm lusuh Rahmat saat jarum jam menunjukkan pukul 01.30 malam. Di tangannya ada amplop cokelat berisi uang jutaan rupiah milik pelanggan yang baru saja memaki-makinya.",
         "storyBeats": [
-          "Rina menerima sindiran harian di dapur rumah mertua sambil tetap menyiapkan sarapan dengan teliti.",
-          "Suami Rina bekerja lembur sebagai kurir pengiriman dan merasa tertekan melihat ketegangan di rumah namun tak sanggup menyewa kontrakan.",
-          "Rina menemukan surat somasi bank di meja makan mertua: rumah itu akan disita karena utang masa lalu mendiang ayah mertua.",
-          "Rina tidak mempermalukan ibu mertua; ia menjual cincin warisan ibunya sendiri dan menyatukan tabungan jahit malamnya demi menutup denda pokok.",
-          "Surat bukti pelunasan atas nama ibu mertua diletakkan di bawah toples beras; ibu mertua tersungkur menangis saat menyadari siapa yang sebenarnya menyelamatkan atap tempat mereka bernaung."
+          "Rahmat menyelesaikan pengantaran paket terakhir di perumahan sepi dalam kondisi lelah dan kantong kosong.",
+          "Pelanggan membatalkan pesanan secara kasar dan melemparkan paket ke tanah; Rahmat menemukan amplop uang yang terjatuh dari saku pelanggan.",
+          "Pergulatan batin Rahmat di pinggir jalan ingat tagihan obat anaknya yang mendesak.",
+          "Rahmat memutuskan kembali ke rumah pelanggan meski harus menahan dingin dan lapar.",
+          "Pemilik rumah menyadari kejujuran Rahmat dan memohon maaf atas sikap kasarnya, memberikan imbalan jasa yang layak dan halal.",
+          "Rahmat pulang ke rumah dengan perasaan tenang membawa susu dan obat untuk anaknya."
         ],
         "titleOptions": [
-          "Dikira Menumpang Gratis, Mertua Menangis Lihat Amplop di Bawah Toples Beras",
-          "Piring Terakhir di Dapur Mertua: Pengorbanan Senyap Menantu yang Diremehkan",
-          "Saat Menantu yang Dianggap Parasit Diam-Diam Menyelamatkan Rumah Mertua",
-          "Bukan Numpang Makan: Alasan Menantu Ini Menjahit Sampai Fajar di Rumah Mertua",
-          "Tangisan Ibu Mertua Usai Menemukan Surat Pelunasan Rumah di Bawah Tudung Saji"
+          "Orderan Terakhir Kurir Malam: Amplop Jatuh dari Pelanggan Galak",
+          "Menemukan Uang Berobat Anak di Jalanan Sunyi: Haruskah Dikembalikan?",
+          "Jalan Panjang Kurir Malam Menjaga Kejujuran Demi Senyum Anaknya",
+          "Ketika Kemiskinan Menguji Harga Diri Seorang Ayah Pejuang Malam",
+          "Amplop Cokelat di Tengah Hujan: Ujian Kejujuran Seorang Kurir Paket"
         ],
-        "thumbnailConcept": "Visual sudut dapur sederhana dengan toples beras terbuka, sepucuk surat pelunasan bank tergeletak, dan bayangan wanita menggendong anak kecil di kejauhan.",
-        "thumbnailText": "MERTUA BARU MENYESAL",
-        "emotionalTrigger": "Campuran rasa sesak karena dituduh parasit, berganti menjadi haru mendalam saat kebaikan tulus memulihkan martabat tanpa dendam.",
-        "whyItFits": "Menjawab tren tinggi ketertarikan penonton pada dinamika mertua-menantu (V0U75V-o_as, EOwgwqwoaP4) dengan pendekatan elegan dan berkelas tanpa racun sinetron.",
+        "thumbnailConcept": "Seorang kurir berjaket basah memegang amplop cokelat di bawah lampu jalanan remang malam hari, latar belakang motor dan hujan.",
+        "thumbnailText": "HARGA DIRI AYAH",
+        "emotionalTrigger": "Empati mendalam atas perjuangan fisik ayah pekerja malam dan lega atas kemenangan integritas diri.",
+        "whyItFits": "Sangat sesuai dengan pilar perjuangan kerja pejuang nafkah informal dan audiens bapak-bapak/keluarga pekerja.",
         "sourceVideoIds": [
-          "V0U75V-o_as",
-          "EOwgwqwoaP4"
+          "BXkmISpxOQ8",
+          "V9nW3hXLZH4"
         ]
       },
       {
         "id": "idea-02",
-        "workingTitle": "Seragam Kerja yang Selalu Wangi: Rahasia Ayah yang Di-PHK Tiga Bulan Lalu",
-        "premise": "Setiap pagi pukul enam lewat lima belas, Pak Hendra tetap menyisir rambut rapi, memakai kemeja kantor bersetrika licin, dan mencium kening putrinya sebelum pamit berangkat kerja. Keluarganya tidak tahu pabrik tempatnya bekerja sudah gulung tikar tiga bulan lalu. Hendra menghabiskan siangnya menjadi kuli angkut pasar induk demi upah harian yang setara dengan nominal uang saku dan beras keluarga.",
-        "uniqueAngle": "Mengeksplorasi beban maskulinitas dan tanggung jawab seorang ayah di Indonesia yang rela memikul beban kesendirian demi menjaga rasa aman dan masa depan sekolah anak.",
-        "openingHook": "Setiap hari ia berpamitan seolah menuju ruangan ber-AC, padahal tujuannya adalah lorong pasar basah tempat ia mengganti kemeja rapinya dengan kaus rombeng.",
+        "workingTitle": "Batas Diam Seorang Ibu: Ketika Usaha Katering Dituduh Merusak Acara Kerabat",
+        "premise": "Bu Ambar membangun usaha katering kecil-kecilan dari dapur rumahnya untuk membantu biaya sekolah anak. Saat hajatan sepupu suaminya yang mampu, masakan Bu Ambar dituduh basi dan meracuni tamu oleh keluarga besar. Alih-alih marah, Bu Ambar memilih diam dan tetap mengirimkan bantuan masakan saat katering utama di acara berikutnya mendadak kabur.",
+        "uniqueAngle": "Menghindari balas dendam atau kepuasan melihat kerabat hancur; menyoroti kedewasaan emosional seorang ibu yang menjawab penghinaan dengan kualitas kerja dan ketenangan sikap.",
+        "openingHook": "Piring-piring makanan diletakkan kasar di meja dapur Bu Ambar. Bisik-bisik tetangga mulai terdengar, namun Bu Ambar hanya mengambil kain lap dan mulai membersihkan kompornya.",
         "storyBeats": [
-          "Rutinitas pagi keluarga Pak Hendra yang harmonis: senyum istri menyajikan teh hangat dan kebanggaan anak atas ayahnya yang 'orang kantoran'.",
-          "Perubahan drastis di halte bis: Hendra masuk ke toilet umum stasiun, mengganti kemeja rapi dengan pakaian kuli, lalu memanggul karung bawang di pasar.",
-          "Ujian datang ketika sang putri tiba-tiba diajak temannya belanja perlengkapan praktek sekolah ke pasar induk tempat ayahnya memanggul karung.",
-          "Pertemuan tak terduga yang menyesakkan: sang anak melihat luka memar di pundak ayahnya yang kotor bermandikan peluh.",
-          "Malamnya di meja makan, tanpa membeberkan aib, sang anak memijat pundak ayahnya sambil berbisik: 'Ayah tidak perlu pura-pura lagi, kami bangga punya ayah sehebat ini.' Tangis sekeluarga pecah dalam kehangatan saling menguatkan."
+          "Bu Ambar bekerja keras menyiapkan pesanan katering untuk acara keluarga besar kerabat suaminya.",
+          "Kerabat kaya membeda-bedakan masakan Bu Ambar dan menyebar rumor bahwa katering Bu Ambar tidak layak.",
+          "Suami Bu Ambar sempat emosi, namun Bu Ambar menenangkan suaminya untuk tidak membalas dengan amarah.",
+          "Beberapa bulan kemudian, katering besar yang disewa kerabat tersebut gagal hadir di acara pernikahan anak mereka.",
+          "Bu Ambar tanpa ragu memasak dari subuh membantu menyelamatkan acara kerabat tersebut tanpa meminta bayaran tinggi.",
+          "Keluarga besar menyadari kesalahan mereka dan menghargai ketulusan serta keahlian Bu Ambar."
         ],
         "titleOptions": [
-          "Tiap Pagi Pamit Rapi ke Kantor, Anak Kaget Lihat Ayahnya di Pasar Induk",
-          "Rahasia Kemeja Rapi Ayah: 3 Bulan Mengaku Lembur Demi Tutupi Kenyataan Pahit",
-          "Kuli Panggul Berpakaian Kantoran: Pengorbanan Ayah yang Menolak Menyerah",
-          "Saat Anak Menemukan Ayahnya Memanggul Karung di Tempat Tak Terduga",
-          "Demi Uang SPP Anak: Kisah Ayah yang Menyembunyikan Tangis di Balik Kemeja Kerja"
+          "Dituduh Merusak Acara Kerabat: Diamnya Bu Ambar Menyimpan Kedewasaan",
+          "Saat Usaha Katering Sederhana Diremehkan Keluarga Sendiri",
+          "Batas Diam Seorang Ibu: Menjawab Penghinaan Tanpa Amarah",
+          "Ketulusan Dapur Ibu Ambar yang Menyadarkan Kerabat Sombong",
+          "Ketika Katering Murah Ibu Menyelamatkan Acara Keluarga Besar"
         ],
-        "thumbnailConcept": "Seorang pria paruh baya menatap cermin toilet umum; separuh tubuh mengenakan kemeja berdasi, separuh lainnya kaus kotor bersimbah peluh memanggul karung.",
-        "thumbnailText": "RAHASIA KEMEJA AYAH",
-        "emotionalTrigger": "Rasa haru luar biasa atas ketulusan ayah yang memendam derita sendirian demi martabat dan ketenteraman anak-istrinya.",
-        "whyItFits": "Mengisi pilar 'perjuangan kerja dan mencari nafkah' dengan karakter protagonis ayah pejuang kerja (relevan dengan sinyal tcD64mNK0lQ dan r7cNo1VYHtQ), berbeda dari riwayat channel terdahulu.",
+        "thumbnailConcept": "Tangan wanita setengah baya sedang merapikan kotak nasi sederhana dengan latar dapur rumahan yang bersih.",
+        "thumbnailText": "KETULUSAN HATI IBU",
+        "emotionalTrigger": "Rasa lelah tervalidasi bagi ibu-ibu rumah tangga dan penghormatan atas ketenangan mental menghadapi perselisihan.",
+        "whyItFits": "Cocok untuk pilar kehidupan ibu dan hubungan keluarga besar serta audiens ibu-ibu rumah tangga.",
         "sourceVideoIds": [
-          "tcD64mNK0lQ",
-          "r7cNo1VYHtQ",
-          "IOPDRMs-e6s"
+          "V0U75V-o_as",
+          "L9ehIYt26tM"
         ]
       },
       {
         "id": "idea-03",
-        "workingTitle": "Satu Gaji Dua Dapur: Perjuangan Anak Sulung Menjaga Ibu Kandung dan Mertua",
-        "premise": "Fajar, seorang karyawan logistik berpenghasilan UMR, berada di titik jepit generasi sandwich ketika ibunya di kampung divonis diabetes akut sementara mertua di kota membutuhkan biaya sewa rumah kontrakan. Bersama sang istri, mereka harus membuat keputusan realistis mengelola anggaran tanpa mengorbankan nutrisi kedua anak balita mereka, menolak tawaran pinjaman online ilegal yang nyaris menggoda.",
-        "uniqueAngle": "Menyoroti komunikasi sehat dan manajemen anggaran rasional suami-istri menghadapi tekanan generasi sandwich tanpa saling menuding keluarga siapa yang lebih menjadi beban.",
-        "openingHook": "Dua struk tagihan rumah sakit dan satu lembar surat peringatan kontrakan tergeletak di atas meja bundar kecil; saldo ATM Fajar malam itu hanya tersisa tiga ratus ribu rupiah.",
+        "workingTitle": "Generasi Sandwich di Persimpangan: Berani Berkata Tidak Tanpa Memutus Silaturahmi",
+        "premise": "Bowo dan Siska, pasangan suami istri muda yang baru memiliki satu anak, terhimpit cicilan kontrakan dan beban finansial keluarga besar dari kedua belah pihak. Konflik memuncak ketika adik Bowo meminta uang kuliah semesteran di saat anak Bowo butuh biaya imunisasi dan sewa rumah menunggak. Bowo dan Siska belajar menetapkan batasan finansial yang sehat secara jujur dan santun.",
+        "uniqueAngle": "Fokus pada cara komunikasi realistis pasangan suami istri muda dalam menyelesaikan dilema generasi sandwich tanpa terkesan durhaka atau mengorbankan rumah tangga sendiri.",
+        "openingHook": "Tiga buku tabungan terbuka di atas meja makan kecil. Siska menghela napas melihat sisa saldo, sementara ponsel Bowo berdering memperlihatkan pesan dari ibunya di kampung.",
         "storyBeats": [
-          "Fajar dan istrinya, Maya, duduk malam hari menghitung pos pengeluaran yang terus membengkak di awal bulan.",
-          "Ibu Fajar menolak berobat karena tak ingin merepotkan anak sulungnya, sementara mertua di kota merasa segan harus dibantu menantu.",
-          "Fajar ditawari rekan kerjanya jalan pintas pinjol ilegal dengan iming-iming dana cair instan 10 juta rupiah.",
-          "Maya menghentikan tangan Fajar yang hendak menekan tombol persetujuan pinjol, lalu menawarkan solusi realistis: pindah bersama menyatukan kedua orang tua di rumah sewa yang lebih lapang di pinggiran kota.",
-          "Proses adaptasi kedua orang tua yang awalnya canggung berubah menjadi ruang kebersamaan yang saling merawat, membuktikan bahwa keterbukaan pasangan mengalahkan badai ekonomi."
+          "Bowo dan Siska menghitung pengeluaran bulanan yang selalu minus karena banyaknya transferan keluarga besar.",
+          "Tekanan emosional memicu pertengkaran kecil antara suami dan istri mengenai prioritas anak vs adik kandung.",
+          "Bowo memberanikan diri pulang ke kampung untuk bicara tatap muka dengan orang tuanya secara terbuka mengenai kondisi keuangannya.",
+          "Diskusi jujur di mana Bowo menyampaikan kasih sayangnya namun juga membeberkan realita kemampuannya.",
+          "Orang tua memahami kondisi Bowo dan merestui batas bantuan yang sanggup diberikan.",
+          "Rumah tangga Bowo dan Siska menjadi lebih stabil dan hubungan dengan orang tua tetap terjaga baik."
         ],
         "titleOptions": [
-          "Gaji Pas-Pasan Terjepit 2 Keluarga: Keputusan Suami Istri Hadapi Generasi Sandwich",
-          "Satu Gaji Dua Dapur: Cara Pasangan Muda Ini Lolos dari Jeratan Utang",
-          "Ketika Ibu dan Mertua Sama-Sama Membutuhkan: Kisah Jujur Sepasang Suami Istri",
-          "Menolak Pinjol Saat Terdesak: Perjuangan Kepala Keluarga Membagi Rezeki",
-          "Generasi Sandwich Bukan Akhir Segalanya: Cerita Nyata Menata Finansial Berdua"
+          "Generasi Sandwich: Cara Berani Berkata Tidak pada Keluarga Tanpa Durhaka",
+          "Dilema Pasangan Muda: Pilih Biaya Anak atau Transferan Kampung?",
+          "Saat Tabungan Kontrakan Habis Demi Bantu Adik: Kisah Jujur Suami Istri",
+          "Menetapkan Batas Finansial Keluarga Besar Tanpa Merusak Silaturahmi",
+          "Jujur Pada Orang Tua tentang Gaji: Langkah Pasangan Muda Keluar dari Beban"
         ],
-        "thumbnailConcept": "Dua tangan suami istri saling menggenggam di atas kalkulator dan buku catatan belanjaan lusuh dengan ekspresi tabah.",
-        "thumbnailText": "SATU GAJI 2 DAPUR",
-        "emotionalTrigger": "Kecemasan finansial yang realistis bertransformasi menjadi kehangatan solidaritas pernikahan sejati.",
-        "whyItFits": "Secara langsung merespons tingginya sinyal penonton bertema sandwich generation (5AfFJasKnE8, TqTIqYfiOIU) dengan pesan yang solutif dan tidak melankolis berlebihan.",
+        "thumbnailConcept": "Pasangan suami istri duduk bersama menatap layar ponsel berisi rincian transfer, ekspresi serius namun saling memegang tangan.",
+        "thumbnailText": "BATASAN BERANI JUJUR",
+        "emotionalTrigger": "Rasa lega dan pembelajaran realistis bagi pekerja muda yang terjebak generasi sandwich.",
+        "whyItFits": "Sangat relevan dengan pilar tekanan ekonomi, keputusan hidup, serta isu paling dicari audiens pejuang pekerja.",
         "sourceVideoIds": [
           "5AfFJasKnE8",
-          "TqTIqYfiOIU",
-          "0UKAnEYj0Ao"
+          "0UKAnEYj0Ao",
+          "TqTIqYfiOIU"
         ]
       },
       {
         "id": "idea-04",
-        "workingTitle": "Bekal Dingin Jam Empat Pagi: Pengorbanan Ibu Pabrik Menepis Tuduhan Tetangga",
-        "premise": "Siti bekerja shift malam di pabrik garmen untuk membiayai pengobatan paru-paru suaminya yang lumpuh. Tetangga sekitar mencibir Siti sebagai 'ibu yang tega meninggalkan anak' karena anak bungsunya sering terlihat makan bekal sendirian di teras. Cerita membongkar apa yang sesungguhnya dilakukan Siti setiap pukul 4 pagi sebelum tubuhnya yang lelah rebah sejenak.",
-        "uniqueAngle": "Mengangkat suara ibu pekerja informal/buruh perempuan (working mom guilt) dari sudut pandang pembelaan atas cinta ibu yang bekerja bukan demi ambisi pribadi, melainkan pertahanan hidup anak-anaknya.",
-        "openingHook": "Cibiran di warung sayur pagi itu menusuk telinga: 'Enak ya jadi ibu zaman sekarang, anak dibiarin makan nasi dingin sementara ibunya kelayapan malam-malam.'",
+        "workingTitle": "Tangan Kasar Pak Hendra: Bangkit Kembali Setelah PHK di Usia 50 Tahun",
+        "premise": "Pak Hendra, seorang teknisi pabrik senior berusia 50 tahun, terkena PHK sepihak karena efisiensi perusahaan. Merasa tak mungkin diterima kerja lagi karena usia, Pak Hendra sempat terpuruk dan menyembunyikan status PHK dari istrinya dengan berpura-pura berangkat kerja tiap pagi. Hingga akhirnya ia memberanikan diri membuka jasa servis mesin cuci keliling memakai sepeda motor tuanya.",
+        "uniqueAngle": "Mengangkat ketahanan mental pria matang pejuang keluarga yang menolak menyerah pada keterbatasan usia dan diskriminasi pasar kerja.",
+        "openingHook": "Pak Hendra duduk di bangku taman kota pukul 09.00 pagi dengan seragam pabrik yang masih rapi, memegang surat keputusan PHK yang mulai kusut.",
         "storyBeats": [
-          "Siti pulang dari pabrik saat fajar masih berkabut, menahan kantuk luar biasa setelah berdiri 10 jam di depan mesin jahit.",
-          "Di rumah petak sempitnya, Siti merawat suaminya yang sakit, memandikan, lalu memasak bekal telur dadar dan sayur bening untuk anaknya.",
-          "Di sekolah, sang anak selalu bangga membuka kotak bekalnya karena ada secarik kertas bertuliskan doa tulisan tangan ibunya.",
-          "Saat acara pembagian rapor, seorang tetangga mencela Siti di depan wali murid lain; sang anak tiba-tiba maju dan membacakan kumpulan surat cinta di kotak bekal ibunya.",
-          "Para tetangga dan guru terdiam haru menyadari bahwa ibu yang mereka anggap lalai sesungguhnya adalah tiang penopang hidup sekeluarga."
+          "Pak Hendra menerima surat PHK dan bingung bagaimana memberi tahu istrinya yang mengandalkan uang belanja harian.",
+          "Selama seminggu Pak Hendra berpura-pura berangkat kerja dan duduk di taman kota sambil mencari peluang kerja.",
+          "Sang istri akhirnya tahu setelah menemukan surat PHK di dalam tas Pak Hendra; bukannya memarahi, istri memberikan dukungan moral.",
+          "Pak Hendra merakit kotak peralatan dari kayu bekas dan menempelkan tulisan 'Servis Mesin Cuci Keliling' di motornya.",
+          "Pelanggan pertama ragu, namun terpukau oleh ketelitian dan kejujuran tarif Pak Hendra.",
+          "Usaha servis keliling Pak Hendra berkembang bertahap dan memberinya penghasilan halal serta rasa percaya diri baru."
         ],
         "titleOptions": [
-          "Dituduh Tega Tinggalkan Anak Demi Kerja Malam, Fakta Kotak Bekal Ini Bikin Nangis",
-          "Bekal Dingin Jam 4 Pagi: Kisah Nyata Ibu Pabrik yang Dihina Tetangga",
-          "Surat Rahasia di Kotak Makan Anak: Pengorbanan Ibu Buruh yang Diremehkan",
-          "Bukan Ibu yang Lalai: Alasan Mengharukan Wanita Ini Kerja Shift Malam",
-          "Saat Tetangga Sadar Siapa yang Menghidupi Keluarga di Rumah Petak Itu"
+          "Di-PHK Usia 50 Tahun: Perjuangan Pak Hendra Berpura-pura Kerja Tiap Pagi",
+          "Tangan Kasar Pejuang Keluarga: Bangkit Buka Jasa Keliling Pasca PHK",
+          "Rahasia Seragam Pabrik di Tas Kerja: Saat Ayah Menutup Kesedihannya",
+          "Menolak Pasrah di Usia Tua: Perjuangan Ayah Demi Dapur Tetap Ngebul",
+          "Kisah Pak Hendra: Jasa Servis Keliling yang Menyelamatkan Masa Depan Keluarga"
         ],
-        "thumbnailConcept": "Kotak makan anak sederhana berisi nasi dan telur dadar, dengan secarik kertas bertuliskan tulisan tangan ibu: 'Maaf Ibu kerja ya Nak'.",
-        "thumbnailText": "SURAT DI KOTAK BEKAL",
-        "emotionalTrigger": "Rasa sesak akibat penghakiman sosial yang dibayar tuntas oleh cinta suci anak kepada ibunya.",
-        "whyItFits": "Mengisi pilar 'kehidupan ibu ayah dan pengasuhan' serta 'perjuangan kerja' dengan perspektif ibu pejuang nafkah (merujuk pada performa gb_Q39VfudY dan dKCdSrROaFw).",
+        "thumbnailConcept": "Pria paruh baya berseragam lusuh memegang kunci inggris di sebelah sepeda motor tua berisi kotak perkakas kayu.",
+        "thumbnailText": "PANTANG SURUT AYAH",
+        "emotionalTrigger": "Kekaguman atas kegigihan seorang ayah dan dorongan ketahanan diri bagi pekerja usia matang.",
+        "whyItFits": "Sesuai dengan pilar perjuangan mencari nafkah dan ketahanan diri pejuang pekerjaan.",
         "sourceVideoIds": [
-          "gb_Q39VfudY",
-          "dKCdSrROaFw"
+          "r7cNo1VYHtQ",
+          "qR3QtiMIG-8"
         ]
       },
       {
         "id": "idea-05",
-        "workingTitle": "Timbangan yang Tak Pernah Dikurangi: Ujian Kejujuran Pedagang Sayur Keliling",
-        "premise": "Kang Darto, pedagang sayur gerobak keliling, dihimpit kebutuhan uang pangkal sekolah cucu yatimnya. Rekan-rekan sesama pedagang menyarankannya mengganjal timbangan dan menyemprot sayur busuk dengan formalin agar tidak rugi. Darto menolak keras dan tetap menjual apa adanya dengan harga wajar, hingga kejujurannya diuji oleh seorang pelanggan cerewet yang kehilangan dompet tebal di gerobaknya.",
-        "uniqueAngle": "Menghadirkan ujian integritas ekonomi mikro sehari-hari yang sangat dekat dengan realitas pasar Indonesia; keberkahan harta dijelaskan melalui ketenteraman hati dan rasa hormat komunitas.",
-        "openingHook": "'Zaman susah begini, jujur itu bikin lapar, Kang Darto!' teriak pedagang sebelah sambil menyelipkan pemberat di bawah piringan timbangannya.",
+        "workingTitle": "Paket Singkong dari Desa: Rahasia Bahasa Kasih Ayah yang Sering Diabaikan",
+        "premise": "Dion, seorang karyawan kantor di Jakarta, merasa terbebani oleh paket-paket berisi singkong dan hasil kebun yang rajin dikirim ayahnya dari desa karena menganggapnya membuat kamar kos sempit. Saat Dion mendadak pulang kampung karena ayah jatuh sakit, ia baru mengetahui bahwa tiap pengiriman paket itu adalah cara ayah memantau kabar Dion dan menyembunyikan biaya pengobatan yang dicicil dari hasil kebun.",
+        "uniqueAngle": "Eksplorasi empati intergenerasional tentang perbedaan cara mengekspresikan perhatian antara orang tua desa dan anak muda perkotaan.",
+        "openingHook": "Dion menggelengkan kepala melihat dus kardus penyok berisi singkong dan pisang di depan pintu kosnya. 'Buat apa Ayah kirim ini lagi ke Jakarta?' bisiknya lelah.",
         "storyBeats": [
-          "Darto memulai harinya sejak jam 2 pagi di pasar induk, meneliti sayuran segar untuk dibeli dengan modal pas-pasan.",
-          "Tekanan datang saat cucunya membutuhkan biaya ujian akhir minggu depan, sementara dagangannya tersisa banyak karena hujan deras.",
-          "Godaan untuk mencurangi takaran timbangan seperti saran pedagang lain sempat berkelebat di benaknya saat gerimis turun di komplek perumahan.",
-          "Darto mengusir bisikan itu, justru memberikan sisa sayurannya gratis kepada seorang lansia sebatang kara.",
-          "Seorang pembeli yang terkenal judes menyadari dompetnya tertinggal di gerobak Darto; Darto rela mengayuh gerobak kembali sejauh 3 kilometer untuk mengembalikannya, membuka pintu rezeki jangka panjang sebagai pemasok sayur katering milik sang pembeli."
+          "Dion sibuk dengan kerjaan kantor dan sering menanggapi dingin kiriman paket hasil bumi dari ayahnya di desa.",
+          "Ayah di desa selalu menanyakan apakah paket sudah sampai via telepon singkat tanpa pernah mengeluh.",
+          "Dion mendapat kabar dari tetangga desa bahwa ayahnya dirawat di puskesmas setempat.",
+          "Dion pulang ke desa dan menemukan catatan di laci meja ayah: rincian hasil kebun dijual khusus demi ongkos kirim paket dan tabungan darurat Dion.",
+          "Dion menyadari ketulusan luar biasa ayahnya yang tak pernah diungkapkan lewat kata-kata manis.",
+          "Dion meluangkan waktu lebih banyak untuk merawat ayah dan menghargai setiap perhatian kecil orang tuanya."
         ],
         "titleOptions": [
-          "Diajak Curangi Timbangan Demi Biaya Sekolah Cucu, Pedagang Sayur Ini Menolak Tegas",
-          "Timbangan yang Tak Pernah Berkurang: Ujian Kejujuran Tukang Sayur Gerobak",
-          "Kembalikan Dompet Pembeli Judes: Balasan Tak Terduga untuk Pedagang Sayur Jujur",
-          "Saat Rezeki Halal Diuji Hujan: Kisah Pedagang Kecil Penjaga Amanah",
-          "Bukan Soal Untung Rugi: Alasan Kakek Ini Menolak Bermain Curang di Pasar"
+          "Paket Singkong dari Desa: Rahasia Bahasa Kasih Ayah yang Bikin Menangis",
+          "Sering Dianggap Merepotkan: Ternyata Ini Alasan Ayah Kirim Hasil Kebun",
+          "Kardus Penyok di Pintu Kos: Pengorbanan Ayah Desa yang Baru Terungkap",
+          "Jangan Abaikan Kiriman Orang Tua: Cerita Haru Anak Rantai dan Ayahnya",
+          "Ketika Bahasa Kasih Ayah Desa Tak Pernah Terucap Lewat Kata-kata"
         ],
-        "thumbnailConcept": "Tangan keriput kakek merapikan timbangan bebek kuno berkarat di atas gerobak sayur basah diguyur hujan.",
-        "thumbnailText": "TIMBANGAN TAK PERNAH CURANG",
-        "emotionalTrigger": "Kekaguman atas integritas moral orang kecil yang menjaga rezeki halal di tengah kesulitan hidup.",
-        "whyItFits": "Menyentuh pilar 'ketahanan diri dan hikmah kehidupan' dengan latar pedagang kecil (terinspirasi dari daya tarik IOPDRMs-e6s dan V9nW3hXLZH4), tanpa mendaur ulang fabel sedekah uang 5000.",
+        "thumbnailConcept": "Kardus bekas terikat tali rafia berisi singkong segar di atas meja kos, disandingkan dengan foto tua ayah dan anak.",
+        "thumbnailText": "KASIH TAK TERUCAP",
+        "emotionalTrigger": "Kerinduan mendalam pada orang tua dan rasa penyesalan lembut yang membawa dorongan berbakti.",
+        "whyItFits": "Sangat pas untuk pilar ketahanan diri, hubungan antargenerasi, dan kehidupan orang tua.",
         "sourceVideoIds": [
-          "IOPDRMs-e6s",
-          "V9nW3hXLZH4"
+          "xGExg8oVZgM",
+          "rRUDoWgvBi0"
         ]
       }
     ],
     "calendar30Days": [
       {
-        "day": 1,
+        "day": 2,
         "format": "long",
-        "topic": "Rumah tangga dan relasi mertua-menantu",
-        "workingTitle": "Piring Terakhir di Dapur Mertua: Surat Rahasia Menantu yang Dianggap Menumpang",
-        "oneLineDescription": "Kisah menantu sabar yang membungkam sindiran mertua lewat aksi senyap melunasi tagihan rumah keluarga."
+        "topic": "perjuangan kerja dan mencari nafkah",
+        "workingTitle": "Orderan Terakhir Kurir Malam: Antara Kejujuran dan Susu Anak",
+        "oneLineDescription": "Kisah haru kurir paket malam yang diuji menemukan amplop uang milik pelanggan yang memaki-makinya."
       },
       {
-        "day": 4,
+        "day": 5,
         "format": "shorts",
-        "topic": "Momen emosional menantu dan mertua",
-        "workingTitle": "Mertua Terkejut Buka Toples Beras",
-        "oneLineDescription": "Cuplikan detik-detik mertua menemukan surat pelunasan bank yang disembunyikan menantu."
+        "topic": "perjuangan kerja dan mencari nafkah",
+        "workingTitle": "Ujian Kejujuran Kurir Malam",
+        "oneLineDescription": "Momen puncak pergulatan batin kurir malam saat memegang amplop tebal di tengah hujan."
       },
       {
-        "day": 8,
+        "day": 9,
         "format": "long",
-        "topic": "Perjuangan ayah dan integritas nafkah",
-        "workingTitle": "Seragam Kerja yang Selalu Wangi: Rahasia Ayah yang Di-PHK Tiga Bulan Lalu",
-        "oneLineDescription": "Dramatisasi pengorbanan ayah yang menyamar menjadi kuli panggul demi menjaga senyum keluarganya."
+        "topic": "rumah tangga dan hubungan keluarga",
+        "workingTitle": "Batas Diam Seorang Ibu: Ketika Usaha Katering Dituduh Merusak Acara Kerabat",
+        "oneLineDescription": "Drama keteguhan hati seorang ibu rumah tangga yang menjawab fitnah kerabat dengan karya dan keikhlasan."
       },
       {
-        "day": 11,
+        "day": 12,
         "format": "shorts",
-        "topic": "Momen haru ayah dan anak di pasar",
-        "workingTitle": "Ketika Anak Pergoki Punggung Memar Ayah",
-        "oneLineDescription": "Potongan adegan menyayat hati saat sang anak menyadari pekerjaan asli ayahnya di pasar induk."
+        "topic": "rumah tangga dan hubungan keluarga",
+        "workingTitle": "Jawaban Ibu Saat Dihina Kerabat",
+        "oneLineDescription": "Klip dialog emosional tentang memilih diam dan tetap berbuat baik saat dihina keluarga."
       },
       {
-        "day": 15,
+        "day": 16,
         "format": "long",
-        "topic": "Tekanan finansial dan generasi sandwich",
-        "workingTitle": "Satu Gaji Dua Dapur: Perjuangan Anak Sulung Menjaga Ibu Kandung dan Mertua",
-        "oneLineDescription": "Pasangan muda yang kompak mengelola krisis ekonomi tanpa terjerumus jebakan pinjaman online ilegal."
+        "topic": "tekanan ekonomi dan keputusan hidup",
+        "workingTitle": "Generasi Sandwich di Persimpangan: Berani Berkata Tidak Tanpa Memutus Silaturahmi",
+        "oneLineDescription": "Perjuangan pasangan muda mengatur batas finansial keluarga besar demi masa depan anak."
       },
       {
-        "day": 18,
+        "day": 19,
         "format": "shorts",
-        "topic": "Diskusi keuangan suami-istri yang sehat",
-        "workingTitle": "Kunci Rumah Tangga Tenang Saat Gaji Pas-pasan",
-        "oneLineDescription": "Dialog reflektif suami-istri membatalkan pinjol dan memilih jujur hidup sederhana bersama."
+        "topic": "tekanan ekonomi dan keputusan hidup",
+        "workingTitle": "Cara Jujur Bicara Gaji ke Orang Tua",
+        "oneLineDescription": "Pelajaran singkat komunikasi emosional pasangan muda menghadapi tuntutan transferan."
       },
       {
-        "day": 22,
+        "day": 23,
         "format": "long",
-        "topic": "Pengorbanan ibu pekerja dan prasangka sosial",
-        "workingTitle": "Bekal Dingin Jam Empat Pagi: Pengorbanan Ibu Pabrik Menepis Tuduhan Tetangga",
-        "oneLineDescription": "Kisah perjuangan buruh garmen shift malam merawat suami sakit dan membesarkan anak dengan penuh martabat."
+        "topic": "perjuangan kerja dan mencari nafkah",
+        "workingTitle": "Tangan Kasar Pak Hendra: Bangkit Kembali Setelah PHK di Usia 50 Tahun",
+        "oneLineDescription": "Kisah ketahanan diri mantan teknisi pabrik yang membangun usaha servis keliling demi keluarga."
       },
       {
-        "day": 25,
+        "day": 26,
         "format": "shorts",
-        "topic": "Surat cinta ibu di kotak bekal anak",
-        "workingTitle": "Pesan Tersembunyi di Kotak Bekal Murah",
-        "oneLineDescription": "Momen haru sang anak membacakan secarik kertas motivasi dari ibu buruh di depan kelas."
+        "topic": "ketahanan diri dan hikmah kehidupan",
+        "workingTitle": "Rahasia Tas Kerja Ayah Pasca PHK",
+        "oneLineDescription": "Potongan drama haru saat istri menemukan surat PHK di dalam tas kerja suami."
       },
       {
-        "day": 29,
+        "day": 30,
         "format": "long",
-        "topic": "Integritas moral dan rezeki halal pedagang kecil",
-        "workingTitle": "Timbangan yang Tak Pernah Dikurangi: Ujian Kejujuran Pedagang Sayur Keliling",
-        "oneLineDescription": "Pergulatan batin kakek penjual sayur gerobak menolak kecurangan di tengah himpitan biaya sekolah cucu."
+        "topic": "kehidupan ibu ayah dan pengasuhan",
+        "workingTitle": "Paket Singkong dari Desa: Rahasia Bahasa Kasih Ayah yang Sering Diabaikan",
+        "oneLineDescription": "Kisah menyentuh anak rantau yang menyadari arti pengorbanan di balik kiriman sederhana ayahnya."
       }
     ],
     "nextActions": [
-      "Langsung produksi Idea-01 ('Piring Terakhir di Dapur Mertua') sebagai prioritas pertama: susun naskah drama audio sepanjang 18-22 menit dengan fokus pada penokohan yang manusiawi.",
-      "Siapkan 2 variasi thumbnail kontras untuk Idea-01 untuk pengujian visual sejak hari pertama publikasi.",
-      "Lakukan pengecekan konsistensi naskah untuk memastikan tidak ada nada ceramah langsung, melainkan pesan moral yang tersirat alami dari peristiwa cerita.",
-      "Pantau metrik retensi penonton (AVD dan titik drop) pada video panjang perdana ini untuk memvalidasi hipotesis audiens awal."
+      "Eksekusi produksi Ide-01 ('Orderan Terakhir Kurir Malam') sebagai prioritas otomatis pertama dengan menyiapkan naskah penceritaan imersif 3 babak.",
+      "Rancang aset visual thumbnail untuk Ide-01 dengan fokus kontras warna jaket kurir basah dan amplop cokelat.",
+      "Siapkan voiceover narasi berpengalaman dengan artikulasi hangat dan emosional sesuai karakter pejuang nafkah.",
+      "Evaluasi respon penonton pada kolom komentar video pertama untuk menguji hipotesis keterikatan audiens bapak-bapak/pekerja."
     ]
   },
   "selectedIdeaId": "idea-01",
-  "outputId": "long-3n04-48911699695-1",
-  "videoId": "FvwKxO8bEkM",
-  "videoUrl": "https://www.youtube.com/watch?v=FvwKxO8bEkM",
-  "publishAt": "2026-12-12T12:00:00Z"
+  "outputId": "long-3n04-48961463590-1",
+  "productionError": "Generate visual gagal dengan exit code 1"
 }

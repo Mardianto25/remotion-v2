@@ -1,47 +1,46 @@
 {
-  "selectedAt": "2026-12-12T01:32:06.581Z",
+  "selectedAt": "2026-12-12T10:16:34.633Z",
   "selectionMode": "automatic",
   "productionHistoryChecked": true,
-  "productionHistoryCount": 36,
+  "productionHistoryCount": 38,
   "selectionRule": "Gemini mengurutkan lima ide dari prioritas tertinggi; ide pertama diproduksi otomatis.",
   "idea": {
     "id": "idea-01",
-    "workingTitle": "Piring Terakhir di Dapur Mertua: Surat Rahasia Menantu yang Dianggap Menumpang",
-    "premise": "Rina dan suaminya terpaksa tinggal di rumah mertua setelah usaha bengkel suaminya bangkrut. Ibu mertua sering menyindir Rina sebagai beban yang menghabiskan beras. Alih-alih membantah atau pergi marah-marah, Rina diam-diam menjahit pesanan seragam hingga larut malam dan mencicil tebusan sertifikat rumah mertua yang hampir disita bank tanpa sepengetahuan siapa pun, hingga amplop pelunasan ditemukan di laci dapur.",
-    "uniqueAngle": "Menghindari klise menantu pendendam; menyajikan dinamika rasa lelah merawat rumah tangga dengan keikhlasan realistis yang menyadarkan mertua lewat fakta pengorbanan tanpa benturan verbal.",
-    "openingHook": "Pagi itu, bunyi piring seng yang dibanting di wastafel dapur terdengar lebih nyaring dari biasanya, diikuti kalimat mertua: 'Kalau cuma makan gratis, anak SD juga bisa.'",
+    "workingTitle": "Orderan Terakhir Kurir Malam: Antara Kejujuran dan Susu Anak",
+    "premise": "Rahmat, seorang kurir paket malam berusia 34 tahun, menemukan amplop tebal berisi uang tunai di samping paket pelanggan yang baru saja membatalkan orderan secara sepihak dan memelototinya. Di rumah, bayinya membutuhkan biaya obat alergi yang menunggak. Rahmat diuji antara menggunakan uang tak bertuan itu atau memutar arah menembus hujan deras untuk mengembalikannya.",
+    "uniqueAngle": "Cerita difokuskan pada dinamika batin sang ayah pejuang malam dan interaksi jujur dengan rekannya sesama kurir, tanpa menghadirkan keajaiban kaya mendadak melainkan kehormatan diri yang menyelamatkan rumah tangganya.",
+    "openingHook": "Suara gerimis menetes di helm lusuh Rahmat saat jarum jam menunjukkan pukul 01.30 malam. Di tangannya ada amplop cokelat berisi uang jutaan rupiah milik pelanggan yang baru saja memaki-makinya.",
     "storyBeats": [
-      "Rina menerima sindiran harian di dapur rumah mertua sambil tetap menyiapkan sarapan dengan teliti.",
-      "Suami Rina bekerja lembur sebagai kurir pengiriman dan merasa tertekan melihat ketegangan di rumah namun tak sanggup menyewa kontrakan.",
-      "Rina menemukan surat somasi bank di meja makan mertua: rumah itu akan disita karena utang masa lalu mendiang ayah mertua.",
-      "Rina tidak mempermalukan ibu mertua; ia menjual cincin warisan ibunya sendiri dan menyatukan tabungan jahit malamnya demi menutup denda pokok.",
-      "Surat bukti pelunasan atas nama ibu mertua diletakkan di bawah toples beras; ibu mertua tersungkur menangis saat menyadari siapa yang sebenarnya menyelamatkan atap tempat mereka bernaung."
+      "Rahmat menyelesaikan pengantaran paket terakhir di perumahan sepi dalam kondisi lelah dan kantong kosong.",
+      "Pelanggan membatalkan pesanan secara kasar dan melemparkan paket ke tanah; Rahmat menemukan amplop uang yang terjatuh dari saku pelanggan.",
+      "Pergulatan batin Rahmat di pinggir jalan ingat tagihan obat anaknya yang mendesak.",
+      "Rahmat memutuskan kembali ke rumah pelanggan meski harus menahan dingin dan lapar.",
+      "Pemilik rumah menyadari kejujuran Rahmat dan memohon maaf atas sikap kasarnya, memberikan imbalan jasa yang layak dan halal.",
+      "Rahmat pulang ke rumah dengan perasaan tenang membawa susu dan obat untuk anaknya."
     ],
     "titleOptions": [
-      "Dikira Menumpang Gratis, Mertua Menangis Lihat Amplop di Bawah Toples Beras",
-      "Piring Terakhir di Dapur Mertua: Pengorbanan Senyap Menantu yang Diremehkan",
-      "Saat Menantu yang Dianggap Parasit Diam-Diam Menyelamatkan Rumah Mertua",
-      "Bukan Numpang Makan: Alasan Menantu Ini Menjahit Sampai Fajar di Rumah Mertua",
-      "Tangisan Ibu Mertua Usai Menemukan Surat Pelunasan Rumah di Bawah Tudung Saji"
+      "Orderan Terakhir Kurir Malam: Amplop Jatuh dari Pelanggan Galak",
+      "Menemukan Uang Berobat Anak di Jalanan Sunyi: Haruskah Dikembalikan?",
+      "Jalan Panjang Kurir Malam Menjaga Kejujuran Demi Senyum Anaknya",
+      "Ketika Kemiskinan Menguji Harga Diri Seorang Ayah Pejuang Malam",
+      "Amplop Cokelat di Tengah Hujan: Ujian Kejujuran Seorang Kurir Paket"
     ],
-    "thumbnailConcept": "Visual sudut dapur sederhana dengan toples beras terbuka, sepucuk surat pelunasan bank tergeletak, dan bayangan wanita menggendong anak kecil di kejauhan.",
-    "thumbnailText": "MERTUA BARU MENYESAL",
-    "emotionalTrigger": "Campuran rasa sesak karena dituduh parasit, berganti menjadi haru mendalam saat kebaikan tulus memulihkan martabat tanpa dendam.",
-    "whyItFits": "Menjawab tren tinggi ketertarikan penonton pada dinamika mertua-menantu (V0U75V-o_as, EOwgwqwoaP4) dengan pendekatan elegan dan berkelas tanpa racun sinetron.",
+    "thumbnailConcept": "Seorang kurir berjaket basah memegang amplop cokelat di bawah lampu jalanan remang malam hari, latar belakang motor dan hujan.",
+    "thumbnailText": "HARGA DIRI AYAH",
+    "emotionalTrigger": "Empati mendalam atas perjuangan fisik ayah pekerja malam dan lega atas kemenangan integritas diri.",
+    "whyItFits": "Sangat sesuai dengan pilar perjuangan kerja pejuang nafkah informal dan audiens bapak-bapak/keluarga pekerja.",
     "sourceVideoIds": [
-      "V0U75V-o_as",
-      "EOwgwqwoaP4"
+      "BXkmISpxOQ8",
+      "V9nW3hXLZH4"
     ]
   },
-  "outputId": "long-3n04-48911699695-1",
-  "topic": "Piring Terakhir di Dapur Mertua: Surat Rahasia Menantu yang Dianggap Menumpang",
+  "outputId": "long-3n04-48961463590-1",
+  "topic": "Orderan Terakhir Kurir Malam: Antara Kejujuran dan Susu Anak",
   "targetChannel": "3N",
   "targetHandle": "@3n04",
   "durationMinutes": 10,
   "visualStyle": "3d-cinematic-animation",
   "genre": "islamic",
-  "status": "production_success",
-  "videoId": "FvwKxO8bEkM",
-  "videoUrl": "https://www.youtube.com/watch?v=FvwKxO8bEkM",
-  "publishAt": "2026-12-12T12:00:00Z"
+  "status": "production_failed",
+  "error": "Generate visual gagal dengan exit code 1"
 }
