@@ -28,37 +28,6 @@ jobs:
           cd horror
           npm install
           npm install googleapis
-      - name: Start Laras Indonesian CPU TTS (default voice)
-        timeout-minutes: 15
-        run: |
-          git clone --depth 1 https://github.com/Urdemonlord/laras-tts "$RUNNER_TEMP/laras-src"
-          mkdir -p "$RUNNER_TEMP/laras-data/onnx" "$RUNNER_TEMP/laras-data/ref"
-          "$RUNNER_TEMP/laras-src/scripts/unduh-model.sh" \
-            --dir "$RUNNER_TEMP/laras-data/onnx" \
-            --ref-dir "$RUNNER_TEMP/laras-data/ref"
-          cp "$RUNNER_TEMP/laras-data/ref/common_voice_id_19961910.mp3" \
-            "$RUNNER_TEMP/laras-data/ref/suara.mp3"
-          docker pull ghcr.io/urdemonlord/laras-tts:0.2.1
-          docker run -d --name laras-tts \
-            -p 127.0.0.1:8080:8080 \
-            -v "$RUNNER_TEMP/laras-data:/data" \
-            -e MODELS_DIR=/data/onnx \
-            -e REF_WAV=/data/ref/suara.mp3 \
-            -e LARAS_LANG=id \
-            -e TAKES=3 \
-            -e USE_ASR=1 \
-            -e CHUNK=1 \
-            ghcr.io/urdemonlord/laras-tts:0.2.1
-          for attempt in $(seq 1 120); do
-            if curl --fail --silent http://127.0.0.1:8080/health; then
-              echo
-              echo "Laras ready: Indonesian default CC0 reference voice."
-              exit 0
-            fi
-            sleep 2
-          done
-          docker logs laras-tts
-          exit 1
       - name: Set up Python for WhisperX
         uses: actions/setup-python@v5
         with:
@@ -117,16 +86,14 @@ jobs:
           CF_API_TOKEN_V3: ${{ secrets.CF_API_TOKEN_V3 }}
           CF_ACCOUNT_ID_V4: ${{ secrets.CF_ACCOUNT_ID_V4 }}
           CF_API_TOKEN_V4: ${{ secrets.CF_API_TOKEN_V4 }}
-          TTS_PROVIDER: ${{ vars.TTS_PROVIDER || 'laras' }}
+          TTS_PROVIDER: elevenlabs
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-          ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+          ELEVENLABS_API_KEY_2: ${{ secrets.ELEVENLABS_API_KEY_2 }}
+          ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID || 'm6elNOMAsoqePTs244dg' }}
           ELEVENLABS_TTS_MODEL: ${{ vars.ELEVENLABS_TTS_MODEL || 'eleven_v3' }}
           ELEVENLABS_STABILITY: ${{ vars.ELEVENLABS_STABILITY || '0.42' }}
           ELEVENLABS_SIMILARITY: ${{ vars.ELEVENLABS_SIMILARITY || '0.78' }}
           ELEVENLABS_STYLE: ${{ vars.ELEVENLABS_STYLE || '0.35' }}
-          LARAS_TTS_URL: http://127.0.0.1:8080
-          LARAS_TTS_TAKES: "3"
-          LARAS_TTS_TIMEOUT_MS: "300000"
           YOUTUBE_CLIENT_ID_3N: ${{ secrets.YOUTUBE_CLIENT_ID_3N }}
           YOUTUBE_CLIENT_SECRET_3N: ${{ secrets.YOUTUBE_CLIENT_SECRET_3N }}
           YOUTUBE_REFRESH_TOKEN_3N: ${{ secrets.YOUTUBE_REFRESH_TOKEN_3N }}
