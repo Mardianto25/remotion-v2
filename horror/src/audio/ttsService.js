@@ -3,8 +3,9 @@ import { generateNarration as generateEdgeNarration } from "./edgeTts.js";
 import { generateNarration as generateGeminiNarration } from "./narrationTts.js";
 import { generateF5Narration } from "./f5Tts.js";
 import { generateLarasNarration } from "./larasTts.js";
+import { generateElevenLabsNarration } from "./elevenLabsTts.js";
 
-const PROVIDERS = new Set(["arbo", "edge", "gemini", "f5", "laras"]);
+const PROVIDERS = new Set(["arbo", "edge", "gemini", "f5", "laras", "elevenlabs"]);
 const withCacheKey = profile => ({ ...profile, cacheKey: JSON.stringify(profile) });
 
 /**
@@ -42,6 +43,12 @@ export function getTtsProfile(defaultProvider = "laras") {
   if (provider === "gemini") return withCacheKey({
     provider, model: process.env.GEMINI_TTS_MODEL || "gemini-3.8-flash-lite-tts",
     voice: process.env.GEMINI_TTS_VOICE || "Fenrir"
+  });
+  if (provider === "elevenlabs") return withCacheKey({
+    provider, model: process.env.ELEVENLABS_TTS_MODEL || "eleven_v3",
+    voice: process.env.ELEVENLABS_VOICE_ID || "not-configured",
+    stability: Number(process.env.ELEVENLABS_STABILITY || "0.42"),
+    style: Number(process.env.ELEVENLABS_STYLE || "0.35")
   });
   if (provider === "f5") return withCacheKey({
     provider, model: process.env.F5_TTS_MODEL || "F5TTS",
