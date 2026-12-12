@@ -86,11 +86,10 @@ export async function generateTts(text, audioPath, subtitlePath, options = {}) {
       try {
         result = await generateElevenLabsNarration(normalizedText, audioPath, subtitlePath);
       } catch (error) {
-        if (error?.code !== "ELEVENLABS_QUOTA_EXHAUSTED") throw error;
-        console.warn("[tts] Keempat API key ElevenLabs terkena limit. Mencoba Gemini TTS (prioritas 2).");
+        console.warn("[tts] ElevenLabs gagal pada percobaan pertama: " + error.message + ". Langsung beralih ke Gemini TTS.");
         try {
           result = await generateGeminiNarration(normalizedText, audioPath, subtitlePath);
-          result = { ...result, fallbackReason: "all_elevenlabs_api_keys_quota_exhausted" };
+          result = { ...result, fallbackReason: "elevenlabs_first_attempt_failed" };
         } catch (geminiError) {
           console.warn("[tts] Gemini TTS gagal: " + geminiError.message + ". Mencoba Laras TTS (prioritas 3).");
           try {
