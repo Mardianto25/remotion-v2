@@ -108,7 +108,7 @@ jobs:
           CF_API_TOKEN_V3: ${{ secrets.CF_API_TOKEN_V3 }}
           CF_ACCOUNT_ID_V4: ${{ secrets.CF_ACCOUNT_ID_V4 }}
           CF_API_TOKEN_V4: ${{ secrets.CF_API_TOKEN_V4 }}
-          TTS_PROVIDER: elevenlabs
+          TTS_PROVIDER: gemini
           ARBOTTS_URL: ${{ vars.ARBOTTS_URL || 'http://127.0.0.1:8000' }}
           ARBOTTS_VOICE: nina
           ARBOTTS_TIER: nina
