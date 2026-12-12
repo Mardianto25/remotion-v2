@@ -87,9 +87,21 @@ export async function generateTts(text, audioPath, subtitlePath, options = {}) {
         result = await generateElevenLabsNarration(normalizedText, audioPath, subtitlePath);
       } catch (error) {
         if (error?.code !== "ELEVENLABS_QUOTA_EXHAUSTED") throw error;
-        console.warn("[tts] Keempat API key ElevenLabs terkena limit. Beralih otomatis ke Gemini TTS.");
-        result = await generateGeminiNarration(normalizedText, audioPath, subtitlePath);
-        result = { ...result, fallbackReason: "all_elevenlabs_api_keys_quota_exhausted" };
+        console.warn("[tts] Keempat API key ElevenLabs terkena limit. Mencoba Gemini TTS (prioritas 2).");
+        try {
+          result = await generateGeminiNarration(normalizedText, audioPath, subtitlePath);
+          result = { ...result, fallbackReason: "all_elevenlabs_api_keys_quota_exhausted" };
+        } catch (geminiError) {
+          console.warn("[tts] Gemini TTS gagal: " + geminiError.message + ". Mencoba Laras TTS (prioritas 3).");
+          try {
+            result = await generateLarasNarration(normalizedText, audioPath, subtitlePath);
+            result = { ...result, fallbackReason: "elevenlabs_and_gemini_unavailable" };
+          } catch (larasError) {
+            console.warn("[tts] Laras TTS gagal: " + larasError.message + ". Beralih ke Edge TTS (prioritas 4).");
+            result = await generateEdgeNarration(normalizedText, audioPath, subtitlePath);
+            result = { ...result, fallbackReason: "elevenlabs_gemini_and_laras_unavailable" };
+          }
+        }
       }
       break;
     case "laras":
