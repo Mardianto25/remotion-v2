@@ -1,6 +1,9 @@
 name: Motion.dev Remotion POC
 
 on:
+  push:
+    branches:
+      - experiment/motion-dev-remotion
   workflow_dispatch:
 
 permissions:
