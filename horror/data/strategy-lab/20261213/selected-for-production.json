@@ -1,0 +1,49 @@
+{
+  "selectedAt": "2026-12-12T23:55:11.223Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 40,
+  "selectionRule": "Gemini mengurutkan lima ide dari prioritas tertinggi; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "workingTitle": "Beban Sulung: Saat Adik Minta Motor dan Ibu Butuh Obat",
+    "premise": "Rina (26 tahun), anak sulung yang bekerja sebagai buruh garmen di pinggiran kota, harus menghadapi tuntutan adik laki-lakinya yang meminta dibelikan sepeda motor demi gengsi di sekolah, tepat saat resep obat diabetes ibunya habis dan gajinya baru saja terpotong denda absensi lembur.",
+    "uniqueAngle": "Bukan kisah sulung yang pasrah menjadi martir atau adik yang jahat secara karikatur, melainkan konfrontasi jujur di meja makan tentang realitas upah buruh garmen yang akhirnya membuka mata sang adik untuk ikut memikul tanggung jawab.",
+    "openingHook": "Bunyi ketukan meja makan di malam hari saat amplop gaji buruh dibuka, memperlihatkan sisa uang yang tak cukup dibagi dua antara strip obat dokter dan cicilan motor impian sang adik.",
+    "storyBeats": [
+      "Rina pulang lembur dengan punggung kaku, menemukan adiknya mogok makan karena malu berangkat sekolah jalan kaki.",
+      "Rina menghitung pengeluaran di buku catatan usang; tabungan masa depannya sudah ludes untuk biaya berobat ibu selama tiga bulan terakhir.",
+      "Pertengkaran pecah ketika sang adik menuduh Rina pelit dan tidak peduli pada masa depannya.",
+      "Alih-alih memarahi, Rina mengajak adiknya melihat langsung struk potongan gaji, rincian biaya obat ibu, dan sepatu kerjanya yang dijahit berkali-kali.",
+      "Titik balik terjadi saat sang adik terdiam melihat sang ibu menahan sakit di kamar agar anak-anaknya tidak bertengkar.",
+      "Keesokan harinya sang adik membatalkan tuntutannya dan mulai bekerja paruh waktu mencuci piring di warung tetangga untuk membantu membeli strip obat ibu."
+    ],
+    "titleOptions": [
+      "Gaji Buruh Pabrik Habis: Saat Anak Sulung Berhenti Mengalah",
+      "Keringat Anak Pertama: Antara Gengsi Adik dan Napas Ibu",
+      "Bukan Anak Emas: Jeritan Hati Sulung yang Memikul Rumah",
+      "Air Mata Anak Pertama di Depan Amplop Gaji Kosong",
+      "Beban di Pundak Sulung: Menolak Mengalah Demi Kehormatan"
+    ],
+    "thumbnailConcept": "Visual seorang perempuan muda dengan seragam pabrik kusam terduduk lesu di depan meja kayu, menatap dua benda: slip gaji terpotong dan bungkus obat kosong.",
+    "thumbnailText": "Gaji Pertama Ludes",
+    "emotionalTrigger": "Rasa sesak dan lelahnya menjadi penopang tunggal keluarga (sandwich generation), disusul kehangatan saat anggota keluarga mulai sadar diri.",
+    "whyItFits": "Sangat sesuai dengan data keresahan generasi sandwich (video '5AfFJasKnE8') dan orisinalitas terjaga karena belum ada cerita serupa di riwayat produksi.",
+    "sourceVideoIds": [
+      "5AfFJasKnE8",
+      "0UKAnEYj0Ao",
+      "TqTIqYfiOIU"
+    ]
+  },
+  "outputId": "long-3n04-49042118928-1",
+  "topic": "Beban Sulung: Saat Adik Minta Motor dan Ibu Butuh Obat",
+  "targetChannel": "3N",
+  "targetHandle": "@3n04",
+  "durationMinutes": 10,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "life",
+  "status": "production_success",
+  "videoId": "UEB5-7k9u0w",
+  "videoUrl": "https://www.youtube.com/watch?v=UEB5-7k9u0w",
+  "publishAt": "2026-12-13T12:00:00Z"
+}
