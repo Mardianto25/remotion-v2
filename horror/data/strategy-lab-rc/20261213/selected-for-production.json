@@ -1,0 +1,57 @@
+{
+  "selectedAt": "2026-12-13T02:02:30.599Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 10,
+  "selectionRule": "Gemini mengurutkan lima ide kehidupan dari prioritas tertinggi sesuai editorial; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "editorialType": "comparison",
+    "workingTitle": "Merawat Orang Tua di Kampung vs Diboyong ke Kota: Dilema Anak Rantau dan Kenyamanan Tua",
+    "premise": "Perbandingan mendalam antara dua pilihan nyata anak rantau saat orang tua menginjak usia lanjut: tetap membiayai orang tua di kampung halaman dengan bantuan kerabat/perawat vs memboyong orang tua tinggal bersama di rumah kontrakan/KPR perkotaan.",
+    "uniqueAngle": "Tidak ada pilihan yang sempurna; membandingkan kenyamanan lingkungan sosial kampung tua vs akses fasilitas kesehatan kota dan kedekatan fisik dengan anak cucu.",
+    "openingHook": "Saat orang tua semakin sepuh di kampung, dilema terbesar anak rantau bukan cuma soal biaya, tapi mana yang sebenarnya membuat hari tua mereka lebih bahagia.",
+    "storyBeats": [
+      "Skenario A: Orang tua tetap di kampung halaman. Biaya hidup lebih rendah, lingkungan tetangga hangat, namun akses rumah sakit jauh dan anak selalu dibayangi rasa cemas dari jauh.",
+      "Skenario B: Memboyong orang tua ke kota. Akses medis cepat dan anak bisa mengawasi langsung, namun risiko gegar budaya bagi orang tua, ruang rumah yang sempit, dan gesekan ritme hidup harian.",
+      "Kriteria perbandingan: Biaya bulanan & perawatan medis, kenyamanan psikologis orang tua, dampak pada ruang rumah tangga anak, serta fleksibilitas pekerjaan.",
+      "Kesimpulan kondisi: Kapan membiayai di kampung lebih bijak dan kapan membawa ke kota menjadi keharusan mendesak."
+    ],
+    "comparisonCriteria": [
+      "Biaya perawatan medis dan hidup harian",
+      "Kenyamanan mental dan sosialisasi orang tua",
+      "Privasi dan dinamika rumah tangga anak",
+      "Kesiapan darurat medis jangka panjang"
+    ],
+    "analysisFramework": [],
+    "povScenario": "",
+    "sourceBasis": "Dilema nyata keluarga urban Indonesia terkait fenomena perawatan lansia dan budaya rantau.",
+    "factCheckNotes": [
+      "Asumsi biaya perawat/caregiver di daerah vs kota menggunakan estimasi rata-rata independen.",
+      "Tidak memberikan saran medis; dorong penonton berkonsultasi dengan tenaga kesehatan professional untuk kondisi khusus."
+    ],
+    "titleOptions": [
+      "Merawat Orang Tua di Kampung vs Boyong ke Kota: Mana yang Lebih Bijak?",
+      "Dilema Anak Rantau: Biayai Orang Tua di Kampung atau Ajak Tinggal Serumah?",
+      "Bawa Orang Tua Tua ke Kota vs Tetap di Kampung: Perbandingan Nyata Anak Rantau",
+      "Ketika Orang Tua Mulai Sepuh: Pilih Kirim Uang ke Kampung atau Tinggal Serumah?",
+      "Rumah Kampung vs Rumah Kota: Mana yang Bikin Hari Tua Orang Tua Lebih Bahagia?"
+    ],
+    "thumbnailConcept": "Split screen: Sisi kiri suasana teras rumah kampung yang asri tapi sepi; Sisi kanan interior ruang tamu perkotaan yang padat dengan orang tua duduk melihat jendela.",
+    "thumbnailText": "IKUT KE KOTA?",
+    "emotionalTrigger": "Empati anak rantau dan kepedulian terhadap kebahagiaan orang tua di masa tua.",
+    "whyItFits": "Topik sangat dekat dengan jutaan perantau di Indonesia dan belum ada dalam riwayat produksi channel.",
+    "sourceVideoIds": [
+      "K4sEqeGuNXQ"
+    ]
+  },
+  "outputId": "long-rc-49053672204-1",
+  "topic": "Merawat Orang Tua di Kampung vs Diboyong ke Kota: Dilema Anak Rantau dan Kenyamanan Tua",
+  "targetChannel": "RC",
+  "targetHandle": "@ruangcerita3n",
+  "durationMinutes": 10,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "comparison",
+  "status": "production_failed",
+  "error": "Generate narasi dan subtitle gagal dengan exit code 1"
+}
