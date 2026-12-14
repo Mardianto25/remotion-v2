@@ -1,0 +1,59 @@
+{
+  "selectedAt": "2026-12-14T01:46:57.615Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 12,
+  "selectionRule": "Gemini mengurutkan lima ide kehidupan dari prioritas tertinggi sesuai editorial; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "editorialType": "life_analysis",
+    "workingTitle": "Terjepit Sandwich Generation: Cara Menolong Ortu Tanpa Menumbalkan Masa Depan Anak",
+    "premise": "Analisis mendalam mengenai strategi bertahan bagi pekerja kelas menengah yang harus menanggung biaya hidup orang tua lansia sekaligus membiayai anak balita, membedah cara menetapkan batasan finansial sehat tanpa dicap sebagai anak durhaka.",
+    "uniqueAngle": "Menolak dikotomi 'berbakti atau egois'; mengupas batasan realistis alokasi nafkah sebagai bentuk perlindungan agar rantai kemiskinan generasi tidak berulang pada anak sendiri.",
+    "openingHook": "Setiap tanggal 25, gaji masuk ke rekeningmu hanya bertahan 24 jam sebelum terpecah ke tiga arah: cicilan rumah tangga, popok anak, dan tagihan obat orang tua di kampung. Kapan giliran masa depanmu sendiri dipersiapkan?",
+    "storyBeats": [
+      "Realitas anatomi penghasilan pekerja produktif perkotaan yang menopang dua generasi sekaligus.",
+      "Akar masalah: ketiadaan dana pensiun generasi sebelumnya dan kenaikan eksponensial biaya medis lansia.",
+      "Dilema psikologis rasa bersalah anak pertama/tulang punggung saat berniat menolak permintaan uang tambahan.",
+      "Simulasi anggaran pembagian pos realistis (kebutuhan inti, subsidi orang tua berkuota tetap, dan tabungan darurat mini).",
+      "Langkah komunikasi asertif dengan orang tua dan saudara kandung untuk berbagi beban secara transparan tanpa drama."
+    ],
+    "comparisonCriteria": [],
+    "analysisFramework": [
+      "Tesis: Menetapkan batasan subsidi pada orang tua bukan tanda durhaka, melainkan penyelamatan finansial keluarga multi-generasi.",
+      "Sebab-Akibat: Ketidakmampuan berkata 'tidak' berakibat pada nihilnya dana darurat pribadi, penumpukan utang kartu kredit/paylater, dan mewariskan status sandwich pada anak.",
+      "Multi-Perspektif: Memahami rasa cemas orang tua lansia yang kehilangan otonomi vs beban mental anak yang gajinya pas-pasan.",
+      "Langkah Praktis: Mengalihkan bantuan ke fasilitas BPJS Kesehatan aktif, membuat pos belanja kebutuhan pokok langsung (bukan uang tunai lepas), dan menyepakati kontribusi proporsional antar-saudara."
+    ],
+    "povScenario": "",
+    "sourceBasis": "Berangkat dari tingginya atensi isu beban sandwich generation pada video TqTIqYfiOIU dan pola krisis utang konsumsi rumah tangga pada video iJsijih5G6o.",
+    "factCheckNotes": [
+      "Angka persentase pos anggaran (misal 50-30-20 atau alokasi 10-15% subsidi ortu) disajikan sebagai contoh model simulasi fleksibel, bukan rumus baku wajib.",
+      "Informasi prosedur faskes BPJS Kesehatan mengacu pada ketentuan umum rujukan berjenjang BPJS Kesehatan Indonesia tanpa jaminan klaim medis personal."
+    ],
+    "titleOptions": [
+      "Terjepit Sandwich Generation: Cara Bantu Ortu Tanpa Menumbalkan Anak",
+      "Gaji Ludes Demi Dua Generasi: Realitas Pahit Tulang Punggung Keluarga",
+      "Menolong Orang Tua Tanpa Bikin Diri Sendiri Bangkrut: Panduan Realistis",
+      "Bakti yang Menghancurkan? Menata Batasan Uang untuk Orang Tua Lansia",
+      "Dilema Generasi Sandwich: Berbakti ke Ortu vs Menabung Demi Anak"
+    ],
+    "thumbnailConcept": "Split visual realistis: sisi kiri meja kerja penuh struk belanja susu anak & resep dokter orang tua, sisi kanan ekspresi kepala keluarga menatap layar m-banking dengan tatapan lelah namun tegar.",
+    "thumbnailText": "BERBAKTI TAPI BONCOS?",
+    "emotionalTrigger": "Beban rasa bersalah (filial guilt) dan kelelahan mental menjadi penopang tunggal keluarga.",
+    "whyItFits": "Isu paling universal dan mendesak di kalangan pekerja Indonesia usia 25-40 tahun yang belum pernah dibedah secara tuntas sebagai topik analisis mandiri di channel.",
+    "sourceVideoIds": [
+      "TqTIqYfiOIU",
+      "iJsijih5G6o"
+    ]
+  },
+  "outputId": "long-rc-49193428499-1",
+  "topic": "Terjepit Sandwich Generation: Cara Menolong Ortu Tanpa Menumbalkan Masa Depan Anak",
+  "targetChannel": "RC",
+  "targetHandle": "@ruangcerita3n",
+  "durationMinutes": 10,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "life",
+  "status": "production_failed",
+  "error": "Generate narasi dan subtitle gagal dengan exit code 1"
+}
