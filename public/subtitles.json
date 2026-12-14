@@ -1,90 +1,82 @@
 [
   {
     "start": 0,
-    "end": 3.2,
-    "text": "Hidup mengajarkan kita bahwa tidak semua orang",
-    "keyword": "empty bench autumn",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. A solitary park bench beside a bare tree with scattered dry leaves, soft overcast lighting, shallow depth of field.",
-    "image": "images/video-2026-12-09_02-50-51-045Z/scene-001-1796784651061-2942.png"
+    "end": 5.4,
+    "text": "Hei, masa engkau merasa cemas, gelisah, dan berlebihan hanya karena masalah yang sekarang kau hadapi?",
+    "keyword": "stormy turbulent ocean",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 framing. Dark moody ocean waves churning violently under a heavy overcast sky, dramatic mist spraying from breaking swells, cinematic low-key atmospheric lighting, deep blue and gray tones, shallow depth of field, photorealistic texture of dark turbulent water, no humans.",
+    "image": "images/video-2026-12-14_06-03-53-574Z/scene-001-1797228233585-8025.jpg"
   },
   {
-    "start": 3.4,
-    "end": 5.5,
-    "text": "akan tetap bersama kita dalam setiap keadaan.",
-    "keyword": "forked misty path",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. A damp cobblestone trail splitting into two diverging paths in a quiet misty forest, subtle cinematic lighting.",
-    "image": "images/video-2026-12-09_02-50-51-045Z/scene-002-1796784653807-6936.png"
+    "start": 5.4,
+    "end": 8.6,
+    "text": "Bukankah dulu banyak ribuan masalah yang telah Kuselesaikan?",
+    "keyword": "sunbeam through storm clouds",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 framing. The aftermath of a heavy rainfall on a calm rugged landscape, puddles on wet stone reflecting a soft golden beam of sunlight piercing through departing storm clouds, tranquil atmosphere, cinematic lens, realistic water droplets and damp rock textures, no humans.",
+    "image": "images/video-2026-12-14_06-03-53-574Z/scene-002-1797228256709-8302.jpg"
   },
   {
-    "start": 6.1,
-    "end": 9,
-    "text": "Ada yang hadir saat kita punya sesuatu untuk dibagikan,",
-    "keyword": "warm shared table",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. A rustic wooden table filled with warm bread and teacups under soft indoor lamplight, inviting atmosphere.",
-    "image": "images/video-2026-12-09_02-50-51-045Z/scene-003-1796784659364-2973.png"
+    "start": 8.8,
+    "end": 11.7,
+    "text": "Jangan sampai larut sedih dengan masalah yang sekarang,",
+    "keyword": "rain falling on window",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 framing. Close-up of heavy rain droplets running down an antique window pane, a blurred soft moody interior in the background with warm dim lamplight, melancholy yet peaceful mood, cinematic macro lens, shallow depth of field, natural lighting, no humans.",
+    "image": "images/video-2026-12-14_06-03-53-574Z/scene-003-1797228286608-1872.jpg"
   },
   {
-    "start": 9.4,
-    "end": 13.5,
-    "text": "tetapi perlahan menjauh ketika kita sedang tidak punya apa-apa.",
-    "keyword": "bare wooden table",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. An empty wooden tabletop with cold blue window light casting long shadows across bare dust, quiet mood.",
-    "image": "images/video-2026-12-09_02-50-51-045Z/scene-004-1796784661614-6826.png"
+    "start": 11.7,
+    "end": 14.7,
+    "text": "yakin dulu pun banyak masalah selesai juga.",
+    "keyword": "dawn light on mountains",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 framing. Majestic mountain ridges slowly illuminated by early morning dawn light, mist gently settling in the valleys below, quiet serene atmosphere, soft golden hour glow on rocky peaks, cinematic wide angle, deep focus, photorealistic natural scenery, no humans.",
+    "image": "images/video-2026-12-14_06-03-53-574Z/scene-004-1797228308277-1942.jpg"
   },
   {
-    "start": 14.1,
-    "end": 17,
-    "text": "Ada yang mudah memberi dukungan saat kita berhasil,",
-    "keyword": "spotlight stage microphone",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. A vintage standing microphone bathed in a warm spotlight, blurred shadows of distant figures in the dark background.",
-    "image": "images/video-2026-12-09_02-50-51-045Z/scene-005-1796784664234-9123.png"
+    "start": 14.7,
+    "end": 16.5,
+    "text": "Lalu apa yang harus dilakukan?",
+    "keyword": "crossroad stone pathway",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 framing. An ancient cobblestone pathway parting in two directions amidst an old tranquil forest, morning fog filtering through tall trees, cinematic moody lighting, detailed mossy stones and fallen leaves, contemplation atmosphere, no humans.",
+    "image": "images/video-2026-12-14_06-03-53-574Z/scene-005-1797228329051-4360.jpg"
   },
   {
-    "start": 17.3,
-    "end": 21,
-    "text": "tetapi sulit ikut senang ketika kita mulai melangkah jauh.",
-    "keyword": "lone traveler road",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. Distant silhouette of a lone person walking away along an empty straight highway vanishing into fog, moody twilight.",
-    "image": "images/video-2026-12-09_02-50-51-045Z/scene-006-1796784667025-6262.png"
+    "start": 16.5,
+    "end": 19.2,
+    "text": "Kata Allah seberat-beratnya beban,",
+    "keyword": "heavy stone on shore",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 framing. A massive weathered boulder resting firmly on a solitary rocky shore as gentle tide washes over its base, symbolizing enduring weight and strength, cinematic dramatic lighting, textured gray stone and frothy water, shallow depth of field, no humans.",
+    "image": "images/video-2026-12-14_06-03-53-574Z/scene-006-1797228350606-8245.jpg"
   },
   {
-    "start": 22.3,
-    "end": 23.9,
-    "text": "Tidak perlu membenci mereka,",
-    "keyword": "calm water ripples",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. Gentle concentric water ripples settling smoothly on a dark, reflective mountain lake at dusk.",
-    "image": "images/video-2026-12-09_02-50-51-045Z/scene-007-1796784669877-7196.png"
+    "start": 19.2,
+    "end": 23.8,
+    "text": "tanamkan keyakinan pada jiwamu, inna ma'al-'usri...",
+    "keyword": "open holy book on wooden stand",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 framing. An open sacred leather-bound book resting on a carved wooden rehal stand inside a serene sunlit mosque room, soft rays of warm morning light illuminating the pages, particles of dust floating peacefully in the light beam, cinematic depth of field, no humans.",
+    "image": "images/video-2026-12-14_06-03-53-574Z/scene-007-1797228371529-6493.jpg"
   },
   {
-    "start": 24.3,
-    "end": 27.6,
-    "text": "cukup jadikan pengalaman sebagai pelajaran buat kita.",
-    "keyword": "open vintage notebook",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. An open leather-bound journal and a brass fountain pen on a wooden desk illuminated by soft window light.",
-    "image": "images/video-2026-12-09_02-50-51-045Z/scene-008-1796784671970-1516.png"
+    "start": 23.8,
+    "end": 26,
+    "text": "semua ini pasti selesai.",
+    "keyword": "sprout blooming through stone",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 framing. A tender green sprout emerging from a crack in a solid weathered rock, bathed in bright warm sunlight, symbolizing resilience and hope, detailed micro texture of soil and stone, cinematic macro lens, shallow depth of field, no humans.",
+    "image": "images/video-2026-12-14_06-03-53-574Z/scene-008-1797228392183-5588.jpg"
   },
   {
-    "start": 28.1,
-    "end": 30.6,
-    "text": "Sebab semakin dewasa kita akan memahami,",
-    "keyword": "hourglass sand trickle",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. Macro shot of a classic glass hourglass with sand pouring through the neck, lit by warm directional sunlight.",
-    "image": "images/video-2026-12-09_02-50-51-045Z/scene-009-1796784674116-1184.png"
+    "start": 26,
+    "end": 27.5,
+    "text": "Pasti ada solusinya.",
+    "keyword": "lantern glowing in darkness",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 framing. An ornate brass lantern glowing with warm golden candlelight placed on a rustic wooden table, dark surrounding shadows illuminated by gentle radiating light, cinematic atmosphere, sharp focus on lantern glass, no humans.",
+    "image": "images/video-2026-12-14_06-03-53-574Z/scene-009-1797228412691-7144.jpg"
   },
   {
-    "start": 31,
-    "end": 33.7,
-    "text": "bahwa tidak semua yang datang harus menetap,",
-    "keyword": "departing train station",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. An empty train station platform with the red tail lights of a departing train blurring into the evening mist.",
-    "image": "images/video-2026-12-09_02-50-51-045Z/scene-010-1796784676249-7228.png"
-  },
-  {
-    "start": 34,
-    "end": 41.330068,
-    "text": "dan tidak semua yang pergi harus disesali.",
-    "keyword": "sunset ocean horizon",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16. Serene ocean horizon under a warm amber and violet sunset, gentle waves receding on wet dark sand.",
-    "image": "images/video-2026-12-09_02-50-51-045Z/scene-011-1796784678305-8671.png"
+    "start": 27.5,
+    "end": 29.000272,
+    "text": "Pasti selesai.",
+    "keyword": "clear sunrise over calm sea",
+    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 framing. A perfectly calm mirror-like sea at sunrise, brilliant warm golden light spreading across the peaceful water surface, clear horizon symbolizing ultimate relief and peace, cinematic wide shot, beautiful natural exposure, no humans.",
+    "image": "images/video-2026-12-14_06-03-53-574Z/scene-010-1797228433477-3366.jpg"
   }
 ]
