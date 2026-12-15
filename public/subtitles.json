@@ -1,90 +1,90 @@
 [
   {
-    "start": 0.9,
-    "end": 3.8,
-    "text": "Jangan tinggalkan laki-laki yang sudah tahu seluruh tentang dirimu.",
-    "keyword": "man standing alone silhouette",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. A cinematic shot from behind of an Indonesian man in his late 20s wearing a dark navy casual shirt, standing thoughtfully by a large window looking out at a gentle morning rain. Soft natural rim lighting, moody atmosphere, authentic room interior, shallow depth of field, no visible faces, no text.",
-    "image": "images/video-2026-12-15_01-49-43-641Z/scene-001-1797299383666-3850.png"
+    "start": 0,
+    "end": 1.8,
+    "text": "Laki-laki juga bisa lelah,",
+    "keyword": "exhausted man back view",
+    "imagePrompt": "Vertical 9:16 cinema still. Back view of an Indonesian man in his late 20s wearing a navy work shirt, sitting on a concrete ledge with shoulders slouched under dim city streetlights.",
+    "image": "images/video-2026-12-15_02-08-18-376Z/scene-001-1797300498387-3024.png"
   },
   {
-    "start": 4.1,
+    "start": 1.9,
+    "end": 4.5,
+    "text": "juga bisa merasa hancur dan terkadang ingin menyerah.",
+    "keyword": "man holding head hands",
+    "imagePrompt": "Vertical 9:16 cinema still. Close-up of rough masculine hands gripping the forehead in quiet distress, moody low-key cinematic lighting, shallow depth of field.",
+    "image": "images/video-2026-12-15_02-08-18-376Z/scene-002-1797300502861-5279.png"
+  },
+  {
+    "start": 4.7,
     "end": 7.3,
-    "text": "Dia tahu baik burukmu, kekurangan dirimu,",
-    "keyword": "vintage diary and personal notes",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. An open personal journal resting on a wooden coffee table beside an old ceramic mug, soft amber afternoon sunlight cutting across the desk with dust motes floating in the air. Intimate, nostalgic mood, authentic wood texture, cinematic lens, no text.",
-    "image": "images/video-2026-12-15_01-49-43-641Z/scene-002-1797299387558-4970.png"
+    "text": "Namun, ada banyak hal yang membuatnya tetap harus berdiri,",
+    "keyword": "man standing up silhouette",
+    "imagePrompt": "Vertical 9:16 cinema still. Medium wide silhouette of the same man in navy shirt standing up firmly against an overcast twilight urban backdrop.",
+    "image": "images/video-2026-12-15_02-08-18-376Z/scene-003-1797300506196-2405.png"
   },
   {
-    "start": 7.7,
-    "end": 10.4,
-    "text": "tahu aibmu, keras kepala dirimu,",
-    "keyword": "broken ceramic piece repaired",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. Close-up of a weathered stone or ceramic bowl displaying subtle cracks, illuminated by soft dramatic side lighting against a dark textured background. Symbolic of human flaws and enduring resilience, cinematic lighting, photorealistic textures, no text.",
-    "image": "images/video-2026-12-15_01-49-43-641Z/scene-003-1797299389944-8365.png"
+    "start": 7.4,
+    "end": 10,
+    "text": "meskipun dirinya sendiri sedang tidak baik-baik saja.",
+    "keyword": "solitary walking rain",
+    "imagePrompt": "Vertical 9:16 cinema still. Rear wide shot of the man walking alone along a wet city pavement reflecting streetlights in light drizzle.",
+    "image": "images/video-2026-12-15_02-08-18-376Z/scene-004-1797300508096-8274.png"
   },
   {
-    "start": 11.1,
-    "end": 13.8,
-    "text": "tapi di tengah semua itu, dia tetap memilihmu.",
-    "keyword": "two hands holding gently",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. Close-up of two adult hands resting on a rustic wooden table, one hand gently and reassuringly placed over the other in a gesture of steadfast loyalty. Warm evening lamplight, soft background bokeh, natural skin tones, no faces shown, no text.",
-    "image": "images/video-2026-12-15_01-49-43-641Z/scene-004-1797299392341-1644.png"
+    "start": 10,
+    "end": 11.9,
+    "text": "Ada tanggung jawab yang harus diselesaikan,",
+    "keyword": "work desk night documents",
+    "imagePrompt": "Vertical 9:16 cinema still. A cluttered desk lit by a single desk lamp, showing worn work tools, blueprints, and bills, no face visible.",
+    "image": "images/video-2026-12-15_02-08-18-376Z/scene-005-1797300510744-433.png"
   },
   {
-    "start": 14.3,
-    "end": 16.8,
-    "text": "Dia nggak minta banyak, cuman sedikit waktumu,",
-    "keyword": "vintage pocket watch on table",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. A vintage brass pocket watch lying open beside a steaming cup of black coffee on a dark mahogany table next to a rainy window. Melancholic atmosphere, soft reflective highlights, shallow depth of field, no text.",
-    "image": "images/video-2026-12-15_01-49-43-641Z/scene-005-1797299394398-7466.png"
+    "start": 12,
+    "end": 13.5,
+    "text": "keluarga yang ingin dibahagiakan,",
+    "keyword": "family photo desk",
+    "imagePrompt": "Vertical 9:16 cinema still. A framed warm photograph of a smiling family resting on a worn wooden table next to a set of keys, soft golden bokeh.",
+    "image": "images/video-2026-12-15_02-08-18-376Z/scene-006-1797300512991-6116.png"
   },
   {
-    "start": 17.2,
-    "end": 20.9,
-    "text": "perhatianmu, dan kepastian bahwa dia masih berarti untukmu.",
-    "keyword": "man sitting quietly cafe",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. Over-the-shoulder medium shot of the same Indonesian man in his late 20s wearing a dark navy shirt, sitting quietly at a quiet cafe table looking down at a blank phone screen on the table. Melancholic warm indoor lighting, cinematic framing, out-of-focus background, no text.",
-    "image": "images/video-2026-12-15_01-49-43-641Z/scene-006-1797299396582-869.png"
+    "start": 13.6,
+    "end": 15.6,
+    "text": "dan masa depan yang harus diperjuangkan.",
+    "keyword": "sunrise city horizon",
+    "imagePrompt": "Vertical 9:16 cinema still. Wide landscape of dawn sun rising over a dense cityscape, golden rim lighting illuminating tall construction cranes.",
+    "image": "images/video-2026-12-15_02-08-18-376Z/scene-007-1797300514886-3221.png"
   },
   {
-    "start": 21.8,
-    "end": 24.8,
-    "text": "Tapi terkadang karena terlalu sibuk mencari yang lebih baik,",
-    "keyword": "bustling blurry city street",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. A wide cinematic view of a bustling city crosswalk at dusk with long exposure light trails and blurred anonymous commuters passing by. Moody blue and amber city lights, sense of endless pursuit and modern rush, cinematic depth, no legible text.",
-    "image": "images/video-2026-12-15_01-49-43-641Z/scene-007-1797299398313-9236.png"
+    "start": 16.1,
+    "end": 19.8,
+    "text": "Bahkan ketika pikirannya penuh, dia sering memilih diam dan tetap bekerja.",
+    "keyword": "working hands overtime night",
+    "imagePrompt": "Vertical 9:16 cinema still. Detail shot of the man's hands typing on a laptop in a quiet dimly lit office late at night, empty coffee cup beside.",
+    "image": "images/video-2026-12-15_02-08-18-376Z/scene-008-1797300517069-5152.png"
   },
   {
-    "start": 25.1,
-    "end": 28.8,
-    "text": "kamu justru lupa menghargai seseorang yang sudah menerima kamu apa adanya.",
-    "keyword": "empty chair beside window",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. An empty wooden chair beside a rain-streaked window pane inside a quiet room, with soft grey ambient daylight casting gentle shadows across the floorboards. Poignant feeling of neglect and solitude, photorealistic interior, no text.",
-    "image": "images/video-2026-12-15_01-49-43-641Z/scene-008-1797299400285-2522.png"
+    "start": 20,
+    "end": 23.5,
+    "text": "Jadi, jangan selalu menganggap laki-laki yang diam itu tidak punya masalah.",
+    "keyword": "pensive man window silhouette",
+    "imagePrompt": "Vertical 9:16 cinema still. Side profile silhouette of the man in navy shirt staring silently through a rain-streaked window overlooking night traffic.",
+    "image": "images/video-2026-12-15_02-08-18-376Z/scene-009-1797300518527-4071.png"
   },
   {
-    "start": 29.4,
-    "end": 34.3,
-    "text": "Ingat, jangan sampai rasa nggak pernah puas membuatmu terus melihat ke luar.",
-    "keyword": "looking through wet glass window",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. Cinematic macro shot of heavy raindrops sliding down a glass window pane looking out toward distant, out-of-focus city lights glowing softly in the dark. Symbolic of longing for the outside world, deep moody blue and golden tones, authentic glass reflections, no text.",
-    "image": "images/video-2026-12-15_01-49-43-641Z/scene-009-1797299402774-9617.png"
+    "start": 23.8,
+    "end": 26.8,
+    "text": "Bisa jadi, dia sedang berjuang menghadapi banyak hal sendirian.",
+    "keyword": "lone man empty street",
+    "imagePrompt": "Vertical 9:16 cinema still. Distant wide shot of the lone man walking down a quiet, misty urban alleyway flanked by old brick walls.",
+    "image": "images/video-2026-12-15_02-08-18-376Z/scene-010-1797300520683-9899.png"
   },
   {
-    "start": 34.8,
-    "end": 37.3,
-    "text": "Sampai akhirnya kamu kehilangan seseorang,",
-    "keyword": "man walking away in mist",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. Full shot of the same Indonesian man wearing a dark jacket walking away down a solitary misty paved path lined with autumn trees into soft fog. Distant back view, melancholic atmospheric haze, cinematic composition, sense of permanent departure, no text.",
-    "image": "images/video-2026-12-15_01-49-43-641Z/scene-010-1797299404296-8460.png"
-  },
-  {
-    "start": 37.8,
-    "end": 41.772698,
-    "text": "yang tulus menerima semua tentang dirimu dan menerima ketidaksempurnaan dirimu.",
-    "keyword": "single withered leaf resting in sunlight",
-    "imagePrompt": "Photorealistic live-action cinema still, vertical 9:16 composition. Close-up of a single textured autumn leaf resting quietly on a clean stone step, caught in a single beam of warm afternoon sunlight. Symbolic of embracing imperfection and quiet sincerity, rich organic textures, gentle bokeh, cinematic lens, no text.",
-    "image": "images/video-2026-12-15_01-49-43-641Z/scene-011-1797299406748-4029.png"
+    "start": 27.1,
+    "end": 32.043537,
+    "text": "Sebab laki-laki juga butuh untuk dimengerti, bukan hanya dituntut untuk kuat.",
+    "keyword": "resting jacket morning light",
+    "imagePrompt": "Vertical 9:16 cinema still. A folded navy work shirt resting over the back of a wooden chair in soft morning sunlight, calm and peaceful atmosphere.",
+    "image": "images/video-2026-12-15_02-08-18-376Z/scene-011-1797300538522-7392.png"
   }
 ]
