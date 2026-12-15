@@ -1,0 +1,71 @@
+{
+  "videoFolder": "video-2026-12-15_00-41-50-751Z",
+  "generatedAt": "2026-12-15T00:42:05.431Z",
+  "audioFile": "audio.mp3",
+  "sceneCount": 9,
+  "scenes": [
+    {
+      "start": 1.2,
+      "end": 2.6,
+      "text": "Kata-kata hari ini,",
+      "keyword": "calendar journal morning light",
+      "image": "images/video-2026-12-15_00-41-50-751Z/scene-001-1797295310757-4329.png"
+    },
+    {
+      "start": 2.7,
+      "end": 5.9,
+      "text": "hidup punya banyak episode, hidup punya banyak cerita,",
+      "keyword": "winding mountain road landscape",
+      "image": "images/video-2026-12-15_00-41-50-751Z/scene-002-1797295312931-7052.png"
+    },
+    {
+      "start": 6.2,
+      "end": 8.1,
+      "text": "tapi kalau kita selalu berbaik sangka,",
+      "keyword": "sunbeams breaking through rain clouds",
+      "image": "images/video-2026-12-15_00-41-50-751Z/scene-003-1797295314452-9663.png"
+    },
+    {
+      "start": 8.3,
+      "end": 10.9,
+      "text": "Allah pasti akan beri yang terbaik untuk kita.",
+      "keyword": "sprouting plant fertile earth",
+      "image": "images/video-2026-12-15_00-41-50-751Z/scene-004-1797295316372-5219.png"
+    },
+    {
+      "start": 11.2,
+      "end": 13,
+      "text": "Karena Nabi pernah bilang,",
+      "keyword": "ancient desert archway dawn",
+      "image": "images/video-2026-12-15_00-41-50-751Z/scene-005-1797295317902-8774.png"
+    },
+    {
+      "start": 13.3,
+      "end": 16.5,
+      "text": "Allah selalu sesuai prasangka hamba-hamba-Nya.",
+      "keyword": "open hands in prayer silhouette",
+      "image": "images/video-2026-12-15_00-41-50-751Z/scene-006-1797295319427-1739.png"
+    },
+    {
+      "start": 16.8,
+      "end": 19.3,
+      "text": "Sangka baik, teruslah berbuat baik,",
+      "keyword": "water pouring into cup gesture",
+      "image": "images/video-2026-12-15_00-41-50-751Z/scene-007-1797295320802-6412.png"
+    },
+    {
+      "start": 19.7,
+      "end": 22,
+      "text": "Allah pasti datangkan yang baik-baik di hidup kita.",
+      "keyword": "blooming meadow dawn sunlight",
+      "image": "images/video-2026-12-15_00-41-50-751Z/scene-008-1797295322429-6897.png"
+    },
+    {
+      "start": 22.1,
+      "end": 25.58839,
+      "text": "Barakallahu fiik.",
+      "keyword": "peaceful mosque courtyard sunrise",
+      "image": "images/video-2026-12-15_00-41-50-751Z/scene-009-1797295323931-8653.png"
+    }
+  ]
+}
