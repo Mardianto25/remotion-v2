@@ -1,0 +1,56 @@
+{
+  "selectedAt": "2026-12-15T07:34:47.938Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 14,
+  "selectionRule": "Gemini mengurutkan lima ide kehidupan dari prioritas tertinggi sesuai editorial; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "editorialType": "life_analysis",
+    "workingTitle": "Dana Pensiun Ortu vs Tabungan Pendidikan Anak: Dilema Orang Tua Kelas Menengah",
+    "premise": "Banyak kepala keluarga muda terjebak dilema etis dan finansial: mengalokasikan sisa pendapatan bulanan untuk membangun dana pensiun sendiri agar tidak membebani anak kelak, atau memprioritaskan tabungan pendidikan tinggi anak agar mereka punya pijakan karier lebih baik.",
+    "uniqueAngle": "Menolak anggapan bahwa salah satu pilihan adalah bentuk kelalaian; membedah strategi titik tengah berbasis skala prioritas dan proteksi risiko tanpa rasa bersalah.",
+    "openingHook": "Setiap bulan ada sisa uang 1,5 juta Rupiah. Apakah kamu masukkan ke Asuransi Pendidikan Anak, atau simpan untuk Dana Pensiunmu sendiri agar anakmu kelak tak jadi Sandwich Generation berikutnya?",
+    "storyBeats": [
+      "Membedah realitas inflasi pendidikan tinggi (8-10% per tahun) vs ketergantungan finansial orang tua saat pensiun.",
+      "Analisis risiko jangka panjang jika dana pensiun diabaikan demi pendidikan anak (lingkaran setan sandwich generation).",
+      "Skenario kompromi: Mengamankan proteksi dasar dan dana darurat keluarga terlebih dahulu sebelum membagi alokasi.",
+      "Langkah praktis mengomunikasikan ekspektasi finansial keluarga secara sehat tanpa merusak hubungan asuh."
+    ],
+    "comparisonCriteria": [],
+    "analysisFramework": [
+      "Identifikasi akar masalah: Kenaikan biaya hidup vs keterbatasan cashflow bulanan keluarga muda.",
+      "Sebab-Akibat: Dampak psikologis anak yang terbebani di masa depan vs anak yang tertinggal kualitas pendidikannya.",
+      "Kerangka Kerja Praktis: Piramida prioritas keuangan keluarga (Dana Darurat & Proteksi -> Dana Pensiun Dasar -> Tabungan Pendidikan)."
+    ],
+    "povScenario": "",
+    "sourceBasis": "Terinspirasi dari pembahasan tekanan Sandwich Generation dan alokasi utang/tabungan dalam video TqTIqYfiOIU dan iJsijih5G6o.",
+    "factCheckNotes": [
+      "Angka asumsi inflasi pendidikan 8-10% dan simulasi alokasi bulanan harus dinyatakan sebagai ilustrasi edukatif, bukan nasihat perencana keuangan berlisensi."
+    ],
+    "titleOptions": [
+      "Dana Pensiun Sendiri vs Tabungan Pendidikan Anak: Mana yang Harus Didahulukan?",
+      "Dilema Orang Tua Muda: Amankan Masa Tua atau Biayai Sekolah Anak?",
+      "Sandwich Generation: Cara Putus Rantai Utang Keluarga Tanpa Sacrificing Anak",
+      "Pendidikan Anak vs Dana Pensiun: Pilihan Sulit Kelas Menengah Indonesia",
+      "Jangan Sampai Anakmu Terbeban: Mana Prioritas Utama Tabungan Keluarga?"
+    ],
+    "thumbnailConcept": "Visual dua tabungan bening berlabel 'Dana Pensiun' dan 'Sekolah Anak' dengan perbandingan koin di dalamnya, latar belakang pasangan muda tampak berpikir keras.",
+    "thumbnailText": "MANA HARUS DIDAHULUKAN?",
+    "emotionalTrigger": "Kecemasan masa depan anak dan ketakutan menjadi beban keluarga di usia tua.",
+    "whyItFits": "Sangat relevan dengan basis audiens Ruang Cerita Indonesia yang berada di usia produktif (25-40 tahun) dan menghadapi realitas finansial keluarga.",
+    "sourceVideoIds": [
+      "TqTIqYfiOIU",
+      "iJsijih5G6o"
+    ]
+  },
+  "outputId": "long-rc-49488547427-1",
+  "topic": "Dana Pensiun Ortu vs Tabungan Pendidikan Anak: Dilema Orang Tua Kelas Menengah",
+  "targetChannel": "RC",
+  "targetHandle": "@ruangcerita3n",
+  "durationMinutes": 10,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "life",
+  "status": "production_failed",
+  "error": "Generate narasi dan subtitle gagal dengan exit code 1"
+}
