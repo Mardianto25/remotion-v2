@@ -1,90 +1,82 @@
 [
   {
     "start": 0,
-    "end": 1.8,
-    "text": "Laki-laki juga bisa lelah,",
-    "keyword": "exhausted man back view",
-    "imagePrompt": "Vertical 9:16 cinema still. Back view of an Indonesian man in his late 20s wearing a navy work shirt, sitting on a concrete ledge with shoulders slouched under dim city streetlights.",
-    "image": "images/video-2026-12-15_02-08-18-376Z/scene-001-1797300498387-3024.png"
+    "end": 4.2,
+    "text": "Aku minta maaf jika tanpa sadar sikapku sering membuatmu lelah.",
+    "keyword": "rainy window evening",
+    "imagePrompt": "Photorealistic live-action cinema still, 9:16 vertical composition. A quiet dimly lit room at dusk, raindrops trickling down a large window pane overlooking blurred city lights. A solitary ceramic cup sitting on a dark wooden windowsill, soft moody reflections, cinematic lighting, shallow depth of field, somber atmospheric texture.",
+    "image": "images/video-2026-12-15_02-14-48-213Z/scene-001-1797300888214-8401.png"
   },
   {
-    "start": 1.9,
-    "end": 4.5,
-    "text": "juga bisa merasa hancur dan terkadang ingin menyerah.",
-    "keyword": "man holding head hands",
-    "imagePrompt": "Vertical 9:16 cinema still. Close-up of rough masculine hands gripping the forehead in quiet distress, moody low-key cinematic lighting, shallow depth of field.",
-    "image": "images/video-2026-12-15_02-08-18-376Z/scene-002-1797300502861-5279.png"
+    "start": 4.6,
+    "end": 6.5,
+    "text": "Aku tidak bermaksud melukai,",
+    "keyword": "cracked porcelain teacup",
+    "imagePrompt": "Photorealistic live-action cinema still, 9:16 vertical composition. Close-up of a delicate vintage ceramic teacup with a fine hairline crack across its glaze, resting on a rustic dark wooden table. Soft warm sidelight cutting through dust motes, highlighting the subtle fracture, cinematic macro shot, deep shadows, melancholic atmosphere.",
+    "image": "images/video-2026-12-15_02-14-48-213Z/scene-002-1797300890440-9227.png"
   },
   {
-    "start": 4.7,
-    "end": 7.3,
-    "text": "Namun, ada banyak hal yang membuatnya tetap harus berdiri,",
-    "keyword": "man standing up silhouette",
-    "imagePrompt": "Vertical 9:16 cinema still. Medium wide silhouette of the same man in navy shirt standing up firmly against an overcast twilight urban backdrop.",
-    "image": "images/video-2026-12-15_02-08-18-376Z/scene-003-1797300506196-2405.png"
+    "start": 6.9,
+    "end": 11.1,
+    "text": "hanya saja aku masih sering kalah mengatur badai di dalam kepalaku sendiri",
+    "keyword": "stormy tempest clouds",
+    "imagePrompt": "Photorealistic live-action cinema still, 9:16 vertical composition. Dramatic storm clouds swirling violently across a dark turbulent sky over a desolate landscape. Distant lightning illuminating dense rain curtains, powerful atmospheric turmoil, cinematic wide angle, deep moody blues and charcoals, realistic storm physics.",
+    "image": "images/video-2026-12-15_02-14-48-213Z/scene-003-1797300902814-6507.png"
   },
   {
-    "start": 7.4,
-    "end": 10,
-    "text": "meskipun dirinya sendiri sedang tidak baik-baik saja.",
-    "keyword": "solitary walking rain",
-    "imagePrompt": "Vertical 9:16 cinema still. Rear wide shot of the man walking alone along a wet city pavement reflecting streetlights in light drizzle.",
-    "image": "images/video-2026-12-15_02-08-18-376Z/scene-004-1797300508096-8274.png"
+    "start": 11.4,
+    "end": 13.8,
+    "text": "hingga hancurnya mengenai kamu juga.",
+    "keyword": "shattered glass reflections",
+    "imagePrompt": "Photorealistic live-action cinema still, 9:16 vertical composition. Scattered fine shards of clear glass resting on dark wet asphalt reflecting cold ambient streetlights. Detailed texture of water droplets and sharp reflections, cinematic low-angle macro shot, dramatic contrast, quiet aftermath mood.",
+    "image": "images/video-2026-12-15_02-14-48-213Z/scene-004-1797300905408-2528.png"
   },
   {
-    "start": 10,
-    "end": 11.9,
-    "text": "Ada tanggung jawab yang harus diselesaikan,",
-    "keyword": "work desk night documents",
-    "imagePrompt": "Vertical 9:16 cinema still. A cluttered desk lit by a single desk lamp, showing worn work tools, blueprints, and bills, no face visible.",
-    "image": "images/video-2026-12-15_02-08-18-376Z/scene-005-1797300510744-433.png"
+    "start": 14.4,
+    "end": 17,
+    "text": "Terlalu sering aku menuntut untuk dimengerti,",
+    "keyword": "open journal desk",
+    "imagePrompt": "Photorealistic live-action cinema still, 9:16 vertical composition. An open blank journal on a dark mahogany desk under the focused beam of a vintage desk lamp. A fountain pen lying beside it, soft vignette, dust particles floating in the light cone, intimate and contemplative cinematic still.",
+    "image": "images/video-2026-12-15_02-14-48-213Z/scene-005-1797300907750-5634.png"
   },
   {
-    "start": 12,
-    "end": 13.5,
-    "text": "keluarga yang ingin dibahagiakan,",
-    "keyword": "family photo desk",
-    "imagePrompt": "Vertical 9:16 cinema still. A framed warm photograph of a smiling family resting on a worn wooden table next to a set of keys, soft golden bokeh.",
-    "image": "images/video-2026-12-15_02-08-18-376Z/scene-006-1797300512991-6116.png"
+    "start": 17.4,
+    "end": 20.5,
+    "text": "hingga lupa bahwa ada lelahmu yang ingin dipahami juga.",
+    "keyword": "coat draped chair",
+    "imagePrompt": "Photorealistic live-action cinema still, 9:16 vertical composition. A worn wool coat loosely draped over the back of a vintage wooden chair near an open hallway. Low golden hour light fading into soft evening dusk, casting long melancholic shadows across floorboards, cinematic depth of field.",
+    "image": "images/video-2026-12-15_02-14-48-213Z/scene-006-1797300909879-6305.png"
   },
   {
-    "start": 13.6,
-    "end": 15.6,
-    "text": "dan masa depan yang harus diperjuangkan.",
-    "keyword": "sunrise city horizon",
-    "imagePrompt": "Vertical 9:16 cinema still. Wide landscape of dawn sun rising over a dense cityscape, golden rim lighting illuminating tall construction cranes.",
-    "image": "images/video-2026-12-15_02-08-18-376Z/scene-007-1797300514886-3221.png"
+    "start": 20.9,
+    "end": 23.1,
+    "text": "Aku sibuk mencari tenang di pelukmu,",
+    "keyword": "intertwined hands warmth",
+    "imagePrompt": "Photorealistic live-action cinema still, 9:16 vertical composition. Close-up of two pairs of hands gently clasping each other over a thick woven wool blanket, no faces visible. Soft warm fireplace glow illuminating skin textures and knit fibers, shallow depth of field, intimate and tender cinematic composition.",
+    "image": "images/video-2026-12-15_02-14-48-213Z/scene-007-1797300911850-8104.png"
   },
   {
-    "start": 16.1,
-    "end": 19.8,
-    "text": "Bahkan ketika pikirannya penuh, dia sering memilih diam dan tetap bekerja.",
-    "keyword": "working hands overtime night",
-    "imagePrompt": "Vertical 9:16 cinema still. Detail shot of the man's hands typing on a laptop in a quiet dimly lit office late at night, empty coffee cup beside.",
-    "image": "images/video-2026-12-15_02-08-18-376Z/scene-008-1797300517069-5152.png"
+    "start": 23.6,
+    "end": 27,
+    "text": "padahal kamu pun sedang menahan runtuh di bahumu sendiri.",
+    "keyword": "solitary figure back view",
+    "imagePrompt": "Photorealistic live-action cinema still, 9:16 vertical composition. Wide shot of a solitary figure seen completely from behind, shoulders slightly hunched, sitting on a weathered park bench under heavy mist and autumn trees. Diffused cold morning light, subdued muted tones, contemplative cinematic still.",
+    "image": "images/video-2026-12-15_02-14-48-213Z/scene-008-1797300913811-5558.png"
   },
   {
-    "start": 20,
-    "end": 23.5,
-    "text": "Jadi, jangan selalu menganggap laki-laki yang diam itu tidak punya masalah.",
-    "keyword": "pensive man window silhouette",
-    "imagePrompt": "Vertical 9:16 cinema still. Side profile silhouette of the man in navy shirt staring silently through a rain-streaked window overlooking night traffic.",
-    "image": "images/video-2026-12-15_02-08-18-376Z/scene-009-1797300518527-4071.png"
+    "start": 27.5,
+    "end": 30.2,
+    "text": "Terima kasih sudah mencintai",
+    "keyword": "blooming flower sunlight",
+    "imagePrompt": "Photorealistic live-action cinema still, 9:16 vertical composition. A single delicate white flower blooming in a clear glass bottle on a sunlit wooden windowsill. Soft morning golden light bathing the petal details and casting gentle lens flares, tender warmth, cinematic depth of field.",
+    "image": "images/video-2026-12-15_02-14-48-213Z/scene-009-1797300916152-2229.png"
   },
   {
-    "start": 23.8,
-    "end": 26.8,
-    "text": "Bisa jadi, dia sedang berjuang menghadapi banyak hal sendirian.",
-    "keyword": "lone man empty street",
-    "imagePrompt": "Vertical 9:16 cinema still. Distant wide shot of the lone man walking down a quiet, misty urban alleyway flanked by old brick walls.",
-    "image": "images/video-2026-12-15_02-08-18-376Z/scene-010-1797300520683-9899.png"
-  },
-  {
-    "start": 27.1,
-    "end": 32.043537,
-    "text": "Sebab laki-laki juga butuh untuk dimengerti, bukan hanya dituntut untuk kuat.",
-    "keyword": "resting jacket morning light",
-    "imagePrompt": "Vertical 9:16 cinema still. A folded navy work shirt resting over the back of a wooden chair in soft morning sunlight, calm and peaceful atmosphere.",
-    "image": "images/video-2026-12-15_02-08-18-376Z/scene-011-1797300538522-7392.png"
+    "start": 30.6,
+    "end": 33.622494,
+    "text": "dan masih mencintai seseorang serumit aku.",
+    "keyword": "twin mugs sunrise",
+    "imagePrompt": "Photorealistic live-action cinema still, 9:16 vertical composition. Two handmade ceramic coffee mugs resting side by side on an outdoor wooden railing overlooking a peaceful, soft-hued sunrise over gentle hills. Warm morning mist, golden soft glow, authentic textures, serene cinematic composition.",
+    "image": "images/video-2026-12-15_02-14-48-213Z/scene-010-1797300918404-8827.png"
   }
 ]

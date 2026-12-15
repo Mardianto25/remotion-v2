@@ -1,0 +1,78 @@
+{
+  "videoFolder": "video-2026-12-15_02-14-48-213Z",
+  "generatedAt": "2026-12-15T02:15:19.879Z",
+  "audioFile": "audio.mp3",
+  "sceneCount": 10,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 4.2,
+      "text": "Aku minta maaf jika tanpa sadar sikapku sering membuatmu lelah.",
+      "keyword": "rainy window evening",
+      "image": "images/video-2026-12-15_02-14-48-213Z/scene-001-1797300888214-8401.png"
+    },
+    {
+      "start": 4.6,
+      "end": 6.5,
+      "text": "Aku tidak bermaksud melukai,",
+      "keyword": "cracked porcelain teacup",
+      "image": "images/video-2026-12-15_02-14-48-213Z/scene-002-1797300890440-9227.png"
+    },
+    {
+      "start": 6.9,
+      "end": 11.1,
+      "text": "hanya saja aku masih sering kalah mengatur badai di dalam kepalaku sendiri",
+      "keyword": "stormy tempest clouds",
+      "image": "images/video-2026-12-15_02-14-48-213Z/scene-003-1797300902814-6507.png"
+    },
+    {
+      "start": 11.4,
+      "end": 13.8,
+      "text": "hingga hancurnya mengenai kamu juga.",
+      "keyword": "shattered glass reflections",
+      "image": "images/video-2026-12-15_02-14-48-213Z/scene-004-1797300905408-2528.png"
+    },
+    {
+      "start": 14.4,
+      "end": 17,
+      "text": "Terlalu sering aku menuntut untuk dimengerti,",
+      "keyword": "open journal desk",
+      "image": "images/video-2026-12-15_02-14-48-213Z/scene-005-1797300907750-5634.png"
+    },
+    {
+      "start": 17.4,
+      "end": 20.5,
+      "text": "hingga lupa bahwa ada lelahmu yang ingin dipahami juga.",
+      "keyword": "coat draped chair",
+      "image": "images/video-2026-12-15_02-14-48-213Z/scene-006-1797300909879-6305.png"
+    },
+    {
+      "start": 20.9,
+      "end": 23.1,
+      "text": "Aku sibuk mencari tenang di pelukmu,",
+      "keyword": "intertwined hands warmth",
+      "image": "images/video-2026-12-15_02-14-48-213Z/scene-007-1797300911850-8104.png"
+    },
+    {
+      "start": 23.6,
+      "end": 27,
+      "text": "padahal kamu pun sedang menahan runtuh di bahumu sendiri.",
+      "keyword": "solitary figure back view",
+      "image": "images/video-2026-12-15_02-14-48-213Z/scene-008-1797300913811-5558.png"
+    },
+    {
+      "start": 27.5,
+      "end": 30.2,
+      "text": "Terima kasih sudah mencintai",
+      "keyword": "blooming flower sunlight",
+      "image": "images/video-2026-12-15_02-14-48-213Z/scene-009-1797300916152-2229.png"
+    },
+    {
+      "start": 30.6,
+      "end": 33.622494,
+      "text": "dan masih mencintai seseorang serumit aku.",
+      "keyword": "twin mugs sunrise",
+      "image": "images/video-2026-12-15_02-14-48-213Z/scene-010-1797300918404-8827.png"
+    }
+  ]
+}
