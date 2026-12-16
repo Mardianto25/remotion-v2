@@ -1,0 +1,59 @@
+{
+  "selectedAt": "2026-12-16T04:45:31.754Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 16,
+  "selectionRule": "Gemini mengurutkan lima ide kehidupan dari prioritas tertinggi sesuai editorial; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "editorialType": "comparison",
+    "workingTitle": "KPR Cluster DP 0% Tenor 30 Tahun vs Beli Tanah Kavling & Bangun Bertahap: Mana Lebih Aman?",
+    "premise": "Menganalisis dua strategi memiliki rumah bagi pasangan muda: mengambil promo KPR rumah jadi dengan tenor sangat panjang (30 tahun) vs membeli tanah legal bertahap lalu membangun rumah secara mandiri sesuai kemampuan dana.",
+    "uniqueAngle": "Membongkar ilusi 'bayar cicilan serasa sewa' pada KPR 30 tahun (akumulasi bunga vs risiko developer) dibandingkan dengan kelonggaran cashflow serta kebebasan desain pada bangun mandiri.",
+    "openingHook": "Di brosur terlihat manis: cicilan hanya 2 juta per bulan. Namun saat dihitung total tenor 30 tahun, kamu sebenarnya membayar harga 3 rumah untuk 1 unit yang kamu tempati. Apakah membangun mandiri bertahap lebih masuk akal?",
+    "storyBeats": [
+      "Ilusi DP 0% dan jebakan bunga floating di tahun ke-4 KPR tenor panjang.",
+      "Simulasi biaya total KPR 30 tahun vs skema beli tanah kavling tunai bertahap.",
+      "Analisis risiko: Developer mangkrak & kualitas bangunan vs kendala perizinan dan tukang pada bangun mandiri.",
+      "Dampak kesehatan mental dan fleksibilitas keuangan keluarga di masa darurat.",
+      "Kesimpulan kondisi ideal kapan harus memilih KPR dan kapan memilih bangun mandiri."
+    ],
+    "comparisonCriteria": [
+      "Total akumulasi biaya & bunga",
+      "Kepastian waktu siap huni",
+      "Fleksibilitas cashflow bulanan",
+      "Risiko hukum & legalitas aset",
+      "Dampak psikologis beban utang"
+    ],
+    "analysisFramework": [],
+    "povScenario": "",
+    "sourceBasis": "Terinspirasi dari perdebatan kepemilikan hunian jangka panjang pada video sDqdkc-9tBo dengan fokus komparasi metode perolehan rumah.",
+    "factCheckNotes": [
+      "Sebutkan bahwa simulasi suku bunga (misal 5% fixed 3 tahun, floating 11%) dan harga tanah adalah contoh asumsi pasar perumahan suburban Indonesia.",
+      "Sertakan catatan transparan bahwa biaya sertifikasi tanah dan IMB/PBG bervariasi di tiap daerah."
+    ],
+    "titleOptions": [
+      "KPR 30 Tahun vs Beli Tanah & Bangun Sendiri: Mana yang Tidak Bikin Menyesal?",
+      "Jangan Asal Ambil KPR DP 0%! Bandingkan Dulu Dengan Bangun Rumah Bertahap",
+      "Simulasi 10 Tahun: KPR Tenor Panjang vs Bangun Rumah Sendiri Ciptakan Ketenangan",
+      "Beli Rumah DP Ringan vs Beli Tanah Tunai: Pilihan Mana yang Cocok Untuk Gaji UMR?",
+      "KPR Cluster vs Bangun Mandiri: Mana Pilihan Hunian Paling Aman Dari Bunga Floating?"
+    ],
+    "thumbnailConcept": "Sisi kiri memperlihatkan grafik bunga KPR membesar dengan teks '30 Tahun Cicilan', sisi kanan memperlihatkan denah rumah bertahap dengan teks 'Nabung Bertahap'.",
+    "thumbnailText": "30 THN VS BERTAHAP",
+    "emotionalTrigger": "Kecemasan terjerat utang seumur hidup vs keinginan memiliki rumah aman.",
+    "whyItFits": "Sangat dekat dengan keresahan pasangan muda Indonesia yang ingin punya rumah namun takut terjebak bunga floating KPR.",
+    "sourceVideoIds": [
+      "sDqdkc-9tBo"
+    ]
+  },
+  "outputId": "long-rc-49720373867-1",
+  "topic": "KPR Cluster DP 0% Tenor 30 Tahun vs Beli Tanah Kavling & Bangun Bertahap: Mana Lebih Aman?",
+  "targetChannel": "RC",
+  "targetHandle": "@ruangcerita3n",
+  "durationMinutes": 10,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "comparison",
+  "status": "production_failed",
+  "error": "Generate narasi dan subtitle gagal dengan exit code 1"
+}
