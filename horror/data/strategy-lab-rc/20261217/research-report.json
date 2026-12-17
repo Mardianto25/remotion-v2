@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "productionHistoryChecked": true,
-  "productionHistoryCount": 18,
+  "productionHistoryCount": 20,
   "productionHistory": [
     {
       "title": "POV: Kamu Beli Mobil Bekas Cash Rp80 Juta, Iparmu Kredit Mobil Baru Rp350 Juta",
@@ -50,6 +50,13 @@
       "premise": "Menganalisis dua strategi memiliki rumah bagi pasangan muda: mengambil promo KPR rumah jadi dengan tenor sangat panjang (30 tahun) vs membeli tanah legal bertahap lalu membangun rumah secara mandiri sesuai kemampuan dana.",
       "uniqueAngle": "Membongkar ilusi 'bayar cicilan serasa sewa' pada KPR 30 tahun (akumulasi bunga vs risiko developer) dibandingkan dengan kelonggaran cashflow serta kebebasan desain pada bangun mandiri.",
       "genre": "comparison",
+      "source": "strategy-lab"
+    },
+    {
+      "title": "Resign Demi Usaha Mandiri vs Bertahan Karyawan UMR: Mana Lebih Aman di Masa Sulit?",
+      "premise": "Analisis mendalam mengenai pertimbangan pekerja kelas menengah yang dilematis antara memilih bertahan sebagai karyawan tetap dengan gaji UMR yang stabil namun pas-pasan, versus nekat resign untuk membuka usaha mandiri/jasa sektor informal dengan potensi penghasilan lebih tinggi tetapi penuh risiko ketidakpastian arus kas.",
+      "uniqueAngle": "Membongkar mitos 'jadi bos sendiri pasti lebih bahagia' dengan membandingkan secara jujur risiko modal habis vs risiko efisiensi perusahaan, serta kesiapan jaring pengaman finansial sebelum mengambil keputusan.",
+      "genre": "life",
       "source": "strategy-lab"
     },
     {
@@ -128,6 +135,13 @@
       "uniqueAngle": "Kepemilikan rumah bukan perlombaan gengsi memiliki hunian megah dalam semalam, melainkan keberanian memilih skema kepemilikan yang menjaga kesehatan mental dan stabilitas nafkah keluargamu dalam jangka panjang.",
       "genre": "comparison",
       "source": "long-video-story"
+    },
+    {
+      "title": "Resign Demi Usaha vs Bertahan Gaji UMR: Mana Lebih Aman di Masa Sulit?",
+      "premise": "Analisis mendalam dan realistis tentang dilema pekerja: apakah lebih aman bertahan dengan gaji UMR yang pas-pasan atau nekat resign membuka usaha mandiri di tengah ketidakpastian ekonomi?",
+      "uniqueAngle": "Rasa aman sejati bukan terletak pada status karyawan atau wirausaha, melainkan pada kekuatan dana darurat dan kesiapan mental menghadapi risiko yang terukur.",
+      "genre": "life",
+      "source": "long-video-story"
     }
   ],
   "status": "production_failed",
@@ -147,12 +161,12 @@
     "POV kehidupan sehari-hari"
   ],
   "dateKey": "20261217",
-  "generatedAt": "2026-12-16T19:53:23.877Z",
+  "generatedAt": "2026-12-17T16:27:09.211Z",
   "source": {
     "platform": "YouTube Data API v3",
     "region": "ID",
-    "publishedAfter": "2026-11-16T19:53:23.877Z",
-    "collectedVideos": 193,
+    "publishedAfter": "2026-11-17T16:27:09.211Z",
+    "collectedVideos": 192,
     "analyzedTopVideos": 40
   },
   "sourceVideos": [
@@ -162,25 +176,25 @@
       "channelTitle": "Grisset Dyser",
       "publishedAt": "2026-12-13T09:30:16Z",
       "duration": "PT23S",
-      "views": 4614040,
-      "likes": 28741,
-      "comments": 8,
-      "viewsPerDay": 1344131,
+      "views": 5218601,
+      "likes": 32150,
+      "comments": 9,
+      "viewsPerDay": 1216598,
       "engagementRate": 0.62,
       "url": "https://www.youtube.com/watch?v=lbslhRsbUlo",
       "matchedQuery": "POV kehidupan sehari-hari"
     },
     {
       "videoId": "2wos0Obo_4A",
-      "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuación #historia",
+      "title": "#funny #comedy #memes #skit #sketchcomedy",
       "channelTitle": "ojbkAI",
       "publishedAt": "2026-12-14T01:30:18Z",
       "duration": "PT31S",
-      "views": 590101,
-      "likes": 4832,
+      "views": 655119,
+      "likes": 5281,
       "comments": 6,
-      "viewsPerDay": 213338,
-      "engagementRate": 0.82,
+      "viewsPerDay": 180831,
+      "engagementRate": 0.81,
       "url": "https://www.youtube.com/watch?v=2wos0Obo_4A",
       "matchedQuery": "POV kehidupan sehari-hari"
     },
@@ -190,12 +204,26 @@
       "channelTitle": "Grisset Dyser",
       "publishedAt": "2026-11-19T10:36:56Z",
       "duration": "PT31S",
-      "views": 3958376,
-      "likes": 24807,
+      "views": 4037841,
+      "likes": 25248,
       "comments": 10,
-      "viewsPerDay": 144538,
+      "viewsPerDay": 142967,
       "engagementRate": 0.63,
       "url": "https://www.youtube.com/watch?v=uX_OlL6aOlE",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "qvnccvu6tO4",
+      "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuación #historia #funny",
+      "channelTitle": "One Tiny Problem",
+      "publishedAt": "2026-12-16T10:22:51Z",
+      "duration": "PT30S",
+      "views": 163184,
+      "likes": 1130,
+      "comments": 2,
+      "viewsPerDay": 130236,
+      "engagementRate": 0.69,
+      "url": "https://www.youtube.com/watch?v=qvnccvu6tO4",
       "matchedQuery": "POV kehidupan sehari-hari"
     },
     {
@@ -204,26 +232,12 @@
       "channelTitle": "Coba Bayangin",
       "publishedAt": "2026-11-25T11:30:36Z",
       "duration": "PT11M9S",
-      "views": 2651594,
-      "likes": 6214,
-      "comments": 141,
-      "viewsPerDay": 124201,
+      "views": 2701036,
+      "likes": 6316,
+      "comments": 144,
+      "viewsPerDay": 121636,
       "engagementRate": 0.24,
       "url": "https://www.youtube.com/watch?v=x0J7GNh41Q4",
-      "matchedQuery": "POV kehidupan sehari-hari"
-    },
-    {
-      "videoId": "2R0gGtchJ7s",
-      "title": "#comedy #funny #duet #skit #memes",
-      "channelTitle": "nvbjvbjhg",
-      "publishedAt": "2026-12-11T11:56:31Z",
-      "duration": "PT31S",
-      "views": 422971,
-      "likes": 2069,
-      "comments": 14,
-      "viewsPerDay": 79339,
-      "engagementRate": 0.49,
-      "url": "https://www.youtube.com/watch?v=2R0gGtchJ7s",
       "matchedQuery": "POV kehidupan sehari-hari"
     },
     {
@@ -232,11 +246,11 @@
       "channelTitle": "Sky Info",
       "publishedAt": "2026-11-28T03:00:34Z",
       "duration": "PT20S",
-      "views": 1292481,
-      "likes": 25619,
-      "comments": 58,
-      "viewsPerDay": 69104,
-      "engagementRate": 1.99,
+      "views": 1325960,
+      "likes": 26074,
+      "comments": 57,
+      "viewsPerDay": 67789,
+      "engagementRate": 1.97,
       "url": "https://www.youtube.com/watch?v=KV5XtDSVoZM",
       "matchedQuery": "beli mobil vs beli rumah"
     },
@@ -246,10 +260,10 @@
       "channelTitle": "ojbkAI",
       "publishedAt": "2026-12-12T01:41:25Z",
       "duration": "PT31S",
-      "views": 325576,
-      "likes": 3860,
+      "views": 333652,
+      "likes": 3946,
       "comments": 14,
-      "viewsPerDay": 68422,
+      "viewsPerDay": 59421,
       "engagementRate": 1.19,
       "url": "https://www.youtube.com/watch?v=3w_apGGkIOg",
       "matchedQuery": "POV kehidupan sehari-hari"
@@ -260,10 +274,10 @@
       "channelTitle": "Sepulang Sekolah",
       "publishedAt": "2026-11-20T10:00:31Z",
       "duration": "PT16M58S",
-      "views": 1328201,
-      "likes": 7119,
-      "comments": 936,
-      "viewsPerDay": 50288,
+      "views": 1331480,
+      "likes": 7134,
+      "comments": 937,
+      "viewsPerDay": 48829,
       "engagementRate": 0.61,
       "url": "https://www.youtube.com/watch?v=iJsijih5G6o",
       "matchedQuery": "utang atau menabung"
@@ -274,10 +288,10 @@
       "channelTitle": "Uncensored Story",
       "publishedAt": "2026-12-07T10:15:25Z",
       "duration": "PT18M48S",
-      "views": 385095,
-      "likes": 2076,
-      "comments": 184,
-      "viewsPerDay": 40962,
+      "views": 401724,
+      "likes": 2170,
+      "comments": 190,
+      "viewsPerDay": 39161,
       "engagementRate": 0.59,
       "url": "https://www.youtube.com/watch?v=lJPFoGjfGm0",
       "matchedQuery": "utang atau menabung"
@@ -288,26 +302,12 @@
       "channelTitle": "DYASIN",
       "publishedAt": "2026-12-13T03:52:25Z",
       "duration": "PT24S",
-      "views": 134906,
+      "views": 134943,
       "likes": 443,
       "comments": 223,
-      "viewsPerDay": 36786,
+      "viewsPerDay": 29827,
       "engagementRate": 0.49,
       "url": "https://www.youtube.com/watch?v=_1dEAfWIuH0",
-      "matchedQuery": "POV kehidupan sehari-hari"
-    },
-    {
-      "videoId": "08AvxO3Y9H0",
-      "title": "Pov kegiatan bapack bapack kalo istrinya tidur",
-      "channelTitle": "Olyvia Wahyuningsih",
-      "publishedAt": "2026-11-17T09:56:16Z",
-      "duration": "PT54S",
-      "views": 1022259,
-      "likes": 11516,
-      "comments": 186,
-      "viewsPerDay": 34753,
-      "engagementRate": 1.14,
-      "url": "https://www.youtube.com/watch?v=08AvxO3Y9H0",
       "matchedQuery": "POV kehidupan sehari-hari"
     },
     {
@@ -316,26 +316,40 @@
       "channelTitle": "KJHNJBN",
       "publishedAt": "2026-12-11T11:57:43Z",
       "duration": "PT31S",
-      "views": 183537,
+      "views": 183585,
       "likes": 669,
       "comments": 10,
-      "viewsPerDay": 34433,
+      "viewsPerDay": 29672,
       "engagementRate": 0.37,
       "url": "https://www.youtube.com/watch?v=KXUOrY0lp2Q",
       "matchedQuery": "POV kehidupan sehari-hari"
     },
     {
-      "videoId": "_s6hciTPsak",
+      "videoId": "rg7txUFs-nA",
       "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuación #historia",
-      "channelTitle": "nvbjvbjhg",
-      "publishedAt": "2026-12-14T12:08:32Z",
+      "channelTitle": "2olkjgrf",
+      "publishedAt": "2026-12-16T13:00:27Z",
       "duration": "PT31S",
-      "views": 76710,
-      "likes": 477,
-      "comments": 2,
-      "viewsPerDay": 33024,
-      "engagementRate": 0.62,
-      "url": "https://www.youtube.com/watch?v=_s6hciTPsak",
+      "views": 33682,
+      "likes": 149,
+      "comments": 0,
+      "viewsPerDay": 29454,
+      "engagementRate": 0.44,
+      "url": "https://www.youtube.com/watch?v=rg7txUFs-nA",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "ofzzD6cfhUw",
+      "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuación #historia",
+      "channelTitle": "SDAW",
+      "publishedAt": "2026-12-16T13:00:28Z",
+      "duration": "PT31S",
+      "views": 30559,
+      "likes": 192,
+      "comments": 9,
+      "viewsPerDay": 26723,
+      "engagementRate": 0.66,
+      "url": "https://www.youtube.com/watch?v=ofzzD6cfhUw",
       "matchedQuery": "POV kehidupan sehari-hari"
     },
     {
@@ -344,40 +358,26 @@
       "channelTitle": "Konglo",
       "publishedAt": "2026-11-20T11:00:03Z",
       "duration": "PT15M2S",
-      "views": 689812,
-      "likes": 1973,
+      "views": 699892,
+      "likes": 1998,
       "comments": 88,
-      "viewsPerDay": 26159,
+      "viewsPerDay": 25706,
       "engagementRate": 0.3,
       "url": "https://www.youtube.com/watch?v=smFJ3pvGukA",
       "matchedQuery": "beli mobil vs beli rumah"
     },
     {
-      "videoId": "D811jYh6ki0",
+      "videoId": "X-F0gBZeGUg",
       "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuación #historia",
-      "channelTitle": "2REHNB",
-      "publishedAt": "2026-12-15T12:00:30Z",
+      "channelTitle": "asxjic",
+      "publishedAt": "2026-12-16T11:36:37Z",
       "duration": "PT31S",
-      "views": 32215,
-      "likes": 305,
-      "comments": 5,
-      "viewsPerDay": 24251,
-      "engagementRate": 0.96,
-      "url": "https://www.youtube.com/watch?v=D811jYh6ki0",
-      "matchedQuery": "POV kehidupan sehari-hari"
-    },
-    {
-      "videoId": "zzSw_x7UTC0",
-      "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuación #historia",
-      "channelTitle": "ojbkAI",
-      "publishedAt": "2026-12-15T01:30:21Z",
-      "duration": "PT31S",
-      "views": 32666,
-      "likes": 463,
-      "comments": 3,
-      "viewsPerDay": 18497,
-      "engagementRate": 1.43,
-      "url": "https://www.youtube.com/watch?v=zzSw_x7UTC0",
+      "views": 21049,
+      "likes": 281,
+      "comments": 1,
+      "viewsPerDay": 17515,
+      "engagementRate": 1.34,
+      "url": "https://www.youtube.com/watch?v=X-F0gBZeGUg",
       "matchedQuery": "POV kehidupan sehari-hari"
     },
     {
@@ -386,26 +386,26 @@
       "channelTitle": "Kisah Lampau",
       "publishedAt": "2026-12-10T03:00:12Z",
       "duration": "PT18M1S",
-      "views": 111311,
-      "likes": 328,
-      "comments": 37,
-      "viewsPerDay": 16605,
+      "views": 117340,
+      "likes": 352,
+      "comments": 40,
+      "viewsPerDay": 15520,
       "engagementRate": 0.33,
       "url": "https://www.youtube.com/watch?v=XdG15YlQm50",
       "matchedQuery": "POV kehidupan sehari-hari"
     },
     {
-      "videoId": "cmFbteYc_0Y",
+      "videoId": "D811jYh6ki0",
       "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuación #historia",
-      "channelTitle": "KJHNJBN",
-      "publishedAt": "2026-12-14T12:08:39Z",
+      "channelTitle": "2REHNB",
+      "publishedAt": "2026-12-15T12:00:30Z",
       "duration": "PT31S",
-      "views": 33992,
-      "likes": 290,
-      "comments": 2,
-      "viewsPerDay": 14634,
-      "engagementRate": 0.86,
-      "url": "https://www.youtube.com/watch?v=cmFbteYc_0Y",
+      "views": 32907,
+      "likes": 306,
+      "comments": 5,
+      "viewsPerDay": 15059,
+      "engagementRate": 0.95,
+      "url": "https://www.youtube.com/watch?v=D811jYh6ki0",
       "matchedQuery": "POV kehidupan sehari-hari"
     },
     {
@@ -414,13 +414,27 @@
       "channelTitle": "PANDU GAMING",
       "publishedAt": "2026-11-20T01:15:20Z",
       "duration": "PT27M41S",
-      "views": 379173,
-      "likes": 2463,
-      "comments": 94,
-      "viewsPerDay": 14161,
+      "views": 382523,
+      "likes": 2475,
+      "comments": 95,
+      "viewsPerDay": 13843,
       "engagementRate": 0.67,
       "url": "https://www.youtube.com/watch?v=jVSH4MF_830",
       "matchedQuery": "beli mobil vs beli rumah"
+    },
+    {
+      "videoId": "cmFbteYc_0Y",
+      "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuación #historia",
+      "channelTitle": "KJHNJBN",
+      "publishedAt": "2026-12-14T12:08:39Z",
+      "duration": "PT31S",
+      "views": 34058,
+      "likes": 290,
+      "comments": 2,
+      "viewsPerDay": 10712,
+      "engagementRate": 0.86,
+      "url": "https://www.youtube.com/watch?v=cmFbteYc_0Y",
+      "matchedQuery": "POV kehidupan sehari-hari"
     },
     {
       "videoId": "yn_8nAHrNls",
@@ -428,26 +442,26 @@
       "channelTitle": "asxjic",
       "publishedAt": "2026-12-14T12:07:34Z",
       "duration": "PT31S",
-      "views": 31839,
+      "views": 31892,
       "likes": 272,
       "comments": 0,
-      "viewsPerDay": 13703,
+      "viewsPerDay": 10028,
       "engagementRate": 0.85,
       "url": "https://www.youtube.com/watch?v=yn_8nAHrNls",
       "matchedQuery": "POV kehidupan sehari-hari"
     },
     {
-      "videoId": "MfKnLoWq1eM",
-      "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuación #historia",
+      "videoId": "LC0PGEjL1VM",
+      "title": "#funny #comedy #memes #humor",
       "channelTitle": "Grisset Dyser",
-      "publishedAt": "2026-12-14T10:15:23Z",
+      "publishedAt": "2026-11-27T08:45:05Z",
       "duration": "PT31S",
-      "views": 30017,
-      "likes": 442,
-      "comments": 1,
-      "viewsPerDay": 12500,
-      "engagementRate": 1.48,
-      "url": "https://www.youtube.com/watch?v=MfKnLoWq1eM",
+      "views": 195282,
+      "likes": 1309,
+      "comments": 2,
+      "viewsPerDay": 9610,
+      "engagementRate": 0.67,
+      "url": "https://www.youtube.com/watch?v=LC0PGEjL1VM",
       "matchedQuery": "POV kehidupan sehari-hari"
     },
     {
@@ -456,12 +470,40 @@
       "channelTitle": "SDAW",
       "publishedAt": "2026-12-14T12:00:04Z",
       "duration": "PT31S",
-      "views": 29081,
-      "likes": 183,
+      "views": 30451,
+      "likes": 188,
       "comments": 2,
-      "viewsPerDay": 12488,
-      "engagementRate": 0.64,
+      "viewsPerDay": 9559,
+      "engagementRate": 0.62,
       "url": "https://www.youtube.com/watch?v=WD6ITa4pmQk",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "ASUTnZXT-jk",
+      "title": "POV: Daily life girl💕🎉Lovelygirl Live stream periscope Girl #live #periscope #bigolive #lovely ",
+      "channelTitle": "GirlZone ID",
+      "publishedAt": "2026-12-07T21:06:11Z",
+      "duration": "PT3M23S",
+      "views": 92435,
+      "likes": 529,
+      "comments": 20,
+      "viewsPerDay": 9426,
+      "engagementRate": 0.59,
+      "url": "https://www.youtube.com/watch?v=ASUTnZXT-jk",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "MfKnLoWq1eM",
+      "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuación #historia",
+      "channelTitle": "Grisset Dyser",
+      "publishedAt": "2026-12-14T10:15:23Z",
+      "duration": "PT31S",
+      "views": 30696,
+      "likes": 444,
+      "comments": 1,
+      "viewsPerDay": 9421,
+      "engagementRate": 1.45,
+      "url": "https://www.youtube.com/watch?v=MfKnLoWq1eM",
       "matchedQuery": "POV kehidupan sehari-hari"
     },
     {
@@ -470,11 +512,11 @@
       "channelTitle": "2REHNB",
       "publishedAt": "2026-12-14T11:58:29Z",
       "duration": "PT31S",
-      "views": 25499,
-      "likes": 120,
+      "views": 26839,
+      "likes": 123,
       "comments": 0,
-      "viewsPerDay": 10945,
-      "engagementRate": 0.47,
+      "viewsPerDay": 8423,
+      "engagementRate": 0.46,
       "url": "https://www.youtube.com/watch?v=U6T2iqCv-oo",
       "matchedQuery": "POV kehidupan sehari-hari"
     },
@@ -484,55 +526,27 @@
       "channelTitle": "One Tiny Problem",
       "publishedAt": "2026-12-14T09:59:53Z",
       "duration": "PT24S",
-      "views": 25725,
-      "likes": 191,
+      "views": 26049,
+      "likes": 193,
       "comments": 2,
-      "viewsPerDay": 10665,
+      "viewsPerDay": 7969,
       "engagementRate": 0.75,
       "url": "https://www.youtube.com/watch?v=q9V-W2N69uQ",
       "matchedQuery": "POV kehidupan sehari-hari"
     },
     {
-      "videoId": "ASUTnZXT-jk",
-      "title": "POV: Daily life girl💕🎉Lovelygirl Live stream periscope Girl #live #periscope #bigolive #lovely ",
-      "channelTitle": "GirlZone ID",
-      "publishedAt": "2026-12-07T21:06:11Z",
-      "duration": "PT3M23S",
-      "views": 91957,
-      "likes": 528,
-      "comments": 21,
-      "viewsPerDay": 10275,
-      "engagementRate": 0.6,
-      "url": "https://www.youtube.com/watch?v=ASUTnZXT-jk",
-      "matchedQuery": "POV kehidupan sehari-hari"
-    },
-    {
-      "videoId": "zFSjAsqQAp0",
-      "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuación #historia",
-      "channelTitle": "2REHNB",
-      "publishedAt": "2026-12-13T10:57:17Z",
-      "duration": "PT31S",
-      "views": 32034,
-      "likes": 228,
-      "comments": 4,
-      "viewsPerDay": 9499,
-      "engagementRate": 0.72,
-      "url": "https://www.youtube.com/watch?v=zFSjAsqQAp0",
-      "matchedQuery": "POV kehidupan sehari-hari"
-    },
-    {
-      "videoId": "TqTIqYfiOIU",
-      "title": "\"Sandwich Generation\" di Tengah Tekanan Biaya Hidup",
-      "channelTitle": "CNN Indonesia",
-      "publishedAt": "2026-11-30T00:36:17Z",
-      "duration": "PT6M14S",
-      "views": 155779,
-      "likes": 666,
-      "comments": 177,
-      "viewsPerDay": 9271,
-      "engagementRate": 0.54,
-      "url": "https://www.youtube.com/watch?v=TqTIqYfiOIU",
-      "matchedQuery": "dilema sandwich generation"
+      "videoId": "sDqdkc-9tBo",
+      "title": "KPR atau NGONTRAK, 10 Tahun kemudian siapa yang lebih untung",
+      "channelTitle": "Joko",
+      "publishedAt": "2026-11-26T04:03:01Z",
+      "duration": "PT14M9S",
+      "views": 168906,
+      "likes": 617,
+      "comments": 115,
+      "viewsPerDay": 7850,
+      "engagementRate": 0.43,
+      "url": "https://www.youtube.com/watch?v=sDqdkc-9tBo",
+      "matchedQuery": "kontrak rumah vs KPR"
     },
     {
       "videoId": "8QmiEghyyCo",
@@ -540,10 +554,10 @@
       "channelTitle": "Grisset Dyser",
       "publishedAt": "2026-12-12T10:53:58Z",
       "duration": "PT31S",
-      "views": 37137,
-      "likes": 478,
+      "views": 37980,
+      "likes": 491,
       "comments": 3,
-      "viewsPerDay": 8489,
+      "viewsPerDay": 7260,
       "engagementRate": 1.3,
       "url": "https://www.youtube.com/watch?v=8QmiEghyyCo",
       "matchedQuery": "POV kehidupan sehari-hari"
@@ -554,55 +568,13 @@
       "channelTitle": "Bikin kaya",
       "publishedAt": "2026-12-08T04:00:33Z",
       "duration": "PT3M",
-      "views": 66271,
-      "likes": 1436,
+      "views": 66384,
+      "likes": 1438,
       "comments": 123,
-      "viewsPerDay": 7651,
+      "viewsPerDay": 6974,
       "engagementRate": 2.35,
       "url": "https://www.youtube.com/watch?v=5pTh8yOJTwU",
       "matchedQuery": "beli mobil vs beli rumah"
-    },
-    {
-      "videoId": "sDqdkc-9tBo",
-      "title": "KPR atau NGONTRAK, 10 Tahun kemudian siapa yang lebih untung",
-      "channelTitle": "Joko",
-      "publishedAt": "2026-11-26T04:03:01Z",
-      "duration": "PT14M9S",
-      "views": 152238,
-      "likes": 573,
-      "comments": 103,
-      "viewsPerDay": 7369,
-      "engagementRate": 0.44,
-      "url": "https://www.youtube.com/watch?v=sDqdkc-9tBo",
-      "matchedQuery": "kontrak rumah vs KPR"
-    },
-    {
-      "videoId": "hYzxxINwJ84",
-      "title": "Best of luck! #usa #shorts #foryou #fyp #storytime",
-      "channelTitle": "asxjic",
-      "publishedAt": "2026-12-11T11:59:48Z",
-      "duration": "PT31S",
-      "views": 33540,
-      "likes": 175,
-      "comments": 2,
-      "viewsPerDay": 6294,
-      "engagementRate": 0.53,
-      "url": "https://www.youtube.com/watch?v=hYzxxINwJ84",
-      "matchedQuery": "POV kehidupan sehari-hari"
-    },
-    {
-      "videoId": "phrjQKt4Tic",
-      "title": "#funny #comedy #food #cooking #memes",
-      "channelTitle": "Grisset Dyser",
-      "publishedAt": "2026-12-05T10:45:18Z",
-      "duration": "PT31S",
-      "views": 67629,
-      "likes": 559,
-      "comments": 6,
-      "viewsPerDay": 5942,
-      "engagementRate": 0.84,
-      "url": "https://www.youtube.com/watch?v=phrjQKt4Tic",
-      "matchedQuery": "POV kehidupan sehari-hari"
     },
     {
       "videoId": "7ont-JTdgKM",
@@ -610,26 +582,26 @@
       "channelTitle": "Khaedaris Story",
       "publishedAt": "2026-12-01T07:00:21Z",
       "duration": "PT13M10S",
-      "views": 91835,
-      "likes": 301,
+      "views": 95452,
+      "likes": 315,
       "comments": 17,
-      "viewsPerDay": 5911,
+      "viewsPerDay": 5823,
       "engagementRate": 0.35,
       "url": "https://www.youtube.com/watch?v=7ont-JTdgKM",
       "matchedQuery": "utang atau menabung"
     },
     {
-      "videoId": "M2G4k5DwxaU",
-      "title": "#funny #comedy #memes #skit",
+      "videoId": "vCqg5PkiKSQ",
+      "title": "#funny #comedy #duet #momlife",
       "channelTitle": "Grisset Dyser",
-      "publishedAt": "2026-12-06T10:45:20Z",
+      "publishedAt": "2026-11-23T10:15:19Z",
       "duration": "PT31S",
-      "views": 60390,
-      "likes": 415,
-      "comments": 3,
-      "viewsPerDay": 5818,
-      "engagementRate": 0.69,
-      "url": "https://www.youtube.com/watch?v=M2G4k5DwxaU",
+      "views": 140306,
+      "likes": 970,
+      "comments": 13,
+      "viewsPerDay": 5784,
+      "engagementRate": 0.7,
+      "url": "https://www.youtube.com/watch?v=vCqg5PkiKSQ",
       "matchedQuery": "POV kehidupan sehari-hari"
     },
     {
@@ -638,54 +610,26 @@
       "channelTitle": "Dibalik Batu",
       "publishedAt": "2026-11-29T13:37:11Z",
       "duration": "PT18M35S",
-      "views": 99306,
-      "likes": 303,
+      "views": 100506,
+      "likes": 310,
       "comments": 60,
-      "viewsPerDay": 5753,
+      "viewsPerDay": 5547,
       "engagementRate": 0.37,
       "url": "https://www.youtube.com/watch?v=cP__GGFd8LA",
       "matchedQuery": "POV kehidupan sehari-hari"
     },
     {
-      "videoId": "Q8M1h_R3DJM",
-      "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuación #historia",
-      "channelTitle": "1IOIJK",
-      "publishedAt": "2026-12-14T12:01:44Z",
+      "videoId": "M2G4k5DwxaU",
+      "title": "#funny #comedy #memes #skit",
+      "channelTitle": "Grisset Dyser",
+      "publishedAt": "2026-12-06T10:45:20Z",
       "duration": "PT31S",
-      "views": 13177,
-      "likes": 82,
-      "comments": 0,
-      "viewsPerDay": 5661,
-      "engagementRate": 0.62,
-      "url": "https://www.youtube.com/watch?v=Q8M1h_R3DJM",
-      "matchedQuery": "POV kehidupan sehari-hari"
-    },
-    {
-      "videoId": "8X5HmNTNVqs",
-      "title": "#aintnobodymadbutthedevil #roblox #giveusourstolenmoneyback",
-      "channelTitle": "SDAW",
-      "publishedAt": "2026-12-11T11:48:34Z",
-      "duration": "PT31S",
-      "views": 27907,
-      "likes": 116,
-      "comments": 2,
-      "viewsPerDay": 5229,
-      "engagementRate": 0.42,
-      "url": "https://www.youtube.com/watch?v=8X5HmNTNVqs",
-      "matchedQuery": "POV kehidupan sehari-hari"
-    },
-    {
-      "videoId": "LmtoAvBzFeg",
-      "title": "Keseharian Bang Ucup Jadi Tukang Cuci Piring Restoran | Restaurant Dishwasher POV 🍽️ #shorts",
-      "channelTitle": "Erwin Putra Official",
-      "publishedAt": "2026-12-12T01:49:56Z",
-      "duration": "PT30S",
-      "views": 24159,
-      "likes": 138,
-      "comments": 0,
-      "viewsPerDay": 5084,
-      "engagementRate": 0.57,
-      "url": "https://www.youtube.com/watch?v=LmtoAvBzFeg",
+      "views": 61140,
+      "likes": 416,
+      "comments": 3,
+      "viewsPerDay": 5441,
+      "engagementRate": 0.69,
+      "url": "https://www.youtube.com/watch?v=M2G4k5DwxaU",
       "matchedQuery": "POV kehidupan sehari-hari"
     },
     {
@@ -694,10 +638,10 @@
       "channelTitle": "Semisal Saja",
       "publishedAt": "2026-11-28T12:00:10Z",
       "duration": "PT16M30S",
-      "views": 92159,
-      "likes": 179,
+      "views": 93219,
+      "likes": 181,
       "comments": 5,
-      "viewsPerDay": 5028,
+      "viewsPerDay": 4859,
       "engagementRate": 0.2,
       "url": "https://www.youtube.com/watch?v=cr6hFH_Z1yA",
       "matchedQuery": "POV kehidupan sehari-hari"
@@ -708,110 +652,188 @@
       "channelTitle": "Grisset Dyser",
       "publishedAt": "2026-12-07T10:15:12Z",
       "duration": "PT31S",
-      "views": 46590,
-      "likes": 926,
+      "views": 47236,
+      "likes": 929,
       "comments": 5,
-      "viewsPerDay": 4956,
-      "engagementRate": 2,
+      "viewsPerDay": 4605,
+      "engagementRate": 1.98,
       "url": "https://www.youtube.com/watch?v=kcew_yaHgzE",
       "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "Q8M1h_R3DJM",
+      "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuación #historia",
+      "channelTitle": "1IOIJK",
+      "publishedAt": "2026-12-14T12:01:44Z",
+      "duration": "PT31S",
+      "views": 14311,
+      "likes": 84,
+      "comments": 0,
+      "viewsPerDay": 4494,
+      "engagementRate": 0.59,
+      "url": "https://www.youtube.com/watch?v=Q8M1h_R3DJM",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "LmtoAvBzFeg",
+      "title": "Keseharian Bang Ucup Jadi Tukang Cuci Piring Restoran | Restaurant Dishwasher POV 🍽️ #shorts",
+      "channelTitle": "Erwin Putra Official",
+      "publishedAt": "2026-12-12T01:49:56Z",
+      "duration": "PT30S",
+      "views": 24178,
+      "likes": 138,
+      "comments": 0,
+      "viewsPerDay": 4310,
+      "engagementRate": 0.57,
+      "url": "https://www.youtube.com/watch?v=LmtoAvBzFeg",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "W7iNtejzKpM",
+      "title": "POV: Kakakmu Kredit Mobil Rp 285 Juta — Kamu Diam-Diam Beli Mesin Es Batu Bekas Rp 16 Juta",
+      "channelTitle": "Kaya Diam-Diam",
+      "publishedAt": "2026-11-25T05:00:21Z",
+      "duration": "PT23M17S",
+      "views": 96203,
+      "likes": 241,
+      "comments": 68,
+      "viewsPerDay": 4280,
+      "engagementRate": 0.32,
+      "url": "https://www.youtube.com/watch?v=W7iNtejzKpM",
+      "matchedQuery": "beli mobil vs beli rumah"
+    },
+    {
+      "videoId": "Lgc0DAVyIcs",
+      "title": "#funny #comedy #spiderman #memes #chucky",
+      "channelTitle": "Grisset Dyser",
+      "publishedAt": "2026-11-30T09:45:20Z",
+      "duration": "PT31S",
+      "views": 71039,
+      "likes": 549,
+      "comments": 2,
+      "viewsPerDay": 4111,
+      "engagementRate": 0.78,
+      "url": "https://www.youtube.com/watch?v=Lgc0DAVyIcs",
+      "matchedQuery": "POV kehidupan sehari-hari"
+    },
+    {
+      "videoId": "Z9bi0btLiqU",
+      "title": "Beli Mobil Lebih Penting Daripada Rumah? 🤔 #andryhakim #stockwise",
+      "channelTitle": "Hakim Talks",
+      "publishedAt": "2026-11-29T10:26:22Z",
+      "duration": "PT47S",
+      "views": 70551,
+      "likes": 693,
+      "comments": 41,
+      "viewsPerDay": 3866,
+      "engagementRate": 1.04,
+      "url": "https://www.youtube.com/watch?v=Z9bi0btLiqU",
+      "matchedQuery": "beli mobil vs beli rumah"
     }
   ],
   "strategy": {
-    "executiveSummary": "Strategi konten Ruang Cerita Indonesia berfokus pada dilema kehidupan nyata kelas menengah Indonesia: keuangan, rumah tinggal, pengasuhan anak, dan karier. Melalui mode editorial 'auto', laporan ini menyajikan 5 ide orisinal (mencakup comparison, life_analysis, dan life_pov) yang terbebas dari tema supranatural maupun pengulangan riwayat produksi terdahulu. Strategi ditargetkan untuk membangun empati penonton melalui sudut pandang seimbang tanpa memicu penghakiman moral.",
+    "executiveSummary": "Analisis terhadap performa niche drama kehidupan, finansial, dan dilema sehari-hari di Indonesia menunjukkan minat tinggi pada konten berbasis realitas kelas menengah: tekanan sosial keluarga, friksi finansial antar-kerabat, serta pilihan hidup yang menentukan stabilitas jangka panjang. Data menunjukkan video bertema dilema utang, tabungan, perbandingan aset, dan relasi keluarga konsisten menarik puluhan hingga ratusan ribu penonton harian. Lima ide terkurasi di bawah ini dirancang dengan mode auto (mencakup life_analysis, comparison, dan life_pov), berakar pada realitas masyarakat perkotaan dan suburban Indonesia tanpa mengulang 10 tema yang sudah pernah diproduksi sebelumnya di riwayat channel.",
     "dataLimitations": [
-      "Data riset terbatas pada sampel video yang dikumpulkan via kata kunci niche dalam kurun waktu 30 hari terakhir dan bukan gambaran keseluruhan YouTube Indonesia.",
-      "Metrik ViewsPerDay merupakan estimasi rerata historis (total views dibagi usia video dalam hari), bukan kecepatan penontonan real-time.",
-      "Data publik tidak menyediakan metrik internal seperti Audience Retention rate, Click-Through Rate (CTR), demografi pasti penonton, atau Traffic Source."
+      "Dataset YouTube publik terbatas pada 30 video hasil pencarian kata kunci tertentu dalam rentang 30 hari terakhir, bukan sensus menyeluruh ekosistem YouTube Indonesia.",
+      "Metrik ViewsPerDay merupakan estimasi pembagian rata-rata jumlah tayangan dengan umur video dalam hari, bukan kecepatan tontonan real-time saat ini.",
+      "Data tidak menyediakan metrik privat seperti Audience Retention, Click-Through Rate (CTR), Traffic Source, maupun demografi usia penonton."
     ],
     "winningPatterns": {
       "themes": [
-        "Dilema finansial keluarga muda (biaya pendidikan, proteksi kesehatan, utang vs tabungan)",
-        "Konflik ekspektasi sosial vs realitas ekonomi (gengsi gaya hidup vs ketenangan batin)",
-        "Pilihan karier dan kelangsungan hidup di perkotaan (resign vs bertahan, wirausaha vs karyawan)"
+        "Friksi gengsi vs ketenangan finansial di hadapan keluarga besar atau lingkaran pertemanan.",
+        "Keresahan kelas menengah perkotaan terkait pengelolaan uang, utang konsumtif vs produktif, dan persiapan masa depan anak.",
+        "Benturan antara nilai bakti kultural tradisional vs batasan finansial sehat keluarga inti."
       ],
       "titlePatterns": [
-        "Perbandingan tegas dua pilihan hidup (Format: [Pilihan A] vs [Pilihan B]: [Pertanyaan/Realitas])",
-        "POV pengandaian situasi sehari-hari (Format: POV: Kamu Memilih [Tindakan] Saat [Kondisi Eksternal])",
-        "Analisis dampak keputusan finansial/karier jangka panjang"
+        "Penggunaan format 'POV: Kamu [Aksi Bertolak Belakang], [Pihak Lain] Justru [Kondisi Kontras]'.",
+        "Format komparasi lugas: '[Opsi A] vs [Opsi B]: [Pertanyaan Realistis Jangka Panjang]?'.",
+        "Pernyataan paradoks kehidupan nyata: 'Banyak Utang, Tapi...' atau 'Gaji Naik, Tapi Kenapa Merasa Makin Miskin?'."
       ],
       "thumbnailPatterns": [
-        "Dualitas visual yang membandingkan dua kondisi (sebelah kiri vs sebelah kanan)",
-        "Ekspresi wajah termenung atau cemas menatap dokumen/layar tagihan",
-        "Teks thumbnail singkat (2-4 kata) yang mempertanyakan konsekuensi atau status quo"
+        "Komposisi kontras dua sisi (split screen) yang memperlihatkan perbedaan nominal biaya atau perbedaan beban psikologis.",
+        "Ekspresi wajah termenung/cemas realistis di ruang domestik sederhana, bukan gaya teatrikal berlebihan.",
+        "Teks thumbnail pendek (2-4 kata) yang memicu empati atau rasa penasaran tanpa mengulang judul."
       ],
       "emotionalTriggers": [
-        "Kecemasan akan ketidakpastian masa depan finansial keluarga",
-        "Rasa tertekan akibat perbandingan sosial dengan lingkaran kerabat/teman",
-        "Kerinduan akan ketenangan batin dan kebebasan dari beban utang"
+        "Kecemasan finansial (financial anxiety) kelas menengah yang hidup pas-pasan di atas garis kemiskinan resmi.",
+        "Rasa bersalah (guilt trip) saat harus menolak permintaan finansial orang tua atau saudara kandung.",
+        "Validasi bagi mereka yang memilih jalan hidup hemat dan bersahaja di tengah gempuran tren konsumtif."
       ],
       "formatObservations": [
-        "Konten storytelling berbasis skenario kehidupan nyata memiliki tingkat relevansi tinggi bagi penonton dewasa muda (24-35 tahun).",
-        "Penonton lebih menyukai pembahasan yang tidak menggurui dan menyajikan simulasi asumsi angka transparan."
+        "Format long-form berdurasi 12-18 menit memiliki ruang penjelasan simulasi yang memadai untuk membangun kedalaman emosional dan logika keputusan.",
+        "Format Shorts efektif sebagai cuplikan dilema atau pemantik perdebatan yang mengarahkan penonton ke diskusi kolom komentar."
       ]
     },
     "topVideoAnalysis": [
       {
         "videoId": "iJsijih5G6o",
-        "whyItMayWork": "Membahas fenomena psikologi utang konsumtif dan kebiasaan finansial generasi muda dengan gaya edukatif yang dekat dengan realitas sosial.",
-        "titleMechanic": "Menggunakan pertanyaan pemicu rasa penasaran ('Kenapa?') dipadu dengan fakta kecenderungan perilaku sosial.",
-        "thumbnailHypothesis": "Menampilkan kontras visual antara gaya hidup konsumtif berbanding tagihan melilit.",
-        "caveat": "Fokus video berada pada konteks studi kasus luar negeri; perlu penyesuaian khusus ke konteks budaya dan biaya hidup Indonesia."
+        "whyItMayWork": "Membahas pergeseran budaya anak muda yang lebih memilih gaya hidup konsumtif/utang dibanding menabung, isu makro yang dibawakan secara renyah dan relevan dengan generasi muda Indonesia.",
+        "titleMechanic": "Kontras tajam ('Lebih Pilih NGUTANG Daripada Nabung!') dipadukan dengan konsekuensi besar ('Pemerintah Pusing!').",
+        "thumbnailHypothesis": "Visual uang atau kartu kredit dengan tipografi besar bernada peringatan yang mengundang rasa cemas dan penasaran.",
+        "caveat": "Video berfokus pada studi kasus negara lain (India) dengan pembawaan semi-edukatif, perlu adaptasi ke ranah personal keluarga Indonesia."
       },
       {
         "videoId": "lJPFoGjfGm0",
-        "whyItMayWork": "Mengangkat topik sensitif mengenai pengelolaan utang dan strategi pemulihan dari kondisi minus menjadi stabil.",
-        "titleMechanic": "Kontradiksi ekstrem yang memancing penasaran ('Banyak Hutang, Tapi Jadi KAYA').",
-        "thumbnailHypothesis": "Menekankan angka finansial dan narasi perubahan bernada harapan.",
-        "caveat": "Judul berisiko mengarah ke klaim berlebihan (clickbait) jika tidak diimbangi analisis risiko keuangan yang jujur."
+        "whyItMayWork": "Menyentuh audiens yang merasa terpuruk secara ekonomi dan mencari jalan keluar realistis untuk merangkak dari posisi minus akibat utang.",
+        "titleMechanic": "Pernyataan kontradiktif ('Banyak Hutang, Tapi Jadi KAYA') yang menantang akal sehat penonton.",
+        "thumbnailHypothesis": "Grafis perubahan kurva finansial dari zona merah (minus) ke zona hijau yang memicu harapan.",
+        "caveat": "Beresiko tergelincir menjadi janji muluk ala 'cepat kaya' jika tidak disertai batasan disclaimer dan analisis risiko realistis."
       },
       {
-        "videoId": "TqTIqYfiOIU",
-        "whyItMayWork": "Topik Sandwich Generation sangat relevan dengan dinamika sosial-ekonomi pekerja Indonesia di kota besar.",
-        "titleMechanic": "Menggunakan isu sosial yang populer dengan framing tekanan biaya hidup.",
-        "thumbnailHypothesis": "Konteks berita/dokumenter yang menyajikan realitas beratnya beban ganda.",
-        "caveat": "Format liputan berita cenderung formal; perlu pengemasan ulang menjadi narasi reflektif yang lebih personal."
+        "videoId": "smFJ3pvGukA",
+        "whyItMayWork": "Menangkap fenomena sosial nyata di Indonesia di mana kepemilikan barang bermerek/baru sering dijadikan tolak ukur martabat seseorang di mata tetangga dan keluarga.",
+        "titleMechanic": "Format POV dengan pemicu emosi rasa sakit sosial ('Diremehin Karena Beli Mobil Bekas').",
+        "thumbnailHypothesis": "Perbandingan visual mobil baru kinclong vs mobil bekas sederhana dengan teks bernada cibiran.",
+        "caveat": "Tema perbandingan mobil bekas vs baru sudah pernah diangkat di channel ini, sehingga topik otomotif serupa harus dihindari agar tidak repetitif."
+      },
+      {
+        "videoId": "sDqdkc-9tBo",
+        "whyItMayWork": "Pertanyaan klasik seputar hunian yang selalu dicari pekerja perkotaan: apakah KPR benar-benar aset atau justru jebakan biaya pemeliharaan dibanding sewa rumah.",
+        "titleMechanic": "Rentang waktu eksplisit ('10 Tahun kemudian siapa yang lebih untung') yang menjanjikan pembuktian berbasis waktu nyata.",
+        "thumbnailHypothesis": "Ilustrasi rumah KPR vs rumah kontrakan dengan angka perbandingan saldo tabungan.",
+        "caveat": "Isu KPR vs Ngontrak sudah diproduksi dua kali dalam riwayat channel; perlu mencari sudut pandang aset lain di luar hunian primer."
       }
     ],
     "ideas": [
       {
         "id": "idea-01",
         "editorialType": "life_analysis",
-        "workingTitle": "Resign Demi Usaha Mandiri vs Bertahan Karyawan UMR: Mana Lebih Aman di Masa Sulit?",
-        "premise": "Analisis mendalam mengenai pertimbangan pekerja kelas menengah yang dilematis antara memilih bertahan sebagai karyawan tetap dengan gaji UMR yang stabil namun pas-pasan, versus nekat resign untuk membuka usaha mandiri/jasa sektor informal dengan potensi penghasilan lebih tinggi tetapi penuh risiko ketidakpastian arus kas.",
-        "uniqueAngle": "Membongkar mitos 'jadi bos sendiri pasti lebih bahagia' dengan membandingkan secara jujur risiko modal habis vs risiko efisiensi perusahaan, serta kesiapan jaring pengaman finansial sebelum mengambil keputusan.",
-        "openingHook": "Setiap akhir bulan kamu menatap slip gaji UMR yang habis tanpa sisa untuk biaya hidup. Di saat yang sama, impian resign dan buka usaha sendiri terus memanggil. Namun, apakah keluar dari pekerjaan tetap adalah keputusan berani atau justru langkah gegabah?",
+        "workingTitle": "Jebakan Kelas Menengah: Kenapa Gaji Rp7-10 Juta di Kota Justru Terasa Makin Miskin?",
+        "premise": "Menganalisis realitas pekerja perkotaan dengan penghasilan di atas UMR namun terjebak dalam rasa cemas permanen: tidak berhak menerima bantuan sosial negara, tetapi terlalu rentan untuk membentuk tabungan pensiun yang aman karena tergerus inflasi gaya hidup terselubung dan biaya dasar perkotaan.",
+        "uniqueAngle": "Membongkar konsep 'kekayaan semu' (phantom wealth) di mana kenaikan gaji kelas menengah sering kali langsung diserap oleh biaya komitmen baru (kredit kendaraan, sewa/KPR lebih mahal, premi asuransi mandiri) sebelum sempat membentuk dana darurat sejati.",
+        "openingHook": "Pernahkah kamu merasa, saat gaji masih 3 juta kamu bisa bertahan hidup, tapi begitu gaji menyentuh 8 juta, saldo rekeningmu justru selalu ludes sebelum tanggal 25? Kamu tidak boros berlibur, tapi kenapa rasanya makin sulit bernapas secara finansial?",
         "storyBeats": [
-          "Dilema kestabilan gaji bulanan UMR di tengah kenaikan harga kebutuhan hidup harian.",
-          "Ilusi dan realitas menjadi pelaku usaha mandiri di tahun pertama (jam kerja, ketidakpastian pemasukan, modal kerja).",
-          "Analisis risiko: Efisiensi tempat kerja (karyawan) vs risiko sepi pelanggan dan kegagalan modal (wirausaha).",
-          "Kerangka simulasi dana darurat wajib (6-12 bulan biaya hidup) sebelum memutuskan resign.",
-          "Langkah praktis transisi: Memulai usaha sebagai sampingan (side-hustle) tanpa merusak kinerja pekerjaan utama."
+          "Paradoks kenaikan gaji: ilusi daya beli yang meningkat versus kenaikan biaya hidup tak terlihat.",
+          "Anatomi pengeluaran gaji kelas menengah: komitmen cicilan, kebutuhan menjaga penampilan profesional di kantor, dan hilangnya subsidi pemerintah.",
+          "Kerentanan tanpa jaring pengaman: satu peristiwa darurat (sakit, PHK, musibah keluarga) berjarak tipis dari jurang kebangkrutan.",
+          "Tekanan sosial rekan sebaya: 'lifestyle creep' yang dianggap sebagai standar kelayakan hidup minimal.",
+          "Refleksi dan langkah keluar: audit komitmen bulanan, menata ulang definisi cukup, dan membangun dana darurat tanpa menghakimi diri sendiri."
         ],
         "comparisonCriteria": [],
         "analysisFramework": [
-          "Tesis: Keberhasilan transisi karier tidak ditentukan oleh keberanian nekat, melainkan oleh kekuatan dana cadangan dan kesiapan mental menghadapi fluktuasi arus kas.",
-          "Sebab-Akibat: Kebutuhan hidup meningkat -> Gaji UMR terasa stagnan -> Keinginan wirausaha tinggi -> Risiko gulung tikar tanpa persiapan modal cadangan.",
-          "Perspektif Seimbang: Bertahan sebagai karyawan memberikan jaminan asuransi dan kepastian harian; Wirausaha memberikan fleksibilitas dan plafon penghasilan tanpa batas jika berhasil.",
-          "Langkah Praktis: Uji coba validasi produk/jasa sebelum resign, kumpulkan dana darurat minimal 6 bulan, dan buat garis batas waktu (timeline) evaluasi."
+          "Tesis: Kelas menengah perkotaan mengalami tekanan arus kas ganda akibat ketiadaan proteksi sosial dan lonjakan biaya standar hidup profesional.",
+          "Sebab-Akibat: Kenaikan pendapatan mendorong peningkatan biaya komitmen tetap (fixed cost) bukan aset likuid, sehingga kapasitas menyerap risiko darurat mengecil.",
+          "Sudut Pandang: Membandingkan perspektif survival pekerja UMR vs beban ekspektasi sosial kelas menengah perkotaan.",
+          "Risiko: Terjebak dalam kerja lembur berkepanjangan tanpa peningkatan aset bersih (treadmill finansial).",
+          "Langkah Praktis: Membekukan kenaikan gaya hidup selama 12 bulan pertama setelah promosi dan memprioritaskan likuiditas tunai 6 bulan pengeluaran."
         ],
         "povScenario": "",
-        "sourceBasis": "Terinspirasi dari dinamika ketenagakerjaan dan analisis pola pencarian peluang finansial mandiri pekerja perkotaan.",
+        "sourceBasis": "Terinspirasi dari pola video analisis finansial seperti video 'Sepulang Sekolah' (iJsijih5G6o) dan 'Uncensored Story' (lJPFoGjfGm0) yang membedah kebiasaan finansial dan fenomena utang masyarakat urban.",
         "factCheckNotes": [
-          "Simulasi modal dan dana darurat harus diberi keterangan sebagai angka contoh ilustrasi berdasarkan pengeluaran rata-rata kelas menengah perkotaan.",
-          "Tidak memberikan jaminan kesuksesan bisnis atau saran investasi komersial profesional."
+          "Angka simulasi gaji Rp7-10 juta disajikan sebagai ilustrasi rata-rata kelas menengah perkotaan di kota-kota Tier 1 Indonesia.",
+          "Disertakan catatan transparan bahwa pengeluaran riil bergantung pada jumlah tanggungan, status tempat tinggal, dan kondisi kesehatan keluarga."
         ],
         "titleOptions": [
-          "Resign Demi Usaha vs Bertahan Gaji UMR: Mana Lebih Aman?",
-          "Nekat Buka Usaha atau Tetap Karyawan? Realitas Finansial Pekerja",
-          "Sebelum Resign Jadi Bos Sendiri: Pelajari Risiko Finansial Ini",
-          "Bertahan Karyawan Pas-pasan vs Buka Usaha Mandiri: Realitas & Risiko",
-          "Dilema Karir Pekerja: Kejar Bebas Waktu vs Kepastian Gaji Bulanan"
+          "Gaji 8 Juta Tapi Selalu Habis: Membedah Jebakan Kelas Menengah",
+          "Kenapa Makin Gaji Naik, Hidup Justru Terasa Makin Menghimpit?",
+          "Jebakan Kelas Menengah: Bekerja Keras Tapi Selalu Cemas Finansial",
+          "Bukan Kurang Bersyukur: Realitas Pahit Finansial Gaji Menengah di Kota",
+          "Terjebak di Tengah: Gaji Cukup untuk Hidup, Tak Cukup untuk Tenang"
         ],
-        "thumbnailConcept": "Satu figur pekerja terbagi dua sisi: sebelah kiri memegang slip gaji dengan ekspresi lelah, sebelah kanan memegang laptop dan gerobak/toko usaha dengan raut cemas menatap arus kas.",
-        "thumbnailText": "RESIGN ATAU BERTAHAN?",
-        "emotionalTrigger": "Kecemasan akan stagnasi karier berbanding ketakutan kehilangan penghasilan tetap.",
-        "whyItFits": "Sangat relevan dengan pekerja perkotaan yang sering merasa lelah dengan rutinitas gaji UMR dan mempertimbangkan opsi wirausaha.",
+        "thumbnailConcept": "Visual split: sebelah kiri memperlihatkan slip gaji bertuliskan angka rapi, sebelah kanan memperlihatkan grafik dompet kosong dengan ekspresi pekerja menatap layar ponsel di malam hari.",
+        "thumbnailText": "Gaji Naik, Tabungan Lenyap?",
+        "emotionalTrigger": "Kecemasan finansial dan validasi kelelahan mental bagi mereka yang bekerja keras namun belum merasa aman secara ekonomi.",
+        "whyItFits": "Menjadi pembuka prioritas utama karena sangat universal bagi audiens usia 25-40 tahun di Indonesia, bebas dari tema otomotif atau kontrakan yang sudah berulang di riwayat channel.",
         "sourceVideoIds": [
           "iJsijih5G6o",
           "lJPFoGjfGm0"
@@ -820,168 +842,165 @@
       {
         "id": "idea-02",
         "editorialType": "comparison",
-        "workingTitle": "Sekolah Swasta Elite vs Sekolah Negeri + Les Mandiri: Mana Investasi Terbaik Anak?",
-        "premise": "Perbandingan objektif antara memasukkan anak ke sekolah swasta berkurikulum internasional/bilingual dengan biaya masuk tinggi versus memilih sekolah negeri terdekat lalu mengalokasikan sisa dana untuk les keterampilan dan tabungan masa depan anak.",
-        "uniqueAngle": "Menilai kedua opsi bukan dari gengsi lingkungan sekolah, melainkan dari rasio efisiensi alokasi dana keluarga, dampak psikologis orang tua, serta keleluasaan arus kas bulanan.",
-        "openingHook": "Melihat anak tetangga masuk sekolah swasta megah sering membuat orang tua merasa bersalah. Namun, apakah membayar uang pangkal puluhan juta selalu menjamin masa depan anak lebih baik daripada sekolah negeri?",
+        "workingTitle": "Job Hopping Tiap 2 Tahun vs Loyal 10 Tahun di Satu Perusahaan: Mana Lebih Menjanjikan?",
+        "premise": "Perbandingan komprehensif antara strategi karier pekerja muda yang berpindah kantor tiap 1-2 tahun demi akselerasi kenaikan gaji, versus pekerja yang bertahan loyal di satu perusahaan demi senioritas, kestabilan posisi, dan kenyamanan lingkungan kerja.",
+        "uniqueAngle": "Menilai kedua jalan bukan dari siapa yang tercepat mencapai gaji tinggi, melainkan mengukur rasio antara lonjakan penghasilan versus biaya kesehatan mental (adaptasi berulang) dan risiko kehilangan stabilitas saat badai pemutusan hubungan kerja melanda.",
+        "openingHook": "Temanmu sudah pindah kantor empat kali dalam enam tahun dan gajinya melesat dua kali lipat darimu. Sementara kamu masih duduk di meja yang sama selama tujuh tahun. Apakah loyalitasmu adalah tanda dedikasi, atau ketakutanmu melangkah keluar?",
         "storyBeats": [
-          "Tekanan sosial orang tua muda saat memilih jenjang pendidikan awal bagi anak.",
-          "Rincian komponen biaya: Uang pangkal & SPP swasta vs Biaya operasional negeri + les minat khusus.",
-          "Analisis kualitatif: Fasilitas dan jejaring sosial (swasta) vs Keterampilan adaptasi dan kebebasan finansial orang tua (negeri).",
-          "Simulasi dampak jangka panjang terhadap tabungan pensiun orang tua dan dana pendidikan perguruan tinggi.",
-          "Kesimpulan: Memilih berdasarkan kesehatan finansial rumah tangga tanpa mengorbankan ketenangan keluarga."
+          "Pengantar dilema: fenomena lonjakan gaji kutu loncat versus kenyamanan stabilitas loyalitas.",
+          "Ujian adaptasi: biaya mental membangun reputasi dari nol di tempat baru vs rasa bosan dan kejenuhan di zona nyaman.",
+          "Ketahanan saat krisis ekonomi: bagaimana perusahaan memperlakukan karyawan loyal versus rekrutan baru bergaji tinggi saat restrukturisasi.",
+          "Dampak jangka panjang pada CV dan reputasi kepemimpinan di industri profesional Indonesia.",
+          "Kesimpulan berbasis kondisi personal: kapan waktu tepat melompat dan kapan waktu terbaik menancapkan akar."
         ],
         "comparisonCriteria": [
-          "Biaya masuk awal dan uang pangkal",
-          "Pengeluaran rutin SPP dan biaya operasional bulanan",
-          "Pengembangan keterampilan sosial dan akademis anak",
-          "Fleksibilitas arus kas keluarga untuk proteksi & dana darurat",
-          "Dampak jangka panjang pada dana pendidikan lanjutan (kuliah)"
+          "Laju pertumbuhan penghasilan nominal",
+          "Biaya adaptasi mental dan stres kerja",
+          "Tingkat keamanan kerja (job security) saat krisis perusahaan",
+          "Keluasan jejaring profesional dan kedalaman reputasi industri",
+          "Fleksibilitas hidup dan keseimbangan waktu pribadi"
         ],
         "analysisFramework": [],
         "povScenario": "",
-        "sourceBasis": "Perdebatan hangat orang tua kelas menengah urban terkait pengeluaran pendidikan anak.",
+        "sourceBasis": "Berangkat dari diskusi hangat dunia kerja di video-video karier dan tren dilema komparasi jalur hidup yang diminati penonton muda di Indonesia.",
         "factCheckNotes": [
-          "Biaya sekolah swasta dan negeri ditulis sebagai kisaran estimasi umum di wilayah perkotaan Indonesia dan bersifat ilustratif.",
-          "Bukan nasihat konsultan pendidikan resmi."
+          "Klaim kenaikan gaji standar job hopping (15-30%) harus dijelaskan sebagai estimasi pasar umum industri tertentu, bukan jaminan pasti di semua sektor.",
+          "Perlu dijelaskan bahwa perlindungan ketenagakerjaan dan pesangon masa kerja diatur dalam regulasi perundang-undangan ketenagakerjaan yang berlaku di Indonesia."
         ],
         "titleOptions": [
-          "Swasta Mahal vs Negeri + Les Mandiri: Mana Terbaik Untuk Anak?",
-          "Dilema Biaya Sekolah Anak: Gengsi Swasta vs Efisiensi Negeri",
-          "Sekolah Swasta vs Negeri: Bandingkan Total Biaya & Realitasnya",
-          "Uang Pangkal Puluhan Juta vs Tabungan Kuliah: Pilih Mana?",
-          "Pendidikan Anak Kelas Menengah: Bayar Swasta atau Investasi Mandiri?"
+          "Pindah Kerja Tiap 2 Tahun vs Setia 10 Tahun: Mana yang Lebih Selamat?",
+          "Kutu Loncat vs Loyal di Satu Kantor: Siapa yang Menang Jangka Panjang?",
+          "Dilema Karier: Berani Resign Demi Gaji atau Bertahan Demi Ketenangan?",
+          "Pindah Kantor Demi Gaji Naik vs Loyalitas: Realitas Setelah 5 Tahun",
+          "Job Hopping vs Loyalitas: Mengukur Harga Sejati Kenaikan Gaji"
         ],
-        "thumbnailConcept": "Perbandingan gedung sekolah swasta modern megah dengan label harga besar vs gedung sekolah negeri bersih dengan ilustrasi grafik tabungan pendidikan yang bertumbuh.",
-        "thumbnailText": "SWASTA VS NEGERI?",
-        "emotionalTrigger": "Khawatir tidak bisa memberikan yang terbaik untuk anak (parental guilt).",
-        "whyItFits": "Menjawab kegalauan mendasar orang tua muda kelas menengah mengenai alokasi anggaran pendidikan.",
+        "thumbnailConcept": "Dua figur pekerja di kantor yang sama: satu sedang mengemasi kardus dengan senyum tegang memegang kontrak baru, satu lagi duduk santai di mejanya dengan tumpukan map kerja yang familiar.",
+        "thumbnailText": "Lompat Gaji vs Nyaman?",
+        "emotionalTrigger": "Kegalauan karier dan rasa tertinggal (FOMO) melihat pencapaian rekan sebaya di platform profesional.",
+        "whyItFits": "Mengisi pilar perbandingan karier yang belum tersentuh di riwayat channel (sebelumnya hanya membandingkan resign wirausaha vs karyawan UMR).",
         "sourceVideoIds": [
-          "TqTIqYfiOIU"
+          "iJsijih5G6o",
+          "smFJ3pvGukA"
         ]
       },
       {
         "id": "idea-03",
         "editorialType": "life_pov",
-        "workingTitle": "POV: Kamu Menolak Ajakan Utang Konsumtif Demi Menyimpan Dana Darurat Keluarga",
-        "premise": "Mengambil sudut pandang orang kedua (Kamu), menceritakan perjuangan seorang pekerja yang konsisten menolak tren gaya hidup rekan kerja seperti ganti gadget tiap tahun atau liburan dengan cicilan paylater, demi membangun dana darurat keluarga. Ketahanan mentalmu diuji saat rekan-rekan menyindirmu 'pelit', hingga kejadian mendadak dalam keluarga membuktikan makna sejati dari tabunganmu.",
-        "uniqueAngle": "Fokus pada pergulatan batin menahan isolasi sosial sementara di tempat kerja demi menjaga keamanan finansial nyata saat situasi darurat menghampiri.",
-        "openingHook": "Setiap jam makan siang, rekan kerjamu memamerkan barang baru hasil cicilan paylater. Kamu hanya tersenyum sambil membawa bekal dari rumah. Di dalam hati, kamu bertanya: apakah kamu terlalu kikir, atau kamu sedang menyelamatkan keluargamu?",
+        "workingTitle": "POV: Kamu Menolak Meminjamkan Uang Tabungan Rumah ke Saudara yang Terlilit Utang",
+        "premise": "Sebagai anak kedua yang berhasil menabung sedikit demi sedikit untuk masa depan, kamu didatangi saudara kandung yang meminta pinjaman puluhan juta karena terjerat utang konsumtif. Orang tuamu menekanmu untuk membantu atas nama kekeluargaan, menempatkanmu pada pilihan: menjadi pahlawan yang mengorbankan impian sendiri atau menjaga batas finansial namun dicap anak pelit dan sombong.",
+        "uniqueAngle": "Mengeksplorasi rasa bersalah mendalam (guilt-tripping) yang kerap dialami anak yang dianggap 'sukses' dalam keluarga besar Indonesia ketika menolak menjadi penyelamat finansial bagi kerabat yang tidak bertanggung jawab.",
+        "openingHook": "Pintu kamarmu diketuk malam itu. Bukan untuk menanyakan kabarmu, melainkan membawa selembar tagihan dan tatapan memelas dari saudaramu. Ibumu berbisik, 'Kamu kan ada tabungan, tolonglah saudaramu sekali ini.' Nafasmu tercekat seketika.",
         "storyBeats": [
-          "Kondisi harian di kantor: Tekanan gaya hidup konsumtif, ajakan nongkrong mahal, dan penggunaan fitur paylater di lingkaran teman.",
-          "Keputusan pribadi: Menahan gengsi, membawa bekal, dan menyisihkan 20% gaji secara konsisten untuk dana darurat.",
-          "Momen ujian: Dianggap pelit dan kurang bergaul oleh rekan kerja saat menolak ikut acara liburan kredit.",
-          "Titik balik: Terjadi krisis kesehatan mendadak pada anggota keluarga yang membutuhkan biaya tunai cepat tanpa jaminan polis.",
-          "Refleksi: Rasa lega luar biasa dapat membayar tanpa utang baru, menyadari bahwa ketenangan pikiran jauh lebih berharga daripada pujian sementara."
+          "Perjuangan sunyi mengumpulkan tabungan: menahan diri dari segala keinginan konsumtif selama bertahun-tahun.",
+          "Momen konfrontasi keluarga: permintaan pinjaman mendadak dengan dalih darurat yang ternyata bermula dari utang gaya hidup.",
+          "Tekanan emosional orang tua: stigma 'uang bisa dicari lagi, tapi persaudaraan tak ternilai'.",
+          "Perang batin mengambil keputusan: konsekuensi menolak pinjaman (dikucilkan secara dingin) vs meminjamkan (kehilangan aset masa depan tanpa kepastian kembali).",
+          "Resolusi kedewasaan: menetapkan batasan cinta keluarga tanpa harus merusak masa depan finansial diri sendiri."
         ],
         "comparisonCriteria": [],
         "analysisFramework": [],
-        "povScenario": "Kamu adalah seorang pekerja kantor usia 28 tahun yang memilih menahan gengsi di depan teman-teman demi mengisi rekening dana darurat keluarga. Kamu harus melewati rasa canggung dan sindiran halus harian hingga sebuah krisis membuktikan kebenaran pilihanmu.",
-        "sourceBasis": "Pengalaman nyata pekerja urban yang berjuang melawan kebiasaan utang konsumtif di lingkungan kerja.",
+        "povScenario": "Kamu adalah pekerja berusia 29 tahun yang hidup berhemat di kosan demi mengejar target menikah dan membeli hunian. Kakak tertuamu yang selalu bergaya hidup mewah di media sosial tiba-tiba didatangi penagih utang, dan keluarga besar menuntutmu menyerahkan uang tabunganmu untuk melunasi utang tersebut.",
+        "sourceBasis": "Terinspirasi dari dinamika utang keluarga pada video 'Sepulang Sekolah' (iJsijih5G6o) dan 'Uncensored Story' (lJPFoGjfGm0) serta format penceritaan POV sosial seperti di video Konglo (smFJ3pvGukA).",
         "factCheckNotes": [
-          "Narasi bersifat fiksi reflektif berbasis situasi sosial umum.",
-          "Persentase alokasi tabungan disebut sebagai contoh acuan pengelolaan keuangan secara umum."
+          "Narasi menegaskan bahwa bantuan finansial keluarga dapat berupa bantuan non-tunai atau mediasi utang, bukan menafikan empati keluarga secara total.",
+          "Disclaimer dicantumkan bahwa situasi hukum utang-piutang perseorangan memiliki batasan tanggung jawab hukum yang terpisah antar-individu dewasa."
         ],
         "titleOptions": [
-          "POV: Kamu Menolak Utang Konsumtif Demi Dana Darurat",
-          "POV: Dipikir Pelit Karena Hemat, Kamu Selamat Saat Krisis Datang",
-          "POV: Kamu Menahan Gengsi Saat Teman Kantor Hobi Cicil Paylater",
-          "POV: Harga Sebuah Ketenangan Batin Tanpa Tagihan Utang",
-          "POV: Kamu Memilih Simpan Tabungan Saat Orang Lain Pamer Gaya Hidup"
+          "POV: Menolak Pinjamkan Uang ke Saudara Demi Menjaga Masa Depanmu",
+          "POV: Kamu Dituduh Pelit Karena Menolak Menanggung Utang Saudaramu",
+          "Saat Keluarga Meminta Tabungan Rumahmu: Bertahan atau Mengalah?",
+          "POV: Kamu Memilih Dicap Sombong Daripada Tabungan Masa Depan Lenyap",
+          "Dilema Menolak Pinjaman Saudara: Harga Sebuah Batasan Finansial"
         ],
-        "thumbnailConcept": "Karakter utama duduk tenang melihat layar HP berisi saldo tabungan darurat aman, sementara bayangan di belakang menampilkan tumpukan surat tagihan utang milik lingkungan sosial.",
-        "thumbnailText": "MENAHAN GENGSI KANTOR",
-        "emotionalTrigger": "Rasa terisolasi secara sosial karena memilih hidup hemat dan validasi atas keputusan finansial yang bijak.",
-        "whyItFits": "Sangat kuat secara dramatis dan memberi ketenangan emosional bagi penonton yang sedang berjuang hemat.",
+        "thumbnailConcept": "Pemandangan sudut meja makan keluarga saat malam: tangan seseorang memegang buku tabungan yang tertutup rapat di bawah meja, sementara di seberang meja tampak bayangan keluarga yang menunggu jawaban dengan tegang.",
+        "thumbnailText": "Bantu Saudara vs Tabungan?",
+        "emotionalTrigger": "Beban moral, rasa bersalah kultural, dan perjuangan menetapkan batasan personal di dalam keluarga inti.",
+        "whyItFits": "Memberikan representasi penderitaan sunyi banyak anak muda Indonesia yang sering dijadikan 'sumber dana darurat' keluarga besar tanpa kesepakatan yang adil.",
         "sourceVideoIds": [
-          "iJsijih5G6o",
-          "lJPFoGjfGm0"
+          "lJPFoGjfGm0",
+          "smFJ3pvGukA"
         ]
       },
       {
         "id": "idea-04",
-        "editorialType": "life_analysis",
-        "workingTitle": "Gaji 5 Juta di Kota Besar: Berapa Batas Maksimal Biaya Sewa, Makan, & Tabungan?",
-        "premise": "Analisis realistis mengenai pengelolaan keuangan pekerja berpenghasilan standar (sekitar Rp5 juta/bulan) di kota besar Indonesia. Membedah alokasi ideal untuk biaya tempat tinggal, konsumsi harian, transportasi, subsidi orang tua, dan porsi tabungan minim tanpa memaksakan standar finansial yang tidak masuk akal.",
-        "uniqueAngle": "Menolak rumus anggaran teoritis 50-30-20 yang sering tidak realistis untuk standar gaji perkotaan; menggantinya dengan simulasi anggaran berbasis skala prioritas bertahan hidup dan batas toleransi aman.",
-        "openingHook": "Banyak pakar keuangan menyuruhmu menabung 30% dari gaji. Tapi jika gajimu 5 juta dan bayar kontrakan saja sudah makan 1,5 juta, bagaimana cara membaginya tanpa merasa tercekik setiap pertengahan bulan?",
+        "editorialType": "comparison",
+        "workingTitle": "SD Swasta Unggulan Berbiaya Tinggi vs SD Negeri Plus Kursus: Mana Alokasi Terbaik?",
+        "premise": "Membandingkan secara objektif dua strategi pendidikan dasar anak bagi orang tua kelas menengah: memasukkan anak ke SD swasta Islam terpadu/internasional dengan uang pangkal puluhan juta dan SPP tinggi, versus memilih SD negeri dengan biaya operasional murah lalu mengalokasikan sisa dana bulanan untuk les keterampilan khusus dan instrumen investasi masa depan.",
+        "uniqueAngle": "Menghilangkan anggapan bahwa orang tua yang memilih sekolah negeri kurang peduli pada anak, serta menguji apakah lingkungan pertemanan swasta sepadan dengan beban arus kas bulanan orang tua yang rentan stres.",
+        "openingHook": "Setiap masa pendaftaran sekolah tiba, grup obrolan orang tua berubah menjadi ajang kecemasan massal. Apakah masa depan anakmu benar-benar ditentukan oleh nama megah di gerbang sekolah dasar, atau oleh ketenangan finansial keluargamu di rumah?",
         "storyBeats": [
-          "Realitas pengeluaran pokok pekerja perkotaan dengan penghasilan Rp5 juta per bulan.",
-          "Kritik terhadap rumus finansial generik yang tidak ramah pada realitas biaya sewa dan makanan di kota besar.",
-          "Bedah pos pengeluaran realistis: Tempat tinggal (maks 25-30%), makan & operasional (40%), subsidi/sosial (15%), dan tabungan/asuransi (15%).",
-          "Risiko 'kebocoran halus': Biaya kopi harian, ongkos kirim makanan online, dan langganan digital tak terpakai.",
-          "Langkah praktis mengamankan cashflow agar tetap bisa menabung meski nominalnya kecil secara konsisten."
+          "Kegalauan orang tua baru: tekanan gengsi lingkungan perumahan perkotaan seputar pilihan sekolah anak.",
+          "Komparasi biaya riil: simulasi uang pangkal, SPP bulanan, dan biaya kegiatan tahunan SD swasta vs SD negeri.",
+          "Faktor kurikulum dan lingkungan sosial: pembentukan karakter, rasio guru-murid, dan jejaring pertemanan keluarga.",
+          "Opsi alternatif SD Negeri + kursus minat bakat: fleksibilitas alokasi sisa dana untuk tabungan kuliah anak.",
+          "Pertimbangan psikologis orang tua: dampak stres finansial orang tua terhadap kualitas pola asuh di rumah."
         ],
-        "comparisonCriteria": [],
-        "analysisFramework": [
-          "Tesis: Keberhasilan mengelola gaji pas-pasan bukan terletak pada seberapa ketat menahan lapar, melainkan pada kejelasan menentukan batas maksimal biaya tetap (fixed cost).",
-          "Sebab-Akibat: Tingginya biaya tempat tinggal & transportasi -> Sisa uang belanja menipis -> Memicu penggunaan utang konsumtif kecil di akhir bulan.",
-          "Perspektif Seimbang: Menghargai kebutuhan rekreasi kecil agar tidak burnout, namun menetapkan batas tegas pada biaya sewa tempat tinggal.",
-          "Langkah Praktis: Catat 3 pengeluaran terbesar, negosiasikan biaya tempat tinggal, dan pisahkan rekening gaji dengan rekening operasional harian sejak hari pertama gajian."
+        "comparisonCriteria": [
+          "Total komitmen biaya 6 tahun (uang masuk, SPP, seragam, dan kegiatan)",
+          "Kualitas fasilitas penunjang dan rasio perhatian guru terhadap murid",
+          "Fleksibilitas arus kas keluarga untuk tabungan darurat dan jenjang lanjut",
+          "Akses pengayaan keterampilan khusus di luar jam akademik",
+          "Dampak tingkat stres finansial orang tua terhadap keharmonisan rumah tangga"
         ],
+        "analysisFramework": [],
         "povScenario": "",
-        "sourceBasis": "Analisis pengeluaran riil pekerja kelas menengah bawah di wilayah metropolitan (Jabodetabek/Surabaya/Bandung).",
+        "sourceBasis": "Diadaptasi dari kegelisahan nyata orang tua muda perkotaan terkait alokasi dana pendidikan anak, mengacu pada tren perdebatan finansial keluarga di data video YouTube lokal.",
         "factCheckNotes": [
-          "Angka gaji Rp5 juta dan rincian biaya sewa/makan adalah asumsi simulasi perkiraan rata-rata kota besar di Indonesia.",
-          "Bukan nasihat keuangan berlisensi."
+          "Biaya uang pangkal dan SPP disajikan sebagai rentang estimasi rata-rata sekolah swasta perkotaan (misal: SPP Rp1-3 juta/bulan) tanpa menyebut jenama sekolah tertentu.",
+          "Disebutkan secara transparan bahwa mutu SD negeri sangat bervariasi bergantung pada zonasi, fasilitas daerah, dan kepemimpinan sekolah setempat."
         ],
         "titleOptions": [
-          "Gaji 5 Juta Pas-Pasan di Kota Besar: Gimana Cara Atur Anggarannya?",
-          "Cara Bertahan Gaji 5 Juta: Alokasi Sewa, Makan, & Tabungan Realistis",
-          "Gaji 5 Juta Jangan Mau Tercekik: Analisis Pos Biaya Hidup Kota",
-          "Batas Aman Sewa & Makan Kalau Gajimu 5 Juta Per Bulan",
-          "Atur Gaji 5 Juta Tanpa Utang: Simulasi Budgeting Kelas Menengah"
+          "SD Swasta Mahal vs SD Negeri Plus Les: Mana Investasi Terbaik untuk Anak?",
+          "Memilih Sekolah Anak: Bayar SPP Jutaan atau Tabung untuk Kuliah?",
+          "SD Negeri vs Swasta Unggulan: Realitas Beban Finansial Orang Tua",
+          "Dilema Pendidikan Dasar: Mengukur Nilai Asli Uang Pangkal Puluhan Juta",
+          "Sekolah Dasar Idaman vs Dompet Aman: Menentukan Pilihan Tanpa Gengsi"
         ],
-        "thumbnailConcept": "Tampilan grafik dompet terbuka dengan pembagian amplop bertuliskan Sewa, Makan, Ortu, dan Sisanya Tabungan Kecil.",
-        "thumbnailText": "ATUR GAJI 5 JUTA",
-        "emotionalTrigger": "Keinginan untuk mengendalikan keuangan pribadi dan terbebas dari rasa cemas di akhir bulan.",
-        "whyItFits": "Menjawab kebutuhan sangat praktis dan mendasar dari mayoritas penonton pekerja perkotaan.",
+        "thumbnailConcept": "Visual perbandingan dua anak berseragam merah putih: satu berada di depan gedung megah dengan brosur biaya tinggi, satu lagi belajar melukis/kursus privat dengan latar belakang rumah yang tenang.",
+        "thumbnailText": "Sekolah Mahal vs Cerdas?",
+        "emotionalTrigger": "Kekhawatiran orang tua akan masa depan anak dan rasa bersalah takut dianggap tidak memberikan yang terbaik bagi generasi penerus.",
+        "whyItFits": "Melengkapi tema pendidikan anak yang sebelumnya di riwayat channel hanya dibahas secara abstrak (dana pensiun vs pendidikan), kini ditarik ke keputusan taktis memilih sekolah dasar.",
         "sourceVideoIds": [
           "sDqdkc-9tBo",
-          "TqTIqYfiOIU"
+          "iJsijih5G6o"
         ]
       },
       {
         "id": "idea-05",
-        "editorialType": "comparison",
-        "workingTitle": "BPJS Kesehatan + Dana Darurat vs Asuransi Swasta Mandiri: Mana Lebih Efisien?",
-        "premise": "Perbandingan mendalam antara mengandalkan BPJS Kesehatan yang dikombinasikan dengan pembesaran dana darurat mandiri versus membayar premi asuransi kesehatan swasta setiap bulan untuk proteksi keluarga kelas menengah.",
-        "uniqueAngle": "Menganalisis efisiensi biaya serta kenyamanan alur layanan medis tanpa mendewakan asuransi swasta maupun menyepelekan sistem BPJS Kesehatan.",
-        "openingHook": "Saat anggota keluarga sakit, keputusan finansial terbaik adalah yang tidak menguras tabungan. Namun, apakah cukup hanya mengandalkan BPJS Kesehatan, ataukah wajib menyisihkan 1-2 juta tiap bulan untuk premi asuransi swasta?",
+        "editorialType": "life_pov",
+        "workingTitle": "POV: Suami Istri Bekerja, Memilih Bayar Daycare daripada Menitipkan Anak ke Mertua",
+        "premise": "Sebagai pasangan muda perkotaan yang sama-sama harus bekerja demi menopang ekonomi keluarga, kalian sepakat menyisihkan sepertiga penghasilan untuk menitipkan anak di daycare berizin daripada menitipkannya secara gratis ke rumah orang tua/mertua. Keputusan ini memicu drama keluarga besar yang merasa tersinggung dan menganggap kalian membuang uang percuma.",
+        "uniqueAngle": "Membongkar anggapan bahwa menitipkan anak ke kakek-nenek adalah 'gratis', dengan menelusuri biaya tak terlihat berupa kompromi pola asuh, beban fisik lansia yang sepuh, dan potensi konflik rumah tangga terselubung.",
+        "openingHook": "'Kenapa harus buang uang jutaan buat orang asing kalau neneknya ada di rumah?' Pertanyaan mertuamu terdengar sederhana di meja makan, tapi kamu tahu persis: tidak ada yang benar-benar gratis jika harus dibayar dengan ketegangan hubungan keluarga setiap hari.",
         "storyBeats": [
-          "Pertimbangan utama proteksi kesehatan bagi keluarga muda Indonesia.",
-          "Analisis Skema A (BPJS + Dana Darurat): Bebas biaya premi bulanan tinggi, alur berjenjang, dana darurat siap untuk kebutuhan non-cover.",
-          "Analisis Skema B (Asuransi Swasta): Akses cepat rumah sakit swasta, kenyamanan fasilitas, namun ada beban premi rutin yang harus konsisten dibayar.",
-          "Simulasi risiko finansial jika terjadi kemacetan cashflow bulanan terhadap keberlangsungan polis vs keberadaan BPJS.",
-          "Kesimpulan dan panduan memilih berdasarkan kondisi kesehatan keluarga serta stabilitas pendapatan harian."
+          "Dilema pasangan muda dua sumber penghasilan: kebutuhan nafkah bersama di tengah realitas pengasuhan balita.",
+          "Tawaran tulus namun berisiko: niat baik kakek-nenek untuk mengasuh anak secara cuma-cuma.",
+          "Benturan pola asuh antar-generasi: perbedaan pandangan soal screen-time, asupan gula, dan disiplin yang memicu gesekan batin.",
+          "Biaya riil menitipkan anak di daycare: perjuangan memangkas pos belanja lain demi membayar biaya profesional pengasuhan.",
+          "Ketenangan jangka panjang: menjaga hubungan mertua-menantu tetap harmonis sebagai kakek-nenek penghibur, bukan pengasuh harian penuh waktu."
         ],
-        "comparisonCriteria": [
-          "Beban pengeluaran rutin bulanan (premi vs iuran wajib BPJS)",
-          "Kecepatan dan kemudahan akses fasilitas kesehatan (alur berjenjang vs langsung)",
-          "Cakupan perlindungan penyakit dan tindakan medis",
-          "Ketahanan skema terhadap risiko ketidakpastian pendapatan (PHK/krisis)",
-          "Kebutuhan alokasi dana darurat pendamping"
-        ],
+        "comparisonCriteria": [],
         "analysisFramework": [],
-        "povScenario": "",
-        "sourceBasis": "Diskusi mendasar perencana keuangan dan keluarga muda terkait efisiensi biaya kesehatan.",
+        "povScenario": "Kamu dan pasangan sama-sama bekerja dari jam 8 pagi hingga 5 sore. Mertuamu yang tinggal berjarak 15 menit menawarkan untuk mengasuh bayimu setiap hari. Namun setelah melihat perbedaan gaya mendidik dan kondisi fisik mertua yang mudah lelah, kalian memutuskan membayar jasa penitipan anak profesional.",
+        "sourceBasis": "Terinspirasi dari tingginya respons audiens terhadap tema relasi menantu-mertua dan drama domestik pada riwayat channel terdahulu, dikombinasikan dengan format narasi POV kehidupan sehari-hari.",
         "factCheckNotes": [
-          "Peraturan BPJS Kesehatan dan ketentuan polis swasta disampaikan sebagai ilustrasi umum skema proteksi di Indonesia.",
-          "Video menyertakan disclaimer bahwa narasi ini bukan rekomendasi produk asuransi atau konsultasi medis resmi."
+          "Biaya jasa daycare disajikan sebagai ilustrasi rentang umum penitipan anak perkotaan (misal: Rp1,5 - 3,5 juta per bulan per anak).",
+          "Edukasi menekankan pentingnya memeriksa perizinan, sertifikasi pengasuh, dan protokol keselamatan fasilitas daycare yang dipilih."
         ],
         "titleOptions": [
-          "BPJS + Dana Darurat vs Asuransi Swasta: Mana Paling Efisien?",
-          "Cukup BPJS atau Wajib Asuransi Swasta? Bedah Proteksi Kesehatan",
-          "Dilema Biaya Berobat Keluarga: Pilih BPJS atau Bayar Premi Swasta?",
-          "Asuransi Swasta vs Memperbesar Dana Darurat: Hitungan Realistisnya",
-          "Proteksi Kesehatan Kelas Menengah: Hemat BPJS vs Kenyamanan Swasta"
+          "POV: Memilih Bayar Daycare daripada Menitipkan Anak Gratis ke Mertua",
+          "Titip Anak ke Kakek-Nenek vs Daycare: Saat Gratis Tak Selalu Mudah",
+          "POV: Menjaga Hubungan Mertua dengan Menolak Tawaran Asuh Anak",
+          "Bukan Tak Menghargai: Alasan Pasangan Muda Memilih Penitipan Anak",
+          "POV: Mengasuh Anak Sendiri di Tengah Tuntutan Dua Karir Pekerja"
         ],
-        "thumbnailConcept": "Kartu BPJS Kesehatan dan Tumpukan Tabungan Dana Darurat bersanding di sebelah kiri, berseberangan dengan Polis Asuransi Swasta dan Kartu Cashless di sebelah kanan.",
-        "thumbnailText": "BPJS ATAU SWASTA?",
-        "emotionalTrigger": "Kecemasan akan risiko kebangkrutan akibat biaya pengobatan medis yang melambung tinggi.",
-        "whyItFits": "Melengkapi kebutuhan edukasi keputusan hidup penting dalam ranah proteksi finansial keluarga.",
+        "thumbnailConcept": "Seorang ibu muda menggendong tas kerja dan menyerahkan anaknya ke pengasuh daycare yang ramah, dengan inset bayangan nenek di rumah duduk lelah di kursi goyang.",
+        "thumbnailText": "Titip Ortu vs Daycare?",
+        "emotionalTrigger": "Dilema bersalah orang tua pekerja (working parents guilt) dan kecemasan menjaga batasan harmonis dengan keluarga mertua.",
+        "whyItFits": "Topik pengasuhan anak dan relasi mertua merupakan irisan emosional tertinggi di ranah drama kehidupan Indonesia yang belum pernah dibahas dari sudut pengasuhan anak pekerja.",
         "sourceVideoIds": [
-          "TqTIqYfiOIU"
+          "W7iNtejzKpM",
+          "smFJ3pvGukA"
         ]
       }
     ],
@@ -989,75 +1008,82 @@
       {
         "day": 1,
         "format": "long",
-        "topic": "Resign vs Bertahan Gaji UMR",
-        "workingTitle": "Resign Demi Usaha Mandiri vs Bertahan Karyawan UMR: Mana Lebih Aman di Masa Sulit?",
-        "oneLineDescription": "Analisis mendalam mengenai pertimbangan finansial dan risiko realitas antara wirausaha mandiri dan bertahan sebagai karyawan UMR."
+        "topic": "Jebakan Finansial Kelas Menengah",
+        "workingTitle": "Jebakan Kelas Menengah: Kenapa Gaji Rp7-10 Juta di Kota Justru Terasa Makin Miskin?",
+        "oneLineDescription": "Analisis mendalam mengenai pengeluaran terselubung dan kerentanan finansial pekerja perkotaan di atas UMR."
       },
       {
         "day": 4,
         "format": "shorts",
-        "topic": "Gaji UMR vs Buka Usaha",
-        "workingTitle": "Buka Usaha Sendiri Pasti Bebas Stres? Cek Realitas Ini!",
-        "oneLineDescription": "Shorts poin ringkas mengenai risiko arus kas tahun pertama usaha mandiri dibanding kepastian gaji UMR."
+        "topic": "Ilusi Phantom Wealth",
+        "workingTitle": "Gaji Naik 2 Kali Lipat Tapi Tetap Pas-pasan? Ini Sebabnya #Shorts",
+        "oneLineDescription": "Poin inti mengenai kenaikan fixed cost yang otomatis menyerap kenaikan penghasilan pekerja."
       },
       {
-        "day": 8,
+        "day": 7,
         "format": "long",
-        "topic": "Pendidikan Anak Kelas Menengah",
-        "workingTitle": "Sekolah Swasta Elite vs Sekolah Negeri + Les Mandiri: Mana Investasi Terbaik Anak?",
-        "oneLineDescription": "Membandingkan total biaya pendidikan swasta mahal dengan strategi sekolah negeri plus pengayaan keterampilan anak."
+        "topic": "Strategi Karier",
+        "workingTitle": "Job Hopping Tiap 2 Tahun vs Loyal 10 Tahun di Satu Perusahaan: Mana Lebih Menjanjikan?",
+        "oneLineDescription": "Komparasi objektif antara kenaikan gaji cepat kutu loncat versus stabilitas mental pekerja loyal."
       },
       {
-        "day": 11,
+        "day": 10,
         "format": "shorts",
-        "topic": "Gengsi Biaya Sekolah Anak",
-        "workingTitle": "Uang Pangkal Swasta Puluhan Juta: Worth It Atau Hanya Gengsi?",
-        "oneLineDescription": "Pertanyaan reflektif singkat bagi orang tua muda dalam menyikapi tekanan sosial biaya sekolah anak."
+        "topic": "Dilema Pindah Kerja",
+        "workingTitle": "Kapan Waktu Tepat Resign Demi Gaji Lebih Tinggi? #Shorts",
+        "oneLineDescription": "Tips cepat 3 indikator kapan kamu harus melompat ke perusahaan baru atau bertahan."
       },
       {
-        "day": 15,
+        "day": 13,
         "format": "long",
-        "topic": "POV Ketahanan Tabungan",
-        "workingTitle": "POV: Kamu Menolak Ajakan Utang Konsumtif Demi Menyimpan Dana Darurat Keluarga",
-        "oneLineDescription": "Storytelling drama POV tentang perjuangan menahan gengsi di tempat kerja demi mengamankan dana darurat."
+        "topic": "Batasan Finansial Keluarga",
+        "workingTitle": "POV: Kamu Menolak Meminjamkan Uang Tabungan Rumah ke Saudara yang Terlilit Utang",
+        "oneLineDescription": "Storytelling POV drama penolakan pinjaman uang keluarga demi menyelamatkan dana darurat masa depan."
       },
       {
-        "day": 18,
+        "day": 17,
         "format": "shorts",
-        "topic": "Bahaya Paylater Konsumtif",
-        "workingTitle": "Disindir Pelit Karena Bawa Bekal? Ini Alasan Tabunganmu Selamat",
-        "oneLineDescription": "Klip POV pendek tentang perbedaan ketenangan pikiran antara pengguna paylater dan pemilik dana darurat."
+        "topic": "Menghadapi Guilt-Trip Keluarga",
+        "workingTitle": "Cara Menolak Pinjamkan Uang ke Saudara Tanpa Merusak Hubungan #Shorts",
+        "oneLineDescription": "Panduan komunikasi asertif saat menghadapi tekanan finansial dari anggota keluarga."
       },
       {
-        "day": 22,
+        "day": 20,
         "format": "long",
-        "topic": "Pengelolaan Gaji Perkotaan",
-        "workingTitle": "Gaji 5 Juta di Kota Besar: Berapa Batas Maksimal Biaya Sewa, Makan, & Tabungan?",
-        "oneLineDescription": "Panduan analisis alokasi anggaran realistis untuk pekerja bergaji Rp5 juta di kota besar tanpa utang."
+        "topic": "Pendidikan Dasar Anak",
+        "workingTitle": "SD Swasta Unggulan Berbiaya Tinggi vs SD Negeri Plus Kursus: Mana Alokasi Terbaik?",
+        "oneLineDescription": "Perbandingan biaya dan dampak psikologis antara menyekolahkan anak di SD mahal vs SD negeri berfasilitas les."
       },
       {
-        "day": 25,
+        "day": 24,
         "format": "shorts",
-        "topic": "Batas Sewa Rumah Ideal",
-        "workingTitle": "Berapa Batas Sewa Kontrakan Biar Gaji 5 Juta Tak Tercekik?",
-        "oneLineDescription": "Tips cepat menentukan persentase maksimal biaya hunian dari gaji bulanan."
+        "topic": "Uang Masuk Sekolah Anak",
+        "workingTitle": "Apakah Sekolah Dasar Mahal Menjamin Masa Depan Anak? #Shorts",
+        "oneLineDescription": "Refleksi singkat 45 detik mengenai esensi pendidikan karakter di rumah versus reputasi sekolah."
       },
       {
-        "day": 29,
+        "day": 27,
         "format": "long",
-        "topic": "Proteksi Kesehatan Keluarga",
-        "workingTitle": "BPJS Kesehatan + Dana Darurat vs Asuransi Swasta Mandiri: Mana Lebih Efisien?",
-        "oneLineDescription": "Perbandingan strategis antara mengandalkan BPJS plus dana darurat dibanding membayar premi asuransi swasta rutin."
+        "topic": "Pengasuhan Anak Pasangan Bekerja",
+        "workingTitle": "POV: Suami Istri Bekerja, Memilih Bayar Daycare daripada Menitipkan Anak ke Mertua",
+        "oneLineDescription": "Cerita POV pergulatan batin orang tua pekerja yang memilih daycare berbayar demi menjaga keharmonisan mertua."
+      },
+      {
+        "day": 30,
+        "format": "shorts",
+        "topic": "Harga Gratis Titip Anak",
+        "workingTitle": "Alasan Menitipkan Anak ke Kakek-Nenek Tidak Pernah Benar-benar Gratis #Shorts",
+        "oneLineDescription": "Kilas reflektif tentang beban psikologis dan kompromi pola asuh saat menitipkan anak ke orang tua."
       }
     ],
     "nextActions": [
-      "Segera mulai produksi Video Utama Ide-01 ('Resign Demi Usaha Mandiri vs Bertahan Karyawan UMR') sebagai prioritas pertama minggu ini.",
-      "Siapkan materi visual thumbnail Ide-01 dengan elemen visual kontras (slip gaji vs dokumen usaha) dan teks tegas 'RESIGN ATAU BERTAHAN?'.",
-      "Riset kisaran estimasi biaya operasional usaha mikro serta rata-rata UMR perkotaan untuk dimasukkan sebagai contoh angka simulasi yang transparan.",
-      "Draf skrip opening hook Ide-01 agar langsung menyentuh dilema emosional penonton di 30 detik pertama."
+      "Memulai riset data sekunder dan penyusunan naskah lengkap untuk 'idea-01' (Jebakan Kelas Menengah) sebagai rilisan prioritas utama.",
+      "Mengumpulkan rentang biaya hidup riil (estimasi sewa, cicilan, premi kesehatan, transportasi) kota-kota besar di Indonesia untuk memperkuat tabel simulasi di video pertama.",
+      "Membuat sketsa visual dan A/B testing desain thumbnail untuk 'idea-01' guna menguji kontras tipografi 'Gaji Naik, Tabungan Lenyap?' dengan palet warna bernuansa tenang.",
+      "Menyusun template disclaimer transparan agar setiap konten komparasi dan analisis finansial memiliki rambu edukatif yang jelas tanpa nada menghakimi."
     ]
   },
   "selectedIdeaId": "idea-01",
-  "outputId": "long-rc-49889459586-1",
+  "outputId": "long-rc-50100453071-1",
   "productionError": "Generate narasi dan subtitle gagal dengan exit code 1"
 }

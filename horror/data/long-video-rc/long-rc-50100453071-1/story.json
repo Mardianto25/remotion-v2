@@ -1,0 +1,422 @@
+{
+  "title": "Jebakan Kelas Menengah: Kenapa Gaji Rp7-10 Juta di Kota Justru Terasa Makin Miskin?",
+  "description": "Menganalisis realitas pekerja perkotaan dengan penghasilan di atas UMR namun terjebak dalam kecemasan finansial permanen akibat biaya hidup, cicilan, dan ketiadaan jaring pengaman sosial.",
+  "category": "life",
+  "genre": "life",
+  "disclaimer": "Angka dan simulasi gaji yang disajikan adalah ilustrasi rata-rata kelas menengah perkotaan di Indonesia. Pengeluaran riil bergantung pada jumlah tanggungan dan kondisi masing-masing.",
+  "narration": "Ponselmu berdering di atas meja kerja yang berantakan. Layar menyala menampilkan notifikasi tagihan bulanan, sementara saldo rekeningmu tinggal menyisakan angka yang membuat dada terasa sesak. Ingatkah saat pertama kali kamu menembus angka gaji tujuh juta rupiah? Rasanya dunia di genggaman. Ada rasa bangga, seolah kerja kerasmu selama ini akhirnya terbayar lunas. Kamu merasa sudah naik kelas, siap menikmati hidup yang sedikit lebih nyaman di kota besar. Tapi anehnya, setelah gajinya naik, kenapa rasanya dompetmu justru semakin cepat kosong? Dulu saat gaji masih tiga juta, kamu bisa bertahan hidup meski pas-pasan. Sekarang, dengan gaji delapan juta, uang itu seperti menguap begitu saja sebelum tanggal dua puluh lima tiba. Kamu tidak sering liburan mewah, tidak pula membeli barang branded setiap minggu. Lalu, ke mana sebenarnya uangmu pergi? Inilah paradoks kenaikan gaji yang sering menimpa pekerja perkotaan. Saat pendapatan bertambah, standar hidupmu ikut bergeser tanpa disadari. Mari kita lihat anatomi pengeluaran harianmu. Gaji delapan juta rupiah di kota besar Tier 1 tidak murni milikmu. Potongan pajak, iuran BPJS mandiri, dan biaya transportasi harian langsung memangkas seperempatnya di awal bulan. Belum lagi tuntutan penampilan profesional di kantor. Kemeja harus rapi, sepatu harus layak pakai, dan sesekali harus ikut nongkrong demi menjaga relasi kerja. Tanpa sadar, komitmen pengeluaran tetapmu membengkak. Cicilan motor atau kendaraan untuk menunjang mobilitas, cicilan laptop, dan biaya sewa tempat tinggal menyedot sebagian besar sisa uangmu. Kamu terjebak dalam apa yang disebut sebagai kekayaan semu atau phantom wealth. Di atas kertas, gajimu terlihat mapan. Tapi secara likuiditas, kamu sangat rentan. Kamu tidak berhak menerima bantuan sosial dari negara karena dianggap mampu secara statistik. Namun di sisi lain, tabunganmu tidak cukup tebal untuk menghadapi guncangan ekonomi mendadak. Inilah kerentanan kelas menengah. Satu peristiwa darurat saja, seperti anggota keluarga mendadak sakit atau kendaraan utama rusak parah, bisa langsung meruntuhkan seluruh perencanaan keuanganmu. Tanpa jaring pengaman sosial yang memadai, kamu hanya berjarak satu musibah dari jurang kebangkrutan. Tekanan sosial dari lingkungan sekitar juga memperparah keadaan. Teman-teman sekantormu mulai membicarakan investasi kripto, liburan akhir pekan ke luar kota, atau cicilan rumah di pinggiran kota. Ada rasa takut tertinggal yang memaksa kamu ikut mengambil komitmen baru agar tetap merasa 'layak' berada di lingkaran sosial tersebut. Fenomena ini bernama lifestyle creep, di mana gaya hidup naik secara otomatis mengikuti kenaikan pendapatan, sehingga kapasitas menabungmu tetap berada di titik nol. Kamu merasa sedang bekerja sangat keras, lembur sampai malam, mengorbankan waktu istirahat, tapi tidak ada aset bersih yang benar-benar bertambah dari tahun ke tahun. Ini adalah treadmill finansial yang melelahkan secara mental. Lalu, bagaimana cara keluar dari lingkaran cemas ini? Langkah pertama bukanlah mencari pekerjaan kedua yang justru menguras sisa tenaga fisikmu, melainkan melakukan audit jujur terhadap seluruh komitmen tetap bulananmu. Coba bekukan kenaikan gaya hidup selama dua belas bulan ke depan. Saat mendapat bonus atau kenaikan gaji, alokasikan minimal separuhnya langsung ke instrumen likuid yang terpisah dari rekening harian. Tata ulang definisi cukup versimu sendiri, bukan berdasarkan standar media sosial orang lain. Memiliki sisa uang di tabungan jauh lebih mendamaikan hati daripada memaksakan diri tampil sempurna di depan orang yang bahkan tidak peduli saat kamu kesulitan. Kekayaan bukan tentang seberapa besar nominal yang masuk ke rekeningmu setiap bulan, melainkan seberapa tenang tidurmu tanpa cemas menghadapi tanggal berikutnya. Kalau kamu di posisi ini, apa langkah pertama yang akan kamu ambil untuk keluar dari jebakan finansial ini? Tulis alasanmu di komentar.",
+  "openingHook": "Ponselmu berdering di atas meja kerja yang berantakan. Layar menyala menampilkan notifikasi tagihan bulanan, sementara saldo rekeningmu tinggal menyisakan angka yang membuat dada terasa sesak.",
+  "finalReveal": "Kekayaan bukan tentang seberapa besar nominal yang masuk ke rekeningmu setiap bulan, melainkan seberapa tenang tidurmu tanpa cemas menghadapi tanggal berikutnya.",
+  "endingType": "reflection",
+  "endingHook": "Kapan terakhir kali kamu merasa benar-benar tenang tanpa memikirkan cicilan atau tagihan?",
+  "endingQuestion": "Kalau kamu berada di posisi ini, apa langkah pertama yang akan kamu ambil untuk keluar dari jebakan finansial ini? Tulis alasanmu di komentar.",
+  "characters": [
+    {
+      "name": "Budi",
+      "visualBible": "Pria Indonesia usia 29 tahun, wajah lelah realistis, rambut hitam pendek rapi, bertubuh sedang, mengenakan kemeja kantoran biru muda lengan panjang yang dilipat rapi dan celana bahan gelap."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_01",
+      "heading": "INT. KAMPAR KANTOR - MALAM",
+      "narration": "Ponselmu berdering di atas meja kerja yang berantakan. Layar menyala menampilkan notifikasi tagihan bulanan, sementara saldo rekeningmu tinggal menyisakan angka yang membuat dada terasa sesak.",
+      "visualPrompt": "Medium close-up of Budi, a 29-year-old Indonesian man with tired realistic face, short neat black hair, wearing a light blue rolled-up sleeve office shirt, looking anxiously at a glowing smartphone screen on a cluttered office desk at night, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "tired worker looking at phone bills at night office 3d animation",
+      "mood": "tense and anxious",
+      "audioCues": [
+        {
+          "sound": "phone-ringtone",
+          "action": "Ponsel berdering di atas meja",
+          "timing": "start",
+          "offsetSeconds": 0.5,
+          "intensity": "medium"
+        },
+        {
+          "sound": "notification",
+          "action": "Notifikasi tagihan masuk ke layar ponsel",
+          "timing": "middle",
+          "offsetSeconds": 3,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "heading": "INT. KAMAR KOS - MALAM",
+      "narration": "Ingatkah saat pertama kali kamu menembus angka gaji tujuh juta rupiah? Rasanya dunia di genggaman. Ada rasa bangga, seolah kerja kerasmu selama ini akhirnya terbayar lunas.",
+      "visualPrompt": "Medium shot of Budi, a 29-year-old Indonesian man with short neat black hair and light blue office shirt, sitting on a simple bed in a compact boarding room, smiling faintly while looking at a notification slip, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "man smiling looking at salary slip in small room 3d animation",
+      "mood": "nostalgic and hopeful",
+      "audioCues": [
+        {
+          "sound": "ambient-room",
+          "action": "Suasana malam hari di kamar kos yang tenang",
+          "timing": "start",
+          "offsetSeconds": 0,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "heading": "INT. KANTOR - HARI",
+      "narration": "Kamu merasa sudah naik kelas, siap menikmati hidup yang sedikit lebih nyaman di kota besar. Tapi anehnya, setelah gajinya naik, kenapa rasanya dompetmu justru semakin cepat kosong?",
+      "visualPrompt": "Wide establishing shot of a busy modern office interior, Budi wearing a light blue office shirt working at his desk among colleagues, looking stressed at his computer monitor, premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "busy office worker looking stressed at computer 3d animation",
+      "mood": "concerned",
+      "audioCues": [
+        {
+          "sound": "keyboard-typing",
+          "action": "Suara ketikan keyboard di ruang kerja kantor",
+          "timing": "start",
+          "offsetSeconds": 1,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "heading": "INT. RUMAH KOS - MALAM",
+      "narration": "Dulu saat gaji masih tiga juta, kamu bisa bertahan hidup meski pas-pasan. Sekarang, dengan gaji delapan juta, uang itu seperti menguap begitu saja sebelum tanggal dua puluh lima tiba.",
+      "visualPrompt": "Close-up shot of Budi holding an almost empty wallet, looking down with disappointment inside his simple room, warm desk lamp lighting, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "man holding empty wallet in dim room 3d animation",
+      "mood": "regretful",
+      "audioCues": [
+        {
+          "sound": "zipper",
+          "action": "Dompet dibuka kosong",
+          "timing": "middle",
+          "offsetSeconds": 2.5,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "heading": "INT. CAFE KANTORAN - SIANG",
+      "narration": "Kamu tidak sering liburan mewah, tidak pula membeli barang branded setiap minggu. Lalu, ke mana sebenarnya uangmu pergi? Inilah paradoks kenaikan gaji yang sering menimpa pekerja perkotaan.",
+      "visualPrompt": "Medium shot of Budi sitting at a modern urban cafe table during lunch break, holding a coffee cup thoughtfully while looking out the glass window, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "man thinking at urban cafe table 3d animation",
+      "mood": "reflective",
+      "audioCues": [
+        {
+          "sound": "cafe-ambience",
+          "action": "Suara latar percintaan dan gelas kafe",
+          "timing": "start",
+          "offsetSeconds": 0,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "heading": "INT. MEJA KERJA - HARI",
+      "narration": "Saat pendapatan bertambah, standar hidupmu ikut bergeser tanpa disadari. Mari kita lihat anatomi pengeluaran harianmu.",
+      "visualPrompt": "Over-the-shoulder shot of Budi reviewing a stack of monthly bills and receipt papers on his desk, warm indoor lighting, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "person reviewing bills on desk over shoulder 3d animation",
+      "mood": "analytical",
+      "audioCues": [
+        {
+          "sound": "paper-rustle",
+          "action": "Kertas tagihan dibolak-balik",
+          "timing": "start",
+          "offsetSeconds": 1,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "heading": "EXT. JALAN RAYA KOTA - PAGI",
+      "narration": "Gaji delapan juta rupiah di kota besar Tier 1 tidak murni milikmu. Potongan pajak, iuran BPJS mandiri, dan biaya transportasi harian langsung memangkas seperempatnya di awal bulan.",
+      "visualPrompt": "Wide angle shot of Budi riding a motorcycle through heavy morning traffic in a big Indonesian city, wearing a neat office shirt under a jacket and a helmet, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "commuter riding motorcycle in heavy city traffic 3d animation",
+      "mood": "busy and tense",
+      "audioCues": [
+        {
+          "sound": "car-pass",
+          "action": "Kendaraan kota melintas kencang",
+          "timing": "start",
+          "offsetSeconds": 0.5,
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "heading": "INT. KANTOR - SIANG",
+      "narration": "Belum lagi tuntutan penampilan profesional di kantor. Kemeja harus rapi, sepatu harus layak pakai, dan sesekali harus ikut nongkrong demi menjaga relasi kerja.",
+      "visualPrompt": "Medium shot of Budi adjusting his collar and clean shirt in front of an office restroom mirror, looking at his professional appearance, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "man fixing shirt collar in office mirror 3d animation",
+      "mood": "pressured",
+      "audioCues": [
+        {
+          "sound": "ambient-office",
+          "action": "Suara obrolan ringan di kantor",
+          "timing": "start",
+          "offsetSeconds": 0,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_09",
+      "heading": "INT. KAMAR KOS - MALAM",
+      "narration": "Tanpa sadar, komitmen pengeluaran tetapmu membengkak. Cicilan motor atau kendaraan untuk menunjang mobilitas, cicilan laptop, dan biaya sewa tempat tinggal menyedot sebagian besar sisa uangmu.",
+      "visualPrompt": "Low angle medium shot of Budi sitting at his desk, staring blankly at a laptop screen showing a monthly installment payment confirmation page, dim ambient room light, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "man looking at installment payment screen on laptop 3d animation",
+      "mood": "heavy and stressed",
+      "audioCues": [
+        {
+          "sound": "notification",
+          "action": "Ponsel bergetar tanda jatuh tempo cicilan",
+          "timing": "middle",
+          "offsetSeconds": 2,
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "scene_10",
+      "heading": "INT. RUANG TAMU KOS - MALAM",
+      "narration": "Kamu terjebak dalam apa yang disebut sebagai kekayaan semu atau phantom wealth. Di atas kertas, gajimu terlihat mapan. Tapi secara likuiditas, kamu sangat rentan.",
+      "visualPrompt": "Medium shot of Budi sitting on a small couch in his room, holding his head with one hand while looking at financial planning notes on paper, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "man holding head stressed over financial notes 3d animation",
+      "mood": "anxious",
+      "audioCues": [
+        {
+          "sound": "ambient-room",
+          "action": "Suara hening malam di ruangan",
+          "timing": "start",
+          "offsetSeconds": 0,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_11",
+      "heading": "INT. KANTOR - HARI",
+      "narration": "Kamu tidak berhak menerima bantuan sosial dari negara karena dianggap mampu secara statistik. Namun di sisi lain, tabunganmu tidak cukup tebal untuk menghadapi guncangan ekonomi mendadak.",
+      "visualPrompt": "Close-up shot of Budi typing on his office keyboard with a worried expression, soft office window light, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "worried office worker typing on keyboard close up 3d animation",
+      "mood": "tense",
+      "audioCues": [
+        {
+          "sound": "keyboard-typing",
+          "action": "Suara ketikan cepat di kantor",
+          "timing": "start",
+          "offsetSeconds": 0.5,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_12",
+      "heading": "INT. RUMAH SAKIT / RUANG TUNGGU - HARI",
+      "narration": "Inilah kerentanan kelas menengah. Satu peristiwa darurat saja, seperti anggota keluarga mendadak sakit atau kendaraan utama rusak parah, bisa langsung meruntuhkan seluruh perencanaan keuanganmu.",
+      "visualPrompt": "Medium shot of Budi pacing anxiously in a hospital waiting room corridor, looking at his phone with a worried expression, cinematic lighting, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "man pacing anxiously in hospital hallway 3d animation",
+      "mood": "fearful and tense",
+      "audioCues": [
+        {
+          "sound": "footsteps-wood",
+          "action": "Langkah kaki cemas di ruang tunggu",
+          "timing": "start",
+          "offsetSeconds": 1,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_13",
+      "heading": "INT. KAMAR KOS - MALAM",
+      "narration": "Tanpa jaring pengaman sosial yang memadai, kamu hanya berjarak satu musibah dari jurang kebangkrutan.",
+      "visualPrompt": "Close-up of Budi sitting on his bed in the dark, staring at a banking app on his smartphone showing low balance, glowing phone light illuminating his worried face, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "man looking at low balance banking app in dark room 3d animation",
+      "mood": "desperate",
+      "audioCues": [
+        {
+          "sound": "ambient-room",
+          "action": "Suara hening malam",
+          "timing": "start",
+          "offsetSeconds": 0,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_14",
+      "heading": "INT. CAFE KANTORAN - SIANG",
+      "narration": "Tekanan sosial dari lingkungan sekitar juga memperparah keadaan. Teman-teman sekantormu mulai membicarakan investasi kripto, liburan akhir pekan ke luar kota, atau cicilan rumah di pinggiran kota.",
+      "visualPrompt": "Medium shot of Budi sitting at a cafe table with colleagues who are excitedly chatting and showing their phones, while Budi looks slightly left out and hesitant, premium cinematic 3D animated feature-film style, fully modeled expressive 3D characters and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "man feeling left out among chatting colleagues at cafe 3d animation",
+      "mood": "pressured and peer pressured",
+      "audioCues": [
+        {
+          "sound": "cafe-ambience",
+          "action": "Suara obrolan dan gelak tawa rekan kerja di kafe",
+          "timing": "start",
+          "offsetSeconds": 0,
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "scene_15",
+      "heading": "INT. KANTOR - SORE",
+      "narration": "Ada rasa takut tertinggal yang memaksa kamu ikut mengambil komitmen baru agar tetap merasa 'layak' berada di lingkaran sosial tersebut.",
+      "visualPrompt": "Close-up of Budi looking at his phone notification with a conflicted facial expression, sitting at his office desk during late afternoon, warm sunset lighting through the window, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "man looking conflicted at phone notification sunset 3d animation",
+      "mood": "conflicted",
+      "audioCues": [
+        {
+          "sound": "notification",
+          "action": "Notifikasi grup chat pekerjaan atau sosial",
+          "timing": "middle",
+          "offsetSeconds": 1.5,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_16",
+      "heading": "INT. KAMAR KOS - MALAM",
+      "narration": "Fenomena ini bernama lifestyle creep, di mana gaya hidup naik secara otomatis mengikuti kenaikan pendapatan, sehingga kapasitas menabungmu tetap berada di titik nol.",
+      "visualPrompt": "Medium shot of Budi looking at a financial chart on his laptop, rubbing his eyes in fatigue, sitting at his desk at night, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "fatigued man looking at financial chart on laptop at night 3d animation",
+      "mood": "exhausted",
+      "audioCues": [
+        {
+          "sound": "ambient-room",
+          "action": "Suara hening kamar malam hari",
+          "timing": "start",
+          "offsetSeconds": 0,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_17",
+      "heading": "INT. KANTOR - MALAM",
+      "narration": "Kamu merasa sedang bekerja sangat keras, lembur sampai malam, mengorbankan waktu istirahat, tapi tidak ada aset bersih yang benar-benar bertambah dari tahun ke tahun.",
+      "visualPrompt": "Wide shot of Budi working alone in a dark, empty office late at night, illuminated only by his computer screen light, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "man working alone in dark empty office at night 3d animation",
+      "mood": "lonely and weary",
+      "audioCues": [
+        {
+          "sound": "keyboard-typing",
+          "action": "Suara ketikan lambat di kantor yang sepi malam hari",
+          "timing": "start",
+          "offsetSeconds": 0.5,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_18",
+      "heading": "INT. KAMAR KOS - MALAM",
+      "narration": "Ini adalah treadmill finansial yang melelahkan secara mental. Lalu, bagaimana cara keluar dari lingkaran cemas ini?",
+      "visualPrompt": "Medium close-up of Budi leaning back in his chair, taking a deep breath and looking up at the ceiling with a thoughtful expression, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "man taking deep breath thinking in room 3d animation",
+      "mood": "contemplative",
+      "audioCues": [
+        {
+          "sound": "ambient-room",
+          "action": "Suara hening malam di kamar",
+          "timing": "start",
+          "offsetSeconds": 0,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_19",
+      "heading": "INT. MEJA KERJA - HARI",
+      "narration": "Langkah pertama bukanlah mencari pekerjaan kedua yang justru menguras sisa tenaga fisikmu, melainkan melakukan audit jujur terhadap seluruh komitmen tetap bulananmu.",
+      "visualPrompt": "Medium shot of Budi seriously writing notes and budgeting on a notepad with a pen at his desk, focused and determined expression, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "focused man writing budget notes on paper at desk 3d animation",
+      "mood": "determined",
+      "audioCues": [
+        {
+          "sound": "paper-rustle",
+          "action": "Mencoret catatan pengeluaran di atas kertas",
+          "timing": "middle",
+          "offsetSeconds": 2,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_20",
+      "heading": "INT. KAMAR KOS - PAGI",
+      "narration": "Coba bekukan kenaikan gaya hidup selama dua belas bulan ke depan. Saat mendapat bonus atau kenaikan gaji, alokasikan minimal separuhnya langsung ke instrumen likuid yang terpisah dari rekening harian.",
+      "visualPrompt": "Medium close-up of Budi smiling calmly while tapping his smartphone screen to save money into a separate savings account, morning sunlight coming through the window, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "man smiling saving money on phone app morning light 3d animation",
+      "mood": "optimistic",
+      "audioCues": [
+        {
+          "sound": "notification",
+          "action": "Notifikasi transfer tabungan berhasil",
+          "timing": "middle",
+          "offsetSeconds": 3,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_21",
+      "heading": "INT. RUANG TAMU KOS - HARI",
+      "narration": "Tata ulang definisi cukup versimu sendiri, bukan berdasarkan standar media sosial orang lain. Memiliki sisa uang di tabungan jauh lebih mendamaikan hati daripada memaksakan diri tampil sempurna di depan orang yang bahkan tidak peduli saat kamu kesulitan.",
+      "visualPrompt": "Medium shot of Budi relaxing on a chair with a cup of tea, looking peacefully out the window with a genuine smile of acceptance, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "man relaxing peacefully with tea looking out window 3d animation",
+      "mood": "peaceful and relieved",
+      "audioCues": [
+        {
+          "sound": "ambient-room",
+          "action": "Suasana tenang di dalam ruangan",
+          "timing": "start",
+          "offsetSeconds": 0,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_22",
+      "heading": "INT. KAMAR KOS - MALAM",
+      "narration": "Kekayaan bukan tentang seberapa besar nominal yang masuk ke rekeningmu setiap bulan, melainkan seberapa tenang tidurmu tanpa cemas menghadapi tanggal berikutnya.",
+      "visualPrompt": "Close-up of Budi turning off his bedside lamp with a calm and serene expression, getting ready to sleep peacefully, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "man turning off bedside lamp sleeping peacefully at night 3d animation",
+      "mood": "calm and serene",
+      "audioCues": [
+        {
+          "sound": "ambient-room",
+          "action": "Suasana malam yang tenang dan hening",
+          "timing": "start",
+          "offsetSeconds": 0,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "scene_23",
+      "heading": "INT. KAMAR KOS - HARI",
+      "narration": "Kalau kamu di posisi itu, apa langkah pertama yang akan kamu ambil untuk keluar dari jebakan finansial ini? Tulis alasanmu di komentar.",
+      "visualPrompt": "Medium shot of Budi sitting comfortably in his room, turning his head to look directly forward with an inviting, friendly gesture and expression, encouraging a conversation without any text overlay, premium cinematic 3D animated feature-film style, fully modeled expressive 3D character and environment, natural human proportions, subtle character acting and gestures, physically based materials, detailed textures, smooth cinematic lighting, depth of field, polished Unreal Engine animation quality, landscape 16:9, no text, no logo, no watermark.",
+      "searchQuery": "man inviting friendly discussion talking to camera 3d animation",
+      "mood": "welcoming and conversational",
+      "audioCues": [
+        {
+          "sound": "ambient-room",
+          "action": "Suasana natural ruangan",
+          "timing": "start",
+          "offsetSeconds": 0,
+          "intensity": "low"
+        }
+      ]
+    }
+  ],
+  "outputId": "long-rc-50100453071-1",
+  "contentId": "long-rc-50100453071-1",
+  "format": "long"
+}

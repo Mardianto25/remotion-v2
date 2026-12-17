@@ -1,54 +1,55 @@
 {
-  "selectedAt": "2026-12-16T19:56:41.749Z",
+  "selectedAt": "2026-12-17T16:28:39.210Z",
   "selectionMode": "automatic",
   "productionHistoryChecked": true,
-  "productionHistoryCount": 18,
+  "productionHistoryCount": 20,
   "selectionRule": "Gemini mengurutkan lima ide kehidupan dari prioritas tertinggi sesuai editorial; ide pertama diproduksi otomatis.",
   "idea": {
     "id": "idea-01",
     "editorialType": "life_analysis",
-    "workingTitle": "Resign Demi Usaha Mandiri vs Bertahan Karyawan UMR: Mana Lebih Aman di Masa Sulit?",
-    "premise": "Analisis mendalam mengenai pertimbangan pekerja kelas menengah yang dilematis antara memilih bertahan sebagai karyawan tetap dengan gaji UMR yang stabil namun pas-pasan, versus nekat resign untuk membuka usaha mandiri/jasa sektor informal dengan potensi penghasilan lebih tinggi tetapi penuh risiko ketidakpastian arus kas.",
-    "uniqueAngle": "Membongkar mitos 'jadi bos sendiri pasti lebih bahagia' dengan membandingkan secara jujur risiko modal habis vs risiko efisiensi perusahaan, serta kesiapan jaring pengaman finansial sebelum mengambil keputusan.",
-    "openingHook": "Setiap akhir bulan kamu menatap slip gaji UMR yang habis tanpa sisa untuk biaya hidup. Di saat yang sama, impian resign dan buka usaha sendiri terus memanggil. Namun, apakah keluar dari pekerjaan tetap adalah keputusan berani atau justru langkah gegabah?",
+    "workingTitle": "Jebakan Kelas Menengah: Kenapa Gaji Rp7-10 Juta di Kota Justru Terasa Makin Miskin?",
+    "premise": "Menganalisis realitas pekerja perkotaan dengan penghasilan di atas UMR namun terjebak dalam rasa cemas permanen: tidak berhak menerima bantuan sosial negara, tetapi terlalu rentan untuk membentuk tabungan pensiun yang aman karena tergerus inflasi gaya hidup terselubung dan biaya dasar perkotaan.",
+    "uniqueAngle": "Membongkar konsep 'kekayaan semu' (phantom wealth) di mana kenaikan gaji kelas menengah sering kali langsung diserap oleh biaya komitmen baru (kredit kendaraan, sewa/KPR lebih mahal, premi asuransi mandiri) sebelum sempat membentuk dana darurat sejati.",
+    "openingHook": "Pernahkah kamu merasa, saat gaji masih 3 juta kamu bisa bertahan hidup, tapi begitu gaji menyentuh 8 juta, saldo rekeningmu justru selalu ludes sebelum tanggal 25? Kamu tidak boros berlibur, tapi kenapa rasanya makin sulit bernapas secara finansial?",
     "storyBeats": [
-      "Dilema kestabilan gaji bulanan UMR di tengah kenaikan harga kebutuhan hidup harian.",
-      "Ilusi dan realitas menjadi pelaku usaha mandiri di tahun pertama (jam kerja, ketidakpastian pemasukan, modal kerja).",
-      "Analisis risiko: Efisiensi tempat kerja (karyawan) vs risiko sepi pelanggan dan kegagalan modal (wirausaha).",
-      "Kerangka simulasi dana darurat wajib (6-12 bulan biaya hidup) sebelum memutuskan resign.",
-      "Langkah praktis transisi: Memulai usaha sebagai sampingan (side-hustle) tanpa merusak kinerja pekerjaan utama."
+      "Paradoks kenaikan gaji: ilusi daya beli yang meningkat versus kenaikan biaya hidup tak terlihat.",
+      "Anatomi pengeluaran gaji kelas menengah: komitmen cicilan, kebutuhan menjaga penampilan profesional di kantor, dan hilangnya subsidi pemerintah.",
+      "Kerentanan tanpa jaring pengaman: satu peristiwa darurat (sakit, PHK, musibah keluarga) berjarak tipis dari jurang kebangkrutan.",
+      "Tekanan sosial rekan sebaya: 'lifestyle creep' yang dianggap sebagai standar kelayakan hidup minimal.",
+      "Refleksi dan langkah keluar: audit komitmen bulanan, menata ulang definisi cukup, dan membangun dana darurat tanpa menghakimi diri sendiri."
     ],
     "comparisonCriteria": [],
     "analysisFramework": [
-      "Tesis: Keberhasilan transisi karier tidak ditentukan oleh keberanian nekat, melainkan oleh kekuatan dana cadangan dan kesiapan mental menghadapi fluktuasi arus kas.",
-      "Sebab-Akibat: Kebutuhan hidup meningkat -> Gaji UMR terasa stagnan -> Keinginan wirausaha tinggi -> Risiko gulung tikar tanpa persiapan modal cadangan.",
-      "Perspektif Seimbang: Bertahan sebagai karyawan memberikan jaminan asuransi dan kepastian harian; Wirausaha memberikan fleksibilitas dan plafon penghasilan tanpa batas jika berhasil.",
-      "Langkah Praktis: Uji coba validasi produk/jasa sebelum resign, kumpulkan dana darurat minimal 6 bulan, dan buat garis batas waktu (timeline) evaluasi."
+      "Tesis: Kelas menengah perkotaan mengalami tekanan arus kas ganda akibat ketiadaan proteksi sosial dan lonjakan biaya standar hidup profesional.",
+      "Sebab-Akibat: Kenaikan pendapatan mendorong peningkatan biaya komitmen tetap (fixed cost) bukan aset likuid, sehingga kapasitas menyerap risiko darurat mengecil.",
+      "Sudut Pandang: Membandingkan perspektif survival pekerja UMR vs beban ekspektasi sosial kelas menengah perkotaan.",
+      "Risiko: Terjebak dalam kerja lembur berkepanjangan tanpa peningkatan aset bersih (treadmill finansial).",
+      "Langkah Praktis: Membekukan kenaikan gaya hidup selama 12 bulan pertama setelah promosi dan memprioritaskan likuiditas tunai 6 bulan pengeluaran."
     ],
     "povScenario": "",
-    "sourceBasis": "Terinspirasi dari dinamika ketenagakerjaan dan analisis pola pencarian peluang finansial mandiri pekerja perkotaan.",
+    "sourceBasis": "Terinspirasi dari pola video analisis finansial seperti video 'Sepulang Sekolah' (iJsijih5G6o) dan 'Uncensored Story' (lJPFoGjfGm0) yang membedah kebiasaan finansial dan fenomena utang masyarakat urban.",
     "factCheckNotes": [
-      "Simulasi modal dan dana darurat harus diberi keterangan sebagai angka contoh ilustrasi berdasarkan pengeluaran rata-rata kelas menengah perkotaan.",
-      "Tidak memberikan jaminan kesuksesan bisnis atau saran investasi komersial profesional."
+      "Angka simulasi gaji Rp7-10 juta disajikan sebagai ilustrasi rata-rata kelas menengah perkotaan di kota-kota Tier 1 Indonesia.",
+      "Disertakan catatan transparan bahwa pengeluaran riil bergantung pada jumlah tanggungan, status tempat tinggal, dan kondisi kesehatan keluarga."
     ],
     "titleOptions": [
-      "Resign Demi Usaha vs Bertahan Gaji UMR: Mana Lebih Aman?",
-      "Nekat Buka Usaha atau Tetap Karyawan? Realitas Finansial Pekerja",
-      "Sebelum Resign Jadi Bos Sendiri: Pelajari Risiko Finansial Ini",
-      "Bertahan Karyawan Pas-pasan vs Buka Usaha Mandiri: Realitas & Risiko",
-      "Dilema Karir Pekerja: Kejar Bebas Waktu vs Kepastian Gaji Bulanan"
+      "Gaji 8 Juta Tapi Selalu Habis: Membedah Jebakan Kelas Menengah",
+      "Kenapa Makin Gaji Naik, Hidup Justru Terasa Makin Menghimpit?",
+      "Jebakan Kelas Menengah: Bekerja Keras Tapi Selalu Cemas Finansial",
+      "Bukan Kurang Bersyukur: Realitas Pahit Finansial Gaji Menengah di Kota",
+      "Terjebak di Tengah: Gaji Cukup untuk Hidup, Tak Cukup untuk Tenang"
     ],
-    "thumbnailConcept": "Satu figur pekerja terbagi dua sisi: sebelah kiri memegang slip gaji dengan ekspresi lelah, sebelah kanan memegang laptop dan gerobak/toko usaha dengan raut cemas menatap arus kas.",
-    "thumbnailText": "RESIGN ATAU BERTAHAN?",
-    "emotionalTrigger": "Kecemasan akan stagnasi karier berbanding ketakutan kehilangan penghasilan tetap.",
-    "whyItFits": "Sangat relevan dengan pekerja perkotaan yang sering merasa lelah dengan rutinitas gaji UMR dan mempertimbangkan opsi wirausaha.",
+    "thumbnailConcept": "Visual split: sebelah kiri memperlihatkan slip gaji bertuliskan angka rapi, sebelah kanan memperlihatkan grafik dompet kosong dengan ekspresi pekerja menatap layar ponsel di malam hari.",
+    "thumbnailText": "Gaji Naik, Tabungan Lenyap?",
+    "emotionalTrigger": "Kecemasan finansial dan validasi kelelahan mental bagi mereka yang bekerja keras namun belum merasa aman secara ekonomi.",
+    "whyItFits": "Menjadi pembuka prioritas utama karena sangat universal bagi audiens usia 25-40 tahun di Indonesia, bebas dari tema otomotif atau kontrakan yang sudah berulang di riwayat channel.",
     "sourceVideoIds": [
       "iJsijih5G6o",
       "lJPFoGjfGm0"
     ]
   },
-  "outputId": "long-rc-49889459586-1",
-  "topic": "Resign Demi Usaha Mandiri vs Bertahan Karyawan UMR: Mana Lebih Aman di Masa Sulit?",
+  "outputId": "long-rc-50100453071-1",
+  "topic": "Jebakan Kelas Menengah: Kenapa Gaji Rp7-10 Juta di Kota Justru Terasa Makin Miskin?",
   "targetChannel": "RC",
   "targetHandle": "@ruangcerita3n",
   "durationMinutes": 10,
