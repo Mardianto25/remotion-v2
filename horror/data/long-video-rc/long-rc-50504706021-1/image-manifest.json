@@ -1,0 +1,446 @@
+[
+  {
+    "id": "beat-1",
+    "fileName": "beat-001.jpg",
+    "narration": "Saldo rekeningmu baru saja terisi dua belas juta rupiah, tetapi belum genap dua pekan, tabunganmu kembali menyentuh angka nol.",
+    "sceneIndex": 0
+  },
+  {
+    "id": "beat-2",
+    "fileName": "beat-002.jpg",
+    "narration": "Kamu menatap layar ponsel di sela hiruk pikuk kereta komuter, bertanya-tanya ke mana perginya hasil jerih payahmu selama sebulan penuh.",
+    "sceneIndex": 1
+  },
+  {
+    "id": "beat-3",
+    "fileName": "beat-003.jpg",
+    "narration": "Di saat yang sama, seorang teman lamamu di kampung halaman bekerja dari teras rumah dengan gaji tujuh juta rupiah, namun ia sudah mampu menyisihkan tabungan jutaan rupiah setiap bulan.",
+    "sceneIndex": 2
+  },
+  {
+    "id": "beat-4",
+    "fileName": "beat-004.jpg",
+    "narration": "Pertanyaan besar pun menghantuimu: apakah bertahan di rimba korporat kota besar benar-benar membuatmu lebih cepat mapan, atau justru kerja remote di daerah yang memberi kestabilan finansial nyata?",
+    "sceneIndex": 3
+  },
+  {
+    "id": "beat-5",
+    "fileName": "beat-005.jpg",
+    "narration": "Mari kita bedah perbandingan ini secara jujur dan transparan tanpa ada pemenang mutlak. Kita mulai dari ilusi angka gaji.",
+    "sceneIndex": 3
+  },
+  {
+    "id": "beat-6",
+    "fileName": "beat-006.jpg",
+    "narration": "Banyak orang terpesona melihat nominal dua digit di kota metropolitan, tanpa menyadari adanya kebocoran arus kas tak kasat mata.",
+    "sceneIndex": 4
+  },
+  {
+    "id": "beat-7",
+    "fileName": "beat-007.jpg",
+    "narration": "Bayangkan kamu menerima gaji dua belas juta rupiah di Jakarta. Di atas kertas, angka ini tampak mewah dan membanggakan keluarga. Namun, coba kita hitung biaya dasarnya.",
+    "sceneIndex": 4
+  },
+  {
+    "id": "beat-8",
+    "fileName": "beat-008.jpg",
+    "narration": "Sewa kamar indekos yang layak dan dekat kantor di Jakarta Selatan rata-rata menelan biaya dua setengah hingga tiga setengah juta rupiah per bulan.",
+    "sceneIndex": 4
+  },
+  {
+    "id": "beat-9",
+    "fileName": "beat-009.jpg",
+    "narration": "Biaya ini langsung memangkas seperempat gajimu sebelum kamu sempat membeli sebutir telur pun.",
+    "sceneIndex": 4
+  },
+  {
+    "id": "beat-10",
+    "fileName": "beat-010.jpg",
+    "narration": "Sekarang bandingkan jika kamu mengambil jalur remote di kota tier tiga seperti Klaten atau Solo dengan gaji tujuh juta rupiah.",
+    "sceneIndex": 5
+  },
+  {
+    "id": "beat-11",
+    "fileName": "beat-011.jpg",
+    "narration": "Untuk mendapatkan kamar sewa yang luas, tenang, dan berhalaman sejuk, kamu hanya perlu mengeluarkan sekitar delapan ratus ribu hingga satu koma dua juta rupiah per bulan.",
+    "sceneIndex": 5
+  },
+  {
+    "id": "beat-12",
+    "fileName": "beat-012.jpg",
+    "narration": "Bahkan jika kamu memilih tinggal di rumah orang tua, biaya sewa tempat tinggal ini bisa terpangkas menjadi nol rupiah.",
+    "sceneIndex": 5
+  },
+  {
+    "id": "beat-13",
+    "fileName": "beat-013.jpg",
+    "narration": "Dari pos papan saja, persentase pengeluaranmu di daerah jauh lebih kecil dibanding beban indekos perkotaan.",
+    "sceneIndex": 5
+  },
+  {
+    "id": "beat-14",
+    "fileName": "beat-014.jpg",
+    "narration": "Kebocoran kedua yang sering tidak disadari adalah pengeluaran makanan harian dan pergaulan sosial.",
+    "sceneIndex": 6
+  },
+  {
+    "id": "beat-15",
+    "fileName": "beat-015.jpg",
+    "narration": "Di Jakarta, makan siang sederhana bersama rekan kantor, ditambah segelas kopi kekinian untuk mengusir kantuk sore, dengan mudah menghabiskan tujuh puluh lima hingga seratus ribu rupiah sehari.",
+    "sceneIndex": 6
+  },
+  {
+    "id": "beat-16",
+    "fileName": "beat-016.jpg",
+    "narration": "Belum lagi budaya makan malam akhir pekan di pusat perbelanjaan yang sering kali menyedot ratusan ribu rupiah dalam sekali duduk.",
+    "sceneIndex": 6
+  },
+  {
+    "id": "beat-17",
+    "fileName": "beat-017.jpg",
+    "narration": "Tekanan lingkungan urban menuntutmu mengeluarkan uang hanya agar merasa setara dan tidak terasing dari lingkaran pertemanan kantormu.",
+    "sceneIndex": 6
+  },
+  {
+    "id": "beat-18",
+    "fileName": "beat-018.jpg",
+    "narration": "Sebaliknya, ketika kamu bekerja remote dari daerah, ritme konsumsimu melambat secara alami.",
+    "sceneIndex": 7
+  },
+  {
+    "id": "beat-19",
+    "fileName": "beat-019.jpg",
+    "narration": "Makanan rumahan yang bergizi, sayuran segar dari pasar tradisional, atau seporsi makan siang lengkap di warung lokal jarang menembus angka dua puluh ribu rupiah.",
+    "sceneIndex": 7
+  },
+  {
+    "id": "beat-20",
+    "fileName": "beat-020.jpg",
+    "narration": "Kopi yang kamu nikmati adalah kopi seduh sendiri di meja kerja menghadap jendela.",
+    "sceneIndex": 7
+  },
+  {
+    "id": "beat-21",
+    "fileName": "beat-021.jpg",
+    "narration": "Tidak ada godaan pusat perbelanjaan megah di setiap persimpangan jalan, dan tidak ada tuntutan sosial untuk berganti pakaian bermerek setiap minggu demi menjaga citra profesional.",
+    "sceneIndex": 7
+  },
+  {
+    "id": "beat-22",
+    "fileName": "beat-022.jpg",
+    "narration": "Lalu ada faktor komuter dan energi harian yang memiliki nilai moneter nyata.",
+    "sceneIndex": 8
+  },
+  {
+    "id": "beat-23",
+    "fileName": "beat-023.jpg",
+    "narration": "Di kota besar, kamu menghabiskan waktu dua hingga tiga jam setiap hari berdesakan di transportasi umum atau terjebak kemacetan jalan raya.",
+    "sceneIndex": 8
+  },
+  {
+    "id": "beat-24",
+    "fileName": "beat-024.jpg",
+    "narration": "Biaya bensin, parkir, tarif ojek daring, hingga tiket kereta bisa mencapai satu juta rupiah per bulan.",
+    "sceneIndex": 8
+  },
+  {
+    "id": "beat-25",
+    "fileName": "beat-025.jpg",
+    "narration": "Namun kerugian terbesarmu sebenarnya bukan hanya uang tiket, melainkan terkurasnya energimu sebelum hari kerja dimulai, yang sering kali memicu pembelian impulsif demi memulihkan suasana hati.",
+    "sceneIndex": 8
+  },
+  {
+    "id": "beat-26",
+    "fileName": "beat-026.jpg",
+    "narration": "Di daerah, waktu komutermu terpangkas menjadi nol detik karena meja kerjamu hanya berjarak lima langkah dari tempat tidurmu.",
+    "sceneIndex": 9
+  },
+  {
+    "id": "beat-27",
+    "fileName": "beat-027.jpg",
+    "narration": "Jika kamu perlu keluar membeli keperluan logistik, perjalanan dengan sepeda motor santai hanya memakan waktu lima menit tanpa deru klakson yang memekakkan telinga.",
+    "sceneIndex": 9
+  },
+  {
+    "id": "beat-28",
+    "fileName": "beat-028.jpg",
+    "narration": "Waktu dua jam yang terbuang di jalan raya kini berubah menjadi waktu istirahat tambahan, kesempatan berolahraga pagi, atau ruang untuk memasak makanan sehat sendiri di dapur.",
+    "sceneIndex": 9
+  },
+  {
+    "id": "beat-29",
+    "fileName": "beat-029.jpg",
+    "narration": "Mari kita hitung arus kas bersih di akhir bulan dengan simulasi yang realistis.",
+    "sceneIndex": 10
+  },
+  {
+    "id": "beat-30",
+    "fileName": "beat-030.jpg",
+    "narration": "Dari gaji dua belas juta di Jakarta, setelah dipotong sewa indekos, makan, komuter, tagihan rutin, dan gaya hidup minimum, uang dingin yang tersisa untuk tabungan sering kali hanya berkisar dua hingga dua setengah juta rupiah.",
+    "sceneIndex": 10
+  },
+  {
+    "id": "beat-31",
+    "fileName": "beat-031.jpg",
+    "narration": "Sementara itu, dengan gaji remote tujuh juta di daerah, pengeluaran hidupmu secara wajar hanya berkisar tiga hingga tiga koma lima juta rupiah.",
+    "sceneIndex": 10
+  },
+  {
+    "id": "beat-32",
+    "fileName": "beat-032.jpg",
+    "narration": "Hasilnya, kamu tetap bisa menyisihkan tabungan bersih sekitar tiga setengah juta rupiah setiap bulan.",
+    "sceneIndex": 10
+  },
+  {
+    "id": "beat-33",
+    "fileName": "beat-033.jpg",
+    "narration": "Secara nominal tabungan bersih, jalur daerah terlihat unggul telak pada tahun-tahun awal.",
+    "sceneIndex": 11
+  },
+  {
+    "id": "beat-34",
+    "fileName": "beat-034.jpg",
+    "narration": "Namun, jangan terburu-buru mengambil kesimpulan sebelum kita membedah sisi kedua, yaitu peluang akselerasi karier dan jaringan profesional.",
+    "sceneIndex": 11
+  },
+  {
+    "id": "beat-35",
+    "fileName": "beat-035.jpg",
+    "narration": "Di sinilah kota besar menunjukkan taring aslinya.",
+    "sceneIndex": 11
+  },
+  {
+    "id": "beat-36",
+    "fileName": "beat-036.jpg",
+    "narration": "Bekerja langsung di kantor pusat menghadapkanmu pada interaksi tatap muka dengan para pemimpin industri, pengambil keputusan, dan klien besar yang sulit digantikan oleh panggilan video daring.",
+    "sceneIndex": 11
+  },
+  {
+    "id": "beat-37",
+    "fileName": "beat-037.jpg",
+    "narration": "Percakapan spontan di lorong kantor, diskusi hangat saat makan siang bersama atasan, dan partisipasi langsung dalam proyek strategis sering kali menjadi pintu pembuka promosi jabatan yang cepat.",
+    "sceneIndex": 12
+  },
+  {
+    "id": "beat-38",
+    "fileName": "beat-038.jpg",
+    "narration": "Dalam kurun waktu tiga hingga lima tahun, seorang pekerja berkinerja tinggi di Jakarta memiliki peluang realistis untuk melipatgandakan gajinya dari dua belas juta menjadi dua puluh lima juta rupiah.",
+    "sceneIndex": 12
+  },
+  {
+    "id": "beat-39",
+    "fileName": "beat-039.jpg",
+    "narration": "Di kota metropolitan, batas atas penghasilanmu bisa melesat sangat tinggi karena perputaran modal bisnis yang masif.",
+    "sceneIndex": 12
+  },
+  {
+    "id": "beat-40",
+    "fileName": "beat-040.jpg",
+    "narration": "Sebaliknya, pekerja remote di daerah menghadapi risiko yang disebut jarak visibilitas profesional.",
+    "sceneIndex": 13
+  },
+  {
+    "id": "beat-41",
+    "fileName": "beat-041.jpg",
+    "narration": "Ketika kamu tidak hadir secara fisik di ruangan rapat, kontribusimu terkadang luput dari pandangan manajemen puncak saat penentuan promosi tiba.",
+    "sceneIndex": 13
+  },
+  {
+    "id": "beat-42",
+    "fileName": "beat-042.jpg",
+    "narration": "Selain itu, pilihan lowongan pekerjaan remote di pasar domestik masih terbatas dan sangat bergantung pada kebijakan perusahaan yang sewaktu-waktu bisa memanggil seluruh karyawan untuk kembali bekerja di kantor pusat.",
+    "sceneIndex": 13
+  },
+  {
+    "id": "beat-43",
+    "fileName": "beat-043.jpg",
+    "narration": "Jika perusahaan remote-mu mengalami restrukturisasi, mencari pengganti pekerjaan dengan standar gaji perkotaan dari daerah bukanlah perkara mudah.",
+    "sceneIndex": 14
+  },
+  {
+    "id": "beat-44",
+    "fileName": "beat-044.jpg",
+    "narration": "Kamu bersaing bukan hanya dengan pekerja lokal, melainkan dengan ribuan kandidat berbakat dari seluruh penjuru negeri yang mengincar posisi kerja jarak jauh yang sama.",
+    "sceneIndex": 14
+  },
+  {
+    "id": "beat-45",
+    "fileName": "beat-045.jpg",
+    "narration": "Keterampilanmu dituntut harus benar-benar di atas rata-rata agar tetap bernilai tinggi di mata perusahaan luar kota.",
+    "sceneIndex": 14
+  },
+  {
+    "id": "beat-46",
+    "fileName": "beat-046.jpg",
+    "narration": "Sekarang mari kita uji aspek krusial berikutnya: ketahanan menghadapi krisis atau pemutusan hubungan kerja mendadak.",
+    "sceneIndex": 15
+  },
+  {
+    "id": "beat-47",
+    "fileName": "beat-047.jpg",
+    "narration": "Bayangkan skenario terburuk terjadi dan kamu kehilangan pekerjaan utama secara tiba-tiba.",
+    "sceneIndex": 15
+  },
+  {
+    "id": "beat-48",
+    "fileName": "beat-048.jpg",
+    "narration": "Di Jakarta, biaya hidup dasarmu yang tinggi tidak akan menunggu sampai kamu mendapat pekerjaan baru.",
+    "sceneIndex": 15
+  },
+  {
+    "id": "beat-49",
+    "fileName": "beat-049.jpg",
+    "narration": "Uang sewa indekos, tagihan listrik, dan biaya makan perkotaan membuat dana darurat sebesar dua puluh juta rupiah bisa habis lenyap hanya dalam waktu kurang dari tiga bulan.",
+    "sceneIndex": 15
+  },
+  {
+    "id": "beat-50",
+    "fileName": "beat-050.jpg",
+    "narration": "Kondisi ini menempatkanmu dalam tekanan mental yang luar biasa berat, memaksamu menerima tawaran pekerjaan apa saja dengan gaji lebih rendah demi bertahan hidup.",
+    "sceneIndex": 16
+  },
+  {
+    "id": "beat-51",
+    "fileName": "beat-051.jpg",
+    "narration": "Beban pengeluaran tetap yang tinggi di kota besar membuat toleransi terhadap kegagalan menjadi sangat sempit, sehingga setiap jeda karier terasa seperti ancaman kebangkrutan yang nyata.",
+    "sceneIndex": 16
+  },
+  {
+    "id": "beat-52",
+    "fileName": "beat-052.jpg",
+    "narration": "Bandingkan dengan situasi jika kamu menghadapi kehilangan pekerjaan saat menetap di daerah.",
+    "sceneIndex": 17
+  },
+  {
+    "id": "beat-53",
+    "fileName": "beat-053.jpg",
+    "narration": "Dengan biaya hidup dasar yang hanya dua hingga tiga juta rupiah per bulan, dana darurat yang sama sebesar dua puluh juta rupiah sanggup menopang napas hidupmu hingga tujuh bahkan delapan bulan ke depan.",
+    "sceneIndex": 17
+  },
+  {
+    "id": "beat-54",
+    "fileName": "beat-054.jpg",
+    "narration": "Kamu memiliki ruang bernapas yang cukup lapang untuk menenangkan pikiran, meningkatkan keahlian baru, atau merintis usaha mandiri tanpa dihantui ketakutan diusir dari tempat tinggal.",
+    "sceneIndex": 17
+  },
+  {
+    "id": "beat-55",
+    "fileName": "beat-055.jpg",
+    "narration": "Lantas bagaimana dengan dimensi kualitas hidup dan kesehatan mental harianmu?",
+    "sceneIndex": 18
+  },
+  {
+    "id": "beat-56",
+    "fileName": "beat-056.jpg",
+    "narration": "Hidup di kota besar menawarkan denyut hiburan yang tak pernah tidur, fasilitas publik modern, komunitas hobi yang variatif, dan akses medis tingkat lanjut.",
+    "sceneIndex": 18
+  },
+  {
+    "id": "beat-57",
+    "fileName": "beat-057.jpg",
+    "narration": "Jika kamu adalah tipe orang yang mendapatkan energi dari keramaian dan atmosfer kompetitif yang dinamis, kota besar adalah ekosistem yang tepat untuk membuat jiwamu terus menyala.",
+    "sceneIndex": 18
+  },
+  {
+    "id": "beat-58",
+    "fileName": "beat-058.jpg",
+    "narration": "Namun jika kamu mudah lelah oleh kebisingan, merasa cemas saat melihat pencapaian semu orang lain di media sosial, dan merindukan hubungan sosial yang hangat tanpa kepalsuan, daerah menawarkan ketenangan batin yang tak ternilai harganya.",
+    "sceneIndex": 19
+  },
+  {
+    "id": "beat-59",
+    "fileName": "beat-059.jpg",
+    "narration": "Udara pagi yang bersih, ritme hidup yang tenang, dan interaksi yang tulus dengan tetangga mampu menurunkan kadar stres harianmu secara drastis.",
+    "sceneIndex": 19
+  },
+  {
+    "id": "beat-60",
+    "fileName": "beat-060.jpg",
+    "narration": "Namun perlu disadari, hidup di daerah juga memiliki tantangannya tersendiri.",
+    "sceneIndex": 20
+  },
+  {
+    "id": "beat-61",
+    "fileName": "beat-061.jpg",
+    "narration": "Kamu mungkin akan merasakan kesepian intelektual karena minimnya teman sebaya yang memiliki visi karier serupa.",
+    "sceneIndex": 20
+  },
+  {
+    "id": "beat-62",
+    "fileName": "beat-062.jpg",
+    "narration": "Fasilitas hiburan terbatas, kecepatan internet terkadang tidak seandal di ibu kota, dan kamu harus siap dengan pertanyaan kepo kerabat tentang mengapa kamu seharian hanya berada di rumah tanpa terlihat pergi ke kantor formal.",
+    "sceneIndex": 20
+  },
+  {
+    "id": "beat-63",
+    "fileName": "beat-063.jpg",
+    "narration": "Lalu, pilihan mana yang sebenarnya paling tepat untuk kondisimu saat ini?",
+    "sceneIndex": 21
+  },
+  {
+    "id": "beat-64",
+    "fileName": "beat-064.jpg",
+    "narration": "Jalur korporat perkotaan paling masuk akal jika kamu masih berada di awal usia dua puluhan, belum memiliki tanggungan keluarga, sangat ambisius membangun portofolio, dan ingin menyerap ilmu industri sebanyak mungkin dari para praktisi terbaik.",
+    "sceneIndex": 21
+  },
+  {
+    "id": "beat-65",
+    "fileName": "beat-065.jpg",
+    "narration": "Di fase ini, gaji nominal yang tersisa sedikit adalah biaya investasi leher ke atas untuk mendongkrak nilai pasarmu di masa depan.",
+    "sceneIndex": 21
+  },
+  {
+    "id": "beat-66",
+    "fileName": "beat-066.jpg",
+    "narration": "Sebaliknya, jalur remote di daerah adalah keputusan emas jika kamu sudah memiliki keahlian yang terbukti, memiliki jejaring klien mandiri yang solid, ingin fokus mengumpulkan modal aset produktif, atau memprioritaskan kehadiran fisik untuk merawat orang tua tercinta.",
+    "sceneIndex": 22
+  },
+  {
+    "id": "beat-67",
+    "fileName": "beat-067.jpg",
+    "narration": "Di fase ini, kedamaian pikiran dan efisiensi tabungan jauh lebih bernilai dibanding validasi status sosial perkotaan.",
+    "sceneIndex": 22
+  },
+  {
+    "id": "beat-68",
+    "fileName": "beat-068.jpg",
+    "narration": "Banyak orang sukses yang akhirnya menggabungkan kedua strategi ini secara cerdas.",
+    "sceneIndex": 23
+  },
+  {
+    "id": "beat-69",
+    "fileName": "beat-069.jpg",
+    "narration": "Mereka bertarung keras di ibu kota selama empat hingga lima tahun untuk mengukir reputasi, membangun jejaring yang kuat, dan meraih posisi senior.",
+    "sceneIndex": 23
+  },
+  {
+    "id": "beat-70",
+    "fileName": "beat-070.jpg",
+    "narration": "Setelah posisi tawar mereka tinggi, barulah mereka menegosiasikan sistem kerja remote penuh atau berpindah ke perusahaan global, lalu pulang ke daerah untuk menikmati biaya hidup rendah dengan penghasilan perkotaan.",
+    "sceneIndex": 23
+  },
+  {
+    "id": "beat-71",
+    "fileName": "beat-071.jpg",
+    "narration": "Kestabilan finansial sejati bukanlah tentang seberapa tinggi gedung tempat kantormu berada, melainkan seberapa besar sisa uang yang bisa kamu amankan untuk masa depanmu.",
+    "sceneIndex": 24
+  },
+  {
+    "id": "beat-72",
+    "fileName": "beat-072.jpg",
+    "narration": "Tidak ada pilihan yang sepenuhnya salah atau sepenuhnya benar; yang ada hanyalah pilihan yang paling sesuai dengan musim kehidupan yang sedang kamu jalani saat ini.",
+    "sceneIndex": 24
+  },
+  {
+    "id": "beat-73",
+    "fileName": "beat-073.jpg",
+    "narration": "Pilihan terbaik bukanlah kota mana yang paling bergengsi, melainkan kehidupan seperti apa yang sanggup kamu jalani tanpa kehilangan diri sendiri.",
+    "sceneIndex": 24
+  },
+  {
+    "id": "beat-74",
+    "fileName": "beat-074.jpg",
+    "narration": "Jika harus memilih hari ini, kamu lebih memilih bertahan mengejar karier di ibu kota atau membangun ketenangan finansial di daerah? Tulis alasanmu di komentar.",
+    "sceneIndex": 25
+  }
+]

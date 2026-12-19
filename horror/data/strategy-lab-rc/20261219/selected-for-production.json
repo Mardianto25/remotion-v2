@@ -1,0 +1,59 @@
+{
+  "selectedAt": "2026-12-19T15:31:33.171Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 21,
+  "selectionRule": "Gemini mengurutkan lima ide kehidupan dari prioritas tertinggi sesuai editorial; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "editorialType": "comparison",
+    "workingTitle": "Kerja Remote di Daerah vs Bertahan Corporate Perkotaan: Mana yang Bikin Finansial Lebih Stabil?",
+    "premise": "Membandingkan dua pilihan karier dan gaya hidup pekerja usia 20-30an: pindah ke daerah asal dengan gaji remote/lokal yang memotong biaya hidup hingga 50% vs bertahan di pusat kota dengan gaji nominal lebih besar namun tergerus sewa hunian dan biaya komuter tinggi.",
+    "uniqueAngle": "Menilai bukan dari besar gaji kotor, melainkan dari 'kebocoran arus kas', kesehatan mental, serta pertumbuhan aset nyata dalam kurun waktu 5 tahun.",
+    "openingHook": "Gaji Rp12 juta di Jakarta bisa menyisa lebih sedikit dibanding gaji Rp6 juta yang hidup di kota kecil tanpa cicilan gengsi. Mana sebenarnya yang membuatmu lebih cepat mandiri secara finansial?",
+    "storyBeats": [
+      "Pengenalan dua skenario: Dian (30 th, pekerja corporate Jakarta) vs Bayu (30 th, pekerja remote di Klaten).",
+      "Analisis simulasi pengeluaran riil: Sewa tempat tinggal, makanan harian, komuter, dan biaya sosial perkotaan vs daerah.",
+      "Pembahasan risiko karier: Akses jaringan dan promosi profesional di kota vs stabilitas mental dan efisiensi tabungan di daerah.",
+      "Ujian situasi darurat: Dampak PHK atau krisis keluarga pada kedua model arus kas.",
+      "Kesimpulan berimbang: Kapan bertahan di kota masuk akal dan kapan pindah ke daerah menjadi keputusan terbaik."
+    ],
+    "comparisonCriteria": [
+      "Biaya Hidup Dasar & Arus Kas Bersih Bulanan",
+      "Peluang Akses Jaringan & Kenaikan Karier",
+      "Kualitas Hidup & Tingkat Stres Harian",
+      "Ketahanan Dana Darurat Saat Krisis"
+    ],
+    "analysisFramework": [],
+    "povScenario": "",
+    "sourceBasis": "Terinspirasi dari data tren pilihan hidup perkotaan dan efisiensi arus kas pekerja mandiri.",
+    "factCheckNotes": [
+      "Simulasi pengeluaran menggunakan asumsi biaya rata-rata hidup Jabodetabek vs Kota Tier-3 di Jawa berdasarkan data pengeluaran BPS yang disederhanakan sebagai ilustrasi.",
+      "Dinyatakan secara eksplisit sebagai contoh asumsi, bukan panduan investasi profesional."
+    ],
+    "titleOptions": [
+      "Kerja Remote di Daerah vs Corporate Kota: Mana Lebih Cepat Mapan?",
+      "Gaji Besar Kota vs Biaya Murah Daerah: Mana yang Menyisa Lebih Banyak?",
+      "Bertahan di Jakarta vs Pulang Kampung: Perbandingan Realistis 5 Tahun",
+      "Kerja di Kota vs Remote Daerah: Pilihan Karier mana yang Paling Aman?",
+      "Gaji 12 Juta di Kota vs 6 Juta di Daerah: Mana yang Bikin Tenteram?"
+    ],
+    "thumbnailConcept": "Dua sisi latar: Kiri gambar kemacetan/gedung kota dengan dompet menipis, Kanan gambar rumah sederhana di daerah dengan grafik tabungan hijau.",
+    "thumbnailText": "Gaji Kota VS Daerah",
+    "emotionalTrigger": "Kecemasan akan tingginya biaya hidup perkotaan dan kerinduan akan ketenangan finansial.",
+    "whyItFits": "Sangat relevan bagi pekerja muda Indonesia yang sedang mempertimbangkan sistem kerja pasca-pandemi dan efisiensi gaya hidup.",
+    "sourceVideoIds": [
+      "iJsijih5G6o",
+      "sDqdkc-9tBo"
+    ]
+  },
+  "outputId": "long-rc-50504706021-1",
+  "topic": "Kerja Remote di Daerah vs Bertahan Corporate Perkotaan: Mana yang Bikin Finansial Lebih Stabil?",
+  "targetChannel": "RC",
+  "targetHandle": "@ruangcerita3n",
+  "durationMinutes": 10,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "comparison",
+  "status": "production_failed",
+  "error": "Generate narasi dan subtitle gagal dengan exit code 1"
+}
