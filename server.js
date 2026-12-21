@@ -979,11 +979,13 @@ registerYouTubeGrowthRoutes(app);
 // START SERVER
 // ============================================================
 
-app.listen(PORT, () => {
-  console.log(
-    `Server Auto-Shorts berjalan di http://localhost:${PORT}`
-  );
-});
+if (process.env.SKIP_HTTP_SERVER !== 'true') {
+  app.listen(PORT, () => {
+    console.log(
+      `Server Auto-Shorts berjalan di http://localhost:${PORT}`
+    );
+  });
+}
 
 // WhatsApp tidak dijalankan dari server.js.
 // Jalankan service WhatsApp secara terpisah jika memang diperlukan.
