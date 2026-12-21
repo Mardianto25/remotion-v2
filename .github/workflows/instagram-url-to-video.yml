@@ -1,0 +1,169 @@
+name: Instagram URL to Video Shorts
+
+on:
+  workflow_dispatch:
+    inputs:
+      instagram_url:
+        description: "URL Instagram Reel/Post publik"
+        required: true
+        type: string
+      visual_style:
+        description: "Gaya visual video"
+        required: true
+        default: "cinematic-3d"
+        type: choice
+        options:
+          - cinematic-3d
+          - photorealistic
+          - anime
+          - documentary
+      target_channel:
+        description: "Channel YouTube tujuan"
+        required: true
+        default: "3N"
+        type: choice
+        options:
+          - "3N"
+          - "RC"
+      publish_mode:
+        description: "Status video setelah upload"
+        required: true
+        default: "private"
+        type: choice
+        options:
+          - "private"
+          - "unlisted"
+          - "public"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: instagram-url-to-video-${{ inputs.target_channel || '3N' }}
+  cancel-in-progress: false
+
+jobs:
+  instagram-to-shorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      INSTAGRAM_URL: ${{ inputs.instagram_url }}
+      VISUAL_STYLE: ${{ inputs.visual_style }}
+      TARGET_CHANNEL: ${{ inputs.target_channel }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+
+      - name: Setup Python for yt-dlp
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install --upgrade yt-dlp
+          yt-dlp --version
+          ffmpeg -version
+
+      - name: Install project dependencies
+        run: npm install
+
+      - name: Validate Instagram URL and workflow script
+        run: |
+          node --check scripts/process-instagram-workflow.js
+          node --check server.js
+          node --input-type=module <<'NODE'
+          const url = new URL(process.env.INSTAGRAM_URL);
+          if (!['instagram.com', 'www.instagram.com'].includes(url.hostname)) {
+            throw new Error('URL harus berasal dari instagram.com');
+          }
+          console.log('Instagram URL valid:', url.origin);
+          NODE
+
+      - name: Download Instagram audio and generate scenes
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODELS: ${{ vars.GEMINI_MODELS || 'gemini-3.8-flash,gemini-3.5-flash,gemini-2.5-flash' }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          GEMINI_RETRIES_PER_MODEL: "2"
+        run: node scripts/process-instagram-workflow.js
+
+      - name: Validate generated audio, subtitles and images
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import { execFileSync } from 'node:child_process';
+          const audio = 'public/audio.mp3';
+          const subtitleFile = 'public/subtitles.json';
+          if (!fs.existsSync(audio) || fs.statSync(audio).size === 0) throw new Error('Audio hasil Instagram tidak ditemukan.');
+          if (!fs.existsSync(subtitleFile)) throw new Error('subtitles.json tidak ditemukan.');
+          const duration = Number(execFileSync('ffprobe', ['-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',audio], {encoding:'utf8'}).trim());
+          const scenes = JSON.parse(fs.readFileSync(subtitleFile,'utf8'));
+          if (!Array.isArray(scenes) || scenes.length === 0) throw new Error('Tidak ada scene yang dapat dirender.');
+          for (const [i, scene] of scenes.entries()) {
+            if (!(Number(scene.end) > Number(scene.start)) || !String(scene.text || '').trim()) throw new Error('Scene ' + (i+1) + ' tidak valid.');
+            const image = String(scene.image || '');
+            if (!image || (!image.startsWith('http') && !fs.existsSync('public/' + image.replace(/^\/+/,'')))) throw new Error('Gambar scene ' + (i+1) + ' tidak ditemukan: ' + image);
+            if (Number(scene.end) > duration + 0.3) throw new Error('Timestamp scene ' + (i+1) + ' melewati durasi audio.');
+          }
+          console.log('Valid:', scenes.length, 'scene;', duration.toFixed(2), 'detik audio.');
+          NODE
+
+      - name: Render Shorts with Remotion
+        run: npm run render
+
+      - name: Generate YouTube thumbnail
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
+          GEMINI_IMAGE_MODEL: gemini-3.1-flash-image
+          THUMBNAIL_SOURCE: auto
+        run: npm run generate:thumbnail
+
+      - name: Upload video to selected YouTube channel
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
+          YOUTUBE_CLIENT_ID: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_ID_3N || secrets.YOUTUBE_CLIENT_ID_RC }}
+          YOUTUBE_CLIENT_SECRET: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_SECRET_3N || secrets.YOUTUBE_CLIENT_SECRET_RC }}
+          YOUTUBE_REFRESH_TOKEN: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_REFRESH_TOKEN_3N || secrets.YOUTUBE_REFRESH_TOKEN_RC }}
+          YOUTUBE_PUBLICATION_MODE: ${{ inputs.publish_mode }}
+        run: npm run upload
+
+      - name: Upload rendered files as workflow artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: instagram-shorts-${{ inputs.target_channel }}-${{ github.run_id }}
+          path: |
+            public/audio.mp3
+            public/subtitles.json
+            public/transcript.txt
+            public/images/
+            out/video.mp4
+            out/
+          retention-days: 14
+          if-no-files-found: warn
+
+      - name: Workflow summary
+        if: always()
+        run: |
+          {
+            echo "## Instagram URL to Video"
+            echo "- Source URL: ${{ inputs.instagram_url }}"
+            echo "- Visual style: ${{ inputs.visual_style }}"
+            echo "- YouTube channel: ${{ inputs.target_channel }}"
+            echo "- Requested publication mode: ${{ inputs.publish_mode }}"
+            echo "- Run ID: ${{ github.run_id }}"
+            echo "- Output: out/video.mp4 (if rendering succeeded)"
+          } >> "$GITHUB_STEP_SUMMARY"
