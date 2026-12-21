@@ -25,15 +25,6 @@ on:
         options:
           - "3N"
           - "RC"
-      publish_mode:
-        description: "Status video setelah upload"
-        required: true
-        default: "private"
-        type: choice
-        options:
-          - "private"
-          - "unlisted"
-          - "public"
 
 permissions:
   contents: read
@@ -128,6 +119,8 @@ jobs:
           GEMINI_MODEL: gemini-3.5-flash-lite
           GEMINI_IMAGE_MODEL: gemini-3.1-flash-image
           THUMBNAIL_SOURCE: auto
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
         run: npm run generate:thumbnail
 
       - name: Upload video to selected YouTube channel
@@ -137,7 +130,6 @@ jobs:
           YOUTUBE_CLIENT_ID: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_ID_3N || secrets.YOUTUBE_CLIENT_ID_RC }}
           YOUTUBE_CLIENT_SECRET: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_SECRET_3N || secrets.YOUTUBE_CLIENT_SECRET_RC }}
           YOUTUBE_REFRESH_TOKEN: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_REFRESH_TOKEN_3N || secrets.YOUTUBE_REFRESH_TOKEN_RC }}
-          YOUTUBE_PUBLICATION_MODE: ${{ inputs.publish_mode }}
         run: npm run upload
 
       - name: Upload rendered files as workflow artifacts
@@ -163,7 +155,7 @@ jobs:
             echo "- Source URL: ${{ inputs.instagram_url }}"
             echo "- Visual style: ${{ inputs.visual_style }}"
             echo "- YouTube channel: ${{ inputs.target_channel }}"
-            echo "- Requested publication mode: ${{ inputs.publish_mode }}"
             echo "- Run ID: ${{ github.run_id }}"
+            echo "- YouTube upload uses the existing uploader's private/scheduled publication behavior."
             echo "- Output: out/video.mp4 (if rendering succeeded)"
           } >> "$GITHUB_STEP_SUMMARY"
