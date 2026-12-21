@@ -111,20 +111,45 @@ async function downloadImage(imageUrl, filename, targetDir = imagesDir) {
 // PRIORITAS UTAMA
 // ============================================================
 
-async function generateFluxImage(prompt, filename, targetDir = imagesDir, visualStyle = 'cinematic-3d') {
-  const accountId = process.env.CF_ACCOUNT_ID;
-  const apiToken = process.env.CF_API_TOKEN;
+function getCloudflareCredentialPool() {
+  const credentials = [
+    {
+      label: 'DEFAULT',
+      accountId: process.env.CF_ACCOUNT_ID,
+      apiToken: process.env.CF_API_TOKEN
+    },
+    ...['V1', 'V2', 'V3', 'V4'].map(version => ({
+      label: version,
+      accountId: process.env['CF_ACCOUNT_ID_' + version] || process.env['CF_' + version + '_ACCOUNT_ID'],
+      apiToken: process.env['CF_API_TOKEN_' + version] || process.env['CF_' + version + '_API_TOKEN']
+    }))
+  ];
 
-  if (!accountId || !apiToken) {
-    throw new Error('Cloudflare credentials belum dikonfigurasi.');
+  const seen = new Set();
+  return credentials.filter(credential => {
+    if (!credential.accountId || !credential.apiToken) return false;
+    const key = credential.accountId + ':' + credential.apiToken;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
+function isCloudflareQuotaExhausted(error) {
+  const message = String(error?.message || error || '').toLowerCase();
+  return message.includes('daily free allocation') ||
+    message.includes('used up your daily') ||
+    message.includes('code":4006') ||
+    message.includes('"code":4006');
+}
+
+async function generateFluxImage(prompt, filename, targetDir = imagesDir, visualStyle = 'cinematic-3d') {
+  const credentialPool = getCloudflareCredentialPool();
+  if (credentialPool.length === 0) {
+    throw new Error('Cloudflare credentials belum dikonfigurasi. Atur CF_ACCOUNT_ID/CF_API_TOKEN atau pasangan CF_ACCOUNT_ID_V1..V4 dan CF_API_TOKEN_V1..V4.');
   }
 
-  const endpoint =
-    `https://api.cloudflare.com/client/v4/accounts/${accountId}` +
-    '/ai/run/@cf/black-forest-labs/flux-1-schnell';
-
   const styleInstructions = STYLE_PRESETS[visualStyle] || STYLE_PRESETS['cinematic-3d'];
-
   const visualRules = `
     STRICT SCENE MATCHING:
 The image must illustrate only the exact subject, action, object, or idea in the supplied narration segment.
@@ -149,64 +174,77 @@ No text, captions, logos, or watermarks.
     steps: 4
   });
   const maxAttempts = 3;
+  const accountErrors = [];
   let imageBase64 = null;
-  let lastError = null;
 
-  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
-    try {
-      const response = await fetch(endpoint, {
-        method: 'POST',
-        headers: {
-          Authorization: `Bearer ${apiToken}`,
-          'Content-Type': 'application/json'
-        },
-        body: requestBody,
-        signal: AbortSignal.timeout(120000)
-      });
+  for (const credential of credentialPool) {
+    const endpoint =
+      `https://api.cloudflare.com/client/v4/accounts/${credential.accountId}` +
+      '/ai/run/@cf/black-forest-labs/flux-1-schnell';
+    let lastError = null;
 
-      const responseText = await response.text();
-      let result;
+    console.log(`[FLUX] Menggunakan akun Cloudflare ${credential.label}.`);
+
+    for (let attempt = 1; attempt <= maxAttempts; attempt++) {
       try {
-        result = JSON.parse(responseText);
-      } catch {
-        throw new Error(`Cloudflare FLUX mengembalikan respons bukan JSON (HTTP ${response.status}).`);
+        const response = await fetch(endpoint, {
+          method: 'POST',
+          headers: {
+            Authorization: `Bearer ${credential.apiToken}`,
+            'Content-Type': 'application/json'
+          },
+          body: requestBody,
+          signal: AbortSignal.timeout(120000)
+        });
+
+        const responseText = await response.text();
+        let result;
+        try {
+          result = JSON.parse(responseText);
+        } catch {
+          throw new Error(`Cloudflare FLUX mengembalikan respons bukan JSON (HTTP ${response.status}).`);
+        }
+
+        if (!response.ok || !result.success || !result.result?.image) {
+          const detail = JSON.stringify(result.errors || result);
+          const error = new Error(`Cloudflare FLUX gagal (HTTP ${response.status}): ${detail}`);
+          error.retryable = response.status === 408 || response.status === 429 || response.status >= 500;
+          throw error;
+        }
+
+        imageBase64 = result.result.image;
+        console.log(`[FLUX] Berhasil menggunakan akun ${credential.label}.`);
+        break;
+      } catch (error) {
+        lastError = error;
+        if (isCloudflareQuotaExhausted(error)) {
+          console.warn(`[FLUX] Kuota akun ${credential.label} habis. Beralih ke akun berikutnya.`);
+          break;
+        }
+
+        const retryable = error.retryable !== false;
+        if (!retryable || attempt === maxAttempts) break;
+
+        const delayMs = attempt * 3000;
+        console.warn(`[FLUX] Akun ${credential.label}, percobaan ${attempt}/${maxAttempts} gagal: ${error.message}. Coba ulang dalam ${delayMs / 1000} detik.`);
+        await new Promise(resolve => setTimeout(resolve, delayMs));
       }
-
-      if (!response.ok || !result.success || !result.result?.image) {
-        const detail = JSON.stringify(result.errors || result);
-        const error = new Error(`Cloudflare FLUX gagal (HTTP ${response.status}): ${detail}`);
-        error.retryable = response.status === 408 || response.status === 429 || response.status >= 500;
-        throw error;
-      }
-
-      imageBase64 = result.result.image;
-      break;
-    } catch (error) {
-      lastError = error;
-      const retryable = error.retryable !== false;
-      if (!retryable || attempt === maxAttempts) break;
-
-      const delayMs = attempt * 3000;
-      console.warn(`[FLUX] Percobaan ${attempt}/${maxAttempts} gagal: ${error.message}. Coba ulang dalam ${delayMs / 1000} detik.`);
-      await new Promise(resolve => setTimeout(resolve, delayMs));
     }
+
+    if (imageBase64) break;
+    accountErrors.push(`${credential.label}: ${lastError?.message || 'Tidak ada gambar yang diterima.'}`);
   }
 
   if (!imageBase64) {
-    throw new Error(`FLUX gagal setelah ${maxAttempts} percobaan: ${lastError?.message || 'Tidak ada gambar yang diterima.'}`);
+    throw new Error(`Semua akun Cloudflare FLUX gagal (${credentialPool.map(c => c.label).join(', ')}). ${accountErrors.join(' | ')}`);
   }
 
   const imageBuffer = Buffer.from(imageBase64, 'base64');
-
-  if (!imageBuffer.length) {
-    throw new Error('Hasil gambar FLUX kosong.');
-  }
+  if (!imageBuffer.length) throw new Error('Hasil gambar FLUX kosong.');
 
   fs.mkdirSync(targetDir, { recursive: true });
   const imagePath = path.join(targetDir, filename);
-
   fs.writeFileSync(imagePath, imageBuffer);
-
   return `images/${filename}`;
 }
 
@@ -223,7 +261,7 @@ async function fetchVerticalNatureImage(imagePrompt, keyword, index, targetDir =
   let fluxError = null;
 
   // 1. FLUX dengan prompt scene lengkap.
-  if (process.env.CF_ACCOUNT_ID && process.env.CF_API_TOKEN) {
+  if (getCloudflareCredentialPool().length > 0) {
     try {
       console.log('[FLUX] Membuat gambar scene ' + (index + 1));
       console.log('[FLUX Prompt]: ' + imagePrompt);
