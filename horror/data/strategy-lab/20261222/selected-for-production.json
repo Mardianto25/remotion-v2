@@ -1,0 +1,45 @@
+{
+  "selectedAt": "2026-12-22T15:45:13.573Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 43,
+  "selectionRule": "Gemini mengurutkan lima ide dari prioritas tertinggi; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "workingTitle": "Shift Malam Buruh Pabrik: Dilema Uang Lembur Lembaga Fiktif",
+    "premise": "Baskoro, buruh pabrik tekstil senior, mendapati tawaran mandor untuk memalsukan jam lembur demi biaya obat anaknya. Namun bonus fiktif tersebut diambil dari alokasi upah rekan kerjanya yang juga sedang kesulitan. Baskoro harus memilih antara kebutuhan mendesak keluarganya atau integritas menjaga hak sesama buruh.",
+    "uniqueAngle": "Menyoroti pergulatan batin pekerja kelas bawah tanpa menghakimi, menunjukkan bahwa kehormatan diri seorang ayah lebih berharga daripada uang cepat.",
+    "openingHook": "Amplop cokelat berisi uang lembur tambahan itu diletakkan di atas meja mesin jahit yang sepi. Baskoro tahu, satu tanda tangan saja bisa membayar resep obat anaknya esok pagi—tapi memangkas hak kawan sebangkunya.",
+    "storyBeats": [
+      "Baskoro menerima kabar resep obat alergi berat anaknya membengkak tepat saat jadwal bayar kontrakan.",
+      "Mandor memberi 'jalan pintas' klaim lembur fiktif, namun uangnya dipotong dari jatah lembur rekannya, Jarwo.",
+      "Baskoro melihat Jarwo bekerja ekstra keras hingga kelelahan demi membelikan seragam sekolah anaknya.",
+      "Di meja makan, Baskoro berdiskusi jujur dengan istrinya; mereka sepakat tidak mengambil uang yang bukan haknya.",
+      "Baskoro menolak tawaran mandor dan memilih mengambil pekerjaan sampingan akhir pekan; integritasnya justru mendatangkan kepercayaan pembeli konveksi lokal."
+    ],
+    "titleOptions": [
+      "Uang Lembur Rahasia Mandor: Pilihan Sulit Buruh Pabrik Tekstil",
+      "Demi Obat Anak, Buruh Ini Diuji Amplop Titipan Mandor",
+      "Bukan Hak Kami: Saat Buruh Pabrik Menolak Uang Jalan Pintas",
+      "Ketika Kejujuran Ayah Diuji di Tengah Himpitan Biaya Berobat",
+      "Beban Lembur Shift Malam: Dilema Ayah Menjaga Rezeki Halal"
+    ],
+    "thumbnailConcept": "Ilustrasi pria buruh pabrik menatap amplop cokelat di dekat mesin jahit dengan raut wajah ragu dan haru.",
+    "thumbnailText": "Gaji Lembur Rahasia?",
+    "emotionalTrigger": "Empati pada perjuangan pencari nafkah dan rasa bangga atas integritas kejujuran.",
+    "whyItFits": "Sangat cocok untuk penonton pekerja harian/pabrik; memperlihatkan dilema ekonomi realistis tanpa khotbah.",
+    "sourceVideoIds": [
+      "0UKAnEYj0Ao",
+      "OKVT3Dfe2w0"
+    ]
+  },
+  "outputId": "long-3n04-51098212519-1",
+  "topic": "Shift Malam Buruh Pabrik: Dilema Uang Lembur Lembaga Fiktif",
+  "targetChannel": "3N",
+  "targetHandle": "@3n04",
+  "durationMinutes": 10,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "life",
+  "status": "production_failed",
+  "error": "Generate naskah gagal dengan exit code 1"
+}
