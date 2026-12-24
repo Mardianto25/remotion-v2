@@ -1,0 +1,48 @@
+{
+  "selectedAt": "2026-12-24T15:37:30.256Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 44,
+  "selectionRule": "Gemini mengurutkan lima ide dari prioritas tertinggi; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "workingTitle": "Seragam Bekas untuk Bintang: Air Mata Ayah di Hari Kelulusan TK",
+    "premise": "Baskoro (38), seorang kuli angkut pasar induk, berjanji membelikan baju wisuda baru untuk anak perempuannya yang lulus TK. Namun saat upah borongannya dipotong sepihak oleh mandor karena sayuran susut kehujanan, ia dihadapkan pada rasa malu dan keharusan mencari cara agar anaknya tetap bisa berdiri tegak di panggung tanpa merasa rendah diri di depan teman-temannya.",
+    "uniqueAngle": "Bukan cerita tentang keajaiban memenangkan lotre atau sumbangan orang kaya, melainkan tentang ketulusan seorang ayah memodifikasi seragam bekas pasar loak di malam buta bersama sang anak, mengubah rasa malu menjadi pelajaran kebanggaan atas keringat halal.",
+    "openingHook": "Tangan kapalan Baskoro gemetar menghitung uang receh di atas meja kayu lapuk: totalnya hanya Rp 23.000, padahal besok pagi biaya sewa toga wisuda putrinya harus dilunasi sebelum gerbang sekolah dibuka.",
+    "storyBeats": [
+      "Baskoro bekerja lembur di pasar induk memikul karung bawang saat gerimis demi mengejar target upah sewa baju wisuda anak tunggalnya.",
+      "Mandor memotong upah karena karung bawang basah; Baskoro pulang dengan tangan hampa dan melihat anaknya tertidur memeluk gambar gaun impian.",
+      "Malam buta, Baskoro mendatangi kios loak loakan milik temannya dan menukar jam tangan peninggalan ayahnya dengan sepotong gaun bekas berukuran besar.",
+      "Sepanjang malam, Baskoro belajar memegang jarum dan benang dengan jari-jarinya yang kasar untuk mengecilkan gaun tersebut.",
+      "Pagi hari di wisuda TK, sang anak tersenyum bangga mengenakan gaun jahitan tangan ayahnya; Baskoro menyadari kehormatan keluarga lahir dari kehadiran, bukan kemewahan toko."
+    ],
+    "titleOptions": [
+      "Kuli Angkut Menjahit Baju Wisuda Anak di Tengah Malam",
+      "Upah Dipotong Mandor, Ayah Ini Rela Lakukan Hal Tak Terduga Demi Anak",
+      "Air Mata Kuli Pasar: Saat Uang Sewa Toga TK Tak Terkumpul",
+      "Baju Bekas Jahitan Ayah: Cerita di Balik Panggung Wisuda",
+      "Ketika Keringat Ayah Lebih Berharga dari Gaun Mewah"
+    ],
+    "thumbnailConcept": "Close-up dramatis tangan kasar berotot seorang kuli sedang kikuk memegang jarum jahit kecil dengan latar belakang lampu teplok temaram dan gaun anak warna pastel.",
+    "thumbnailText": "JAHITAN CINTA SEORANG AYAH",
+    "emotionalTrigger": "Haru dan rasa hormat mendalam terhadap perjuangan sunyi seorang ayah pekerja kasar demi martabat anaknya.",
+    "whyItFits": "Merespons kuat tingginya minat penonton pada tema perjuangan nafkah ayah (N4D_KI-BDhQ, PNe2Dw37LXc) tanpa mengulang premis amplop atau dompet di riwayat produksi terdahulu.",
+    "sourceVideoIds": [
+      "N4D_KI-BDhQ",
+      "PNe2Dw37LXc",
+      "jTkVbPKsbv0"
+    ]
+  },
+  "outputId": "long-3n04-51615103384-1",
+  "topic": "Seragam Bekas untuk Bintang: Air Mata Ayah di Hari Kelulusan TK",
+  "targetChannel": "3N",
+  "targetHandle": "@3n04",
+  "durationMinutes": 10,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "life",
+  "status": "production_success",
+  "videoId": "gd-cGuoyb2Q",
+  "videoUrl": "https://www.youtube.com/watch?v=gd-cGuoyb2Q",
+  "publishAt": "2026-12-25T12:00:00Z"
+}
