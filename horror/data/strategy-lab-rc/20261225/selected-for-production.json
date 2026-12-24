@@ -1,0 +1,59 @@
+{
+  "selectedAt": "2026-12-24T17:15:05.253Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 23,
+  "selectionRule": "Gemini mengurutkan lima ide kehidupan dari prioritas tertinggi sesuai editorial; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "editorialType": "comparison",
+    "workingTitle": "Sekolah Swasta Favorit vs Sekolah Negeri + Tabungan Masa Depan: Mana Investasi Terbaik Anak?",
+    "premise": "Perbandingan realistis antara keputusan orang tua kelas menengah mendaftarkan anak ke sekolah swasta mahal demi fasilitas dan lingkungan, versus memilih sekolah negeri berkualitas dengan mengalokasikan selisih biaya masuk/spp ke dalam tabungan pendidikan tinggi dan pengembangan bakat anak.",
+    "uniqueAngle": "Menilai bukan dari gengsi label sekolah, melainkan dari total efisiensi anggaran keluarga, ketahanan dana darurat orang tua, serta fleksibilitas minat anak hingga usia perkuliahan.",
+    "openingHook": "Setiap pendaftaran sekolah dibuka, banyak orang tua kelas menengah mendadak insomnia. Haruskah kita menguras tabungan demi masuk sekolah swasta favorit, ataukah sekolah negeri dengan sisa dana disimpan untuk perguruan tinggi justru langkah yang lebih aman?",
+    "storyBeats": [
+      "Dilema orang tua saat melihat uang pangkal sekolah swasta yang setara DP rumah.",
+      "Komparasi kriteria: Biaya masuk awal, SPP bulanan, biaya ekstrakurikuler, risiko stres finansial orang tua, dan akumulasi dana pensiun/pendidikan di masa depan.",
+      "Skenario A (Swasta favorit): Lingkungan terarah dan fasilitas lengkap, namun arus kas keluarga ketat dan risiko dana darurat menipis.",
+      "Skenario B (Negeri + les bakat): Arus kas orang tua lebih bernapas, dana pendidikan perguruan tinggi aman, namun membutuhkan keterlibatan orang tua lebih besar dalam mendampingi belajar.",
+      "Kesimpulan netral: Kapan swasta menjadi keputusan bijak, dan kapan negeri justru menyelamatkan masa depan finansial keluarga secara keseluruhan."
+    ],
+    "comparisonCriteria": [
+      "Biaya masuk awal & SPP bulanan",
+      "Fleksibilitas arus kas & dana darurat keluarga",
+      "Ketersediaan dana pendidikan jangka panjang (perguruan tinggi)",
+      "Tingkat keterlibatan emosional & waktu orang tua"
+    ],
+    "analysisFramework": [],
+    "povScenario": "",
+    "sourceBasis": "Data riset menunjukkan perdebatan alokasi dana keluarga dan investasi anak sangat relevan bagi audiens perkotaan (relevan dengan pola video sDqdkc-9tBo dan 5pTh8yOJTwU).",
+    "factCheckNotes": [
+      "Semua simulasi uang pangkal dan SPP dinyatakan sebagai contoh asumsi rata-rata kota besar di Indonesia.",
+      "Tidak mengklaim instrumen investasi tertentu sebagai jaminan hasil pasti."
+    ],
+    "titleOptions": [
+      "Swasta Favorit vs Negeri + Tabungan: Mana Lebih Bijak untuk Anak?",
+      "Dilema Sekolah Anak: Rela Kuras Tabungan demi Swasta Favorit?",
+      "Sekolah Swasta Mahal vs Sekolah Negeri: Mana Investasi Finansial Terbaik?",
+      "Uang Pangkal Swasta vs Tabungan Kuliah: Pilihan Sulit Orang Tua Perkotaan",
+      "Memilih Sekolah Anak Tanpa Mengorbankan Tabungan Masa Depan"
+    ],
+    "thumbnailConcept": "Visual membagi dua layar: Sisi kiri anak sekolah swasta dengan gedung megah & angka SPP tinggi, Sisi kanan anak sekolah negeri dengan grafik tabungan kuliah menanjak.",
+    "thumbnailText": "SWASTA ATUKAH NEGERI?",
+    "emotionalTrigger": "Kecemasan orang tua akan masa depan anak vs risiko kebangkrutan finansial keluarga.",
+    "whyItFits": "Sesuai dengan mode 'auto' (kategori comparison) dan melengkapi riwayat channel tanpa mengulang tema pernikahan atau rumah.",
+    "sourceVideoIds": [
+      "sDqdkc-9tBo",
+      "5pTh8yOJTwU"
+    ]
+  },
+  "outputId": "long-rc-51631392753-1",
+  "topic": "Sekolah Swasta Favorit vs Sekolah Negeri + Tabungan Masa Depan: Mana Investasi Terbaik Anak?",
+  "targetChannel": "RC",
+  "targetHandle": "@ruangcerita3n",
+  "durationMinutes": 10,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "comparison",
+  "status": "production_failed",
+  "error": "Generate narasi dan subtitle gagal dengan exit code 1"
+}
