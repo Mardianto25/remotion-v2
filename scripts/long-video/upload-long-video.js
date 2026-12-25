@@ -48,18 +48,19 @@ async function getAccessToken() {
 
 async function main() {
   const accessToken = await getAccessToken();
-  const title = String(info.originalTitle || info.outputName || 'Video Instagram').replace(/\s+/g, ' ').trim().slice(0, 95);
-  const description = [
-    String(info.originalDescription || '').trim(),
-    '',
-    'Sumber video: ' + info.sourceUrl,
-    '#video #indonesia'
-  ].filter(Boolean).join('\n').slice(0, 4900);
+  const generatedPath = path.join(root, 'out/long-video/youtube-metadata.json');
+  if (!fs.existsSync(generatedPath)) throw new Error('Metadata YouTube dari transkrip belum dibuat.');
+  const generated = JSON.parse(fs.readFileSync(generatedPath, 'utf8'));
+  const title = String(generated.title || '').trim().slice(0, 100);
+  const description = String(generated.description || '').trim().slice(0, 4900);
+  const tags = Array.isArray(generated.tags) ? generated.tags.map(tag => String(tag).trim()).filter(Boolean).slice(0, 25) : [];
+  if (!title || !description || tags.length === 0) throw new Error('Metadata YouTube tidak lengkap.');
+
   const metadata = {
-    snippet: { title, description, categoryId: '22', tags: ['video', 'instagram', 'indonesia'] },
+    snippet: { title, description, categoryId: String(generated.categoryId || '22'), tags, defaultLanguage: 'id', defaultAudioLanguage: 'id' },
     status: { privacyStatus: 'private', publishAt: nextUploadSlot(), selfDeclaredMadeForKids: false }
   };
-  console.log('[YouTube] Starting resumable upload to selected channel:', process.env.TARGET_CHANNEL);
+  console.log('[YouTube] SEO title:', title);\n  console.log('[YouTube] Tags:', tags.join(', '));\n  console.log('[YouTube] Starting resumable upload to selected channel:', process.env.TARGET_CHANNEL);
   const session = await fetch('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status', {
     method: 'POST',
     headers: {
@@ -110,7 +111,7 @@ async function main() {
   });
   const thumbResult = await thumb.json();
   if (!thumb.ok) throw new Error('Upload thumbnail gagal: ' + JSON.stringify(thumbResult));
-  console.log(JSON.stringify({ success: true, videoId: result.id, title, channel: process.env.TARGET_CHANNEL, publishAt: metadata.status.publishAt, url: 'https://youtu.be/' + result.id }, null, 2));
+  console.log(JSON.stringify({ success: true, videoId: result.id, title, description, hashtags: generated.hashtags || [], tags, channel: process.env.TARGET_CHANNEL, publishAt: metadata.status.publishAt, url: 'https://youtu.be/' + result.id }, null, 2));
 }
 
 main().catch(error => { console.error(error); process.exit(1); });
