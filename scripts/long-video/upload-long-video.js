@@ -48,23 +48,23 @@ async function getAccessToken() {
 
 async function main() {
   const accessToken = await getAccessToken();
-  const title = String(info.originalTitle || info.outputName || 'Video Instagram').replace(/\\s+/g, ' ').trim().slice(0, 95);
+  const title = String(info.originalTitle || info.outputName || 'Video Instagram').replace(/\s+/g, ' ').trim().slice(0, 95);
   const description = [
     String(info.originalDescription || '').trim(),
     '',
     'Sumber video: ' + info.sourceUrl,
     '#video #indonesia'
-  ].filter(Boolean).join('\\n').slice(0, 4900);
+  ].filter(Boolean).join('\n').slice(0, 4900);
   const metadata = {
     snippet: { title, description, categoryId: '22', tags: ['video', 'instagram', 'indonesia'] },
     status: { privacyStatus: 'private', publishAt: nextUploadSlot(), selfDeclaredMadeForKids: false }
   };
   const boundary = '----LongVideoBoundary' + Date.now();
-  const delimiter = '\\r\\n--' + boundary + '\\r\\n';
-  const close = '\\r\\n--' + boundary + '--';
+  const delimiter = '\r\n--' + boundary + '\r\n';
+  const close = '\r\n--' + boundary + '--';
   const body = Buffer.concat([
-    Buffer.from(delimiter + 'Content-Type: application/json; charset=UTF-8\\r\\n\\r\\n' + JSON.stringify(metadata)),
-    Buffer.from(delimiter + 'Content-Type: video/mp4\\r\\n\\r\\n'),
+    Buffer.from(delimiter + 'Content-Type: application/json; charset=UTF-8\r\n\r\n' + JSON.stringify(metadata)),
+    Buffer.from(delimiter + 'Content-Type: video/mp4\r\n\r\n'),
     fs.readFileSync(videoPath),
     Buffer.from(close)
   ]);
