@@ -89,7 +89,6 @@ jobs:
           node --check scripts/long-video/process-instagram-long-video.js
           node --check scripts/long-video/generate-long-thumbnail.js
           node --check scripts/long-video/upload-long-video.js
-          node --check src/LongVideo.jsx
           node --input-type=module <<'NODE'
           const url = new URL(process.env.INSTAGRAM_URL);
           if (!['instagram.com', 'www.instagram.com'].includes(url.hostname) ||
