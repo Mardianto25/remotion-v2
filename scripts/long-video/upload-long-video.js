@@ -3,9 +3,9 @@ import path from 'node:path';
 
 const root = process.cwd();
 const infoPath = path.join(root, 'out/long-video/source-info.json');
+const info = JSON.parse(fs.readFileSync(infoPath, 'utf8'));
 const videoPath = path.join(root, 'out/long-video', String(info.outputName || 'instagram-video') + '.mp4');
 const thumbnailPath = path.join(root, 'out/long-video/thumbnail.jpg');
-const info = JSON.parse(fs.readFileSync(infoPath, 'utf8'));
 
 for (const [label, file] of [['Video', videoPath], ['Thumbnail', thumbnailPath]]) {
   if (!fs.existsSync(file) || fs.statSync(file).size === 0) throw new Error(label + ' tidak ditemukan: ' + file);
