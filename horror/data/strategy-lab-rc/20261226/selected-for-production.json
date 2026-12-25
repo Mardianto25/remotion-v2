@@ -1,0 +1,59 @@
+{
+  "selectedAt": "2026-12-25T17:16:47.337Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 25,
+  "selectionRule": "Gemini mengurutkan lima ide kehidupan dari prioritas tertinggi sesuai editorial; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "editorialType": "comparison",
+    "workingTitle": "Pelunasan Utang Berbunga Tinggi vs Tabungan Dana Darurat 3 Bulan: Mana Prioritas Utama Saat Gaji Pas-pasan?",
+    "premise": "Perbandingan realistis bagi pekerja bergaji UMR/pas-pasan yang dihadapkan pada dua prioritas mendesak: mengalokasikan sisa pendapatan untuk melunasi utang konsumtif/KTA/pinjol berbunga tinggi terlebih dahulu, atau membangun dana darurat minimal untuk perlindungan krisis.",
+    "uniqueAngle": "Menilai bukan dari teori keuangan idealis, melainkan dari matematika beban bunga harian versus kesehatan mental kecemasan darurat medis/PHK.",
+    "openingHook": "Saat gaji bulanan hanya tersisa Rp500 ribu setelah kebutuhan pokok, mana yang membuatmu bisa tidur lebih tenang: membayar utang yang terus membesar atau menyimpan uang itu di rekening darurat?",
+    "storyBeats": [
+      "Pengenalan dilema pekerja gaji pas-pasan antara kejaran bunga utang dan ketiadaan tabungan.",
+      "Simulasi Matematis A: Dampak bunga berbunga jika utang ditunda demi dana darurat.",
+      "Simulasi Matematis B: Risiko finansial jika terjadi krisis mendadak saat seluruh uang dipakai melunasi utang tanpa sisa.",
+      "Evaluasi kriteria: Beban bunga, ketahanan krisis, tingkat stres mental, dan kecepatan pemulihan arus kas.",
+      "Kesimpulan kondisi: Kapan metode Snowball/Avalanche utang lebih diutamakan, dan kapan dana darurat mini wajib diisi lebih dulu."
+    ],
+    "comparisonCriteria": [
+      "Beban akumulasi bunga harian/bulanan",
+      "Ketahanan terhadap krisis darurat mendadak (sakit/PHK)",
+      "Dampak terhadap stres emosional harian",
+      "Kecepatan pemulihan arus kas bersih"
+    ],
+    "analysisFramework": [],
+    "povScenario": "",
+    "sourceBasis": "Terinspirasi dari pola topik manajemen utang pada video lJPFoGjfGm0 dan simulasi finansial jangka panjang pada 7ont-JTdgKM.",
+    "factCheckNotes": [
+      "Bunga utang dan simulasi alokasi dana menggunakan ilustrasi asumsi rata-rata perbankan/fintech resmi di Indonesia.",
+      "Bukan merupakan nasihat konsultan keuangan resmi."
+    ],
+    "titleOptions": [
+      "Bayar Utang Dulu vs Isi Dana Darurat: Mana Prioritas Gaji Pas-pasan?",
+      "Dilema Gaji UMR: Lunasin Utang Berbunga vs Simpan Dana Darurat?",
+      "Mana Yang Bikin Tidur Tenang: Bebas Utang Atau Punya Tabungan?",
+      "Simulasi Keuangan: Urutan Selamat dari Jeratan Utang dan Krisis",
+      "Jangan Salah Langkah: Strategi Alokasi Gaji Saat Keuangan Kritis"
+    ],
+    "thumbnailConcept": "Split screen. Kiri: Ilustrasi tagihan utang merah membara. Kanan: Perisai dana darurat hijau. Karakter pekerja di tengah tampak berpikir keras.",
+    "thumbnailText": "UTANG DULU ATAU TABUNGAN?",
+    "emotionalTrigger": "Kecemasan akan jebakan utang dan rasa bersalah karena tidak memiliki tabungan.",
+    "whyItFits": "Sangat relevan dengan kondisi riil pekerja Indonesia yang sering bingung menentukan prioritas keuangan di tengah keterbatasan gaji.",
+    "sourceVideoIds": [
+      "lJPFoGjfGm0",
+      "7ont-JTdgKM"
+    ]
+  },
+  "outputId": "long-rc-51819694796-1",
+  "topic": "Pelunasan Utang Berbunga Tinggi vs Tabungan Dana Darurat 3 Bulan: Mana Prioritas Utama Saat Gaji Pas-pasan?",
+  "targetChannel": "RC",
+  "targetHandle": "@ruangcerita3n",
+  "durationMinutes": 10,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "comparison",
+  "status": "production_failed",
+  "error": "Generate narasi dan subtitle gagal dengan exit code 1"
+}
