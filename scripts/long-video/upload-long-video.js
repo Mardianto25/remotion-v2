@@ -4,7 +4,7 @@ import path from 'node:path';
 const root = process.cwd();
 const infoPath = path.join(root, 'out/long-video/source-info.json');
 const info = JSON.parse(fs.readFileSync(infoPath, 'utf8'));
-const videoPath = path.join(root, 'out/long-video', String(info.outputName || 'instagram-video') + '.mp4');
+const videoPath = path.join(root, 'out/long-video/video.mp4');
 const thumbnailPath = path.join(root, 'out/long-video/thumbnail.jpg');
 
 for (const [label, file] of [['Video', videoPath], ['Thumbnail', thumbnailPath]]) {
@@ -59,24 +59,31 @@ async function main() {
     snippet: { title, description, categoryId: '22', tags: ['video', 'instagram', 'indonesia'] },
     status: { privacyStatus: 'private', publishAt: nextUploadSlot(), selfDeclaredMadeForKids: false }
   };
-  const boundary = '----LongVideoBoundary' + Date.now();
-  const delimiter = '\r\n--' + boundary + '\r\n';
-  const close = '\r\n--' + boundary + '--';
-  const body = Buffer.concat([
-    Buffer.from(delimiter + 'Content-Type: application/json; charset=UTF-8\r\n\r\n' + JSON.stringify(metadata)),
-    Buffer.from(delimiter + 'Content-Type: video/mp4\r\n\r\n'),
-    fs.readFileSync(videoPath),
-    Buffer.from(close)
-  ]);
-  console.log('[YouTube] Uploading long video to selected channel:', process.env.TARGET_CHANNEL);
-  const upload = await fetch('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=multipart&part=snippet,status', {
+  console.log('[YouTube] Starting resumable upload to selected channel:', process.env.TARGET_CHANNEL);
+  const session = await fetch('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status', {
     method: 'POST',
     headers: {
       Authorization: 'Bearer ' + accessToken,
-      'Content-Type': 'multipart/related; boundary="' + boundary + '"',
-      'Content-Length': String(body.length)
+      'Content-Type': 'application/json; charset=UTF-8',
+      'X-Upload-Content-Type': 'video/mp4',
+      'X-Upload-Content-Length': String(fs.statSync(videoPath).size)
     },
-    body
+    body: JSON.stringify(metadata)
+  });
+  if (!session.ok) throw new Error('Gagal memulai resumable upload: ' + await session.text());
+  const uploadUrl = session.headers.get('location');
+  if (!uploadUrl) throw new Error('YouTube tidak mengembalikan resumable upload URL.');
+
+  const videoStream = fs.createReadStream(videoPath);
+  const upload = await fetch(uploadUrl, {
+    method: 'PUT',
+    headers: {
+      Authorization: 'Bearer ' + accessToken,
+      'Content-Type': 'video/mp4',
+      'Content-Length': String(fs.statSync(videoPath).size)
+    },
+    body: videoStream,
+    duplex: 'half'
   });
   const result = await upload.json();
   if (!upload.ok || !result.id) throw new Error('Upload YouTube gagal: ' + JSON.stringify(result));
