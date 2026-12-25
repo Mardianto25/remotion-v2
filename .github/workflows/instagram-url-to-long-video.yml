@@ -139,7 +139,7 @@ jobs:
           NODE
 
       - name: Render 16:9 Long Video with Remotion
-        run: npm run render:long
+        run: mkdir -p out/long-video && npm run render:long
 
       - name: Generate dedicated 16:9 YouTube thumbnail
         env:
