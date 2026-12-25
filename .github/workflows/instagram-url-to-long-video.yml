@@ -7,17 +7,30 @@ on:
         description: "URL Instagram Reel/Post publik"
         required: true
         type: string
-      output_name:
-        description: "Nama file hasil (tanpa ekstensi)"
-        required: false
-        default: "instagram-long-video"
-        type: string
+      visual_style:
+        description: "Gaya visual video"
+        required: true
+        default: "cinematic-3d"
+        type: choice
+        options:
+          - cinematic-3d
+          - photorealistic
+          - anime
+          - documentary
+      target_channel:
+        description: "Channel YouTube tujuan"
+        required: true
+        default: "3N"
+        type: choice
+        options:
+          - "3N"
+          - "RC"
 
 permissions:
   contents: read
 
 concurrency:
-  group: instagram-long-video-${{ github.ref }}
+  group: instagram-long-video-${{ inputs.target_channel || '3N' }}
   cancel-in-progress: false
 
 jobs:
@@ -26,12 +39,14 @@ jobs:
     timeout-minutes: 180
     env:
       INSTAGRAM_URL: ${{ inputs.instagram_url }}
-      OUTPUT_NAME: ${{ inputs.output_name }}
+      VISUAL_STYLE: ${{ inputs.visual_style }}
+      TARGET_CHANNEL: ${{ inputs.target_channel }}
     steps:
       - name: Checkout source code
         uses: actions/checkout@v4
         with:
           fetch-depth: 1
+          filter: blob:none
           sparse-checkout: |
             /*
             !*.mp4
@@ -58,40 +73,52 @@ jobs:
           yt-dlp --version
           ffmpeg -version
 
-      - name: Validate URL and output name
+      - name: Validate inputs and scripts
         run: |
+          node --check scripts/long-video/process-instagram-long-video.js
+          node --check scripts/long-video/upload-long-video.js
           node --input-type=module <<'NODE'
           const url = new URL(process.env.INSTAGRAM_URL);
           if (!['instagram.com', 'www.instagram.com'].includes(url.hostname) ||
               !['http:', 'https:'].includes(url.protocol)) {
             throw new Error('URL harus berasal dari instagram.com');
           }
-          const name = process.env.OUTPUT_NAME || '';
-          if (!/^[a-zA-Z0-9_-]{1,80}$/.test(name)) {
-            throw new Error('Nama output hanya boleh berisi huruf, angka, underscore, dan dash (maks. 80 karakter).');
+          if (!['cinematic-3d', 'photorealistic', 'anime', 'documentary'].includes(process.env.VISUAL_STYLE)) {
+            throw new Error('Visual style tidak dikenal.');
           }
-          console.log('Input valid:', url.origin, name);
+          if (!['3N', 'RC'].includes(process.env.TARGET_CHANNEL)) {
+            throw new Error('Channel YouTube tidak dikenal.');
+          }
+          console.log('Input valid:', url.origin, process.env.VISUAL_STYLE, process.env.TARGET_CHANNEL);
           NODE
 
       - name: Download original Instagram video and audio
         run: node scripts/long-video/process-instagram-long-video.js download
 
-      - name: Render landscape video preserving original audio
+      - name: Render landscape video and thumbnail
         run: node scripts/long-video/process-instagram-long-video.js render
 
       - name: Validate output media
         run: node scripts/long-video/process-instagram-long-video.js validate
 
+      - name: Upload video and thumbnail to selected YouTube channel
+        env:
+          YOUTUBE_CLIENT_ID: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_ID_3N || secrets.YOUTUBE_CLIENT_ID_RC }}
+          YOUTUBE_CLIENT_SECRET: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_SECRET_3N || secrets.YOUTUBE_CLIENT_SECRET_RC }}
+          YOUTUBE_REFRESH_TOKEN: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_REFRESH_TOKEN_3N || secrets.YOUTUBE_REFRESH_TOKEN_RC }}
+        run: node scripts/long-video/upload-long-video.js
+
       - name: Upload long-video artifacts
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: instagram-long-video-${{ github.run_id }}
+          name: instagram-long-video-${{ inputs.target_channel }}-${{ github.run_id }}
           path: |
             out/long-video/video.mp4
             out/long-video/thumbnail.jpg
             out/long-video/source-info.json
           retention-days: 14
-          if-no-files-found: error
+          if-no-files-found: warn
 
       - name: Workflow summary
         if: always()
@@ -99,9 +126,11 @@ jobs:
           {
             echo "## Instagram URL to Long Video"
             echo "- Source: ${{ inputs.instagram_url }}"
+            echo "- Visual style input: ${{ inputs.visual_style }}"
+            echo "- YouTube channel: ${{ inputs.target_channel }}"
             echo "- Output: out/long-video/video.mp4"
             echo "- Format: 1920x1080, 30 FPS, H.264/AAC"
             echo "- Audio: original Instagram audio, preserved"
-            echo "- Duration: follows the downloaded source video; no fixed duration limit"
+            echo "- Duration: follows source duration; no fixed duration limit"
             echo "- Shorts workflow: not invoked or modified"
           } >> "$GITHUB_STEP_SUMMARY"
