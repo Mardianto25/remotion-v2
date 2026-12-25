@@ -9,7 +9,7 @@ const outputName = String(process.env.OUTPUT_NAME || '');
 const visualStyle = String(process.env.VISUAL_STYLE || 'cinematic-3d');
 const workDir = path.resolve('out/long-video');
 const sourcePath = path.join(workDir, 'source.mp4');
-const outputPath = path.join(workDir, 'video.mp4');
+let outputPath = path.join(workDir, 'video.mp4');
 const thumbnailPath = path.join(workDir, 'thumbnail.jpg');
 const infoPath = path.join(workDir, 'source-info.json');
 
@@ -51,6 +51,7 @@ async function download() {
   const metadata = JSON.parse(metadataResult.stdout);
   const originalTitle = String(metadata.title || metadata.fulltitle || 'instagram-video').trim();
   const safeFileName = (outputName || originalTitle).normalize('NFKD').replace(/[^a-zA-Z0-9_-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80) || 'instagram-video';
+  outputPath = path.join(workDir, safeFileName + '.mp4');
   console.log('[Instagram] Downloading original video with its original audio...');
   await run('yt-dlp', [
     '--js-runtimes', 'node',
