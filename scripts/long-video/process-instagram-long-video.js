@@ -51,7 +51,7 @@ async function downloadAndProcess() {
     '-x',
     '--audio-format', 'mp3',
     '--audio-quality', '0',
-    '-o', path.resolve('public/audio.%(ext)s'),
+    '-o', audioPath,
     safeUrl
   ]);
 
