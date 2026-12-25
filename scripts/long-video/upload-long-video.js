@@ -60,7 +60,9 @@ async function main() {
     snippet: { title, description, categoryId: String(generated.categoryId || '22'), tags, defaultLanguage: 'id', defaultAudioLanguage: 'id' },
     status: { privacyStatus: 'private', publishAt: nextUploadSlot(), selfDeclaredMadeForKids: false }
   };
-  console.log('[YouTube] SEO title:', title);\n  console.log('[YouTube] Tags:', tags.join(', '));\n  console.log('[YouTube] Starting resumable upload to selected channel:', process.env.TARGET_CHANNEL);
+  console.log('[YouTube] SEO title:', title);
+  console.log('[YouTube] Tags:', tags.join(', '));
+  console.log('[YouTube] Starting resumable upload to selected channel:', process.env.TARGET_CHANNEL);
   const session = await fetch('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status', {
     method: 'POST',
     headers: {
