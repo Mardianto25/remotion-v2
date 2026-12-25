@@ -68,7 +68,7 @@ jobs:
       - name: Install FFmpeg and yt-dlp
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
           python -m pip install --upgrade yt-dlp
           yt-dlp --version
           ffmpeg -version
@@ -97,6 +97,16 @@ jobs:
 
       - name: Render landscape video and thumbnail
         run: node scripts/long-video/process-instagram-long-video.js render
+
+      - name: Generate dedicated 16:9 YouTube thumbnail
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          node --check scripts/long-video/generate-long-thumbnail.js
+          node scripts/long-video/generate-long-thumbnail.js
 
       - name: Validate output media
         run: node scripts/long-video/process-instagram-long-video.js validate
@@ -130,6 +140,7 @@ jobs:
             echo "- YouTube channel: ${{ inputs.target_channel }}"
             echo "- Output: filename follows the original Instagram title"
             echo "- Format: 1920x1080, 30 FPS, H.264/AAC"
+            echo "- Thumbnail: AI-designed 1280x720 landscape with headline"
             echo "- Audio: original Instagram audio, preserved"
             echo "- Duration: follows source duration; no fixed duration limit"
             echo "- Shorts workflow: not invoked or modified"
