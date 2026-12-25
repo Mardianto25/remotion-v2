@@ -5,7 +5,8 @@ import path from 'node:path';
 
 const execFileAsync = promisify(execFile);
 const url = String(process.env.INSTAGRAM_URL || '').trim();
-const outputName = String(process.env.OUTPUT_NAME || 'instagram-long-video');
+const outputName = String(process.env.OUTPUT_NAME || '');
+const visualStyle = String(process.env.VISUAL_STYLE || 'cinematic-3d');
 const workDir = path.resolve('out/long-video');
 const sourcePath = path.join(workDir, 'source.mp4');
 const outputPath = path.join(workDir, 'video.mp4');
@@ -19,8 +20,11 @@ function validateInput() {
       !['http:', 'https:'].includes(parsed.protocol)) {
     throw new Error('URL harus berasal dari instagram.com.');
   }
-  if (!/^[a-zA-Z0-9_-]{1,80}$/.test(outputName)) {
+  if (outputName && !/^[a-zA-Z0-9_-]{1,80}$/.test(outputName)) {
     throw new Error('OUTPUT_NAME tidak valid.');
+  }
+  if (!['cinematic-3d', 'photorealistic', 'anime', 'documentary'].includes(visualStyle)) {
+    throw new Error('VISUAL_STYLE tidak dikenal.');
   }
   return parsed.toString();
 }
@@ -42,6 +46,11 @@ async function download() {
     if (fs.existsSync(file)) fs.unlinkSync(file);
   }
 
+  console.log('[Instagram] Reading original Instagram filename and metadata...');
+  const metadataResult = await run('yt-dlp', ['--js-runtimes', 'node', '--no-playlist', '--no-warnings', '--dump-single-json', safeUrl]);
+  const metadata = JSON.parse(metadataResult.stdout);
+  const originalTitle = String(metadata.title || metadata.fulltitle || 'instagram-video').trim();
+  const safeFileName = (outputName || originalTitle).normalize('NFKD').replace(/[^a-zA-Z0-9_-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80) || 'instagram-video';
   console.log('[Instagram] Downloading original video with its original audio...');
   await run('yt-dlp', [
     '--js-runtimes', 'node',
@@ -78,10 +87,13 @@ async function download() {
     downloadedAt: new Date().toISOString(),
     durationSeconds: duration,
     sourceStreams: probe.streams,
-    outputName,
+    outputName: safeFileName,
+    originalTitle,
+    originalDescription: String(metadata.description || '').slice(0, 5000),
+    visualStyle,
     audioPolicy: 'Preserve original Instagram audio; no TTS or replacement.'
   }, null, 2));
-  console.log('[Instagram] Download complete:', duration.toFixed(2), 'seconds');
+  console.log('[Instagram] Download complete:', duration.toFixed(2), 'seconds; original title:', originalTitle);
 }
 
 async function render() {
