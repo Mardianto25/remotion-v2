@@ -87,7 +87,7 @@ jobs:
       - name: Validate inputs and scripts
         run: |
           node --check scripts/long-video/process-instagram-long-video.js
-          node --check scripts/long-video/generate-long-thumbnail.js
+          node --check scripts/long-video/generate-youtube-metadata.js\n          node --check scripts/long-video/generate-long-thumbnail.js
           node --check scripts/long-video/upload-long-video.js
           node --input-type=module <<'NODE'
           const url = new URL(process.env.INSTAGRAM_URL);
@@ -116,6 +116,12 @@ jobs:
           GEMINI_RETRIES_PER_MODEL: "2"
           VIDEO_ASPECT_RATIO: "16:9"
         run: node scripts/long-video/process-instagram-long-video.js process
+
+      - name: Generate YouTube title, description, hashtags and tags from transcript
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_METADATA_MODEL: gemini-3.5-flash-lite
+        run: node scripts/long-video/generate-youtube-metadata.js
 
       - name: Validate generated audio, subtitles and landscape scene images
         run: |
@@ -211,6 +217,6 @@ jobs:
             echo "- Visuals: generated/searched per narration scene, using the Shorts audio pipeline"
             echo "- Output: 1920x1080, 30 FPS, H.264/AAC"
             echo "- Duration: follows original audio duration"
-            echo "- Thumbnail: dedicated AI-designed 1280x720"
+            echo "- Metadata: Gemini generates title, description, hashtags, and tags from the audio transcript"\n            echo "- Thumbnail: dedicated AI-designed 1280x720"
             echo "- Shorts workflow: not invoked or modified"
           } >> "$GITHUB_STEP_SUMMARY"
