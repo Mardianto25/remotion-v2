@@ -89,7 +89,7 @@ async function main() {
   if (!upload.ok || !result.id) throw new Error('Upload YouTube gagal: ' + JSON.stringify(result));
   console.log('[YouTube] Video uploaded:', result.id);
 
-  for (let attempt = 1; attempt <= 30; attempt++) {
+  for (let attempt = 1; attempt <= 90; attempt++) {
     const response = await fetch('https://www.googleapis.com/youtube/v3/videos?part=processingDetails&id=' + result.id, {
       headers: { Authorization: 'Bearer ' + accessToken }
     });
@@ -99,7 +99,7 @@ async function main() {
     console.log('[YouTube] Processing:', status);
     if (status === 'succeeded') break;
     if (status === 'failed' || status === 'terminated') throw new Error('YouTube processing gagal: ' + status);
-    if (attempt === 30) throw new Error('YouTube belum selesai memproses video.');
+    if (attempt === 90) throw new Error('YouTube belum selesai memproses video.');
     await new Promise(resolve => setTimeout(resolve, 10000));
   }
 
