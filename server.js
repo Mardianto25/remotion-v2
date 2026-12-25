@@ -32,6 +32,7 @@ const STYLE_PRESETS = {
 };
 const publicDir = path.join(process.cwd(), 'public');
 const imagesDir = path.join(publicDir, 'images');
+const sceneAspect = process.env.VIDEO_ASPECT_RATIO === '16:9' ? 'landscape 16:9' : 'vertical 9:16';
 
 fs.mkdirSync(publicDir, { recursive: true });
 fs.mkdirSync(imagesDir, { recursive: true });
@@ -164,7 +165,7 @@ Never depict Allah or prophets.
 
 CINEMATIC QUALITY:
 
-${styleInstructions} Detailed environments, dramatic composition, vertical 9:16.
+${styleInstructions} Detailed environments, dramatic composition, ${sceneAspect} framing.
 
 No text, captions, logos, or watermarks.
   `;
@@ -308,7 +309,7 @@ async function fetchVerticalNatureImage(imagePrompt, keyword, index, targetDir =
       console.log('[Pixabay] Mencari gambar scene ' + (index + 1) + ': ' + keyword);
       const query = encodeURIComponent(keyword || imagePrompt);
       const url = 'https://pixabay.com/api/?key=' + apiKey +
-        '&q=' + query + '&image_type=photo&orientation=vertical&safesearch=true&per_page=20';
+        '&q=' + query + '&image_type=photo&orientation=${process.env.VIDEO_ASPECT_RATIO === '16:9' ? 'horizontal' : 'vertical'}&safesearch=true&per_page=20';
       const response = await fetch(url);
       if (!response.ok) throw new Error('Pixabay HTTP ' + response.status);
 
@@ -401,7 +402,7 @@ export async function executePipeline(autoPushGit = true, visualStyle = 'cinemat
     - Jangan menulis "photorealistic" kecuali style yang dipilih adalah photorealistic atau documentary.
     - CHARACTER CONTINUITY: sebelum membuat daftar scene, identifikasi karakter yang benar-benar disebut audio beserta ciri visual tetapnya. Jika karakter yang sama muncul lagi, ulangi ciri yang sama secara eksplisit di setiap imagePrompt (rentang usia, warna kulit, bentuk rambut atau hijab, pakaian, warna pakaian, dan detail pembeda). Jangan mengubah wajah, pakaian, usia, atau identitas karakter antar-scene. Jika karakter tidak disebut audio, jangan menciptakan karakter manusia.
     - STYLE CONTINUITY: semua imagePrompt harus memakai gaya render, palet warna, material, pencahayaan, dan tingkat detail yang konsisten. Hanya subjek, aksi, dan lokasi yang berubah sesuai narasi.
-    - Komposisi vertical 9:16, satu frame sinematik, tanpa teks.
+    - Komposisi ${sceneAspect}, satu frame sinematik, tanpa teks.
 
     KEYWORD:
     - keyword singkat, spesifik, bahasa Inggris, dan sesuai objek/kejadian scene.
@@ -684,7 +685,7 @@ export async function executePipeline(autoPushGit = true, visualStyle = 'cinemat
     const imagePrompt = String(
       seg.imagePrompt ||
       `Cinematic photorealistic visual representing: ${seg.text}. ` +
-      'Respectful Islamic atmosphere, vertical 9:16 composition.'
+      'Respectful Islamic atmosphere, ' + sceneAspect + ' composition.'
     ).trim();
 
     console.log(
