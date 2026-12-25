@@ -4,6 +4,7 @@ import { ShortsVideo } from './ShortsVideo.jsx';
 import { AnimatedShort } from './animated/AnimatedShort.jsx';
 import { defaultAnimatedSegments } from './animated/story.js';
 import { Storytelling2D } from './animated/Storytelling2D.jsx';
+import { MotionShowcase } from './animated/MotionShowcase.jsx';
 import { storytelling2DSegments } from './animated/storytelling2d.js';
 import subtitles from '../public/subtitles.json';
 
@@ -17,6 +18,14 @@ export const RemotionRoot = () => {
 
   return (
     <>
+      <Composition
+        id="MotionShowcase"
+        component={MotionShowcase}
+        durationInFrames={150}
+        fps={fps}
+        width={1080}
+        height={1920}
+      />
       <Composition
         id="ShortsVideo"
         component={ShortsVideo}
