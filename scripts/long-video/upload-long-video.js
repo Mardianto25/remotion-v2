@@ -3,7 +3,7 @@ import path from 'node:path';
 
 const root = process.cwd();
 const infoPath = path.join(root, 'out/long-video/source-info.json');
-const videoPath = path.join(root, 'out/long-video/video.mp4');
+const videoPath = path.join(root, 'out/long-video', String(info.outputName || 'instagram-video') + '.mp4');
 const thumbnailPath = path.join(root, 'out/long-video/thumbnail.jpg');
 const info = JSON.parse(fs.readFileSync(infoPath, 'utf8'));
 
