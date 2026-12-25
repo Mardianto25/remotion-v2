@@ -114,7 +114,7 @@ jobs:
         with:
           name: instagram-long-video-${{ inputs.target_channel }}-${{ github.run_id }}
           path: |
-            out/long-video/video.mp4
+            out/long-video/*.mp4
             out/long-video/thumbnail.jpg
             out/long-video/source-info.json
           retention-days: 14
@@ -128,7 +128,7 @@ jobs:
             echo "- Source: ${{ inputs.instagram_url }}"
             echo "- Visual style input: ${{ inputs.visual_style }}"
             echo "- YouTube channel: ${{ inputs.target_channel }}"
-            echo "- Output: out/long-video/video.mp4"
+            echo "- Output: filename follows the original Instagram title"
             echo "- Format: 1920x1080, 30 FPS, H.264/AAC"
             echo "- Audio: original Instagram audio, preserved"
             echo "- Duration: follows source duration; no fixed duration limit"
