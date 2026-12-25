@@ -3,6 +3,7 @@ import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { GoogleGenAI } from '@google/genai';
+import { generateTextWithFallback } from './ai-text.js';
 
 const execFileAsync = promisify(execFile);
 const ROOT = process.cwd();
@@ -63,7 +64,7 @@ export async function ingest({ jobId, instagramUrl }) {
   try { production = await readJson(productionFile); }
   catch { throw new Error(`Job ${id} belum memiliki production.json. Buat konfigurasi job dan konfirmasi hak penggunaan audio sebelum menjalankan workflow.`); }
   if (production.source?.shortcode && production.source.shortcode !== parsed.shortcode) throw new Error('Shortcode sumber tidak cocok dengan konfigurasi job.');
-  if (production.source.permissionStatus !== 'user_confirmed') throw new Error('Izin penggunaan audio belum dikonfirmasi. Ingestion diblokir.');
+  if (production.source.permissionStatus !== 'user_confirmed') throw new Error('Izin penggunaan audio belum dikonfirmasi.');
   await writeJson(productionFile, production);
 
   const audioPath = path.join(sourceDir, 'source-audio.mp3');
@@ -104,26 +105,25 @@ export async function analyze({ jobDir, audioPath, audioDuration }) {
     return { ...s, start, end, text };
   });
   analysis.modelUsed=modelUsed;
+  analysis.provider='gemini';
   analysis.audioDuration=audioDuration;
   await writeJson(path.join(jobDir,'analysis','sermon-analysis.json'),analysis);
   await fs.writeFile(path.join(jobDir,'analysis','transcript.txt'),analysis.transcript,'utf8');
-  const production=await readJson(path.join(jobDir,'production.json'));
-  await updateJob(jobDir,{status:'analyzed',analysis:{model:modelUsed,segmentCount:analysis.segments.length}});
+  await updateJob(jobDir,{status:'analyzed',analysis:{model:modelUsed,provider:'gemini',segmentCount:analysis.segments.length}});
   return analysis;
 }
 
 export async function createEditorial({ jobDir, analysis }) {
-  if (!process.env.GEMINI_API_KEY) throw new Error('GEMINI_API_KEY belum tersedia.');
-  const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
   const prompt = `Buat editorial video renungan Islam bahasa Indonesia untuk Shorts 115-125 detik. Data sumber: ${JSON.stringify({topic:analysis.topic,transcript:analysis.transcript,references:analysis.religiousReferences})}. Output JSON murni {"hook":"...","commentary":"...","closing":"...","title":"...","description":"...","hashtags":["#shorts"],"factCheckStatus":"needs_review","editorialNotes":"..."}. Jangan menulis ulang seolah-olah ucapan penceramah. Hook/commentary/closing harus original dan jelas terpisah dari kutipan audio. Jangan menambah ayat, hadits, nomor, perawi, atau derajat hadits yang tidak terverifikasi. Jika ada klaim agama yang tidak jelas, tandai needs_review dan gunakan bahasa reflektif tanpa atribusi.`;
-  const model=process.env.GEMINI_MODEL || 'gemini-2.5-flash';
-  const response=await ai.models.generateContent({model,contents:prompt});
-  const raw=String(response.text||'').trim().replace(/^\`\`\`json\s*/i,'').replace(/^\`\`\`\s*/,'').replace(/\s*\`\`\`$/,'');
+  const generated = await generateTextWithFallback({ prompt, geminiModel: process.env.GEMINI_MODEL || 'gemini-2.5-flash', task: 'editorial' });
+  const raw=String(generated.text).trim().replace(/^\`\`\`json\s*/i,'').replace(/^\`\`\`\s*/,'').replace(/\s*\`\`\`$/,'');
   const editorial=JSON.parse(raw);
   for (const key of ['hook','commentary','closing']) if (!String(editorial[key]||'').trim()) throw new Error(`Editorial ${key} kosong.`);
   editorial.factCheckStatus='needs_review';
+  editorial.aiProvider=generated.provider;
+  editorial.aiModel=generated.model;
   await writeJson(path.join(jobDir,'editorial','editorial.json'),editorial);
-  await updateJob(jobDir,{status:'editorial_ready',editorial:{model,factCheckStatus:'needs_review'}});
+  await updateJob(jobDir,{status:'editorial_ready',editorial:{model:generated.model,provider:generated.provider,factCheckStatus:'needs_review'}});
   return editorial;
 }
 

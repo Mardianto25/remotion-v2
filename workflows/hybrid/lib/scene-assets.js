@@ -1,27 +1,19 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { execFile } from 'node:child_process';
-import { promisify } from 'node:util';
-import { GoogleGenAI } from '@google/genai';
-import { readJson, writeJson, updateJob, duration } from './process.js';
-
-const execFileAsync = promisify(execFile);
-const run = (cmd,args) => execFileAsync(cmd,args,{maxBuffer:20*1024*1024});
+import { generateTextWithFallback } from './ai-text.js';
+import { writeJson, updateJob, duration } from './process.js';
 
 function cleanJson(text) {
-  return String(text||'').trim().replace(/^```json\s*/i,'').replace(/^```\s*/,'').replace(/\s*```$/,'');
+  return String(text||'').trim().replace(/^\`\`\`json\s*/i,'').replace(/^\`\`\`\s*/,'').replace(/\s*\`\`\`$/,'');
 }
 
 export async function buildSceneAssets({jobDir, finalAudioPath, analysis, editorial}) {
-  if (!process.env.GEMINI_API_KEY) throw new Error('GEMINI_API_KEY belum tersedia.');
   if (!process.env.CF_ACCOUNT_ID || !process.env.CF_API_TOKEN) throw new Error('CF_ACCOUNT_ID dan CF_API_TOKEN wajib tersedia untuk visual Hybrid.');
-  const ai = new GoogleGenAI({apiKey:process.env.GEMINI_API_KEY});
   const finalDuration = await duration(finalAudioPath);
   const prompt = `Buat storyboard visual untuk video renungan Islam vertikal 9:16 berdurasi ${finalDuration.toFixed(2)} detik. Buat 8-12 scene berurutan yang menutup seluruh durasi. Output JSON murni array [{ "start":0,"end":10,"text":"subtitle bahasa Indonesia singkat dari narasi yang sesuai rentang waktu","imagePrompt":"prompt gambar cinematic 3D detail dalam bahasa Inggris, satu momen visual, karakter konsisten, modest clothing, no text"}]. Konteks: ${JSON.stringify({topic:analysis.topic,transcript:analysis.transcript,hook:editorial.hook,commentary:editorial.commentary,closing:editorial.closing})}. Dilarang menggambarkan Allah atau nabi. Jangan tambahkan ayat/hadits. Timestamp harus berurutan, tidak overlap, mencakup 0 sampai ${finalDuration.toFixed(2)} detik. Jaga karakter utama sama di semua scene.`;
-  const model = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
-  const response = await ai.models.generateContent({model,contents:prompt});
-  let scenes = JSON.parse(cleanJson(response.text));
-  if (!Array.isArray(scenes) || scenes.length < 3) throw new Error('Storyboard Gemini tidak valid.');
+  const generated = await generateTextWithFallback({ prompt, geminiModel: process.env.GEMINI_MODEL || 'gemini-2.5-flash', task: 'storyboard' });
+  let scenes = JSON.parse(cleanJson(generated.text));
+  if (!Array.isArray(scenes) || scenes.length < 3) throw new Error('Storyboard AI tidak valid.');
   scenes = scenes.map((s,i)=>({...s,start:Number(s.start),end:Number(s.end),text:String(s.text||'').trim(),imagePrompt:String(s.imagePrompt||'').trim()}));
   let prev=0;
   for (let i=0;i<scenes.length;i++) {
@@ -56,6 +48,6 @@ export async function buildSceneAssets({jobDir, finalAudioPath, analysis, editor
   const subtitles=scenes.map(({start,end,text,image})=>({start,end,text,image}));
   await writeJson(path.join(jobDir,'visuals','subtitles.json'),subtitles);
   await writeJson(path.join(jobDir,'visuals','storyboard.json'),scenes);
-  await updateJob(jobDir,{status:'assets_ready',visuals:{sceneCount:scenes.length,subtitles:'visuals/subtitles.json'}});
+  await updateJob(jobDir,{status:'assets_ready',visuals:{sceneCount:scenes.length,subtitles:'visuals/subtitles.json'},storyboardAI:{provider:generated.provider,model:generated.model}});
   return {scenes:subtitles,finalDuration};
 }
