@@ -279,7 +279,7 @@ async function fetchVerticalNatureImage(imagePrompt, keyword, index, targetDir =
       const retryPrompt = [
         'Create one clear, literal visual for this scene:',
         keyword || imagePrompt,
-        'Prioritize the main subject and action. Use a simple composition, one focal point, coherent environment, vertical 9:16 framing.',
+        'Prioritize the main subject and action. Use a simple composition, one focal point, coherent environment, ' + sceneAspect + ' framing.',
         'Do not add unrelated people, objects, text, logos, or watermarks.'
       ].join(' ');
       console.warn('[FLUX] Retry scene ' + (index + 1) + ' dengan prompt sederhana.');
@@ -309,7 +309,7 @@ async function fetchVerticalNatureImage(imagePrompt, keyword, index, targetDir =
       console.log('[Pixabay] Mencari gambar scene ' + (index + 1) + ': ' + keyword);
       const query = encodeURIComponent(keyword || imagePrompt);
       const url = 'https://pixabay.com/api/?key=' + apiKey +
-        '&q=' + query + '&image_type=photo&orientation=${process.env.VIDEO_ASPECT_RATIO === '16:9' ? 'horizontal' : 'vertical'}&safesearch=true&per_page=20';
+        '&q=' + query + '&image_type=photo&orientation=' + (process.env.VIDEO_ASPECT_RATIO === '16:9' ? 'horizontal' : 'vertical') + '&safesearch=true&per_page=20';
       const response = await fetch(url);
       if (!response.ok) throw new Error('Pixabay HTTP ' + response.status);
 
