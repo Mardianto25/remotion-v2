@@ -161,12 +161,11 @@ jobs:
       - name: Validate final video and thumbnail
         run: |
           mkdir -p out/long-video
-          cp out/long-video/video.mp4 "out/long-video/$(node -p "JSON.parse(require('fs').readFileSync('out/long-video/source-info.json')).outputName").mp4"
           node --input-type=module <<'NODE'
           import fs from 'node:fs';
           import { execFileSync } from 'node:child_process';
           const info = JSON.parse(fs.readFileSync('out/long-video/source-info.json','utf8'));
-          const video = 'out/long-video/' + info.outputName + '.mp4';
+          const video = 'out/long-video/video.mp4';
           const thumb = 'out/long-video/thumbnail.jpg';
           for (const f of [video, thumb]) if (!fs.existsSync(f) || fs.statSync(f).size === 0) throw new Error('Output hilang: ' + f);
           const probe = JSON.parse(execFileSync('ffprobe',['-v','error','-show_entries','format=duration:stream=codec_type,width,height','-of','json',video],{encoding:'utf8'}));
