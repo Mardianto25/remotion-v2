@@ -12,6 +12,12 @@ const sourcePath = path.join(workDir, 'source.mp4');
 let outputPath = path.join(workDir, 'video.mp4');
 const thumbnailPath = path.join(workDir, 'thumbnail.jpg');
 const infoPath = path.join(workDir, 'source-info.json');
+if (fs.existsSync(infoPath)) {
+  try {
+    const savedInfo = JSON.parse(fs.readFileSync(infoPath, 'utf8'));
+    if (savedInfo.outputName) outputPath = path.join(workDir, String(savedInfo.outputName) + '.mp4');
+  } catch {}
+}
 
 function validateInput() {
   if (!url) throw new Error('INSTAGRAM_URL wajib diisi.');
