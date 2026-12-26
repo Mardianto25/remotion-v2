@@ -218,7 +218,9 @@ async function main() {
   const translatedOcr=await translateOcr(ocr.detections);
   console.log('[OCR] Teks yang berhasil diterjemahkan:',translatedOcr.length);
   await createSubtitle(translated,duration,'public/subtitles-id.srt');
-  await fs.copyFile('public/subtitles-id.srt','public/subtitles-id.vtt').catch(()=>{});
+  await fs.mkdir('public/images',{recursive:true});
+  await run('ffmpeg',['-y','-ss',String(Math.min(2,duration/4)),'-i',source,'-frames:v','1','-q:v','2','public/images/thumbnail-frame.jpg']);
+  await fs.writeFile('public/subtitles.json',JSON.stringify([{start:0,end:duration,text:translated.slice(0,500),image:'images/thumbnail-frame.jpg'}],null,2));
   await renderVideo(source,ttsPath,path.resolve('public/subtitles-id.srt'),translatedOcr,duration);
   await fs.writeFile(path.join(work,'source-info.json'),JSON.stringify({
     sourceUrl:url,originalTitle:metadata.title||'Instagram video',originalDescription:metadata.description||'',
