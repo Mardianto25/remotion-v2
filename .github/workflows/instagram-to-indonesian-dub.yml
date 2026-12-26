@@ -1,0 +1,171 @@
+name: Instagram to Indonesian Dub
+
+on:
+  workflow_dispatch:
+    inputs:
+      instagram_url:
+        description: "URL Instagram Reel/Post publik"
+        required: true
+        type: string
+      target_channel:
+        description: "Channel YouTube tujuan"
+        required: true
+        default: "3N"
+        type: choice
+        options:
+          - "3N"
+          - "RC"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: instagram-indonesian-dub-${{ inputs.target_channel || '3N' }}
+  cancel-in-progress: false
+
+jobs:
+  localize-video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      INSTAGRAM_URL: ${{ inputs.instagram_url }}
+      TARGET_CHANNEL: ${{ inputs.target_channel }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_TRANSCRIBE_MODEL: ${{ vars.GEMINI_TRANSCRIBE_MODEL || 'gemini-3.5-flash' }}
+      GEMINI_TRANSLATE_MODEL: ${{ vars.GEMINI_TRANSLATE_MODEL || 'gemini-3.5-flash' }}
+      GEMINI_TTS_MODEL: ${{ vars.GEMINI_TTS_MODEL || 'gemini-2.5-flash-preview-tts' }}
+      GEMINI_TTS_VOICE: ${{ vars.GEMINI_TTS_VOICE || 'Kore' }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !*.mp4
+            !*.mov
+            !*.m4v
+            !*.webm
+            !*.mkv
+            !*.avi
+            !out/
+            !**/long-out/
+            !**/short-out/
+            !**/renders/
+            !**/rendered/
+          sparse-checkout-cone-mode: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install media and OCR dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg tesseract-ocr fonts-dejavu-core
+          python -m pip install --upgrade yt-dlp
+          ffmpeg -version
+          tesseract --version
+          yt-dlp --version
+
+      - name: Install project dependencies
+        run: npm install
+
+      - name: Validate inputs and script
+        run: |
+          node --check scripts/long-video/localize-instagram-to-indonesian.js
+          node --input-type=module <<'NODE'
+          const url = new URL(process.env.INSTAGRAM_URL);
+          if (!['instagram.com', 'www.instagram.com'].includes(url.hostname) ||
+              !['http:', 'https:'].includes(url.protocol)) throw new Error('URL harus berasal dari instagram.com');
+          if (!['3N', 'RC'].includes(process.env.TARGET_CHANNEL)) throw new Error('Channel YouTube tidak dikenal.');
+          if (!process.env.GEMINI_API_KEY) throw new Error('Secret GEMINI_API_KEY belum diatur.');
+          NODE
+
+      - name: Download, transcribe, translate, dub and localize original video
+        run: node scripts/long-video/localize-instagram-to-indonesian.js
+
+      - name: Generate Indonesian YouTube SEO metadata
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_METADATA_MODEL: ${{ vars.GEMINI_METADATA_MODEL || 'gemini-3.5-flash-lite' }}
+        run: node scripts/long-video/generate-youtube-metadata.js
+
+      - name: Generate dedicated 16:9 thumbnail
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID_V1: ${{ secrets.CF_ACCOUNT_ID_V1 }}
+          CF_API_TOKEN_V1: ${{ secrets.CF_API_TOKEN_V1 }}
+          CF_ACCOUNT_ID_V2: ${{ secrets.CF_ACCOUNT_ID_V2 }}
+          CF_API_TOKEN_V2: ${{ secrets.CF_API_TOKEN_V2 }}
+          CF_ACCOUNT_ID_V3: ${{ secrets.CF_ACCOUNT_ID_V3 }}
+          CF_API_TOKEN_V3: ${{ secrets.CF_API_TOKEN_V3 }}
+          CF_ACCOUNT_ID_V4: ${{ secrets.CF_ACCOUNT_ID_V4 }}
+          CF_API_TOKEN_V4: ${{ secrets.CF_API_TOKEN_V4 }}
+        run: node scripts/long-video/generate-long-thumbnail.js
+
+      - name: Validate final video, Indonesian audio and thumbnail
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import { execFileSync } from 'node:child_process';
+          const video = 'out/long-video/video.mp4';
+          const thumb = 'out/long-video/thumbnail.jpg';
+          const info = JSON.parse(fs.readFileSync('out/long-video/source-info.json', 'utf8'));
+          for (const file of [video, thumb, 'public/transcript.txt', 'public/subtitles-id.vtt', 'out/long-video/translation-id.json']) {
+            if (!fs.existsSync(file) || fs.statSync(file).size === 0) throw new Error('Output wajib tidak ditemukan: ' + file);
+          }
+          const probe = JSON.parse(execFileSync('ffprobe', ['-v','error','-show_entries','format=duration:stream=codec_type,width,height','-of','json',video], {encoding:'utf8'}));
+          const v = probe.streams.find(s => s.codec_type === 'video');
+          const a = probe.streams.find(s => s.codec_type === 'audio');
+          if (!v || !a) throw new Error('Video final harus memiliki video dan audio dubbing.');
+          const duration = Number(probe.format.duration);
+          if (Math.abs(duration - info.durationSeconds) > 2.5) throw new Error('Durasi final terlalu berbeda dari sumber.');
+          console.log(JSON.stringify({duration, width:v.width, height:v.height, audio:a.codec_type, ocrItems:info.ocrItems, sourceVideoPreserved:true}, null, 2));
+          NODE
+
+      - name: Upload video and thumbnail to selected YouTube channel
+        env:
+          TARGET_CHANNEL: ${{ inputs.target_channel }}
+          YOUTUBE_CLIENT_ID: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_ID_3N || secrets.YOUTUBE_CLIENT_ID_RC }}
+          YOUTUBE_CLIENT_SECRET: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_SECRET_3N || secrets.YOUTUBE_CLIENT_SECRET_RC }}
+          YOUTUBE_REFRESH_TOKEN: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_REFRESH_TOKEN_3N || secrets.YOUTUBE_REFRESH_TOKEN_RC }}
+        run: node scripts/long-video/upload-long-video.js
+
+      - name: Upload localization artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: instagram-indonesian-dub-${{ inputs.target_channel }}-${{ github.run_id }}
+          path: |
+            out/long-video/
+            public/source-transcript-en.txt
+            public/transcript.txt
+            public/subtitles-id.vtt
+          retention-days: 14
+          if-no-files-found: warn
+
+      - name: Workflow summary
+        if: always()
+        run: |
+          {
+            echo "## Instagram to Indonesian Dub"
+            echo "- Source: ${{ inputs.instagram_url }}"
+            echo "- Target channel: ${{ inputs.target_channel }}"
+            echo "- Original animation: preserved"
+            echo "- Original English speech: replaced with natural Indonesian TTS"
+            echo "- Burned subtitles: Indonesian"
+            echo "- On-screen text: OCR detection, translated overlay, and background cover"
+            echo "- Shorts workflow: not modified or invoked"
+          } >> "$GITHUB_STEP_SUMMARY"
