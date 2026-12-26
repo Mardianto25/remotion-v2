@@ -1,54 +1,52 @@
 {
-  "selectedAt": "2026-12-25T17:16:47.337Z",
+  "selectedAt": "2026-12-26T16:15:13.216Z",
   "selectionMode": "automatic",
   "productionHistoryChecked": true,
-  "productionHistoryCount": 25,
+  "productionHistoryCount": 27,
   "selectionRule": "Gemini mengurutkan lima ide kehidupan dari prioritas tertinggi sesuai editorial; ide pertama diproduksi otomatis.",
   "idea": {
     "id": "idea-01",
     "editorialType": "comparison",
-    "workingTitle": "Pelunasan Utang Berbunga Tinggi vs Tabungan Dana Darurat 3 Bulan: Mana Prioritas Utama Saat Gaji Pas-pasan?",
-    "premise": "Perbandingan realistis bagi pekerja bergaji UMR/pas-pasan yang dihadapkan pada dua prioritas mendesak: mengalokasikan sisa pendapatan untuk melunasi utang konsumtif/KTA/pinjol berbunga tinggi terlebih dahulu, atau membangun dana darurat minimal untuk perlindungan krisis.",
-    "uniqueAngle": "Menilai bukan dari teori keuangan idealis, melainkan dari matematika beban bunga harian versus kesehatan mental kecemasan darurat medis/PHK.",
-    "openingHook": "Saat gaji bulanan hanya tersisa Rp500 ribu setelah kebutuhan pokok, mana yang membuatmu bisa tidur lebih tenang: membayar utang yang terus membesar atau menyimpan uang itu di rekening darurat?",
+    "workingTitle": "Resepsi Adat Meriah vs Intimate Wedding + DP Rumah: Mana Pilihan Paling Bijak Pasangan Muda?",
+    "premise": "Membandingkan keputusan menghabiskan anggaran pernikahan Rp150-200 juta demi pesta resepsi besar menuruti tradisi keluarga besar vs menggelar pernikahan intim sederhana dan mengalokasikan sisa dana untuk pembayaran DP rumah pertama.",
+    "uniqueAngle": "Menimbang ketenangan finansial 3 tahun pertama pernikahan versus pemenuhan ekspektasi sosial keluarga besar tanpa menyalahkan salah satu pihak.",
+    "openingHook": "Banyak pasangan mengira pesta nikah sehari adalah momen sekali seumur hidup, tetapi mereka lupa bahwa cicilan dan tempat tinggal adalah realitas 30 tahun ke depan.",
     "storyBeats": [
-      "Pengenalan dilema pekerja gaji pas-pasan antara kejaran bunga utang dan ketiadaan tabungan.",
-      "Simulasi Matematis A: Dampak bunga berbunga jika utang ditunda demi dana darurat.",
-      "Simulasi Matematis B: Risiko finansial jika terjadi krisis mendadak saat seluruh uang dipakai melunasi utang tanpa sisa.",
-      "Evaluasi kriteria: Beban bunga, ketahanan krisis, tingkat stres mental, dan kecepatan pemulihan arus kas.",
-      "Kesimpulan kondisi: Kapan metode Snowball/Avalanche utang lebih diutamakan, dan kapan dana darurat mini wajib diisi lebih dulu."
+      "Realitas alokasi biaya resepsi besar vs tabungan DP hunian pertama",
+      "Tekanan ekspektasi keluarga besar vs kebutuhan privasi rumah tangga baru",
+      "Simulasi arus kas tahun ke-1 hingga ke-3 pasca pernikahan pada kedua skenario",
+      "Kondisi di mana resepsi besar masuk akal dan kapan intimate wedding menjadi keputusan lebih menyelamatkan"
     ],
     "comparisonCriteria": [
-      "Beban akumulasi bunga harian/bulanan",
-      "Ketahanan terhadap krisis darurat mendadak (sakit/PHK)",
-      "Dampak terhadap stres emosional harian",
-      "Kecepatan pemulihan arus kas bersih"
+      "Biaya awal pengeluaran resepsi vs DP hunian",
+      "Dampak arus kas bulanan 3 tahun pertama pernikahan",
+      "Tingkat tekanan sosial dan ekspektasi keluarga besar",
+      "Ketenangan mental dan fleksibilitas keuangan pasangan"
     ],
     "analysisFramework": [],
     "povScenario": "",
-    "sourceBasis": "Terinspirasi dari pola topik manajemen utang pada video lJPFoGjfGm0 dan simulasi finansial jangka panjang pada 7ont-JTdgKM.",
+    "sourceBasis": "Terinspirasi dari pola engagement video bernuansa dilema pernikahan seperti bGQ1MB7zbbs dan CJPb0MCb_cw di data riset.",
     "factCheckNotes": [
-      "Bunga utang dan simulasi alokasi dana menggunakan ilustrasi asumsi rata-rata perbankan/fintech resmi di Indonesia.",
-      "Bukan merupakan nasihat konsultan keuangan resmi."
+      "Estimasi biaya pernikahan dan DP rumah disajikan sebagai ilustrasi asumsi rata-rata perkotaan di Indonesia."
     ],
     "titleOptions": [
-      "Bayar Utang Dulu vs Isi Dana Darurat: Mana Prioritas Gaji Pas-pasan?",
-      "Dilema Gaji UMR: Lunasin Utang Berbunga vs Simpan Dana Darurat?",
-      "Mana Yang Bikin Tidur Tenang: Bebas Utang Atau Punya Tabungan?",
-      "Simulasi Keuangan: Urutan Selamat dari Jeratan Utang dan Krisis",
-      "Jangan Salah Langkah: Strategi Alokasi Gaji Saat Keuangan Kritis"
+      "Resepsi Adat 150 Juta vs Intimate Wedding + DP Rumah: Mana Lebih Siap?",
+      "Pesta Nikah Sehari vs Rumah Pertama: Mana Pilihan Terbaik Pasangan Muda?",
+      "Dilema Modal Nikah: Menuruti Gengsi Pesta atau Tabungan Masa Depan?",
+      "POV Pasangan Muda: Pilih Resepsi Meriah atau Amankan DP Hunian?",
+      "Nikah Megah vs Nikah Sederhana + Punya Rumah: Analisis Realistis"
     ],
-    "thumbnailConcept": "Split screen. Kiri: Ilustrasi tagihan utang merah membara. Kanan: Perisai dana darurat hijau. Karakter pekerja di tengah tampak berpikir keras.",
-    "thumbnailText": "UTANG DULU ATAU TABUNGAN?",
-    "emotionalTrigger": "Kecemasan akan jebakan utang dan rasa bersalah karena tidak memiliki tabungan.",
-    "whyItFits": "Sangat relevan dengan kondisi riil pekerja Indonesia yang sering bingung menentukan prioritas keuangan di tengah keterbatasan gaji.",
+    "thumbnailConcept": "Visual split-screen: Sisi kiri suasana pelaminan megah dengan dompet tipis, sisi kanan pasangan memegang kunci rumah dengan ekspresi tenang.",
+    "thumbnailText": "PESTA ATAU RUMAH?",
+    "emotionalTrigger": "Kecemasan antara gengsi sosial keluarga dan ketenangan masa depan rumah tangga.",
+    "whyItFits": "Sangat relevan dengan audiens Ruang Cerita Indonesia yang memasuki usia siap menikah.",
     "sourceVideoIds": [
-      "lJPFoGjfGm0",
-      "7ont-JTdgKM"
+      "bGQ1MB7zbbs",
+      "CJPb0MCb_cw"
     ]
   },
-  "outputId": "long-rc-51819694796-1",
-  "topic": "Pelunasan Utang Berbunga Tinggi vs Tabungan Dana Darurat 3 Bulan: Mana Prioritas Utama Saat Gaji Pas-pasan?",
+  "outputId": "long-rc-51973230674-1",
+  "topic": "Resepsi Adat Meriah vs Intimate Wedding + DP Rumah: Mana Pilihan Paling Bijak Pasangan Muda?",
   "targetChannel": "RC",
   "targetHandle": "@ruangcerita3n",
   "durationMinutes": 10,
