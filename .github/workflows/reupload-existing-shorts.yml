@@ -53,6 +53,11 @@ jobs:
           node-version: "22"
           cache: npm
 
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
       - name: Install project dependencies
         run: npm install
 
@@ -65,11 +70,21 @@ jobs:
           name: instagram-shorts-${{ inputs.target_channel }}-${{ inputs.source_run_id }}
           path: .
 
+      - name: Restore or generate thumbnail
+        shell: bash
+        run: |
+          if [[ ! -s public/thumbnail.jpg ]]; then
+            echo "Thumbnail tidak ada di artifact. Membuat thumbnail dari video..."
+            mkdir -p public
+            ffmpeg -hide_banner -loglevel error -ss 1 -i out/video.mp4 -frames:v 1 -q:v 2 public/thumbnail.jpg
+          fi
+          test -s public/thumbnail.jpg || { echo "::error::Gagal membuat thumbnail dari video."; exit 1; }
+
       - name: Validate downloaded video and metadata files
         shell: bash
         run: |
           test -s out/video.mp4 || { echo "::error::out/video.mp4 tidak ditemukan dalam artifact."; exit 1; }
-          test -s public/thumbnail.jpg || { echo "::error::public/thumbnail.jpg tidak ditemukan dalam artifact."; exit 1; }
+          test -s public/thumbnail.jpg || { echo "::error::public/thumbnail.jpg tidak ditemukan."; exit 1; }
           test -s public/transcript.txt || { echo "::error::public/transcript.txt tidak ditemukan dalam artifact."; exit 1; }
           echo "Artifact valid:"
           ls -lh out/video.mp4 public/thumbnail.jpg public/transcript.txt
