@@ -130,6 +130,7 @@ jobs:
           const v = probe.streams.find(s => s.codec_type === 'video');
           const a = probe.streams.find(s => s.codec_type === 'audio');
           if (!v || !a) throw new Error('Video final harus memiliki video dan audio dubbing.');
+          if (v.width !== 1920 || v.height !== 1080) throw new Error('Output wajib landscape 1920x1080 agar tetap menjadi video long-form, bukan Shorts.');
           const duration = Number(probe.format.duration);
           if (Math.abs(duration - info.durationSeconds) > 2.5) throw new Error('Durasi final terlalu berbeda dari sumber.');
           console.log(JSON.stringify({duration, width:v.width, height:v.height, audio:a.codec_type, ocrItems:info.ocrItems, sourceVideoPreserved:true}, null, 2));
