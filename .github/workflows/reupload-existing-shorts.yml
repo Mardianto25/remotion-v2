@@ -50,11 +50,11 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
           cache: npm
 
       - name: Install project dependencies
-        run: npm ci
+        run: npm install
 
       - name: Download rendered artifact from source run
         uses: dawidd6/action-download-artifact@v6
