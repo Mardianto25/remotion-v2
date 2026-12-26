@@ -150,15 +150,18 @@ async function translateOcr(detections) {
 }
 async function createSubtitle(text, duration, file) {
   const sentences = splitSentences(text);
-  const weights = sentences.map(s=>Math.max(1,s.replace(/\s/g,'').length));
+  const weights = sentences.map(s=>Math.max(1,s.replace(/\\s/g,'').length));
   const total = weights.reduce((a,b)=>a+b,0);
   let cursor=0;
   const cues=sentences.map((sentence,i)=>{
     const start=duration*cursor/total; cursor+=weights[i];
     const end=i===sentences.length-1?duration:duration*cursor/total;
-    return `${i+1}\n${toSrtTime(start)} --> ${toSrtTime(end)}\n${sentence}`;
+    return { index:i+1, start, end, text:sentence };
   });
-  await fs.writeFile(file,cues.join('\n\n')+'\n','utf8');
+  const srt=cues.map(c=>`${c.index}\\n${toSrtTime(c.start)} --> ${toSrtTime(c.end)}\\n${c.text}`).join('\\n\\n')+'\\n';
+  const vtt='WEBVTT\\n\\n'+cues.map(c=>`${toSrtTime(c.start).replace(',', '.')} --> ${toSrtTime(c.end).replace(',', '.')}\\n${c.text}`).join('\\n\\n')+'\\n';
+  await fs.writeFile(file,srt,'utf8');
+  await fs.writeFile('public/subtitles-id.vtt',vtt,'utf8');
 }
 async function renderVideo(sourcePath, audioPath, subtitlePath, ocrItems, duration) {
   const filters=[];
