@@ -78,21 +78,35 @@ async function translateText(text) {
   )).trim();
 }
 async function generateTts(text, outputPath) {
-  const response = await ai.models.generateContent({
-    model: ttsModel,
-    contents: [{ parts: [{ text: 'Bacakan teks Bahasa Indonesia berikut dengan suara narator natural, jelas, hangat, tempo percakapan wajar, intonasi ekspresif secukupnya. Jangan menambah, mengurangi, atau menerjemahkan ulang kata.\n\n' + text }] }],
-    config: {
-      responseModalities: ['AUDIO'],
-      speechConfig: {
-        languageCode: 'id-ID',
-        voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } }
+  const sentences=splitSentences(text);
+  const chunks=[];
+  let current='';
+  for (const sentence of sentences) {
+    if (current && (current.length+sentence.length+1)>2400) { chunks.push(current); current=''; }
+    current += (current?' ':'') + sentence;
+  }
+  if (current) chunks.push(current);
+  const pcmParts=[];
+  for (let i=0;i<chunks.length;i++) {
+    const response = await ai.models.generateContent({
+      model: ttsModel,
+      contents: [{ parts: [{ text: 'Bacakan teks Bahasa Indonesia berikut dengan suara narator natural, jelas, hangat, tempo percakapan wajar, intonasi ekspresif secukupnya. Jangan menambah, mengurangi, atau menerjemahkan ulang kata.\\n\\n' + chunks[i] }] }],
+      config: {
+        responseModalities: ['AUDIO'],
+        speechConfig: {
+          languageCode: 'id-ID',
+          voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } }
+        }
       }
-    }
-  });
-  const audio = response.candidates?.[0]?.content?.parts?.find(p => p.inlineData?.data)?.inlineData?.data;
-  assert(audio, 'Gemini TTS tidak menghasilkan audio.');
-  const pcm = Buffer.from(audio, 'base64');
-  assert(pcm.length > 1000, 'Audio TTS kosong.');
+    });
+    const audio = response.candidates?.[0]?.content?.parts?.find(p => p.inlineData?.data)?.inlineData?.data;
+    assert(audio, `Gemini TTS tidak menghasilkan audio untuk bagian ${i+1}.`);
+    const pcm=Buffer.from(audio,'base64');
+    assert(pcm.length>1000,`Audio TTS bagian ${i+1} kosong.`);
+    pcmParts.push(pcm);
+    console.log(`[TTS] Bagian ${i+1}/${chunks.length} selesai.`);
+  }
+  const pcm=Buffer.concat(pcmParts);
   await fs.writeFile(outputPath, Buffer.concat([wavHeader(pcm.length), pcm]));
 }
 async function detectOcr(videoPath, duration) {
