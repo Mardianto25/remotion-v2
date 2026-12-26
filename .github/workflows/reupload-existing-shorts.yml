@@ -1,0 +1,96 @@
+name: Reupload Existing Shorts
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_run_id:
+        description: "Run ID asal yang memiliki artifact hasil render (contoh: 51959841919)"
+        required: true
+        type: string
+      target_channel:
+        description: "Channel YouTube tujuan"
+        required: true
+        default: "RC"
+        type: choice
+        options:
+          - "RC"
+          - "3N"
+
+permissions:
+  actions: read
+  contents: read
+
+concurrency:
+  group: reupload-existing-shorts-${{ inputs.target_channel }}
+  cancel-in-progress: false
+
+jobs:
+  reupload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      TARGET_CHANNEL: ${{ inputs.target_channel }}
+      SOURCE_RUN_ID: ${{ inputs.source_run_id }}
+
+    steps:
+      - name: Validate source run ID
+        shell: bash
+        run: |
+          if [[ ! "$SOURCE_RUN_ID" =~ ^[0-9]+$ ]]; then
+            echo "::error::Source Run ID harus berupa angka."
+            exit 1
+          fi
+
+      - name: Checkout uploader
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+
+      - name: Install project dependencies
+        run: npm ci
+
+      - name: Download rendered artifact from source run
+        uses: dawidd6/action-download-artifact@v6
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          workflow: instagram-url-to-video.yml
+          run_id: ${{ inputs.source_run_id }}
+          name: instagram-shorts-${{ inputs.target_channel }}-${{ inputs.source_run_id }}
+          path: .
+
+      - name: Validate downloaded video and metadata files
+        shell: bash
+        run: |
+          test -s out/video.mp4 || { echo "::error::out/video.mp4 tidak ditemukan dalam artifact."; exit 1; }
+          test -s public/thumbnail.jpg || { echo "::error::public/thumbnail.jpg tidak ditemukan dalam artifact."; exit 1; }
+          test -s public/transcript.txt || { echo "::error::public/transcript.txt tidak ditemukan dalam artifact."; exit 1; }
+          echo "Artifact valid:"
+          ls -lh out/video.mp4 public/thumbnail.jpg public/transcript.txt
+
+      - name: Upload existing video to selected YouTube channel
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
+          YOUTUBE_CLIENT_ID: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_ID_3N || secrets.YOUTUBE_CLIENT_ID_RC }}
+          YOUTUBE_CLIENT_SECRET: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_SECRET_3N || secrets.YOUTUBE_CLIENT_SECRET_RC }}
+          YOUTUBE_REFRESH_TOKEN: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_REFRESH_TOKEN_3N || secrets.YOUTUBE_REFRESH_TOKEN_RC }}
+        run: npm run upload
+
+      - name: Workflow summary
+        if: always()
+        shell: bash
+        run: |
+          {
+            echo "## Reupload Existing Shorts"
+            echo "- Source Run ID: $SOURCE_RUN_ID"
+            echo "- Target channel: $TARGET_CHANNEL"
+            echo "- Video source: existing artifact (no re-render)"
+            echo "- Output: out/video.mp4"
+          } >> "$GITHUB_STEP_SUMMARY"
