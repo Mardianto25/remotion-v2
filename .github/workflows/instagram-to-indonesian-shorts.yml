@@ -16,22 +16,22 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: instagram-indonesian-shorts-\${{ inputs.target_channel || '3N' }}
+  group: instagram-indonesian-shorts-${{ inputs.target_channel || '3N' }}
   cancel-in-progress: false
 jobs:
   localize-short:
     runs-on: ubuntu-latest
     timeout-minutes: 180
     env:
-      INSTAGRAM_URL: \${{ inputs.instagram_url }}
-      TARGET_CHANNEL: \${{ inputs.target_channel }}
-      GEMINI_API_KEY: \${{ secrets.GEMINI_API_KEY }}
-      GEMINI_MODEL: \${{ vars.GEMINI_TRANSLATE_MODEL || 'gemini-3.5-flash' }}
-      GEMINI_TTS_MODEL: \${{ vars.GEMINI_TTS_MODEL || 'gemini-2.5-flash-preview-tts' }}
-      GEMINI_TTS_VOICE: \${{ vars.GEMINI_TTS_VOICE || 'Kore' }}
-      YOUTUBE_CLIENT_ID: \${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_ID_3N || secrets.YOUTUBE_CLIENT_ID_RC }}
-      YOUTUBE_CLIENT_SECRET: \${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_SECRET_3N || secrets.YOUTUBE_CLIENT_SECRET_RC }}
-      YOUTUBE_REFRESH_TOKEN: \${{ inputs.target_channel == '3N' && secrets.YOUTUBE_REFRESH_TOKEN_3N || secrets.YOUTUBE_REFRESH_TOKEN_RC }}
+      INSTAGRAM_URL: ${{ inputs.instagram_url }}
+      TARGET_CHANNEL: ${{ inputs.target_channel }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_TRANSLATE_MODEL || 'gemini-3.5-flash' }}
+      GEMINI_TTS_MODEL: ${{ vars.GEMINI_TTS_MODEL || 'gemini-2.5-flash-preview-tts' }}
+      GEMINI_TTS_VOICE: ${{ vars.GEMINI_TTS_VOICE || 'Kore' }}
+      YOUTUBE_CLIENT_ID: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_ID_3N || secrets.YOUTUBE_CLIENT_ID_RC }}
+      YOUTUBE_CLIENT_SECRET: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_SECRET_3N || secrets.YOUTUBE_CLIENT_SECRET_RC }}
+      YOUTUBE_REFRESH_TOKEN: ${{ inputs.target_channel == '3N' && secrets.YOUTUBE_REFRESH_TOKEN_3N || secrets.YOUTUBE_REFRESH_TOKEN_RC }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -73,7 +73,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: instagram-indonesian-short-\${{ inputs.target_channel }}-\${{ github.run_id }}
+          name: instagram-indonesian-short-${{ inputs.target_channel }}-${{ github.run_id }}
           path: out/short-video/
           retention-days: 14
           if-no-files-found: warn
@@ -82,8 +82,8 @@ jobs:
         run: |
           {
             echo "## Instagram to Indonesian Shorts"
-            echo "- Source: \${{ inputs.instagram_url }}"
-            echo "- Channel: \${{ inputs.target_channel }}"
+            echo "- Source: ${{ inputs.instagram_url }}"
+            echo "- Channel: ${{ inputs.target_channel }}"
             echo "- Output: 1080x1920, 9:16"
             echo "- Original visuals preserved with vertical blurred-background layout"
             echo "- Indonesian Gemini TTS and burned-in subtitles"
