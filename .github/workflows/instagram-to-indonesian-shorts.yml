@@ -1,0 +1,91 @@
+name: Instagram to Indonesian Shorts
+
+on:
+  workflow_dispatch:
+    inputs:
+      instagram_url:
+        description: "URL Instagram Reel/Post publik"
+        required: true
+        type: string
+      target_channel:
+        description: "Channel YouTube tujuan"
+        required: true
+        default: "3N"
+        type: choice
+        options: ["3N", "RC"]
+permissions:
+  contents: read
+concurrency:
+  group: instagram-indonesian-shorts-\${{ inputs.target_channel || '3N' }}
+  cancel-in-progress: false
+jobs:
+  localize-short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      INSTAGRAM_URL: \${{ inputs.instagram_url }}
+      TARGET_CHANNEL: \${{ inputs.target_channel }}
+      GEMINI_API_KEY: \${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: \${{ vars.GEMINI_TRANSLATE_MODEL || 'gemini-3.5-flash' }}
+      GEMINI_TTS_MODEL: \${{ vars.GEMINI_TTS_MODEL || 'gemini-2.5-flash-preview-tts' }}
+      GEMINI_TTS_VOICE: \${{ vars.GEMINI_TTS_VOICE || 'Kore' }}
+      YOUTUBE_CLIENT_ID: \${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_ID_3N || secrets.YOUTUBE_CLIENT_ID_RC }}
+      YOUTUBE_CLIENT_SECRET: \${{ inputs.target_channel == '3N' && secrets.YOUTUBE_CLIENT_SECRET_3N || secrets.YOUTUBE_CLIENT_SECRET_RC }}
+      YOUTUBE_REFRESH_TOKEN: \${{ inputs.target_channel == '3N' && secrets.YOUTUBE_REFRESH_TOKEN_3N || secrets.YOUTUBE_REFRESH_TOKEN_RC }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !*.mp4
+            !*.mov
+            !*.m4v
+            !*.webm
+            !*.mkv
+            !out/
+            !**/renders/
+            !**/rendered/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          python -m pip install --upgrade yt-dlp
+          npm install
+      - name: Validate
+        run: |
+          node --check scripts/short-video/localize-instagram-to-indonesian-short.js
+          node --input-type=module <<'NODE'
+          const u = new URL(process.env.INSTAGRAM_URL);
+          if (!['instagram.com','www.instagram.com'].includes(u.hostname)) throw new Error('URL harus instagram.com');
+          if (!['3N','RC'].includes(process.env.TARGET_CHANNEL)) throw new Error('Channel tidak valid');
+          for (const k of ['GEMINI_API_KEY','YOUTUBE_CLIENT_ID','YOUTUBE_CLIENT_SECRET','YOUTUBE_REFRESH_TOKEN']) if (!process.env[k]) throw new Error('Secret belum diatur: '+k);
+          NODE
+      - name: Generate and upload Indonesian Short
+        run: node scripts/short-video/localize-instagram-to-indonesian-short.js
+      - name: Upload artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: instagram-indonesian-short-\${{ inputs.target_channel }}-\${{ github.run_id }}
+          path: out/short-video/
+          retention-days: 14
+          if-no-files-found: warn
+      - name: Summary
+        if: always()
+        run: |
+          {
+            echo "## Instagram to Indonesian Shorts"
+            echo "- Source: \${{ inputs.instagram_url }}"
+            echo "- Channel: \${{ inputs.target_channel }}"
+            echo "- Output: 1080x1920, 9:16"
+            echo "- Original visuals preserved with vertical blurred-background layout"
+            echo "- Indonesian Gemini TTS and burned-in subtitles"
+            echo "- Long Video and existing Shorts workflows untouched"
+          } >> "$GITHUB_STEP_SUMMARY"
