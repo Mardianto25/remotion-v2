@@ -188,6 +188,8 @@ async function renderVideo(sourcePath, audioPath, subtitlePath, ocrItems, durati
     filters.push(`drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:textfile='${textFile}':x=${item.x}:y=${item.y}:fontsize=${Math.max(16,Math.min(48,item.h))}:fontcolor=white:fix_bounds=true:enable='${enable}'`);
   }
   filters.push(`subtitles='${subtitlePath.replace(/\\/g,'/').replace(/:/g,'\\:')}'`);
+  // Force a landscape 16:9 master so YouTube does not classify a short vertical source as a Short.
+  filters.push('scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:black,setsar=1');
   const filter = filters.join(',');
   const ttsDuration = Number((await run('ffprobe',['-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',audioPath])).stdout.trim());
   const speed = Math.max(0.5,Math.min(2,ttsDuration/duration));
