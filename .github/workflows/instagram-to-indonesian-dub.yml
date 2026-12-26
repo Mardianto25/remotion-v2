@@ -77,7 +77,7 @@ jobs:
           yt-dlp --version
 
       - name: Install project dependencies
-        run: npm ci
+        run: npm install
 
       - name: Validate inputs and script
         run: |
