@@ -515,7 +515,10 @@ export async function executePipeline(autoPushGit = true, visualStyle = 'cinemat
   // sedangkan timestamp yang mundur atau di luar audio dianggap kesalahan.
   let previousStart = -1;
   let previousEnd = 0;
-  const normalizedSegments = parsedSegments.map((segment, index) => {
+  const normalizedSegments = [];
+
+  for (let index = 0; index < parsedSegments.length; index += 1) {
+    const segment = parsedSegments[index];
     let start = Number(segment.start);
     let end = Number(segment.end);
     const text = String(segment.text || '').trim();
@@ -554,8 +557,13 @@ export async function executePipeline(autoPushGit = true, visualStyle = 'cinemat
 
     previousStart = start;
     previousEnd = end;
-    return { ...segment, start, end, text };
-  }).filter(segment => segment.end - segment.start >= 0.12);
+    normalizedSegments.push({ ...segment, start, end, text });
+  }
+
+  const validNormalizedSegments = normalizedSegments.filter(
+    segment => segment.end - segment.start >= 0.12
+  );
+  normalizedSegments.splice(0, normalizedSegments.length, ...validNormalizedSegments);
 
   if (!normalizedSegments.length) {
     throw new Error('Tidak ada scene valid setelah validasi timestamp.');
