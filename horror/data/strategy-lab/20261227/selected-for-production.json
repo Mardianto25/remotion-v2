@@ -1,0 +1,47 @@
+{
+  "selectedAt": "2026-12-27T15:16:56.840Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 47,
+  "selectionRule": "Gemini mengurutkan lima ide dari prioritas tertinggi; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "workingTitle": "Warung Kelontong Malam: Ketika Omzet Turun dan Suami Pilih Bertahan",
+    "premise": "Warung kelontong tua milik pasangan suami istri terancam tutup karena munculnya minimarket modern di depan gang. Di tengah desakan ekonomi, sang suami memilih tidak menyerah melainkan mengubah warung menjadi tempat singgah pedagang subuh dan pekerja malam.",
+    "uniqueAngle": "Bukan cerita persaingan kebencian atau keajaiban kaya mendadak, melainkan adaptasi realistis usaha kecil serta kehangatan saling dukung antara suami dan istri saat omzet merosot.",
+    "openingHook": "Lampu minimarket di depan gang terang benderang, sementara Pak Danu menatap etalase warungnya yang sepi. Malam itu, tersisa tiga kemasan kopi dan keputusan berat yang harus ia sampaikan pada istrinya.",
+    "storyBeats": [
+      "Pak Danu dan Bu Asnah menghadapi penurunan omzet tajam setelah toko modern buka di seberang jalan.",
+      "Tagihan sewa tempat membayang; Bu Asnah mengusulkan menjual peralatan warung untuk modal jualan keliling.",
+      "Pak Danu memperhatikan banyak pedagang sayur subuh dan buruh malam yang butuh tempat istirahat hangat namun tak sanggup beli di toko modern.",
+      "Mereka berdua sepakat membuka 'Warung Subuh Pejuang' yang menyediakan seduhan hangat murah dan tempat beristirahat.",
+      "Meski keuntungan tidak melimpah, warung mereka kembali bernyawa dan hubungan suami-istri semakin solid menghadapi ujian."
+    ],
+    "titleOptions": [
+      "Minimarket Buka di Depan Gang, Warung Tua Ini Hampir Bangkrut",
+      "Omzet Anjlok Berturut-turut: Cara Suami Istri Ini Bertahan Hidup",
+      "Ketika Warung Kelontong Sepi, Keputusan Suami Ini Bikin Terharu",
+      "Bukan Dendam pada Toko Modern, Pasangan Ini Pilih Jalan Lain",
+      "Warung Malam Pejuang: Saat Pintu Rezeki Terbuka dari Kesabaran"
+    ],
+    "thumbnailConcept": "Ilustrasi faceless suami istri duduk di warung sederhana malam hari, memegang cangkir kopi warm glow, dengan latar belakang minimarket terang di seberang.",
+    "thumbnailText": "Warung Sepi Tetap Bertahan",
+    "emotionalTrigger": "Kehangatan, Empati, dan Ketahanan Diri",
+    "whyItFits": "Relevan bagi pedagang kecil dan pasangan suami istri; mengangkat pilar tekanan ekonomi dan ketahanan hubungan secara realistis tanpa khotbah.",
+    "sourceVideoIds": [
+      "V0U75V-o_as",
+      "OKVT3Dfe2w0"
+    ]
+  },
+  "outputId": "long-3n04-52127893410-1",
+  "topic": "Warung Kelontong Malam: Ketika Omzet Turun dan Suami Pilih Bertahan",
+  "targetChannel": "3N",
+  "targetHandle": "@3n04",
+  "durationMinutes": 10,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "life",
+  "status": "production_success",
+  "videoId": "X_m2795WDs0",
+  "videoUrl": "https://www.youtube.com/watch?v=X_m2795WDs0",
+  "publishAt": "2026-12-28T12:00:00Z"
+}
