@@ -1,0 +1,55 @@
+{
+  "selectedAt": "2026-12-29T17:55:12.563Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 28,
+  "selectionRule": "Gemini mengurutkan lima ide kehidupan dari prioritas tertinggi sesuai editorial; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "editorialType": "life_pov",
+    "workingTitle": "POV: Kena PHK Usia 35 Bawa Pesangon 120 Juta, Mertua Desak Buka Usaha Franchise",
+    "premise": "Kamu kehilangan pekerjaan kantor di usia 35 tahun dengan tanggungan dua anak dan membawa pesangon Rp120 juta. Keluarga besar dan mertua mendesakmu segera membeli franchise makanan viral agar tidak dicap menganggur. Kamu memilih menelan gengsi, membekukan uang tersebut menjadi dana darurat biaya hidup 18 bulan, dan mencari nafkah serabutan sambil mengirim ratusan lamaran kerja baru hingga badai mereda.",
+    "uniqueAngle": "Menolak mitos instan bahwa setiap korban PHK wajib langsung menjadi wirausahawan; menempatkan pesangon sebagai 'tabung oksigen hidup' keluarga alih-alih modal spekulasi bisnis tanpa keahlian.",
+    "openingHook": "Amplop pesangon Rp120 juta ada di tanganmu, tapi mertuamu sudah sibuk memilih ruko franchise ayam goreng agar kamu tidak kelihatan jatuh di mata tetangga.",
+    "storyBeats": [
+      "Momen pemutusan kerja mendadak di usia yang sudah melewati batas maksimal lowongan kerja umum.",
+      "Tekanan sosial keluarga besar: pandangan bahwa laki-laki menganggur di rumah adalah aib keluarga.",
+      "Kalkulasi dingin di atas kertas: biaya hidup bulanan keluarga vs tingkat kegagalan bisnis pemula tanpa pengalaman.",
+      "Konflik batin saat menolak tawaran kemitraan franchise dan memilih menarik rem darurat gaya hidup.",
+      "Tahun pertama yang penuh ujian: bekerja lepas dan serabutan demi mengulur waktu tanpa menyentuh modal pokok pesangon.",
+      "Refleksi akhir setelah 18 bulan: ketenangan keluarga yang berhasil selamat dari kebangkrutan saat franchise rekan kerja yang lain tutup tikar."
+    ],
+    "comparisonCriteria": [],
+    "analysisFramework": [],
+    "povScenario": "Kamu duduk di meja makan menghitung sisa saldo rekening, mendengarkan saran keluarga yang terdengar manis namun berisiko menenggelamkan masa depan anak-anakmu jika modal tersebut lenyap dalam 6 bulan.",
+    "sourceBasis": "Terinspirasi dari dinamika alokasi dana mendadak pada video K1n1SHSIHGQ dan pengelolaan kondisi krisis finansial pada video lJPFoGjfGm0.",
+    "factCheckNotes": [
+      "Nominal pesangon Rp120 juta adalah asumsi ilustratif masa kerja 8-10 tahun untuk gaji staf menengah perkotaan.",
+      "Biaya hidup dan cadangan darurat 18 bulan disajikan sebagai contoh perhitungan anggaran rumah tangga sederhana, bukan formula absolut."
+    ],
+    "titleOptions": [
+      "POV: Kena PHK Bawa Pesangon 120 Juta, Didesak Buka Usaha Menuruti Gengsi Keluarga",
+      "POV: Menolak Buka Franchise dari Uang Pesangon Demi Menjaga Dapur Tetap Ngebul",
+      "Pesangon 120 Juta Habis Buat Usaha atau Simpan Buat Bertahan? Pilihan di Usia 35",
+      "POV: Kamu Memilih Terlihat Menganggur Daripada Menghabiskan Pesangon untuk Gengsi",
+      "Saat Kena PHK: Menelan Ejekan Keluarga Demi Mengamankan Nafkah Anak 1,5 Tahun"
+    ],
+    "thumbnailConcept": "Seorang pria menatap cemas kertas rincian anggaran bulanan di depan laptop, sementara di sudut ruang tamu tampak selebaran brosur franchise bisnis yang terabaikan.",
+    "thumbnailText": "PESANGON BUKAN MODAL NEKAT",
+    "emotionalTrigger": "Kecemasan kepala keluarga menghadapi PHK di usia rawan dan keberanian membela keselamatan finansial anak-istri.",
+    "whyItFits": "Sangat relevan dengan gelombang restrukturisasi kerja saat ini dan membuka sudut pandang realistis tentang pengelolaan uang kaget/pesangon.",
+    "sourceVideoIds": [
+      "K1n1SHSIHGQ",
+      "lJPFoGjfGm0"
+    ]
+  },
+  "outputId": "long-rc-52578936699-1",
+  "topic": "POV: Kena PHK Usia 35 Bawa Pesangon 120 Juta, Mertua Desak Buka Usaha Franchise",
+  "targetChannel": "RC",
+  "targetHandle": "@ruangcerita3n",
+  "durationMinutes": 10,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "drama",
+  "status": "production_failed",
+  "error": "Generate narasi dan subtitle gagal dengan exit code 1"
+}
