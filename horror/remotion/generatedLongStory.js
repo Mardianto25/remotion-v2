@@ -1,9 +1,9 @@
 export const generatedLongStory = {
-  "assetPrefix": "long-video/long-3n04-52127893410-1",
-  "title": "POV: Warung Kelontong Malam, Ketika Omzet Turun dan Suami Pilih Bertahan",
-  "description": "Kisah nyata perjuangan sepasang suami istri menjaga warung kelontong kecil di tengah persaingan minimarket modern dan penurunan omzet.",
-  "disclaimer": "Cerita ini merupakan dramatisasi kehidupan sehari-hari berdasarkan dinamika nyata para pelaku usaha mikro di Indonesia. Nama dan situasi dirancang untuk tujuan refleksi dan edukasi.",
-  "durationInFrames": 13711,
+  "assetPrefix": "long-video/long-3n04-52785153778-1",
+  "title": "Pura-Pura Berangkat Kerja: Tangis Suami PHK di Bawah Pohon Taman",
+  "description": "Sebuah kisah nyata tentang beratnya menanggung beban kehilangan pekerjaan di tengah himpitan ekonomi keluarga, saat kepalsuan harus dirawat demi menjaga asa orang tercinta.",
+  "disclaimer": "Cerita ini diadaptasi dari pengalaman hidup realistis masyarakat urban untuk tujuan refleksi dan empati, bukan kejadian mutlak dari satu individu spesifik.",
+  "durationInFrames": 16514,
   "fps": 30,
   "videoDirectionGuidance": "Use gentle varied Ken Burns motion per image: slow push-in for emotional close-ups, subtle pull-out for establishing shots, crop-safe horizontal drift for wide compositions, near-static motion for reflective moments, and controlled push-in for important reveals. Vary direction across consecutive beats. Add short, clean fades only where they do not create black gaps. Preserve exact image/audio beat timing, caption safe areas, character continuity, and target aspect ratio. Never use aggressive zoom, shake, random transitions, or decorative motion without story purpose.",
   "scenes": [
@@ -11,28 +11,28 @@ export const generatedLongStory = {
       "id": "beat-1",
       "fileName": "beat-001.jpg",
       "startFrame": 0,
-      "durationInFrames": 398,
-      "narration": "Laci kasir hanya berisi empat puluh tujuh ribu rupiah malam ini, tetapi suamimu masih menolak menarik pintu rolling door yang berkarat.",
-      "heading": "DEPAN WARUNG KELONTONG - MALAM",
-      "mood": "Somber and contemplative",
+      "durationInFrames": 523,
+      "narration": "Ponselmu bergetar di dalam saku celana saat kamu duduk termenung di bangku semen taman kota yang sepi. Jam di pergelangan tanganmu menunjukkan pukul delapan lewat sepuluh menit.",
+      "heading": "EXT. TAMAN KOTA - PAGI",
+      "mood": "melancholic",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "push-in",
         "direction": 1,
-        "intensity": 0.03
+        "intensity": 0.045
       },
       "audioCues": [
         {
-          "sound": "cash-register-coins",
-          "action": "Jari menghitung beberapa lembar uang kertas lusuh di laci kayu",
+          "sound": "phone-vibrate",
+          "action": "Ponsel bergetar di dalam saku celana",
           "timing": "start",
-          "offsetSeconds": 0.5,
+          "offsetSeconds": 1,
           "intensity": "medium"
         },
         {
-          "sound": "ambient-night-crickets",
-          "action": "Suasana malam sepi di gang perkampungan",
-          "timing": "start",
-          "offsetSeconds": 0,
+          "sound": "birds-chirping",
+          "action": "Burung berkicau di pepohonan taman kota",
+          "timing": "middle",
+          "offsetSeconds": 4,
           "intensity": "low"
         }
       ]
@@ -40,94 +40,94 @@ export const generatedLongStory = {
     {
       "id": "beat-2",
       "fileName": "beat-002.jpg",
-      "startFrame": 398,
-      "durationInFrames": 325,
-      "narration": "Jam dinding plastik berbentuk lingkaran di atas kulkas minuman sudah menunjuk pukul sebelas lewat seperempat.",
-      "heading": "INTERIOR WARUNG - SUDUT KASIR - MALAM",
-      "mood": "Quiet and tense",
+      "startFrame": 523,
+      "durationInFrames": 515,
+      "narration": "Seharusnya, saat ini kamu sudah duduk di balik meja kantor, menatap layar komputer, dan berkutat dengan laporan bulanan. Tapi hari ini berbeda.",
+      "heading": "EXT. KAWASAN KANTOR - PAGI",
+      "mood": "tense",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "pan",
         "direction": -1,
-        "intensity": 0.03
+        "intensity": 0.035
       },
-      "audioCues": [
-        {
-          "sound": "clock-ticking",
-          "action": "Detik jam dinding plastik berdetak lambat dan teratur",
-          "timing": "start",
-          "offsetSeconds": 0.2,
-          "intensity": "medium"
-        },
-        {
-          "sound": "refrigerator-hum",
-          "action": "Dengung mesin kulkas showcase minuman dingin",
-          "timing": "middle",
-          "offsetSeconds": 2.1,
-          "intensity": "low"
-        }
-      ]
+      "audioCues": []
     },
     {
       "id": "beat-3",
       "fileName": "beat-003.jpg",
-      "startFrame": 723,
-      "durationInFrames": 422,
-      "narration": "Angin malam mulai membawa hawa dingin dari gang sempit di depan warung, menyelinap di antara tumpukan tabung gas tiga kilo yang masih penuh.",
-      "heading": "DEPAN TERAS WARUNG - MALAM",
-      "mood": "Melancholic and chilly",
+      "startFrame": 1038,
+      "durationInFrames": 491,
+      "narration": "Dua jam lalu, selembar surat pemutusan hubungan kerja mendarat di meja kerjamu tanpa peringatan. Tanpa pesangon yang layak, tanpa waktu untuk bersiap.",
+      "heading": "EXT. KAWASAN KANTOR - PAGI",
+      "mood": "tense",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "push-in",
         "direction": 1,
-        "intensity": 0.03
+        "intensity": 0.045
       },
-      "audioCues": [
-        {
-          "sound": "wind-gentle",
-          "action": "Hembusan angin malam dingin meniup gantungan plastik di teras",
-          "timing": "start",
-          "offsetSeconds": 0.5,
-          "intensity": "low"
-        },
-        {
-          "sound": "plastic-rustle",
-          "action": "Kresek dan bungkus makanan ringan bergoyang pelan terkena angin",
-          "timing": "middle",
-          "offsetSeconds": 2.5,
-          "intensity": "low"
-        }
-      ]
+      "audioCues": []
     },
     {
       "id": "beat-4",
       "fileName": "beat-004.jpg",
-      "startFrame": 1145,
-      "durationInFrames": 515,
-      "narration": "Lampu neon putih berdaya dua puluh watt itu berkedip pelan sekali, menerangi jejak debu di atas deretan stoples kerupuk dan saset sampo gantung.",
-      "heading": "AREA ETALASE WARUNG - MALAM",
-      "mood": "Nostalgic and weary",
+      "startFrame": 1529,
+      "durationInFrames": 431,
+      "narration": "Kamu berjalan keluar gedung perusahaan dengan langkah lunglai, menolak pulang ke rumah karena tak sanggup melihat tatapan penuh harap dari keluargamu.",
+      "heading": "EXT. TAMAN KOTA DI BAWAH POHON - PAGI",
+      "mood": "sorrowful",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "pan",
         "direction": -1,
-        "intensity": 0.03
+        "intensity": 0.035
       },
-      "audioCues": [
-        {
-          "sound": "light-switch-flicker",
-          "action": "Lampu tabung neon berkedip dengan dengungan listrik tipis",
-          "timing": "start",
-          "offsetSeconds": 0.3,
-          "intensity": "medium"
-        }
-      ]
+      "audioCues": []
     },
     {
       "id": "beat-5",
       "fileName": "beat-005.jpg",
-      "startFrame": 1660,
-      "durationInFrames": 298,
-      "narration": "Hanya berjarak seratus meter di ujung gang, pendar lampu minimarket waralaba tampak terang benderang dengan pendingin ruangan yang menyala tanpa henti.",
-      "heading": "UJUNG GANG PERKAMPUNGAN - MALAM",
-      "mood": "Contrasting and isolated",
+      "startFrame": 1960,
+      "durationInFrames": 250,
+      "narration": "Di bawah rindangnya pohon ketapang taman kota ini, kamu menyembunyikan wajah di kedua telapak tangan.",
+      "heading": "EXT. TAMAN KOTA DI BAWAH POHON - PAGI",
+      "mood": "sorrowful",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": 1,
+        "intensity": 0.045
+      },
+      "audioCues": [
+        {
+          "sound": "wind-rustle",
+          "action": "Angin meniup daun-daun pohon ketapang",
+          "timing": "start",
+          "offsetSeconds": 1,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-6",
+      "fileName": "beat-006.jpg",
+      "startFrame": 2210,
+      "durationInFrames": 289,
+      "narration": "Napasmu terasa berat, dada bergemuruh menahan sesak yang tidak bisa kau tumpahkan sembarangan.",
+      "heading": "INT. RUMAH SEDERHANA - PAGI",
+      "mood": "warm",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": -1,
+        "intensity": 0.035
+      },
+      "audioCues": []
+    },
+    {
+      "id": "beat-7",
+      "fileName": "beat-007.jpg",
+      "startFrame": 2499,
+      "durationInFrames": 452,
+      "narration": "Di rumah, Siti, istrimu, sedang menyiapkan sarapan dan memastikan seragam anak-anak rapi. Ia tidak tahu bahwa pagi ini adalah hari pertama kamu resmi menjadi pengangguran.",
+      "heading": "INT. RUMAH SEDERHANA - PAGI",
+      "mood": "warm",
       "cameraMotion": {
         "movement": "pull-out",
         "direction": 1,
@@ -136,168 +136,84 @@ export const generatedLongStory = {
       "audioCues": []
     },
     {
-      "id": "beat-6",
-      "fileName": "beat-006.jpg",
-      "startFrame": 1958,
-      "durationInFrames": 282,
-      "narration": "Kamu menghitung kembali lembaran uang lusuh dua ribuan dan beberapa keping koin lima ratusan di dalam kaleng biskuit bekas.",
-      "heading": "MEJA KASIR KAYU - MALAM",
-      "mood": "Anxious and gritty",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "cash-register-coins",
-          "action": "Koin lima ratusan beradu di dasar kaleng biskuit seng",
-          "timing": "start",
-          "offsetSeconds": 0.4,
-          "intensity": "medium"
-        },
-        {
-          "sound": "paper-flip",
-          "action": "Jemari membalik dan merapikan lembaran uang kertas dua ribuan lusuh",
-          "timing": "middle",
-          "offsetSeconds": 2.2,
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-7",
-      "fileName": "beat-007.jpg",
-      "startFrame": 2240,
-      "durationInFrames": 341,
-      "narration": "Jumlahnya bahkan tidak cukup untuk menutup biaya tagihan listrik harian dan cicilan minyak goreng yang jatuh tempo esok pagi.",
-      "heading": "AREA MEJA KASIR - MALAM",
-      "mood": "Stressed and realistic",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "paper-flip",
-          "action": "Kertas nota tagihan distributor diusap di atas meja kayu",
-          "timing": "start",
-          "offsetSeconds": 0.8,
-          "intensity": "low"
-        }
-      ]
-    },
-    {
       "id": "beat-8",
       "fileName": "beat-008.jpg",
-      "startFrame": 2581,
-      "durationInFrames": 277,
-      "narration": "Langkah kakimu mendekat ke arah depan sambil membawa secangkir teh manis hangat yang kepulannya perlahan menghilang ditelan malam.",
-      "heading": "DEPAN PINTU MASUK WARUNG - MALAM",
-      "mood": "Warm and caring",
+      "startFrame": 2951,
+      "durationInFrames": 401,
+      "narration": "Kamu meraba saku celana, merasakan dompet tipis yang isinya hanya cukup untuk bertahan hidup beberapa minggu ke depan. Bagaimana cara menjelaskan semua ini padanya?",
+      "heading": "EXT. TAMAN KOTA - PAGI",
+      "mood": "anxious",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "pan",
         "direction": -1,
-        "intensity": 0.03
+        "intensity": 0.035
       },
-      "audioCues": [
-        {
-          "sound": "footsteps-wood",
-          "action": "Langkah kaki bersandal spons di lantai semen teras",
-          "timing": "start",
-          "offsetSeconds": 0.2,
-          "intensity": "low"
-        },
-        {
-          "sound": "tea-glass-clink",
-          "action": "Cangkir keramik beradu pelan dengan tatakan kecil",
-          "timing": "middle",
-          "offsetSeconds": 2.5,
-          "intensity": "low"
-        }
-      ]
+      "audioCues": []
     },
     {
       "id": "beat-9",
       "fileName": "beat-009.jpg",
-      "startFrame": 2858,
-      "durationInFrames": 361,
-      "narration": "Kamu menyodorkan cangkir itu dan berbisik pelan, menyarankan agar warung ditutup saja karena menyalakan lampu terlalu larut hanya menambah pengeluaran sia-sia.",
-      "heading": "BANGKU DEPAN WARUNG - MALAM",
-      "mood": "Intimate and concerned",
+      "startFrame": 3352,
+      "durationInFrames": 274,
+      "narration": "Cicilan rumah, biaya sekolah anak, dan kebutuhan dapur mendesak berputar-putar di kepala.",
+      "heading": "EXT. TAMAN KOTA - SIANG",
+      "mood": "tense",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "pull-out",
         "direction": 1,
-        "intensity": 0.045
+        "intensity": 0.035
       },
-      "audioCues": [
-        {
-          "sound": "tea-glass-clink",
-          "action": "Cangkir diletakkan lembut di atas bangku kayu",
-          "timing": "start",
-          "offsetSeconds": 1.2,
-          "intensity": "medium"
-        }
-      ]
+      "audioCues": []
     },
     {
       "id": "beat-10",
       "fileName": "beat-010.jpg",
-      "startFrame": 3219,
-      "durationInFrames": 458,
-      "narration": "Hendra menerima cangkir keramik gompal itu dengan kedua telapak tangannya yang kasar, tersenyum tipis tanpa melepaskan pandangannya dari jalanan gang yang lengang.",
-      "heading": "TERAS DEPAN TOKO - MALAM",
-      "mood": "Patient and resilient",
+      "startFrame": 3626,
+      "durationInFrames": 244,
+      "narration": "Kamu menarik napas panjang, mencoba menepis kepanikan yang mulai merayap naik ke tenggorokan.",
+      "heading": "EXT. TAMAN KOTA - SIANG",
+      "mood": "tense",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "pan",
         "direction": -1,
-        "intensity": 0.045
+        "intensity": 0.035
       },
-      "audioCues": [
-        {
-          "sound": "ambient-night-crickets",
-          "action": "Suara jangkrik malam dan desau angin lembut di gang",
-          "timing": "start",
-          "offsetSeconds": 0,
-          "intensity": "low"
-        }
-      ]
+      "audioCues": []
     },
     {
       "id": "beat-11",
       "fileName": "beat-011.jpg",
-      "startFrame": 3677,
-      "durationInFrames": 313,
-      "narration": "Dia berkata dengan suara tenang bahwa mungkin saja masih ada pengemudi ojek online yang butuh rokok eceran atau tetangga yang mendadak kehabisan obat pusing.",
-      "heading": "BANGKU PLASTIK DEPAN WARUNG - MALAM",
-      "mood": "Hopeful and enduring",
+      "startFrame": 3870,
+      "durationInFrames": 331,
+      "narration": "Ini bukan akhir dari segalanya, batinmu meyakinkan diri, meski keraguan mencengkeram erat.",
+      "heading": "EXT. TAMAN KOTA - SIANG",
+      "mood": "tense",
       "cameraMotion": {
-        "movement": "pan",
+        "movement": "pull-out",
         "direction": 1,
-        "intensity": 0.03
+        "intensity": 0.035
       },
       "audioCues": []
     },
     {
       "id": "beat-12",
       "fileName": "beat-012.jpg",
-      "startFrame": 3990,
-      "durationInFrames": 350,
-      "narration": "Ingatanmu melayang ke lima tahun silam ketika kalian berdua pertama kali mengecat dinding papan warung ini menggunakan sisa tabungan dan pesangon pabrik.",
-      "heading": "KILAS BALIK - WARUNG LIMA TAHUN LALU - SIANG",
-      "mood": "Nostalgic and joyful",
+      "startFrame": 4201,
+      "durationInFrames": 304,
+      "narration": "Pukul delapan malam nanti, kamu harus pulang dengan akting terbaikmu, seolah hari kerjamu melelahkan seperti biasa.",
+      "heading": "EXT. TAMAN KOTA - SORE",
+      "mood": "resolute",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "pan",
         "direction": -1,
-        "intensity": 0.045
+        "intensity": 0.035
       },
       "audioCues": [
         {
-          "sound": "wind-gentle",
-          "action": "Suasana hangat siang hari yang cerah dengan suara burung",
-          "timing": "start",
-          "offsetSeconds": 0.5,
+          "sound": "watch-beep",
+          "action": "Jam tangan berbunyi alarm pengingat sore",
+          "timing": "end",
+          "offsetSeconds": 5,
           "intensity": "low"
         }
       ]
@@ -305,399 +221,11 @@ export const generatedLongStory = {
     {
       "id": "beat-13",
       "fileName": "beat-013.jpg",
-      "startFrame": 4340,
-      "durationInFrames": 293,
-      "narration": "Dulu, meja kasir ini selalu ramai oleh anak-anak yang berebut membeli es lilin dan ibu-ibu komplek yang mengantre beras serta telur ayam.",
-      "heading": "KILAS BALIK - DEPAN KASIR - SORE",
-      "mood": "Heartwarming and lively",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "children-chatter",
-          "action": "Tawa riang anak-anak kecil dan obrolan ibu-ibu di warung",
-          "timing": "start",
-          "offsetSeconds": 0.3,
-          "intensity": "medium"
-        }
-      ]
-    },
-    {
-      "id": "beat-14",
-      "fileName": "beat-014.jpg",
-      "startFrame": 4633,
-      "durationInFrames": 335,
-      "narration": "Namun dalam delapan bulan terakhir, kebiasaan warga perlahan bergeser ke arah promo digital dan kemudahan toko modern berpendingin udara.",
-      "heading": "INTERIOR WARUNG - SAAT INI - MALAM",
-      "mood": "Somber and quiet",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": []
-    },
-    {
-      "id": "beat-15",
-      "fileName": "beat-015.jpg",
-      "startFrame": 4968,
-      "durationInFrames": 285,
-      "narration": "Warungmu kini sering kali hanya menjadi tempat darurat ketika tetangga lupa membeli garam atau sekadar butuh uang kembalian receh.",
-      "heading": "ETALASE KACA DEPAN - MALAM",
-      "mood": "Vulnerable and bittersweet",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "cash-register-coins",
-          "action": "Koin receh bergeser pelan di atas kaca etalase",
-          "timing": "middle",
-          "offsetSeconds": 1.8,
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-16",
-      "fileName": "beat-016.jpg",
-      "startFrame": 5253,
-      "durationInFrames": 290,
-      "narration": "Hendra mengeluarkan selembar nota jatuh tempo pasokan telur dari saku celananya, merapikan sudut kertasnya yang kusut di atas etalase kaca.",
-      "heading": "DEPAN ETALASE TOKO - MALAM",
-      "mood": "Tense and burdened",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "paper-flip",
-          "action": "Hendra merapikan lipatan kertas nota di atas kaca",
-          "timing": "start",
-          "offsetSeconds": 0.5,
-          "intensity": "medium"
-        }
-      ]
-    },
-    {
-      "id": "beat-17",
-      "fileName": "beat-017.jpg",
-      "startFrame": 5543,
-      "durationInFrames": 302,
-      "narration": "Kamu melihat gurat kelelahan yang dalam di pelipisnya, bayangan beban keluarga yang tidak pernah ia suarakan dengan keluhan atau kemarahan.",
-      "heading": "AREA KASIR - MALAM",
-      "mood": "Heartfelt and empathetic",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": []
-    },
-    {
-      "id": "beat-18",
-      "fileName": "beat-018.jpg",
-      "startFrame": 5845,
-      "durationInFrames": 487,
-      "narration": "Kamu memberanikan diri menanyakan opsi realistis untuk mencari pekerjaan sampingan atau mulai menjual sisa stok sebelum kerugian membengkak semakin besar.",
-      "heading": "DEPAN ETALASE - MALAM",
-      "mood": "Difficult and honest",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": []
-    },
-    {
-      "id": "beat-19",
-      "fileName": "beat-019.jpg",
-      "startFrame": 6332,
-      "durationInFrames": 448,
-      "narration": "Hendra terdiam sejenak, memandang jemarinya yang kapalan, lalu berbisik bahwa pada usia tiga puluh enam tahun, gerbang pabrik sudah menutup pintu lamaran.",
-      "heading": "BANGKU TERAS TOKO - MALAM",
-      "mood": "Poignant and sobering",
-      "cameraMotion": {
-        "movement": "static",
-        "direction": 1,
-        "intensity": 0.008
-      },
-      "audioCues": []
-    },
-    {
-      "id": "beat-20",
-      "fileName": "beat-020.jpg",
-      "startFrame": 6780,
-      "durationInFrames": 553,
-      "narration": "Dia tidak sedang mempertahankan gengsi sebagai pemilik toko kecil, melainkan sedang memperjuangkan harga diri agar dapur keluargamu tetap mengepul secara mandiri.",
-      "heading": "TERAS WARUNG - MALAM",
-      "mood": "Dignified and resolute",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": []
-    },
-    {
-      "id": "beat-21",
-      "fileName": "beat-021.jpg",
-      "startFrame": 7333,
-      "durationInFrames": 401,
-      "narration": "Suara deru knalpot sepeda motor tua terdengar mendekat dari ujung tikungan, membuat kalian berdua serentak mendongakkan kepala penuh harap.",
-      "heading": "GANG DEPAN WARUNG - MALAM",
-      "mood": "Anticipatory",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "motorcycle-pass",
-          "action": "Suara motor bebek tua mendekat perlahan dari kejauhan gang",
-          "timing": "start",
-          "offsetSeconds": 0.3,
-          "intensity": "medium"
-        }
-      ]
-    },
-    {
-      "id": "beat-22",
-      "fileName": "beat-022.jpg",
-      "startFrame": 7734,
-      "durationInFrames": 291,
-      "narration": "Namun sorot lampu motor itu hanya melintas cepat membelah kegelapan gang tanpa melambatkan laju rodanya barang sedikit pun.",
-      "heading": "TERAS DEPAN TOKO - MALAM",
-      "mood": "Disappointed but enduring",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "motorcycle-pass",
-          "action": "Motor melaju lewat tanpa berhenti, suara mesin menjauh",
-          "timing": "start",
-          "offsetSeconds": 0.2,
-          "intensity": "high"
-        }
-      ]
-    },
-    {
-      "id": "beat-23",
-      "fileName": "beat-023.jpg",
-      "startFrame": 8025,
-      "durationInFrames": 298,
-      "narration": "Kamu menarik kursi plastik hijau di sampingnya, memilih duduk berdampingan tanpa memperdebatkan lagi keputusan menutup toko malam itu.",
-      "heading": "BANGKU PLASTIK TERAS - MALAM",
-      "mood": "Solidarity and unity",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "chair-scrape",
-          "action": "Kaki kursi plastik bergeser pelan di lantai semen",
-          "timing": "start",
-          "offsetSeconds": 0.4,
-          "intensity": "medium"
-        }
-      ]
-    },
-    {
-      "id": "beat-24",
-      "fileName": "beat-024.jpg",
-      "startFrame": 8323,
-      "durationInFrames": 296,
-      "narration": "Keheningan malam justru merekatkan kembali genggaman tangan kalian yang seharian sibuk menata barang dan menyapu remah-remah lantai warung.",
-      "heading": "DEPAN PINTU MASUK WARUNG - MALAM",
-      "mood": "Loving and grounding",
-      "cameraMotion": {
-        "movement": "static",
-        "direction": -1,
-        "intensity": 0.008
-      },
-      "audioCues": [
-        {
-          "sound": "wind-gentle",
-          "action": "Angin malam sepoi-sepoi menyejukkan teras",
-          "timing": "start",
-          "offsetSeconds": 0.5,
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-25",
-      "fileName": "beat-025.jpg",
-      "startFrame": 8619,
-      "durationInFrames": 428,
-      "narration": "Tepat pukul dua belas lewat sepuluh menit, seorang lelaki paruh baya dengan jaket ojek kehujanan menepikan motornya tepat di depan undakan warung.",
-      "heading": "DEPAN UNDAKAN TOKO - TENGAH MALAM",
-      "mood": "Relieved and welcoming",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "motorcycle-pass",
-          "action": "Motor matic berhenti dan mesin dimatikan dengan standar samping",
-          "timing": "start",
-          "offsetSeconds": 0.5,
-          "intensity": "medium"
-        },
-        {
-          "sound": "kickstand-click",
-          "action": "Standar motor beradu dengan aspal jalan",
-          "timing": "middle",
-          "offsetSeconds": 2.5,
-          "intensity": "medium"
-        }
-      ]
-    },
-    {
-      "id": "beat-26",
-      "fileName": "beat-026.jpg",
-      "startFrame": 9047,
-      "durationInFrames": 426,
-      "narration": "Lelaki itu memesan satu seduhan kopi hitam panas sasetan dan menanyakan apakah ia boleh menumpang duduk sejenak untuk meluruskan kakinya yang pegal.",
-      "heading": "MEJA SEDUH KOPI - TENGAH MALAM",
-      "mood": "Humble and hospitable",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "footsteps-gravel",
-          "action": "Langkah kaki pengemudi ojol menaiki undakan teras",
-          "timing": "start",
-          "offsetSeconds": 0.5,
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-27",
-      "fileName": "beat-027.jpg",
-      "startFrame": 9473,
-      "durationInFrames": 344,
-      "narration": "Hendra bangkit dengan sigap, menuangkan air mendidih dari termos merah, lalu menyajikan kopi itu dengan keramahan yang tulus tanpa kepura-puraan.",
-      "heading": "DAPUR KECIL BELAKANG KASIR - TENGAH MALAM",
-      "mood": "Heartwarming and earnest",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "water-pour",
-          "action": "Air panas mendidih dituangkan dari termos ke dalam gelas kaca",
-          "timing": "start",
-          "offsetSeconds": 0.8,
-          "intensity": "medium"
-        },
-        {
-          "sound": "spoon-stir-glass",
-          "action": "Sendok mengaduk kopi sachet di dalam gelas beling berdenting",
-          "timing": "middle",
-          "offsetSeconds": 2.8,
-          "intensity": "medium"
-        }
-      ]
-    },
-    {
-      "id": "beat-28",
-      "fileName": "beat-028.jpg",
-      "startFrame": 9817,
-      "durationInFrames": 391,
-      "narration": "Keuntungan dari secangkir kopi itu memang tidak seberapa, hanya seribu lima ratus rupiah bersih setelah dipotong biaya air dan gula.",
-      "heading": "TERAS WARUNG - TENGAH MALAM",
-      "mood": "Grounded and appreciative",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "tea-glass-clink",
-          "action": "Gelas kopi panas disodorkan ke meja kecil di teras",
-          "timing": "start",
-          "offsetSeconds": 0.5,
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-29",
-      "fileName": "beat-029.jpg",
-      "startFrame": 10208,
-      "durationInFrames": 346,
-      "narration": "Namun melihat senyum lega pembeli malam itu, kamu tersadar bahwa warung kelontong bukan sekadar tempat transaksi uang, melainkan ruang singgah kemanusiaan.",
-      "heading": "SUDUT KASIR WARUNG - TENGAH MALAM",
-      "mood": "Epiphanic and touching",
-      "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "ambient-night-crickets",
-          "action": "Malam syahdu dan hembusan angin gang yang damai",
-          "timing": "start",
-          "offsetSeconds": 0,
-          "intensity": "low"
-        }
-      ]
-    },
-    {
-      "id": "beat-30",
-      "fileName": "beat-030.jpg",
-      "startFrame": 10554,
-      "durationInFrames": 317,
-      "narration": "Kamu mengambil buku catatan bersampul batik lusuh, mulai mencatat pola kebutuhan warga malam hari yang tidak bisa dilayani oleh toko modern.",
-      "heading": "MEJA KASIR - TENGAH MALAM",
-      "mood": "Focused and proactive",
-      "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.03
-      },
-      "audioCues": [
-        {
-          "sound": "pen-writing-paper",
-          "action": "Pena menggores kertas buku catatan bergaris",
-          "timing": "start",
-          "offsetSeconds": 0.6,
-          "intensity": "medium"
-        }
-      ]
-    },
-    {
-      "id": "beat-31",
-      "fileName": "beat-031.jpg",
-      "startFrame": 10871,
-      "durationInFrames": 329,
-      "narration": "Kalian mulai merancang rencana baru untuk menyediakan paket sarapan praktis sejak subuh dan jasa antar galon air ke rumah lansia.",
-      "heading": "ETALASE DEPAN - DINI HARI",
-      "mood": "Constructive and hopeful",
+      "startFrame": 4505,
+      "durationInFrames": 195,
+      "narration": "Hari-hari berikutnya menjadi rutinitas yang melelahkan dan penuh kecemasan.",
+      "heading": "EXT. TAMAN KOTA - SORE",
+      "mood": "resolute",
       "cameraMotion": {
         "movement": "pull-out",
         "direction": 1,
@@ -706,119 +234,179 @@ export const generatedLongStory = {
       "audioCues": []
     },
     {
-      "id": "beat-32",
-      "fileName": "beat-032.jpg",
-      "startFrame": 11200,
-      "durationInFrames": 339,
-      "narration": "Hendra melipat nota utang dengan mantap, menaruhnya kembali ke laci, menandakan bahwa harapan esok hari masih sangat layak untuk diperjuangkan.",
-      "heading": "LACI KASIR KAYU - DINI HARI",
-      "mood": "Determined and steady",
+      "id": "beat-14",
+      "fileName": "beat-014.jpg",
+      "startFrame": 4700,
+      "durationInFrames": 380,
+      "narration": "Setiap pagi, kamu tetap mengenakan kemeja rapi, menyisir rambut, menyandang tas ransel, dan berpamitan kepada istrimu dengan senyum paling meyakinkan.",
+      "heading": "INT. RUMAH SEDERHANA - PAGI (HARI BERIKUTNYA)",
+      "mood": "hopeful",
       "cameraMotion": {
-        "movement": "push-in",
+        "movement": "pan",
         "direction": -1,
-        "intensity": 0.03
+        "intensity": 0.035
+      },
+      "audioCues": []
+    },
+    {
+      "id": "beat-15",
+      "fileName": "beat-015.jpg",
+      "startFrame": 5080,
+      "durationInFrames": 544,
+      "narration": "'Berangkat dulu ya, Bu,' ucapmu setiap jam tujuh pagi, persis seperti kebiasaan lima tahun terakhir.",
+      "heading": "INT. RUMAH SEDERHANA - PAGI (HARI BERIKUTNYA)",
+      "mood": "hopeful",
+      "cameraMotion": {
+        "movement": "pull-out",
+        "direction": 1,
+        "intensity": 0.035
+      },
+      "audioCues": []
+    },
+    {
+      "id": "beat-16",
+      "fileName": "beat-016.jpg",
+      "startFrame": 5624,
+      "durationInFrames": 282,
+      "narration": "Siti mencium tanganmu, merapikan kerah kemejamu, dan mendoakan keselamatan kerjamu hari itu.",
+      "heading": "INT. RUANG TAMU RUMAH - PAGI",
+      "mood": "warm",
+      "cameraMotion": {
+        "movement": "static",
+        "direction": -1,
+        "intensity": 0.008
+      },
+      "audioCues": []
+    },
+    {
+      "id": "beat-17",
+      "fileName": "beat-017.jpg",
+      "startFrame": 5906,
+      "durationInFrames": 361,
+      "narration": "Setelah pintu rumah tertutup, kamu melangkah pergi bukan menuju stasiun kereta komuter yang mengarah ke kawasan perkantoran elit, melainkan ke stasiun yang berlawanan arah.",
+      "heading": "EXT. JALAN RAYA STASIUN - PAGI",
+      "mood": "melancholic",
+      "cameraMotion": {
+        "movement": "pull-out",
+        "direction": 1,
+        "intensity": 0.035
       },
       "audioCues": [
         {
-          "sound": "metal-drawer-close",
-          "action": "Laci kayu kasir didorong masuk menutup pelan",
-          "timing": "start",
-          "offsetSeconds": 1.2,
+          "sound": "train-pass",
+          "action": "Kereta komuter melintas di rel stasiun",
+          "timing": "middle",
+          "offsetSeconds": 3,
           "intensity": "medium"
         }
       ]
     },
     {
-      "id": "beat-33",
-      "fileName": "beat-033.jpg",
-      "startFrame": 11539,
-      "durationInFrames": 280,
-      "narration": "Udara semakin dingin ketika jam dinding berdentang satu kali, menandakan waktu telah berganti menjadi pukul setengah satu dini hari.",
-      "heading": "DEPAN KULKAS MINUMAN - DINI HARI",
-      "mood": "Serene and midnight quiet",
+      "id": "beat-18",
+      "fileName": "beat-018.jpg",
+      "startFrame": 6267,
+      "durationInFrames": 546,
+      "narration": "Kamu menghabiskan waktu berjam-jam di sudut perpustakaan umum kota, warung kopi murah ber-AC tipis, atau sekadar duduk di emperan masjid agung sambil membaca lowongan pekerjaan di layar ponsel.",
+      "heading": "INT. PERPUSTAKAAN UMUM - SIANG",
+      "mood": "somber",
       "cameraMotion": {
-        "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.045
       },
       "audioCues": [
         {
-          "sound": "clock-chime",
-          "action": "Dentang lembut jam dinding berbunyi satu kali",
+          "sound": "phone-tap",
+          "action": "Jari mengetuk layar ponsel mencari lowongan",
           "timing": "start",
-          "offsetSeconds": 0.4,
-          "intensity": "medium"
-        },
-        {
-          "sound": "wind-gentle",
-          "action": "Hawa dingin dini hari terasa berhembus",
-          "timing": "middle",
           "offsetSeconds": 2,
           "intensity": "low"
         }
       ]
     },
     {
-      "id": "beat-34",
-      "fileName": "beat-034.jpg",
-      "startFrame": 11819,
-      "durationInFrames": 435,
-      "narration": "Hendra akhirnya mengambil tongkat besi penarik, mengaitkannya pada lubang bawah pintu seng, lalu menariknya turun dengan suara berderit mantap.",
-      "heading": "PINTU ROLLING DOOR DEPAN - DINI HARI",
-      "mood": "Decisive and closure",
+      "id": "beat-19",
+      "fileName": "beat-019.jpg",
+      "startFrame": 6813,
+      "durationInFrames": 399,
+      "narration": "Setiap ada orang berlalu-lalang mengenakan pakaian kantoran seragam lanyard perusahaan, dadamu seperti tertusuk duri kecil.",
+      "heading": "INT. PERPUSTAKAAN UMUM - SIANG",
+      "mood": "somber",
       "cameraMotion": {
-        "movement": "push-in",
-        "direction": -1,
-        "intensity": 0.055
+        "movement": "pull-out",
+        "direction": 1,
+        "intensity": 0.035
       },
-      "audioCues": [
-        {
-          "sound": "iron-hook-clink",
-          "action": "Tongkat besi pengait membentur lantai semen",
-          "timing": "start",
-          "offsetSeconds": 0.3,
-          "intensity": "medium"
-        },
-        {
-          "sound": "rolling-door-creak",
-          "action": "Pintu seng rolling door ditarik turun bergemuruh mantap",
-          "timing": "middle",
-          "offsetSeconds": 2.1,
-          "intensity": "high"
-        }
-      ]
+      "audioCues": []
     },
     {
-      "id": "beat-35",
-      "fileName": "beat-035.jpg",
-      "startFrame": 12254,
-      "durationInFrames": 467,
-      "narration": "Suara gembok besi yang terkunci rapat menutup perjuangan hari ini, bukan sebagai tanda menyerah, melainkan jeda untuk mengumpulkan tenaga baru.",
-      "heading": "BAWAH PINTU SENG - DINI HARI",
-      "mood": "Peaceful and grounded",
+      "id": "beat-20",
+      "fileName": "beat-020.jpg",
+      "startFrame": 7212,
+      "durationInFrames": 410,
+      "narration": "Rasa minder dan takut berpapasan dengan mantan rekan kerja membuatmu selalu memilih sudut paling sepi untuk duduk.",
+      "heading": "EXT. JALAN PERKANTORAN - SIANG",
+      "mood": "anxious",
       "cameraMotion": {
         "movement": "pan",
-        "direction": 1,
-        "intensity": 0.03
+        "direction": -1,
+        "intensity": 0.035
       },
-      "audioCues": [
-        {
-          "sound": "padlock-click",
-          "action": "Gembok besi dikunci dengan suara klik logam berat",
-          "timing": "start",
-          "offsetSeconds": 0.8,
-          "intensity": "high"
-        }
-      ]
+      "audioCues": []
     },
     {
-      "id": "beat-36",
-      "fileName": "beat-036.jpg",
-      "startFrame": 12721,
-      "durationInFrames": 353,
-      "narration": "Kamu mematikan lampu neon luar, melangkah masuk ke dalam rumah kecil di balik sekat warung dengan hati yang jauh lebih tenang.",
-      "heading": "BAGIAN DALAM RUMAH DI BALIK WARUNG - DINI HARI",
-      "mood": "Calm and comforting",
+      "id": "beat-21",
+      "fileName": "beat-021.jpg",
+      "startFrame": 7622,
+      "durationInFrames": 575,
+      "narration": "Kamu mengirimkan puluhan lamaran kerja setiap hari melalui situs pencari kerja daring, namun hingga sore menjelang, tidak satupun balasan masuk kecuali pesan otomatis penolakan.",
+      "heading": "EXT. JALAN PERKANTORAN - SIANG",
+      "mood": "anxious",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": 1,
+        "intensity": 0.045
+      },
+      "audioCues": []
+    },
+    {
+      "id": "beat-22",
+      "fileName": "beat-022.jpg",
+      "startFrame": 8197,
+      "durationInFrames": 299,
+      "narration": "Dompetmu semakin tipis, uang di rekening tabungan menyusut drastis untuk ongkos perjalanan dan segelas kopi hitam penghuni meja warung.",
+      "heading": "INT. WARUNG KOPI KECIL - SORE",
+      "mood": "disappointed",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": -1,
+        "intensity": 0.035
+      },
+      "audioCues": []
+    },
+    {
+      "id": "beat-23",
+      "fileName": "beat-023.jpg",
+      "startFrame": 8496,
+      "durationInFrames": 347,
+      "narration": "Beban mental pura-pura bekerja ini ternyata jauh lebih melelahkan daripada pekerjaan fisik terberat sekalipun.",
+      "heading": "EXT. HALTE BUS KOTA - SORE",
+      "mood": "melancholic",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": 1,
+        "intensity": 0.055
+      },
+      "audioCues": []
+    },
+    {
+      "id": "beat-24",
+      "fileName": "beat-024.jpg",
+      "startFrame": 8843,
+      "durationInFrames": 277,
+      "narration": "Suatu sore gerimis turun dengan deras, memaksa ribuan pekerja berlarian mencari tempat berteduh.",
+      "heading": "EXT. HALTE BUS KOTA - SORE",
+      "mood": "melancholic",
       "cameraMotion": {
         "movement": "pan",
         "direction": -1,
@@ -826,29 +414,258 @@ export const generatedLongStory = {
       },
       "audioCues": [
         {
-          "sound": "light-switch-click",
-          "action": "Sakelar lampu luar ditekan berbunyi klik",
+          "sound": "rain",
+          "action": "Hujan deras turun mengguyur halte bus",
           "timing": "start",
-          "offsetSeconds": 0.4,
-          "intensity": "medium"
-        },
+          "offsetSeconds": 0,
+          "intensity": "high"
+        }
+      ]
+    },
+    {
+      "id": "beat-25",
+      "fileName": "beat-025.jpg",
+      "startFrame": 9120,
+      "durationInFrames": 383,
+      "narration": "Kamu berdiri di bawah halte bus yang sempit, mengenakan kemeja yang mulai lembap, sementara tas ranselmu mendekap erat di dada agar dokumen lamaran tidak basah.",
+      "heading": "EXT. HALTE BUS KOTA - SORE",
+      "mood": "touching",
+      "cameraMotion": {
+        "movement": "pull-out",
+        "direction": 1,
+        "intensity": 0.035
+      },
+      "audioCues": [
         {
-          "sound": "curtain-slide",
-          "action": "Kain tirai sekat pembatas warung disibak pelan",
-          "timing": "middle",
-          "offsetSeconds": 2.2,
+          "sound": "paper-rustle",
+          "action": "Bapak penjual koran merapikan tumpukan koran basah",
+          "timing": "start",
+          "offsetSeconds": 1,
           "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-26",
+      "fileName": "beat-026.jpg",
+      "startFrame": 9503,
+      "durationInFrames": 261,
+      "narration": "Di sebelahmu, seorang bapak paruh baya penjual koran basah kuyup sedang merapikan dagangannya dengan sabar.",
+      "heading": "EXT. HALTE BUS KOTA - SORE",
+      "mood": "touching",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": -1,
+        "intensity": 0.035
+      },
+      "audioCues": [
+        {
+          "sound": "paper-rustle",
+          "action": "Bapak penjual koran merapikan tumpukan koran basah",
+          "timing": "start",
+          "offsetSeconds": 1,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-27",
+      "fileName": "beat-027.jpg",
+      "startFrame": 9764,
+      "durationInFrames": 711,
+      "narration": "Ia menoleh, tersenyum ramah kepadamu, lalu berkata singkat, 'Sabar, Mas, rezeki anak istri nggak bakal tertukar.' Kalimat sederhana itu mendesak hatimu yang paling dalam, membuat matamu mendadak panas menahan air mata yang hampir tumpah.",
+      "heading": "EXT. HALTE BUS KOTA - SORE",
+      "mood": "emotional",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": 1,
+        "intensity": 0.045
+      },
+      "audioCues": []
+    },
+    {
+      "id": "beat-28",
+      "fileName": "beat-028.jpg",
+      "startFrame": 10475,
+      "durationInFrames": 337,
+      "narration": "Kamu menyadari bahwa kepalsuan yang kamu rawat selama dua minggu ini tidak hanya melelahkan fisik, tapi juga menggerus kejujuran batinmu sendiri.",
+      "heading": "INT. RUMAH SEDERHANA - MALAM",
+      "mood": "tense",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.055
+      },
+      "audioCues": []
+    },
+    {
+      "id": "beat-29",
+      "fileName": "beat-029.jpg",
+      "startFrame": 10812,
+      "durationInFrames": 250,
+      "narration": "Setibanya di rumah malam itu, Siti menyambutmu dengan handuk kering dan segelas teh hangat seperti biasa.",
+      "heading": "INT. RUMAH SEDERHANA - MALAM",
+      "mood": "tense",
+      "cameraMotion": {
+        "movement": "pull-out",
+        "direction": 1,
+        "intensity": 0.035
+      },
+      "audioCues": [
+        {
+          "sound": "door-open",
+          "action": "Pintu rumah dibuka malam hari",
+          "timing": "start",
+          "offsetSeconds": 1,
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-30",
+      "fileName": "beat-030.jpg",
+      "startFrame": 11062,
+      "durationInFrames": 337,
+      "narration": "Namun malam ini ada yang berbeda; tatapan mata istrimu menyusur lebih lama ke arah wajahmu yang pucat dan sepatu pantofelmu yang dipenuhi lumpur pinggir jalan.",
+      "heading": "INT. RUMAH SEDERHANA - MALAM",
+      "mood": "tense",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.045
+      },
+      "audioCues": [
+        {
+          "sound": "door-open",
+          "action": "Pintu rumah dibuka malam hari",
+          "timing": "start",
+          "offsetSeconds": 1,
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-31",
+      "fileName": "beat-031.jpg",
+      "startFrame": 11399,
+      "durationInFrames": 266,
+      "narration": "Siti tidak langsung bertanya, ia meletakkan segelas teh hangat di atas meja kayu ruang tamu yang sederhana.",
+      "heading": "INT. RUANG TAMU RUMAH - MALAM",
+      "mood": "dramatic",
+      "cameraMotion": {
+        "movement": "pull-out",
+        "direction": 1,
+        "intensity": 0.035
+      },
+      "audioCues": [
+        {
+          "sound": "glass-clink",
+          "action": "Gelas teh diletakkan di atas meja kayu",
+          "timing": "start",
+          "offsetSeconds": 2,
+          "intensity": "low"
+        }
+      ]
+    },
+    {
+      "id": "beat-32",
+      "fileName": "beat-032.jpg",
+      "startFrame": 11665,
+      "durationInFrames": 424,
+      "narration": "'Sepatu Mas kotor sekali, padahal biasanya naik kereta kan tidak sampai kena lumpur,' ucap Siti dengan suara lembut namun tajam menembus pertahananmu.",
+      "heading": "INT. RUANG TAMU RUMAH - MALAM",
+      "mood": "dramatic",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": -1,
+        "intensity": 0.035
+      },
+      "audioCues": []
+    },
+    {
+      "id": "beat-33",
+      "fileName": "beat-033.jpg",
+      "startFrame": 12089,
+      "durationInFrames": 238,
+      "narration": "Kamu tertegun, lidahmu mendadak kelu, keringat dingin mengalir di pelipis meskipun ruangan terasa sejuk.",
+      "heading": "INT. RUANG TAMU RUMAH - MALAM",
+      "mood": "emotional",
+      "cameraMotion": {
+        "movement": "pull-out",
+        "direction": 1,
+        "intensity": 0.035
+      },
+      "audioCues": []
+    },
+    {
+      "id": "beat-34",
+      "fileName": "beat-034.jpg",
+      "startFrame": 12327,
+      "durationInFrames": 515,
+      "narration": "Siti duduk di kursi sebelah, membuka tas ranselmu yang tergeletak di lantai, dan menemukan tumpukan surat lamaran kerja baru serta amplop peringatan PHK yang terselip di bagian dalam.",
+      "heading": "INT. RUANG TAMU RUMAH - MALAM",
+      "mood": "emotional",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.055
+      },
+      "audioCues": [
+        {
+          "sound": "paper-rustle",
+          "action": "Amplop surat PHK dikeluarkan dari tas ransel",
+          "timing": "middle",
+          "offsetSeconds": 4,
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-35",
+      "fileName": "beat-035.jpg",
+      "startFrame": 12842,
+      "durationInFrames": 325,
+      "narration": "Tidak ada teriakan marah, tidak ada tangisan histeris yang kau takutkan selama dua minggu belakangan ini.",
+      "heading": "INT. RUANG TAMU RUMAH - MALAM",
+      "mood": "touching",
+      "cameraMotion": {
+        "movement": "pull-out",
+        "direction": 1,
+        "intensity": 0.035
+      },
+      "audioCues": []
+    },
+    {
+      "id": "beat-36",
+      "fileName": "beat-036.jpg",
+      "startFrame": 13167,
+      "durationInFrames": 293,
+      "narration": "Siti hanya menarik napas panjang, lalu memegang tanganmu yang gemetar dengan erat dan penuh kehangatan. 'Kenapa harus disembunyikan sendiri, Mas?",
+      "heading": "INT. RUANG TAMU RUMAH - MALAM",
+      "mood": "emotional",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": -1,
+        "intensity": 0.045
+      },
+      "audioCues": [
+        {
+          "sound": "soft-sigh",
+          "action": "Budi menghembuskan napas lega sambil menangis di bahu istri",
+          "timing": "middle",
+          "offsetSeconds": 3,
+          "intensity": "medium"
         }
       ]
     },
     {
       "id": "beat-37",
       "fileName": "beat-037.jpg",
-      "startFrame": 13074,
-      "durationInFrames": 310,
-      "narration": "Selama kalian berdua masih berdiri berdampingan dan tidak saling menyalahkan, pintu rezeki selalu memiliki jalan untuk terbuka kembali.",
-      "heading": "RUANG TENGAH RUMAH - DINI HARI",
-      "mood": "Uplifting and reassuring",
+      "startFrame": 13460,
+      "durationInFrames": 285,
+      "narration": "Kita menikah bukan cuma buat senang-senang waktu kantong tebal,' bisik Siti dengan suara bergetar menahan haru.",
+      "heading": "INT. RUANG TAMU RUMAH - MALAM",
+      "mood": "emotional",
       "cameraMotion": {
         "movement": "pull-out",
         "direction": 1,
@@ -859,15 +676,151 @@ export const generatedLongStory = {
     {
       "id": "beat-38",
       "fileName": "beat-038.jpg",
-      "startFrame": 13384,
-      "durationInFrames": 326,
-      "narration": "Jika omzet usahamu sedang turun drastis, apakah kamu akan memilih bertahan lebih lama atau beralih mencari hal baru? Tulis ceritamu di kolom komentar.",
-      "heading": "RUANG TAMU WARUNG - DINI HARI",
-      "mood": "Engaging, reflective, and inviting",
+      "startFrame": 13745,
+      "durationInFrames": 512,
+      "narration": "Seketika pertahanan dirimu runtuh, air mata yang kau tahan berhari-hari akhirnya tumpah juga di bahu istrimu di bawah temaram lampu ruang tamu.",
+      "heading": "INT. RUANG TAMU RUMAH - MALAM",
+      "mood": "emotional",
       "cameraMotion": {
         "movement": "push-in",
         "direction": -1,
-        "intensity": 0.03
+        "intensity": 0.055
+      },
+      "audioCues": [
+        {
+          "sound": "soft-sigh",
+          "action": "Budi menghembuskan napas lega sambil menangis di bahu istri",
+          "timing": "middle",
+          "offsetSeconds": 3,
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-39",
+      "fileName": "beat-039.jpg",
+      "startFrame": 14257,
+      "durationInFrames": 339,
+      "narration": "Di saat itulah kamu menyadari bahwa beban terberat bukanlah kehilangan pekerjaan, melainkan menanggungnya seorang diri tanpa mau percaya pada orang terdekat.",
+      "heading": "INT. DAPUR RUMAH - SIANG (BEBERAPA MINGGU KEMUDIAN)",
+      "mood": "hopeful",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": 1,
+        "intensity": 0.055
+      },
+      "audioCues": []
+    },
+    {
+      "id": "beat-40",
+      "fileName": "beat-040.jpg",
+      "startFrame": 14596,
+      "durationInFrames": 323,
+      "narration": "Hari-hari berikutnya, beban hidup memang belum surut secara ajaib, namun ritme perjuanganmu berubah total tanpa kebohongan.",
+      "heading": "INT. DAPUR RUMAH - SIANG (BEBERAPA MINGGU KEMUDIAN)",
+      "mood": "hopeful",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": -1,
+        "intensity": 0.035
+      },
+      "audioCues": []
+    },
+    {
+      "id": "beat-41",
+      "fileName": "beat-041.jpg",
+      "startFrame": 14919,
+      "durationInFrames": 310,
+      "narration": "Bersama Siti, kamu mulai merintis usaha kecil-kecilan menerima jasa titip antar barang dan pesanan makanan rumahan yang dikelola dari dapur kecil.",
+      "heading": "EXT. TERAS RUMAH - PAGI",
+      "mood": "optimistic",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": 1,
+        "intensity": 0.045
+      },
+      "audioCues": [
+        {
+          "sound": "motorcycle-start",
+          "action": "Motor pengantar barang dinyalakan di teras rumah",
+          "timing": "end",
+          "offsetSeconds": 6,
+          "intensity": "medium"
+        }
+      ]
+    },
+    {
+      "id": "beat-42",
+      "fileName": "beat-042.jpg",
+      "startFrame": 15229,
+      "durationInFrames": 266,
+      "narration": "Tidak mudah memulai dari nol di saat usiamu tidak lagi muda dan tanggungan keluarga terus berjalan setiap bulan.",
+      "heading": "EXT. TERAS RUMAH - PAGI",
+      "mood": "optimistic",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": -1,
+        "intensity": 0.035
+      },
+      "audioCues": []
+    },
+    {
+      "id": "beat-43",
+      "fileName": "beat-043.jpg",
+      "startFrame": 15495,
+      "durationInFrames": 314,
+      "narration": "Ada kalanya pesanan sepi, ada kalanya modal menipis, tapi dukungan nyata dari keluarga membuat langkah kakimu terasa jauh lebih ringan.",
+      "heading": "INT. RUANG KELUARGA RUMAH - MALAM",
+      "mood": "warm",
+      "cameraMotion": {
+        "movement": "push-in",
+        "direction": 1,
+        "intensity": 0.045
+      },
+      "audioCues": []
+    },
+    {
+      "id": "beat-44",
+      "fileName": "beat-044.jpg",
+      "startFrame": 15809,
+      "durationInFrames": 241,
+      "narration": "Kamu tidak lagi perlu berpura-pura berangkat kerja dengan senyum palsu di bawah pohon taman kota yang sepi.",
+      "heading": "INT. RUANG KELUARGA RUMAH - MALAM",
+      "mood": "warm",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": -1,
+        "intensity": 0.035
+      },
+      "audioCues": []
+    },
+    {
+      "id": "beat-45",
+      "fileName": "beat-045.jpg",
+      "startFrame": 16050,
+      "durationInFrames": 429,
+      "narration": "Kejujuran menyelamatkan kewarasanmu dan mengembalikan kehangatan yang sempat hilang dari meja makan keluargamu. Kalau kamu di posisi itu, apa yang akan kamu pilih?",
+      "heading": "INT. RUANG KELUARGA RUMAH - MALAM",
+      "mood": "warm",
+      "cameraMotion": {
+        "movement": "pull-out",
+        "direction": 1,
+        "intensity": 0.035
+      },
+      "audioCues": []
+    },
+    {
+      "id": "beat-46",
+      "fileName": "beat-046.jpg",
+      "startFrame": 16479,
+      "durationInFrames": 35,
+      "narration": "Tulis alasanmu di komentar.",
+      "heading": "INT. RUANG KELUARGA RUMAH - MALAM",
+      "mood": "reflective",
+      "cameraMotion": {
+        "movement": "pan",
+        "direction": -1,
+        "intensity": 0.035
       },
       "audioCues": []
     }
@@ -875,4985 +828,5610 @@ export const generatedLongStory = {
   "captions": [
     {
       "start": 0,
-      "end": 2.844,
-      "text": "Laci kasir hanya berisi empat",
+      "end": 2.541,
+      "text": "Ponselmu bergetar di dalam saku",
       "words": [
         {
           "start": 0,
-          "end": 0.481,
-          "text": "Laci"
+          "end": 0.84,
+          "text": "Ponselmu"
         },
         {
-          "start": 0.601,
-          "end": 1.181,
-          "text": "kasir"
+          "start": 0.92,
+          "end": 1.601,
+          "text": "bergetar"
         },
         {
-          "start": 1.622,
-          "end": 1.882,
-          "text": "hanya"
-        },
-        {
-          "start": 1.962,
-          "end": 2.383,
-          "text": "berisi"
-        },
-        {
-          "start": 2.523,
-          "end": 2.844,
-          "text": "empat"
-        }
-      ]
-    },
-    {
-      "start": 2.964,
-      "end": 5.227,
-      "text": "puluh tujuh ribu rupiah malam",
-      "words": [
-        {
-          "start": 2.964,
-          "end": 3.184,
-          "text": "puluh"
-        },
-        {
-          "start": 3.324,
-          "end": 3.705,
-          "text": "tujuh"
-        },
-        {
-          "start": 3.725,
-          "end": 3.985,
-          "text": "ribu"
-        },
-        {
-          "start": 4.085,
-          "end": 4.766,
-          "text": "rupiah"
-        },
-        {
-          "start": 4.946,
-          "end": 5.227,
-          "text": "malam"
-        }
-      ]
-    },
-    {
-      "start": 5.327,
-      "end": 9.652,
-      "text": "ini, tetapi suamimu masih menolak",
-      "words": [
-        {
-          "start": 5.327,
-          "end": 6.688,
-          "text": "ini,"
-        },
-        {
-          "start": 6.708,
-          "end": 7.269,
-          "text": "tetapi"
-        },
-        {
-          "start": 8.05,
-          "end": 8.591,
-          "text": "suamimu"
-        },
-        {
-          "start": 8.651,
-          "end": 8.991,
-          "text": "masih"
-        },
-        {
-          "start": 9.071,
-          "end": 9.652,
-          "text": "menolak"
-        }
-      ]
-    },
-    {
-      "start": 9.752,
-      "end": 11.795,
-      "text": "menarik pintu rolling door yang",
-      "words": [
-        {
-          "start": 9.752,
-          "end": 10.293,
-          "text": "menarik"
-        },
-        {
-          "start": 10.393,
-          "end": 10.733,
-          "text": "pintu"
-        },
-        {
-          "start": 10.773,
-          "end": 11.174,
-          "text": "rolling"
-        },
-        {
-          "start": 11.294,
-          "end": 11.574,
-          "text": "door"
-        },
-        {
-          "start": 11.635,
-          "end": 11.795,
-          "text": "yang"
-        }
-      ]
-    },
-    {
-      "start": 11.855,
-      "end": 15.669,
-      "text": "berkarat. Jam dinding plastik berbentuk",
-      "words": [
-        {
-          "start": 11.855,
-          "end": 12.516,
-          "text": "berkarat."
-        },
-        {
-          "start": 13.266,
-          "end": 13.767,
-          "text": "Jam"
-        },
-        {
-          "start": 13.867,
-          "end": 14.247,
-          "text": "dinding"
-        },
-        {
-          "start": 14.367,
-          "end": 14.988,
-          "text": "plastik"
-        },
-        {
-          "start": 15.108,
-          "end": 15.669,
-          "text": "berbentuk"
-        }
-      ]
-    },
-    {
-      "start": 15.729,
-      "end": 18.492,
-      "text": "lingkaran di atas kulkas minuman",
-      "words": [
-        {
-          "start": 15.729,
-          "end": 16.45,
-          "text": "lingkaran"
-        },
-        {
-          "start": 16.63,
-          "end": 16.71,
+          "start": 1.701,
+          "end": 1.741,
           "text": "di"
         },
         {
-          "start": 16.81,
-          "end": 17.13,
-          "text": "atas"
+          "start": 1.821,
+          "end": 2.061,
+          "text": "dalam"
         },
         {
-          "start": 17.271,
-          "end": 17.771,
-          "text": "kulkas"
-        },
-        {
-          "start": 17.891,
-          "end": 18.492,
-          "text": "minuman"
+          "start": 2.221,
+          "end": 2.541,
+          "text": "saku"
         }
       ]
     },
     {
-      "start": 19.233,
-      "end": 22.377,
-      "text": "sudah menunjuk pukul sebelas lewat",
+      "start": 2.661,
+      "end": 6.083,
+      "text": "celana saat kamu duduk termenung",
       "words": [
         {
-          "start": 19.233,
-          "end": 19.473,
-          "text": "sudah"
+          "start": 2.661,
+          "end": 3.302,
+          "text": "celana"
         },
         {
-          "start": 19.533,
-          "end": 19.994,
-          "text": "menunjuk"
+          "start": 4.042,
+          "end": 4.282,
+          "text": "saat"
         },
         {
-          "start": 20.094,
-          "end": 20.454,
+          "start": 4.482,
+          "end": 4.882,
+          "text": "kamu"
+        },
+        {
+          "start": 4.982,
+          "end": 5.262,
+          "text": "duduk"
+        },
+        {
+          "start": 5.383,
+          "end": 6.083,
+          "text": "termenung"
+        }
+      ]
+    },
+    {
+      "start": 6.163,
+      "end": 8.324,
+      "text": "di bangku semen taman kota",
+      "words": [
+        {
+          "start": 6.163,
+          "end": 6.223,
+          "text": "di"
+        },
+        {
+          "start": 6.303,
+          "end": 6.603,
+          "text": "bangku"
+        },
+        {
+          "start": 6.743,
+          "end": 7.223,
+          "text": "semen"
+        },
+        {
+          "start": 7.383,
+          "end": 7.664,
+          "text": "taman"
+        },
+        {
+          "start": 7.864,
+          "end": 8.324,
+          "text": "kota"
+        }
+      ]
+    },
+    {
+      "start": 8.384,
+      "end": 12.406,
+      "text": "yang sepi. Jam di pergelangan",
+      "words": [
+        {
+          "start": 8.384,
+          "end": 8.544,
+          "text": "yang"
+        },
+        {
+          "start": 8.664,
+          "end": 11.185,
+          "text": "sepi."
+        },
+        {
+          "start": 11.205,
+          "end": 11.565,
+          "text": "Jam"
+        },
+        {
+          "start": 11.645,
+          "end": 11.726,
+          "text": "di"
+        },
+        {
+          "start": 11.806,
+          "end": 12.406,
+          "text": "pergelangan"
+        }
+      ]
+    },
+    {
+      "start": 12.486,
+      "end": 15.807,
+      "text": "tanganmu menunjukkan pukul delapan lewat",
+      "words": [
+        {
+          "start": 12.486,
+          "end": 13.106,
+          "text": "tanganmu"
+        },
+        {
+          "start": 13.166,
+          "end": 13.827,
+          "text": "menunjukkan"
+        },
+        {
+          "start": 13.967,
+          "end": 14.287,
           "text": "pukul"
         },
         {
-          "start": 20.594,
-          "end": 21.455,
-          "text": "sebelas"
+          "start": 14.407,
+          "end": 15.127,
+          "text": "delapan"
         },
         {
-          "start": 21.936,
-          "end": 22.377,
+          "start": 15.407,
+          "end": 15.807,
           "text": "lewat"
         }
       ]
     },
     {
-      "start": 22.497,
-      "end": 26.129,
-      "text": "seperempat. Angin malam mulai membawa",
+      "start": 15.948,
+      "end": 20.239,
+      "text": "sepuluh menit. Seharusnya, saat ini",
       "words": [
         {
-          "start": 22.497,
-          "end": 23.197,
-          "text": "seperempat."
+          "start": 15.948,
+          "end": 16.428,
+          "text": "sepuluh"
         },
         {
-          "start": 24.108,
-          "end": 24.388,
-          "text": "Angin"
+          "start": 16.508,
+          "end": 16.768,
+          "text": "menit."
         },
         {
-          "start": 24.508,
-          "end": 25.009,
-          "text": "malam"
+          "start": 17.418,
+          "end": 18.539,
+          "text": "Seharusnya,"
         },
         {
-          "start": 25.149,
-          "end": 25.449,
-          "text": "mulai"
+          "start": 19.199,
+          "end": 19.499,
+          "text": "saat"
         },
         {
-          "start": 25.549,
-          "end": 26.129,
-          "text": "membawa"
+          "start": 19.659,
+          "end": 20.239,
+          "text": "ini"
         }
       ]
     },
     {
-      "start": 26.329,
-      "end": 28.671,
-      "text": "hawa dingin dari gang sempit",
+      "start": 20.72,
+      "end": 22.56,
+      "text": "kamu sudah duduk di balik",
       "words": [
         {
-          "start": 26.329,
-          "end": 26.629,
-          "text": "hawa"
+          "start": 20.72,
+          "end": 20.98,
+          "text": "kamu"
         },
         {
-          "start": 26.77,
-          "end": 27.25,
-          "text": "dingin"
+          "start": 21.06,
+          "end": 21.32,
+          "text": "sudah"
         },
         {
-          "start": 27.45,
-          "end": 27.69,
-          "text": "dari"
+          "start": 21.46,
+          "end": 21.86,
+          "text": "duduk"
         },
         {
-          "start": 27.83,
-          "end": 28.03,
-          "text": "gang"
-        },
-        {
-          "start": 28.21,
-          "end": 28.671,
-          "text": "sempit"
-        }
-      ]
-    },
-    {
-      "start": 28.811,
-      "end": 32.333,
-      "text": "di depan warung, menyelinap di",
-      "words": [
-        {
-          "start": 28.811,
-          "end": 28.871,
+          "start": 21.98,
+          "end": 22.18,
           "text": "di"
         },
         {
-          "start": 28.931,
-          "end": 29.231,
-          "text": "depan"
-        },
-        {
-          "start": 29.351,
-          "end": 31.232,
-          "text": "warung,"
-        },
-        {
-          "start": 31.252,
-          "end": 32.173,
-          "text": "menyelinap"
-        },
-        {
-          "start": 32.273,
-          "end": 32.333,
-          "text": "di"
+          "start": 22.2,
+          "end": 22.56,
+          "text": "balik"
         }
       ]
     },
     {
-      "start": 32.433,
-      "end": 34.974,
-      "text": "antara tumpukan tabung gas tiga",
+      "start": 22.64,
+      "end": 26.462,
+      "text": "meja kantor, menatap layar komputer,",
       "words": [
         {
-          "start": 32.433,
-          "end": 32.773,
-          "text": "antara"
+          "start": 22.64,
+          "end": 22.921,
+          "text": "meja"
         },
         {
-          "start": 32.953,
-          "end": 33.674,
-          "text": "tumpukan"
+          "start": 23.021,
+          "end": 23.521,
+          "text": "kantor,"
         },
         {
-          "start": 33.794,
-          "end": 34.134,
-          "text": "tabung"
+          "start": 24.581,
+          "end": 25.282,
+          "text": "menatap"
         },
         {
-          "start": 34.254,
-          "end": 34.494,
-          "text": "gas"
+          "start": 25.302,
+          "end": 25.582,
+          "text": "layar"
         },
         {
-          "start": 34.654,
-          "end": 34.974,
-          "text": "tiga"
+          "start": 25.702,
+          "end": 26.462,
+          "text": "komputer,"
         }
       ]
     },
     {
-      "start": 35.134,
-      "end": 38.587,
-      "text": "kilo yang masih penuh. Lampu",
+      "start": 27.163,
+      "end": 31.105,
+      "text": "dan berkutat dengan laporan bulanan.",
       "words": [
         {
-          "start": 35.134,
-          "end": 35.575,
-          "text": "kilo"
-        },
-        {
-          "start": 36.055,
-          "end": 36.235,
-          "text": "yang"
-        },
-        {
-          "start": 36.375,
-          "end": 36.815,
-          "text": "masih"
-        },
-        {
-          "start": 36.956,
-          "end": 37.316,
-          "text": "penuh."
-        },
-        {
-          "start": 38.166,
-          "end": 38.587,
-          "text": "Lampu"
-        }
-      ]
-    },
-    {
-      "start": 38.607,
-      "end": 41.13,
-      "text": "neon putih berdaya dua puluh",
-      "words": [
-        {
-          "start": 38.607,
-          "end": 38.987,
-          "text": "neon"
-        },
-        {
-          "start": 39.147,
-          "end": 39.648,
-          "text": "putih"
-        },
-        {
-          "start": 39.848,
-          "end": 40.389,
-          "text": "berdaya"
-        },
-        {
-          "start": 40.509,
-          "end": 40.77,
-          "text": "dua"
-        },
-        {
-          "start": 40.87,
-          "end": 41.13,
-          "text": "puluh"
-        }
-      ]
-    },
-    {
-      "start": 41.21,
-      "end": 46.117,
-      "text": "watt itu berkedip pelan sekali,",
-      "words": [
-        {
-          "start": 41.21,
-          "end": 41.451,
-          "text": "watt"
-        },
-        {
-          "start": 41.551,
-          "end": 42.172,
-          "text": "itu"
-        },
-        {
-          "start": 42.532,
-          "end": 43.093,
-          "text": "berkedip"
-        },
-        {
-          "start": 43.313,
-          "end": 43.774,
-          "text": "pelan"
-        },
-        {
-          "start": 43.934,
-          "end": 46.117,
-          "text": "sekali,"
-        }
-      ]
-    },
-    {
-      "start": 46.137,
-      "end": 49.382,
-      "text": "menerangi jejak debu di atas",
-      "words": [
-        {
-          "start": 46.137,
-          "end": 46.939,
-          "text": "menerangi"
-        },
-        {
-          "start": 47.079,
-          "end": 47.419,
-          "text": "jejak"
-        },
-        {
-          "start": 47.539,
-          "end": 48.1,
-          "text": "debu"
-        },
-        {
-          "start": 48.681,
-          "end": 48.741,
-          "text": "di"
-        },
-        {
-          "start": 48.881,
-          "end": 49.382,
-          "text": "atas"
-        }
-      ]
-    },
-    {
-      "start": 49.482,
-      "end": 53.027,
-      "text": "deretan stoples kerupuk dan saset",
-      "words": [
-        {
-          "start": 49.482,
-          "end": 49.983,
-          "text": "deretan"
-        },
-        {
-          "start": 50.103,
-          "end": 50.724,
-          "text": "stoples"
-        },
-        {
-          "start": 50.844,
-          "end": 51.405,
-          "text": "kerupuk"
-        },
-        {
-          "start": 52.106,
-          "end": 52.286,
+          "start": 27.163,
+          "end": 27.343,
           "text": "dan"
         },
         {
-          "start": 52.507,
-          "end": 53.027,
-          "text": "saset"
-        }
-      ]
-    },
-    {
-      "start": 53.348,
-      "end": 57.305,
-      "text": "sampo gantung. Hanya berjarak seratus",
-      "words": [
-        {
-          "start": 53.348,
-          "end": 53.728,
-          "text": "sampo"
+          "start": 27.423,
+          "end": 28.123,
+          "text": "berkutat"
         },
         {
-          "start": 53.889,
-          "end": 54.389,
-          "text": "gantung."
-        },
-        {
-          "start": 55.32,
-          "end": 56.302,
-          "text": "Hanya"
-        },
-        {
-          "start": 56.363,
-          "end": 56.844,
-          "text": "berjarak"
-        },
-        {
-          "start": 56.944,
-          "end": 57.305,
-          "text": "seratus"
-        }
-      ]
-    },
-    {
-      "start": 57.365,
-      "end": 58.969,
-      "text": "meter di ujung gang, pendar",
-      "words": [
-        {
-          "start": 57.365,
-          "end": 57.706,
-          "text": "meter"
-        },
-        {
-          "start": 57.806,
-          "end": 57.886,
-          "text": "di"
-        },
-        {
-          "start": 57.987,
-          "end": 58.287,
-          "text": "ujung"
-        },
-        {
-          "start": 58.368,
-          "end": 58.548,
-          "text": "gang,"
-        },
-        {
-          "start": 58.668,
-          "end": 58.969,
-          "text": "pendar"
-        }
-      ]
-    },
-    {
-      "start": 59.029,
-      "end": 61.556,
-      "text": "lampu minimarket waralaba tampak terang",
-      "words": [
-        {
-          "start": 59.029,
-          "end": 59.31,
-          "text": "lampu"
-        },
-        {
-          "start": 59.37,
-          "end": 59.952,
-          "text": "minimarket"
-        },
-        {
-          "start": 60.012,
-          "end": 60.573,
-          "text": "waralaba"
-        },
-        {
-          "start": 60.874,
-          "end": 61.235,
-          "text": "tampak"
-        },
-        {
-          "start": 61.335,
-          "end": 61.556,
-          "text": "terang"
-        }
-      ]
-    },
-    {
-      "start": 61.616,
-      "end": 63.32,
-      "text": "benderang dengan pendingin ruangan yang",
-      "words": [
-        {
-          "start": 61.616,
-          "end": 61.997,
-          "text": "benderang"
-        },
-        {
-          "start": 62.057,
-          "end": 62.258,
+          "start": 28.403,
+          "end": 28.683,
           "text": "dengan"
         },
         {
-          "start": 62.358,
-          "end": 62.719,
-          "text": "pendingin"
+          "start": 28.743,
+          "end": 29.224,
+          "text": "laporan"
         },
         {
-          "start": 62.779,
-          "end": 63.16,
-          "text": "ruangan"
-        },
-        {
-          "start": 63.2,
-          "end": 63.32,
-          "text": "yang"
+          "start": 29.324,
+          "end": 31.105,
+          "text": "bulanan."
         }
       ]
     },
     {
-      "start": 63.34,
-      "end": 66.956,
-      "text": "menyala tanpa henti. Kamu menghitung",
+      "start": 31.225,
+      "end": 34.836,
+      "text": "Tapi hari ini berbeda. Dua",
       "words": [
         {
-          "start": 63.34,
-          "end": 63.701,
-          "text": "menyala"
+          "start": 31.225,
+          "end": 31.685,
+          "text": "Tapi"
         },
         {
-          "start": 63.761,
-          "end": 64.062,
-          "text": "tanpa"
+          "start": 32.505,
+          "end": 32.785,
+          "text": "hari"
         },
         {
-          "start": 64.102,
-          "end": 64.363,
-          "text": "henti."
-        },
-        {
-          "start": 65.274,
-          "end": 66.416,
-          "text": "Kamu"
-        },
-        {
-          "start": 66.476,
-          "end": 66.956,
-          "text": "menghitung"
-        }
-      ]
-    },
-    {
-      "start": 67.036,
-      "end": 69.019,
-      "text": "kembali lembaran uang lusuh dua",
-      "words": [
-        {
-          "start": 67.036,
-          "end": 67.477,
-          "text": "kembali"
-        },
-        {
-          "start": 67.517,
-          "end": 67.958,
-          "text": "lembaran"
-        },
-        {
-          "start": 68.078,
-          "end": 68.318,
-          "text": "uang"
-        },
-        {
-          "start": 68.358,
-          "end": 68.719,
-          "text": "lusuh"
-        },
-        {
-          "start": 68.839,
-          "end": 69.019,
-          "text": "dua"
-        }
-      ]
-    },
-    {
-      "start": 69.079,
-      "end": 71.022,
-      "text": "ribuan dan beberapa keping koin",
-      "words": [
-        {
-          "start": 69.079,
-          "end": 69.56,
-          "text": "ribuan"
-        },
-        {
-          "start": 69.62,
-          "end": 69.74,
-          "text": "dan"
-        },
-        {
-          "start": 69.82,
-          "end": 70.301,
-          "text": "beberapa"
-        },
-        {
-          "start": 70.381,
-          "end": 70.681,
-          "text": "keping"
-        },
-        {
-          "start": 70.801,
-          "end": 71.022,
-          "text": "koin"
-        }
-      ]
-    },
-    {
-      "start": 71.082,
-      "end": 72.604,
-      "text": "lima ratusan di dalam kaleng",
-      "words": [
-        {
-          "start": 71.082,
-          "end": 71.342,
-          "text": "lima"
-        },
-        {
-          "start": 71.362,
-          "end": 71.863,
-          "text": "ratusan"
-        },
-        {
-          "start": 71.903,
-          "end": 71.963,
-          "text": "di"
-        },
-        {
-          "start": 72.003,
-          "end": 72.263,
-          "text": "dalam"
-        },
-        {
-          "start": 72.343,
-          "end": 72.604,
-          "text": "kaleng"
-        }
-      ]
-    },
-    {
-      "start": 72.684,
-      "end": 76.018,
-      "text": "biskuit bekas. Jumlahnya bahkan tidak",
-      "words": [
-        {
-          "start": 72.684,
-          "end": 73.024,
-          "text": "biskuit"
-        },
-        {
-          "start": 73.084,
-          "end": 73.585,
-          "text": "bekas."
-        },
-        {
-          "start": 74.676,
-          "end": 75.057,
-          "text": "Jumlahnya"
-        },
-        {
-          "start": 75.177,
-          "end": 75.617,
-          "text": "bahkan"
-        },
-        {
-          "start": 75.738,
-          "end": 76.018,
-          "text": "tidak"
-        }
-      ]
-    },
-    {
-      "start": 76.218,
-      "end": 79.403,
-      "text": "cukup untuk menutup biaya tagihan",
-      "words": [
-        {
-          "start": 76.218,
-          "end": 76.639,
-          "text": "cukup"
-        },
-        {
-          "start": 77.14,
-          "end": 77.46,
-          "text": "untuk"
-        },
-        {
-          "start": 77.56,
-          "end": 78.201,
-          "text": "menutup"
-        },
-        {
-          "start": 78.381,
-          "end": 78.802,
-          "text": "biaya"
-        },
-        {
-          "start": 78.862,
-          "end": 79.403,
-          "text": "tagihan"
-        }
-      ]
-    },
-    {
-      "start": 79.503,
-      "end": 82.327,
-      "text": "listrik harian dan cicilan minyak",
-      "words": [
-        {
-          "start": 79.503,
-          "end": 79.984,
-          "text": "listrik"
-        },
-        {
-          "start": 80.044,
-          "end": 80.645,
-          "text": "harian"
-        },
-        {
-          "start": 81.125,
-          "end": 81.286,
-          "text": "dan"
-        },
-        {
-          "start": 81.386,
-          "end": 81.947,
-          "text": "cicilan"
-        },
-        {
-          "start": 82.007,
-          "end": 82.327,
-          "text": "minyak"
-        }
-      ]
-    },
-    {
-      "start": 82.447,
-      "end": 84.45,
-      "text": "goreng yang jatuh tempo esok",
-      "words": [
-        {
-          "start": 82.447,
-          "end": 82.848,
-          "text": "goreng"
-        },
-        {
-          "start": 82.888,
-          "end": 83.048,
-          "text": "yang"
-        },
-        {
-          "start": 83.148,
-          "end": 83.449,
-          "text": "jatuh"
-        },
-        {
-          "start": 83.629,
-          "end": 84.13,
-          "text": "tempo"
-        },
-        {
-          "start": 84.19,
-          "end": 84.45,
-          "text": "esok"
-        }
-      ]
-    },
-    {
-      "start": 84.53,
-      "end": 88.409,
-      "text": "pagi. Langkah kakimu mendekat ke",
-      "words": [
-        {
-          "start": 84.53,
-          "end": 84.791,
-          "text": "pagi."
-        },
-        {
-          "start": 86.022,
-          "end": 87.145,
-          "text": "Langkah"
-        },
-        {
-          "start": 87.265,
-          "end": 87.747,
-          "text": "kakimu"
-        },
-        {
-          "start": 87.787,
-          "end": 88.248,
-          "text": "mendekat"
-        },
-        {
-          "start": 88.348,
-          "end": 88.409,
-          "text": "ke"
-        }
-      ]
-    },
-    {
-      "start": 88.469,
-      "end": 90.715,
-      "text": "arah depan sambil membawa secangkir",
-      "words": [
-        {
-          "start": 88.469,
-          "end": 88.669,
-          "text": "arah"
-        },
-        {
-          "start": 88.729,
-          "end": 89.151,
-          "text": "depan"
-        },
-        {
-          "start": 89.351,
-          "end": 89.692,
-          "text": "sambil"
-        },
-        {
-          "start": 89.752,
-          "end": 90.133,
-          "text": "membawa"
-        },
-        {
-          "start": 90.213,
-          "end": 90.715,
-          "text": "secangkir"
-        }
-      ]
-    },
-    {
-      "start": 90.815,
-      "end": 92.359,
-      "text": "teh manis hangat yang kepulannya",
-      "words": [
-        {
-          "start": 90.815,
-          "end": 90.996,
-          "text": "teh"
-        },
-        {
-          "start": 91.016,
-          "end": 91.276,
-          "text": "manis"
-        },
-        {
-          "start": 91.316,
-          "end": 91.637,
-          "text": "hangat"
-        },
-        {
-          "start": 91.677,
-          "end": 91.778,
-          "text": "yang"
-        },
-        {
-          "start": 91.838,
-          "end": 92.359,
-          "text": "kepulannya"
-        }
-      ]
-    },
-    {
-      "start": 92.44,
-      "end": 95.977,
-      "text": "perlahan menghilang ditelan malam. Kamu",
-      "words": [
-        {
-          "start": 92.44,
-          "end": 92.881,
-          "text": "perlahan"
-        },
-        {
-          "start": 92.961,
-          "end": 93.442,
-          "text": "menghilang"
-        },
-        {
-          "start": 93.482,
-          "end": 93.843,
-          "text": "ditelan"
-        },
-        {
-          "start": 93.924,
-          "end": 94.204,
-          "text": "malam."
-        },
-        {
-          "start": 95.256,
-          "end": 95.977,
-          "text": "Kamu"
-        }
-      ]
-    },
-    {
-      "start": 96.037,
-      "end": 98.239,
-      "text": "menyodorkan cangkir itu dan berbisik",
-      "words": [
-        {
-          "start": 96.037,
-          "end": 96.657,
-          "text": "menyodorkan"
-        },
-        {
-          "start": 96.758,
-          "end": 97.138,
-          "text": "cangkir"
-        },
-        {
-          "start": 97.218,
-          "end": 97.538,
-          "text": "itu"
-        },
-        {
-          "start": 97.638,
-          "end": 97.759,
-          "text": "dan"
-        },
-        {
-          "start": 97.839,
-          "end": 98.239,
-          "text": "berbisik"
-        }
-      ]
-    },
-    {
-      "start": 98.399,
-      "end": 101.643,
-      "text": "pelan, menyarankan agar warung ditutup",
-      "words": [
-        {
-          "start": 98.399,
-          "end": 98.76,
-          "text": "pelan,"
-        },
-        {
-          "start": 99.861,
-          "end": 100.501,
-          "text": "menyarankan"
-        },
-        {
-          "start": 100.622,
-          "end": 100.882,
-          "text": "agar"
-        },
-        {
-          "start": 100.962,
-          "end": 101.222,
-          "text": "warung"
-        },
-        {
-          "start": 101.262,
-          "end": 101.643,
-          "text": "ditutup"
-        }
-      ]
-    },
-    {
-      "start": 101.723,
-      "end": 103.725,
-      "text": "saja karena menyalakan lampu terlalu",
-      "words": [
-        {
-          "start": 101.723,
-          "end": 102.043,
-          "text": "saja"
-        },
-        {
-          "start": 102.163,
-          "end": 102.483,
-          "text": "karena"
-        },
-        {
-          "start": 102.524,
-          "end": 103.024,
-          "text": "menyalakan"
-        },
-        {
-          "start": 103.084,
-          "end": 103.344,
-          "text": "lampu"
-        },
-        {
-          "start": 103.424,
-          "end": 103.725,
-          "text": "terlalu"
-        }
-      ]
-    },
-    {
-      "start": 103.785,
-      "end": 105.907,
-      "text": "larut hanya menambah pengeluaran sia-sia.",
-      "words": [
-        {
-          "start": 103.785,
-          "end": 104.105,
-          "text": "larut"
-        },
-        {
-          "start": 104.185,
-          "end": 104.425,
-          "text": "hanya"
-        },
-        {
-          "start": 104.466,
-          "end": 104.866,
-          "text": "menambah"
-        },
-        {
-          "start": 104.966,
-          "end": 105.407,
-          "text": "pengeluaran"
-        },
-        {
-          "start": 105.507,
-          "end": 105.907,
-          "text": "sia-sia."
-        }
-      ]
-    },
-    {
-      "start": 107.298,
-      "end": 109.8,
-      "text": "Hendra menerima cangkir keramik gompal",
-      "words": [
-        {
-          "start": 107.298,
-          "end": 107.518,
-          "text": "Hendra"
-        },
-        {
-          "start": 107.538,
-          "end": 108.119,
-          "text": "menerima"
-        },
-        {
-          "start": 108.259,
-          "end": 108.619,
-          "text": "cangkir"
-        },
-        {
-          "start": 108.739,
-          "end": 109.22,
-          "text": "keramik"
-        },
-        {
-          "start": 109.36,
-          "end": 109.8,
-          "text": "gompal"
-        }
-      ]
-    },
-    {
-      "start": 109.88,
-      "end": 112.522,
-      "text": "itu dengan kedua telapak tangannya",
-      "words": [
-        {
-          "start": 109.88,
-          "end": 110.38,
-          "text": "itu"
-        },
-        {
-          "start": 110.541,
-          "end": 110.801,
-          "text": "dengan"
-        },
-        {
-          "start": 110.921,
-          "end": 111.341,
-          "text": "kedua"
-        },
-        {
-          "start": 111.441,
-          "end": 111.842,
-          "text": "telapak"
-        },
-        {
-          "start": 111.942,
-          "end": 112.522,
-          "text": "tangannya"
-        }
-      ]
-    },
-    {
-      "start": 112.582,
-      "end": 117.126,
-      "text": "yang kasar, tersenyum tipis tanpa",
-      "words": [
-        {
-          "start": 112.582,
-          "end": 112.722,
-          "text": "yang"
-        },
-        {
-          "start": 112.842,
-          "end": 113.403,
-          "text": "kasar,"
-        },
-        {
-          "start": 114.804,
-          "end": 115.324,
-          "text": "tersenyum"
-        },
-        {
-          "start": 115.405,
-          "end": 116.265,
-          "text": "tipis"
-        },
-        {
-          "start": 116.666,
-          "end": 117.126,
-          "text": "tanpa"
-        }
-      ]
-    },
-    {
-      "start": 117.206,
-      "end": 120.469,
-      "text": "melepaskan pandangannya dari jalanan gang",
-      "words": [
-        {
-          "start": 117.206,
-          "end": 117.907,
-          "text": "melepaskan"
-        },
-        {
-          "start": 118.027,
-          "end": 118.867,
-          "text": "pandangannya"
-        },
-        {
-          "start": 119.027,
-          "end": 119.388,
-          "text": "dari"
-        },
-        {
-          "start": 119.528,
-          "end": 120.048,
-          "text": "jalanan"
-        },
-        {
-          "start": 120.228,
-          "end": 120.469,
-          "text": "gang"
-        }
-      ]
-    },
-    {
-      "start": 120.609,
-      "end": 124.063,
-      "text": "yang lengang. Dia berkata dengan",
-      "words": [
-        {
-          "start": 120.609,
-          "end": 120.749,
-          "text": "yang"
-        },
-        {
-          "start": 120.889,
-          "end": 121.289,
-          "text": "lengang."
-        },
-        {
-          "start": 122.58,
-          "end": 123.201,
-          "text": "Dia"
-        },
-        {
-          "start": 123.281,
-          "end": 123.762,
-          "text": "berkata"
-        },
-        {
-          "start": 123.843,
-          "end": 124.063,
-          "text": "dengan"
-        }
-      ]
-    },
-    {
-      "start": 124.163,
-      "end": 126.067,
-      "text": "suara tenang bahwa mungkin saja",
-      "words": [
-        {
-          "start": 124.163,
-          "end": 124.384,
-          "text": "suara"
-        },
-        {
-          "start": 124.464,
-          "end": 124.845,
-          "text": "tenang"
-        },
-        {
-          "start": 124.945,
-          "end": 125.285,
-          "text": "bahwa"
-        },
-        {
-          "start": 125.366,
-          "end": 125.686,
-          "text": "mungkin"
-        },
-        {
-          "start": 125.786,
-          "end": 126.067,
-          "text": "saja"
-        }
-      ]
-    },
-    {
-      "start": 126.127,
-      "end": 127.911,
-      "text": "masih ada pengemudi ojek online",
-      "words": [
-        {
-          "start": 126.127,
-          "end": 126.368,
-          "text": "masih"
-        },
-        {
-          "start": 126.428,
-          "end": 126.588,
-          "text": "ada"
-        },
-        {
-          "start": 126.688,
-          "end": 127.129,
-          "text": "pengemudi"
-        },
-        {
-          "start": 127.209,
-          "end": 127.43,
-          "text": "ojek"
-        },
-        {
-          "start": 127.53,
-          "end": 127.911,
-          "text": "online"
-        }
-      ]
-    },
-    {
-      "start": 127.971,
-      "end": 129.514,
-      "text": "yang butuh rokok eceran atau",
-      "words": [
-        {
-          "start": 127.971,
-          "end": 128.111,
-          "text": "yang"
-        },
-        {
-          "start": 128.171,
-          "end": 128.472,
-          "text": "butuh"
-        },
-        {
-          "start": 128.532,
-          "end": 128.792,
-          "text": "rokok"
-        },
-        {
-          "start": 128.833,
-          "end": 129.273,
-          "text": "eceran"
-        },
-        {
-          "start": 129.354,
-          "end": 129.514,
-          "text": "atau"
-        }
-      ]
-    },
-    {
-      "start": 129.574,
-      "end": 131.338,
-      "text": "tetangga yang mendadak kehabisan obat",
-      "words": [
-        {
-          "start": 129.574,
-          "end": 130.055,
-          "text": "tetangga"
-        },
-        {
-          "start": 130.095,
-          "end": 130.195,
-          "text": "yang"
-        },
-        {
-          "start": 130.235,
-          "end": 130.556,
-          "text": "mendadak"
-        },
-        {
-          "start": 130.636,
-          "end": 131.077,
-          "text": "kehabisan"
-        },
-        {
-          "start": 131.137,
-          "end": 131.338,
-          "text": "obat"
-        }
-      ]
-    },
-    {
-      "start": 131.438,
-      "end": 134.672,
-      "text": "pusing. Ingatanmu melayang ke lima",
-      "words": [
-        {
-          "start": 131.438,
-          "end": 131.758,
-          "text": "pusing."
-        },
-        {
-          "start": 132.99,
-          "end": 133.771,
-          "text": "Ingatanmu"
-        },
-        {
-          "start": 133.851,
-          "end": 134.251,
-          "text": "melayang"
-        },
-        {
-          "start": 134.331,
-          "end": 134.371,
-          "text": "ke"
-        },
-        {
-          "start": 134.432,
-          "end": 134.672,
-          "text": "lima"
-        }
-      ]
-    },
-    {
-      "start": 134.752,
-      "end": 137.735,
-      "text": "tahun silam ketika kalian berdua",
-      "words": [
-        {
-          "start": 134.752,
-          "end": 135.012,
-          "text": "tahun"
-        },
-        {
-          "start": 135.112,
-          "end": 135.393,
-          "text": "silam"
-        },
-        {
-          "start": 136.494,
-          "end": 136.874,
-          "text": "ketika"
-        },
-        {
-          "start": 136.974,
-          "end": 137.295,
-          "text": "kalian"
-        },
-        {
-          "start": 137.395,
-          "end": 137.735,
-          "text": "berdua"
-        }
-      ]
-    },
-    {
-      "start": 137.815,
-      "end": 139.797,
-      "text": "pertama kali mengecat dinding papan",
-      "words": [
-        {
-          "start": 137.815,
-          "end": 138.196,
-          "text": "pertama"
-        },
-        {
-          "start": 138.276,
-          "end": 138.536,
-          "text": "kali"
-        },
-        {
-          "start": 138.576,
-          "end": 138.956,
-          "text": "mengecat"
-        },
-        {
-          "start": 139.056,
-          "end": 139.397,
-          "text": "dinding"
-        },
-        {
-          "start": 139.497,
-          "end": 139.797,
-          "text": "papan"
-        }
-      ]
-    },
-    {
-      "start": 139.857,
-      "end": 142.02,
-      "text": "warung ini menggunakan sisa tabungan",
-      "words": [
-        {
-          "start": 139.857,
-          "end": 140.178,
-          "text": "warung"
-        },
-        {
-          "start": 140.258,
-          "end": 140.458,
+          "start": 32.925,
+          "end": 33.266,
           "text": "ini"
         },
         {
-          "start": 140.518,
-          "end": 141.139,
-          "text": "menggunakan"
+          "start": 33.346,
+          "end": 33.806,
+          "text": "berbeda."
         },
         {
-          "start": 141.239,
-          "end": 141.479,
-          "text": "sisa"
-        },
-        {
-          "start": 141.559,
-          "end": 142.02,
-          "text": "tabungan"
+          "start": 34.596,
+          "end": 34.836,
+          "text": "Dua"
         }
       ]
     },
     {
-      "start": 142.08,
-      "end": 145.713,
-      "text": "dan pesangon pabrik. Dulu, meja",
+      "start": 34.956,
+      "end": 38.259,
+      "text": "jam lalu, selembar surat pemutusan",
       "words": [
         {
-          "start": 142.08,
-          "end": 142.22,
-          "text": "dan"
+          "start": 34.956,
+          "end": 35.156,
+          "text": "jam"
         },
         {
-          "start": 142.32,
-          "end": 142.72,
-          "text": "pesangon"
+          "start": 35.256,
+          "end": 35.697,
+          "text": "lalu,"
         },
         {
-          "start": 142.8,
-          "end": 143.121,
-          "text": "pabrik."
+          "start": 36.417,
+          "end": 36.958,
+          "text": "selembar"
         },
         {
-          "start": 144.672,
-          "end": 145.333,
-          "text": "Dulu,"
+          "start": 37.098,
+          "end": 37.418,
+          "text": "surat"
         },
         {
-          "start": 145.413,
-          "end": 145.713,
+          "start": 37.538,
+          "end": 38.259,
+          "text": "pemutusan"
+        }
+      ]
+    },
+    {
+      "start": 38.339,
+      "end": 41.341,
+      "text": "hubungan kerja mendarat di meja",
+      "words": [
+        {
+          "start": 38.339,
+          "end": 38.799,
+          "text": "hubungan"
+        },
+        {
+          "start": 38.899,
+          "end": 39.44,
+          "text": "kerja"
+        },
+        {
+          "start": 40,
+          "end": 40.721,
+          "text": "mendarat"
+        },
+        {
+          "start": 40.941,
+          "end": 41.001,
+          "text": "di"
+        },
+        {
+          "start": 41.081,
+          "end": 41.341,
           "text": "meja"
         }
       ]
     },
     {
-      "start": 145.793,
-      "end": 147.596,
-      "text": "kasir ini selalu ramai oleh",
+      "start": 41.441,
+      "end": 46.225,
+      "text": "kerjamu tanpa peringatan. Tanpa pesangon",
       "words": [
         {
-          "start": 145.793,
-          "end": 146.134,
-          "text": "kasir"
+          "start": 41.441,
+          "end": 42.002,
+          "text": "kerjamu"
         },
         {
-          "start": 146.214,
-          "end": 146.434,
-          "text": "ini"
+          "start": 42.342,
+          "end": 42.842,
+          "text": "tanpa"
         },
         {
-          "start": 146.534,
-          "end": 146.895,
-          "text": "selalu"
+          "start": 42.942,
+          "end": 43.603,
+          "text": "peringatan."
         },
         {
-          "start": 146.975,
-          "end": 147.295,
-          "text": "ramai"
+          "start": 45.124,
+          "end": 45.504,
+          "text": "Tanpa"
         },
         {
-          "start": 147.375,
-          "end": 147.596,
-          "text": "oleh"
+          "start": 45.584,
+          "end": 46.225,
+          "text": "pesangon"
         }
       ]
     },
     {
-      "start": 147.616,
-      "end": 149.238,
-      "text": "anak-anak yang berebut membeli es",
+      "start": 46.305,
+      "end": 49.327,
+      "text": "yang layak, tanpa waktu untuk",
       "words": [
         {
-          "start": 147.616,
-          "end": 148.116,
+          "start": 46.305,
+          "end": 46.465,
+          "text": "yang"
+        },
+        {
+          "start": 46.545,
+          "end": 47.165,
+          "text": "layak,"
+        },
+        {
+          "start": 47.826,
+          "end": 48.186,
+          "text": "tanpa"
+        },
+        {
+          "start": 48.286,
+          "end": 48.747,
+          "text": "waktu"
+        },
+        {
+          "start": 49.007,
+          "end": 49.327,
+          "text": "untuk"
+        }
+      ]
+    },
+    {
+      "start": 49.427,
+      "end": 53.161,
+      "text": "bersiap. Kamu berjalan keluar gedung",
+      "words": [
+        {
+          "start": 49.427,
+          "end": 50.008,
+          "text": "bersiap."
+        },
+        {
+          "start": 50.958,
+          "end": 51.198,
+          "text": "Kamu"
+        },
+        {
+          "start": 51.278,
+          "end": 51.999,
+          "text": "berjalan"
+        },
+        {
+          "start": 52.12,
+          "end": 52.741,
+          "text": "keluar"
+        },
+        {
+          "start": 52.841,
+          "end": 53.161,
+          "text": "gedung"
+        }
+      ]
+    },
+    {
+      "start": 53.241,
+      "end": 57.828,
+      "text": "perusahaan dengan langkah lunglai, menolak",
+      "words": [
+        {
+          "start": 53.241,
+          "end": 54.183,
+          "text": "perusahaan"
+        },
+        {
+          "start": 54.283,
+          "end": 54.623,
+          "text": "dengan"
+        },
+        {
+          "start": 54.723,
+          "end": 55.184,
+          "text": "langkah"
+        },
+        {
+          "start": 55.344,
+          "end": 57.247,
+          "text": "lunglai,"
+        },
+        {
+          "start": 57.267,
+          "end": 57.828,
+          "text": "menolak"
+        }
+      ]
+    },
+    {
+      "start": 57.928,
+      "end": 60.392,
+      "text": "pulang ke rumah karena tak",
+      "words": [
+        {
+          "start": 57.928,
+          "end": 58.248,
+          "text": "pulang"
+        },
+        {
+          "start": 58.329,
+          "end": 58.409,
+          "text": "ke"
+        },
+        {
+          "start": 58.449,
+          "end": 58.829,
+          "text": "rumah"
+        },
+        {
+          "start": 59.811,
+          "end": 60.151,
+          "text": "karena"
+        },
+        {
+          "start": 60.251,
+          "end": 60.392,
+          "text": "tak"
+        }
+      ]
+    },
+    {
+      "start": 60.512,
+      "end": 63.416,
+      "text": "sanggup melihat tatapan penuh harap",
+      "words": [
+        {
+          "start": 60.512,
+          "end": 60.972,
+          "text": "sanggup"
+        },
+        {
+          "start": 61.133,
+          "end": 61.593,
+          "text": "melihat"
+        },
+        {
+          "start": 61.693,
+          "end": 62.294,
+          "text": "tatapan"
+        },
+        {
+          "start": 62.414,
+          "end": 62.835,
+          "text": "penuh"
+        },
+        {
+          "start": 62.855,
+          "end": 63.416,
+          "text": "harap"
+        }
+      ]
+    },
+    {
+      "start": 63.476,
+      "end": 67.171,
+      "text": "dari keluargamu. Di bawah rindangnya",
+      "words": [
+        {
+          "start": 63.476,
+          "end": 63.696,
+          "text": "dari"
+        },
+        {
+          "start": 63.796,
+          "end": 64.417,
+          "text": "keluargamu."
+        },
+        {
+          "start": 65.328,
+          "end": 66.309,
+          "text": "Di"
+        },
+        {
+          "start": 66.41,
+          "end": 66.65,
+          "text": "bawah"
+        },
+        {
+          "start": 66.71,
+          "end": 67.171,
+          "text": "rindangnya"
+        }
+      ]
+    },
+    {
+      "start": 67.291,
+      "end": 69.054,
+      "text": "pohon ketapang taman kota ini,",
+      "words": [
+        {
+          "start": 67.291,
+          "end": 67.571,
+          "text": "pohon"
+        },
+        {
+          "start": 67.632,
+          "end": 68.052,
+          "text": "ketapang"
+        },
+        {
+          "start": 68.132,
+          "end": 68.373,
+          "text": "taman"
+        },
+        {
+          "start": 68.453,
+          "end": 68.693,
+          "text": "kota"
+        },
+        {
+          "start": 68.773,
+          "end": 69.054,
+          "text": "ini,"
+        }
+      ]
+    },
+    {
+      "start": 69.955,
+      "end": 71.758,
+      "text": "kamu menyembunyikan wajah di kedua",
+      "words": [
+        {
+          "start": 69.955,
+          "end": 70.215,
+          "text": "kamu"
+        },
+        {
+          "start": 70.276,
+          "end": 70.937,
+          "text": "menyembunyikan"
+        },
+        {
+          "start": 70.997,
+          "end": 71.337,
+          "text": "wajah"
+        },
+        {
+          "start": 71.397,
+          "end": 71.457,
+          "text": "di"
+        },
+        {
+          "start": 71.517,
+          "end": 71.758,
+          "text": "kedua"
+        }
+      ]
+    },
+    {
+      "start": 71.818,
+      "end": 75.333,
+      "text": "telapak tangan. Napasmu terasa berat,",
+      "words": [
+        {
+          "start": 71.818,
+          "end": 72.138,
+          "text": "telapak"
+        },
+        {
+          "start": 72.198,
+          "end": 72.479,
+          "text": "tangan."
+        },
+        {
+          "start": 73.65,
+          "end": 74.191,
+          "text": "Napasmu"
+        },
+        {
+          "start": 74.311,
+          "end": 74.712,
+          "text": "terasa"
+        },
+        {
+          "start": 74.812,
+          "end": 75.333,
+          "text": "berat,"
+        }
+      ]
+    },
+    {
+      "start": 76.054,
+      "end": 79.039,
+      "text": "dada bergemuruh menahan sesak yang",
+      "words": [
+        {
+          "start": 76.054,
+          "end": 76.455,
+          "text": "dada"
+        },
+        {
+          "start": 76.535,
+          "end": 77.397,
+          "text": "bergemuruh"
+        },
+        {
+          "start": 77.677,
+          "end": 78.118,
+          "text": "menahan"
+        },
+        {
+          "start": 78.278,
+          "end": 78.839,
+          "text": "sesak"
+        },
+        {
+          "start": 78.899,
+          "end": 79.039,
+          "text": "yang"
+        }
+      ]
+    },
+    {
+      "start": 79.14,
+      "end": 81.764,
+      "text": "tidak bisa kau tumpahkan sembarangan.",
+      "words": [
+        {
+          "start": 79.14,
+          "end": 79.38,
+          "text": "tidak"
+        },
+        {
+          "start": 79.5,
+          "end": 79.841,
+          "text": "bisa"
+        },
+        {
+          "start": 79.921,
+          "end": 80.041,
+          "text": "kau"
+        },
+        {
+          "start": 80.161,
+          "end": 80.983,
+          "text": "tumpahkan"
+        },
+        {
+          "start": 81.103,
+          "end": 81.764,
+          "text": "sembarangan."
+        }
+      ]
+    },
+    {
+      "start": 83.316,
+      "end": 86.599,
+      "text": "Di rumah, Siti, istrimu, sedang",
+      "words": [
+        {
+          "start": 83.316,
+          "end": 84.317,
+          "text": "Di"
+        },
+        {
+          "start": 84.377,
+          "end": 84.677,
+          "text": "rumah,"
+        },
+        {
+          "start": 84.777,
+          "end": 85.077,
+          "text": "Siti,"
+        },
+        {
+          "start": 85.137,
+          "end": 85.698,
+          "text": "istrimu,"
+        },
+        {
+          "start": 86.318,
+          "end": 86.599,
+          "text": "sedang"
+        }
+      ]
+    },
+    {
+      "start": 86.639,
+      "end": 89.421,
+      "text": "menyiapkan sarapan dan memastikan seragam",
+      "words": [
+        {
+          "start": 86.639,
+          "end": 87.259,
+          "text": "menyiapkan"
+        },
+        {
+          "start": 87.359,
+          "end": 87.88,
+          "text": "sarapan"
+        },
+        {
+          "start": 87.96,
+          "end": 88.1,
+          "text": "dan"
+        },
+        {
+          "start": 88.14,
+          "end": 88.881,
+          "text": "memastikan"
+        },
+        {
+          "start": 89.001,
+          "end": 89.421,
+          "text": "seragam"
+        }
+      ]
+    },
+    {
+      "start": 89.481,
+      "end": 93.024,
+      "text": "anak-anak rapi. Ia tidak tahu",
+      "words": [
+        {
+          "start": 89.481,
+          "end": 89.941,
           "text": "anak-anak"
         },
         {
-          "start": 148.156,
-          "end": 148.277,
-          "text": "yang"
+          "start": 89.981,
+          "end": 90.262,
+          "text": "rapi."
         },
         {
-          "start": 148.337,
-          "end": 148.657,
-          "text": "berebut"
+          "start": 92.243,
+          "end": 92.403,
+          "text": "Ia"
         },
         {
-          "start": 148.717,
-          "end": 149.018,
-          "text": "membeli"
+          "start": 92.484,
+          "end": 92.684,
+          "text": "tidak"
         },
         {
-          "start": 149.098,
-          "end": 149.238,
-          "text": "es"
+          "start": 92.764,
+          "end": 93.024,
+          "text": "tahu"
         }
       ]
     },
     {
-      "start": 149.318,
-      "end": 151.08,
-      "text": "lilin dan ibu-ibu komplek yang",
+      "start": 93.124,
+      "end": 94.765,
+      "text": "bahwa pagi ini adalah hari",
       "words": [
         {
-          "start": 149.318,
-          "end": 149.638,
-          "text": "lilin"
+          "start": 93.124,
+          "end": 93.384,
+          "text": "bahwa"
         },
         {
-          "start": 149.719,
-          "end": 149.839,
+          "start": 93.504,
+          "end": 93.805,
+          "text": "pagi"
+        },
+        {
+          "start": 93.865,
+          "end": 94.085,
+          "text": "ini"
+        },
+        {
+          "start": 94.145,
+          "end": 94.445,
+          "text": "adalah"
+        },
+        {
+          "start": 94.545,
+          "end": 94.765,
+          "text": "hari"
+        }
+      ]
+    },
+    {
+      "start": 94.865,
+      "end": 97.047,
+      "text": "pertama kamu resmi menjadi pengangguran.",
+      "words": [
+        {
+          "start": 94.865,
+          "end": 95.286,
+          "text": "pertama"
+        },
+        {
+          "start": 95.346,
+          "end": 95.606,
+          "text": "kamu"
+        },
+        {
+          "start": 95.646,
+          "end": 96.026,
+          "text": "resmi"
+        },
+        {
+          "start": 96.066,
+          "end": 96.347,
+          "text": "menjadi"
+        },
+        {
+          "start": 96.427,
+          "end": 97.047,
+          "text": "pengangguran."
+        }
+      ]
+    },
+    {
+      "start": 98.358,
+      "end": 101.742,
+      "text": "Kamu meraba saku celana, merasakan",
+      "words": [
+        {
+          "start": 98.358,
+          "end": 99.479,
+          "text": "Kamu"
+        },
+        {
+          "start": 99.539,
+          "end": 99.92,
+          "text": "meraba"
+        },
+        {
+          "start": 99.98,
+          "end": 100.22,
+          "text": "saku"
+        },
+        {
+          "start": 100.32,
+          "end": 100.761,
+          "text": "celana,"
+        },
+        {
+          "start": 101.141,
+          "end": 101.742,
+          "text": "merasakan"
+        }
+      ]
+    },
+    {
+      "start": 101.822,
+      "end": 103.584,
+      "text": "dompet tipis yang isinya hanya",
+      "words": [
+        {
+          "start": 101.822,
+          "end": 102.123,
+          "text": "dompet"
+        },
+        {
+          "start": 102.243,
+          "end": 102.703,
+          "text": "tipis"
+        },
+        {
+          "start": 102.763,
+          "end": 102.884,
+          "text": "yang"
+        },
+        {
+          "start": 102.984,
+          "end": 103.344,
+          "text": "isinya"
+        },
+        {
+          "start": 103.384,
+          "end": 103.584,
+          "text": "hanya"
+        }
+      ]
+    },
+    {
+      "start": 103.705,
+      "end": 105.687,
+      "text": "cukup untuk bertahan hidup beberapa",
+      "words": [
+        {
+          "start": 103.705,
+          "end": 104.065,
+          "text": "cukup"
+        },
+        {
+          "start": 104.185,
+          "end": 104.426,
+          "text": "untuk"
+        },
+        {
+          "start": 104.486,
+          "end": 104.906,
+          "text": "bertahan"
+        },
+        {
+          "start": 104.986,
+          "end": 105.206,
+          "text": "hidup"
+        },
+        {
+          "start": 105.267,
+          "end": 105.687,
+          "text": "beberapa"
+        }
+      ]
+    },
+    {
+      "start": 105.747,
+      "end": 109.051,
+      "text": "minggu ke depan. Bagaimana cara",
+      "words": [
+        {
+          "start": 105.747,
+          "end": 105.987,
+          "text": "minggu"
+        },
+        {
+          "start": 106.027,
+          "end": 106.088,
+          "text": "ke"
+        },
+        {
+          "start": 106.128,
+          "end": 108.25,
+          "text": "depan."
+        },
+        {
+          "start": 108.27,
+          "end": 108.731,
+          "text": "Bagaimana"
+        },
+        {
+          "start": 108.851,
+          "end": 109.051,
+          "text": "cara"
+        }
+      ]
+    },
+    {
+      "start": 109.111,
+      "end": 112.845,
+      "text": "menjelaskan semua ini padanya? Cicilan",
+      "words": [
+        {
+          "start": 109.111,
+          "end": 109.692,
+          "text": "menjelaskan"
+        },
+        {
+          "start": 109.792,
+          "end": 110.052,
+          "text": "semua"
+        },
+        {
+          "start": 110.093,
+          "end": 110.233,
+          "text": "ini"
+        },
+        {
+          "start": 110.293,
+          "end": 110.673,
+          "text": "padanya?"
+        },
+        {
+          "start": 111.744,
+          "end": 112.845,
+          "text": "Cicilan"
+        }
+      ]
+    },
+    {
+      "start": 112.905,
+      "end": 116.248,
+      "text": "rumah, biaya sekolah anak, dan",
+      "words": [
+        {
+          "start": 112.905,
+          "end": 113.245,
+          "text": "rumah,"
+        },
+        {
+          "start": 114.446,
+          "end": 114.807,
+          "text": "biaya"
+        },
+        {
+          "start": 114.867,
+          "end": 115.207,
+          "text": "sekolah"
+        },
+        {
+          "start": 115.287,
+          "end": 115.568,
+          "text": "anak,"
+        },
+        {
+          "start": 116.108,
+          "end": 116.248,
           "text": "dan"
+        }
+      ]
+    },
+    {
+      "start": 116.348,
+      "end": 119.371,
+      "text": "kebutuhan dapur mendesak berputar-putar di",
+      "words": [
+        {
+          "start": 116.348,
+          "end": 116.869,
+          "text": "kebutuhan"
         },
         {
-          "start": 149.939,
-          "end": 150.379,
-          "text": "ibu-ibu"
+          "start": 116.929,
+          "end": 117.349,
+          "text": "dapur"
         },
         {
-          "start": 150.479,
-          "end": 150.9,
-          "text": "komplek"
+          "start": 117.79,
+          "end": 118.21,
+          "text": "mendesak"
         },
         {
-          "start": 150.96,
-          "end": 151.08,
+          "start": 118.33,
+          "end": 119.231,
+          "text": "berputar-putar"
+        },
+        {
+          "start": 119.311,
+          "end": 119.371,
+          "text": "di"
+        }
+      ]
+    },
+    {
+      "start": 119.411,
+      "end": 123.148,
+      "text": "kepala. Kamu menarik napas panjang,",
+      "words": [
+        {
+          "start": 119.411,
+          "end": 119.731,
+          "text": "kepala."
+        },
+        {
+          "start": 120.882,
+          "end": 121.784,
+          "text": "Kamu"
+        },
+        {
+          "start": 121.824,
+          "end": 122.205,
+          "text": "menarik"
+        },
+        {
+          "start": 122.266,
+          "end": 122.586,
+          "text": "napas"
+        },
+        {
+          "start": 122.667,
+          "end": 123.148,
+          "text": "panjang,"
+        }
+      ]
+    },
+    {
+      "start": 123.91,
+      "end": 126.116,
+      "text": "mencoba menepis kepanikan yang mulai",
+      "words": [
+        {
+          "start": 123.91,
+          "end": 124.411,
+          "text": "mencoba"
+        },
+        {
+          "start": 124.471,
+          "end": 124.892,
+          "text": "menepis"
+        },
+        {
+          "start": 124.953,
+          "end": 125.534,
+          "text": "kepanikan"
+        },
+        {
+          "start": 125.594,
+          "end": 125.735,
           "text": "yang"
+        },
+        {
+          "start": 125.815,
+          "end": 126.116,
+          "text": "mulai"
         }
       ]
     },
     {
-      "start": 151.12,
-      "end": 153.023,
-      "text": "mengantre beras serta telur ayam.",
+      "start": 126.176,
+      "end": 129.293,
+      "text": "merayap naik ke tenggorokan. Ini",
       "words": [
         {
-          "start": 151.12,
-          "end": 151.641,
-          "text": "mengantre"
+          "start": 126.176,
+          "end": 126.597,
+          "text": "merayap"
         },
         {
-          "start": 151.661,
-          "end": 152.001,
-          "text": "beras"
+          "start": 126.677,
+          "end": 126.838,
+          "text": "naik"
         },
         {
-          "start": 152.021,
-          "end": 152.342,
-          "text": "serta"
+          "start": 126.898,
+          "end": 126.958,
+          "text": "ke"
         },
         {
-          "start": 152.422,
-          "end": 152.642,
-          "text": "telur"
+          "start": 127.018,
+          "end": 127.599,
+          "text": "tenggorokan."
         },
         {
-          "start": 152.742,
-          "end": 153.023,
-          "text": "ayam."
+          "start": 129.012,
+          "end": 129.293,
+          "text": "Ini"
         }
       ]
     },
     {
-      "start": 154.434,
-      "end": 156.438,
-      "text": "Namun dalam delapan bulan terakhir,",
+      "start": 129.533,
+      "end": 133.522,
+      "text": "bukan akhir dari segalanya, batinmu",
       "words": [
         {
-          "start": 154.434,
-          "end": 154.915,
-          "text": "Namun"
+          "start": 129.533,
+          "end": 129.994,
+          "text": "bukan"
         },
         {
-          "start": 154.975,
-          "end": 155.236,
-          "text": "dalam"
+          "start": 130.215,
+          "end": 130.816,
+          "text": "akhir"
         },
         {
-          "start": 155.316,
-          "end": 155.657,
+          "start": 130.916,
+          "end": 131.117,
+          "text": "dari"
+        },
+        {
+          "start": 131.237,
+          "end": 132.019,
+          "text": "segalanya,"
+        },
+        {
+          "start": 132.941,
+          "end": 133.522,
+          "text": "batinmu"
+        }
+      ]
+    },
+    {
+      "start": 133.542,
+      "end": 138.313,
+      "text": "meyakinkan diri, meski keraguan mencengkeram",
+      "words": [
+        {
+          "start": 133.542,
+          "end": 134.304,
+          "text": "meyakinkan"
+        },
+        {
+          "start": 134.424,
+          "end": 134.805,
+          "text": "diri,"
+        },
+        {
+          "start": 135.547,
+          "end": 135.827,
+          "text": "meski"
+        },
+        {
+          "start": 135.948,
+          "end": 136.709,
+          "text": "keraguan"
+        },
+        {
+          "start": 137.291,
+          "end": 138.313,
+          "text": "mencengkeram"
+        }
+      ]
+    },
+    {
+      "start": 138.413,
+      "end": 142.109,
+      "text": "erat. Pukul delapan malam nanti,",
+      "words": [
+        {
+          "start": 138.413,
+          "end": 138.854,
+          "text": "erat."
+        },
+        {
+          "start": 140.046,
+          "end": 140.947,
+          "text": "Pukul"
+        },
+        {
+          "start": 141.047,
+          "end": 141.408,
           "text": "delapan"
         },
         {
-          "start": 155.737,
-          "end": 155.957,
-          "text": "bulan"
+          "start": 141.468,
+          "end": 141.748,
+          "text": "malam"
         },
         {
-          "start": 156.018,
-          "end": 156.438,
-          "text": "terakhir,"
+          "start": 141.788,
+          "end": 142.109,
+          "text": "nanti,"
         }
       ]
     },
     {
-      "start": 157.761,
-      "end": 159.986,
-      "text": "kebiasaan warga perlahan bergeser ke",
+      "start": 143.57,
+      "end": 145.293,
+      "text": "kamu harus pulang dengan akting",
       "words": [
         {
-          "start": 157.761,
-          "end": 158.303,
-          "text": "kebiasaan"
+          "start": 143.57,
+          "end": 143.811,
+          "text": "kamu"
         },
         {
-          "start": 158.383,
-          "end": 158.684,
-          "text": "warga"
+          "start": 143.871,
+          "end": 144.131,
+          "text": "harus"
         },
         {
-          "start": 158.784,
-          "end": 159.205,
-          "text": "perlahan"
+          "start": 144.291,
+          "end": 144.572,
+          "text": "pulang"
         },
         {
-          "start": 159.265,
-          "end": 159.806,
-          "text": "bergeser"
+          "start": 144.632,
+          "end": 144.852,
+          "text": "dengan"
         },
         {
-          "start": 159.926,
-          "end": 159.986,
-          "text": "ke"
+          "start": 144.972,
+          "end": 145.293,
+          "text": "akting"
         }
       ]
     },
     {
-      "start": 160.067,
-      "end": 162.031,
-      "text": "arah promo digital dan kemudahan",
+      "start": 145.353,
+      "end": 147.756,
+      "text": "terbaikmu, seolah hari kerjamu melelahkan",
       "words": [
         {
-          "start": 160.067,
-          "end": 160.287,
-          "text": "arah"
+          "start": 145.353,
+          "end": 145.973,
+          "text": "terbaikmu,"
         },
         {
-          "start": 160.407,
-          "end": 160.668,
-          "text": "promo"
+          "start": 146.154,
+          "end": 146.454,
+          "text": "seolah"
         },
         {
-          "start": 160.728,
-          "end": 161.229,
-          "text": "digital"
+          "start": 146.494,
+          "end": 146.674,
+          "text": "hari"
         },
         {
-          "start": 161.329,
-          "end": 161.47,
-          "text": "dan"
+          "start": 146.754,
+          "end": 147.135,
+          "text": "kerjamu"
         },
         {
-          "start": 161.55,
-          "end": 162.031,
-          "text": "kemudahan"
+          "start": 147.215,
+          "end": 147.756,
+          "text": "melelahkan"
         }
       ]
     },
     {
-      "start": 162.131,
-      "end": 166.469,
-      "text": "toko modern berpendingin udara. Warungmu",
+      "start": 147.816,
+      "end": 152.271,
+      "text": "seperti biasa. Hari-hari berikutnya menjadi",
       "words": [
         {
-          "start": 162.131,
-          "end": 162.412,
-          "text": "toko"
+          "start": 147.816,
+          "end": 148.156,
+          "text": "seperti"
         },
         {
-          "start": 162.432,
-          "end": 162.853,
-          "text": "modern"
+          "start": 148.216,
+          "end": 148.356,
+          "text": "biasa."
         },
         {
-          "start": 162.933,
-          "end": 163.454,
-          "text": "berpendingin"
+          "start": 150.168,
+          "end": 151.149,
+          "text": "Hari-hari"
         },
         {
-          "start": 163.514,
-          "end": 163.715,
-          "text": "udara."
+          "start": 151.229,
+          "end": 151.81,
+          "text": "berikutnya"
         },
         {
-          "start": 165.588,
-          "end": 166.469,
-          "text": "Warungmu"
-        }
-      ]
-    },
-    {
-      "start": 166.629,
-      "end": 168.05,
-      "text": "kini sering kali hanya menjadi",
-      "words": [
-        {
-          "start": 166.629,
-          "end": 166.829,
-          "text": "kini"
-        },
-        {
-          "start": 166.929,
-          "end": 167.149,
-          "text": "sering"
-        },
-        {
-          "start": 167.229,
-          "end": 167.47,
-          "text": "kali"
-        },
-        {
-          "start": 167.51,
-          "end": 167.71,
-          "text": "hanya"
-        },
-        {
-          "start": 167.75,
-          "end": 168.05,
+          "start": 151.91,
+          "end": 152.271,
           "text": "menjadi"
         }
       ]
     },
     {
-      "start": 168.11,
-      "end": 170.232,
-      "text": "tempat darurat ketika tetangga lupa",
+      "start": 152.331,
+      "end": 154.454,
+      "text": "rutinitas yang melelahkan dan penuh",
       "words": [
         {
-          "start": 168.11,
-          "end": 168.39,
-          "text": "tempat"
+          "start": 152.331,
+          "end": 153.032,
+          "text": "rutinitas"
         },
         {
-          "start": 168.471,
-          "end": 168.911,
-          "text": "darurat"
+          "start": 153.072,
+          "end": 153.212,
+          "text": "yang"
         },
         {
-          "start": 168.991,
-          "end": 169.351,
-          "text": "ketika"
+          "start": 153.252,
+          "end": 153.893,
+          "text": "melelahkan"
         },
         {
-          "start": 169.411,
-          "end": 169.812,
-          "text": "tetangga"
+          "start": 153.953,
+          "end": 154.093,
+          "text": "dan"
         },
         {
-          "start": 169.892,
-          "end": 170.232,
-          "text": "lupa"
+          "start": 154.233,
+          "end": 154.454,
+          "text": "penuh"
         }
       ]
     },
     {
-      "start": 170.292,
-      "end": 172.114,
-      "text": "membeli garam atau sekadar butuh",
+      "start": 154.514,
+      "end": 159.53,
+      "text": "kecemasan. Setiap pagi, kamu tetap",
       "words": [
         {
-          "start": 170.292,
-          "end": 170.612,
-          "text": "membeli"
+          "start": 154.514,
+          "end": 155.095,
+          "text": "kecemasan."
         },
         {
-          "start": 170.713,
-          "end": 171.013,
-          "text": "garam"
+          "start": 156.666,
+          "end": 157.127,
+          "text": "Setiap"
         },
         {
-          "start": 171.073,
-          "end": 171.253,
-          "text": "atau"
+          "start": 157.207,
+          "end": 158.969,
+          "text": "pagi,"
         },
         {
-          "start": 171.313,
-          "end": 171.713,
-          "text": "sekadar"
+          "start": 158.989,
+          "end": 159.209,
+          "text": "kamu"
         },
         {
-          "start": 171.834,
-          "end": 172.114,
-          "text": "butuh"
+          "start": 159.289,
+          "end": 159.53,
+          "text": "tetap"
         }
       ]
     },
     {
-      "start": 172.214,
-      "end": 176.028,
-      "text": "uang kembalian receh. Hendra mengeluarkan",
+      "start": 159.61,
+      "end": 162.734,
+      "text": "mengenakan kemeja rapi, menyisir rambut,",
       "words": [
         {
-          "start": 172.214,
-          "end": 172.394,
-          "text": "uang"
+          "start": 159.61,
+          "end": 160.09,
+          "text": "mengenakan"
         },
         {
-          "start": 172.474,
-          "end": 172.914,
-          "text": "kembalian"
+          "start": 160.151,
+          "end": 160.551,
+          "text": "kemeja"
         },
         {
-          "start": 172.975,
-          "end": 173.315,
-          "text": "receh."
+          "start": 160.571,
+          "end": 160.972,
+          "text": "rapi,"
         },
         {
-          "start": 175.086,
-          "end": 175.387,
-          "text": "Hendra"
+          "start": 161.953,
+          "end": 162.394,
+          "text": "menyisir"
         },
         {
-          "start": 175.447,
-          "end": 176.028,
-          "text": "mengeluarkan"
+          "start": 162.414,
+          "end": 162.734,
+          "text": "rambut,"
         }
       ]
     },
     {
-      "start": 176.148,
-      "end": 178.293,
-      "text": "selembar nota jatuh tempo pasokan",
+      "start": 162.794,
+      "end": 165.177,
+      "text": "menyandang tas ransel, dan berpamitan",
       "words": [
         {
-          "start": 176.148,
-          "end": 176.549,
-          "text": "selembar"
+          "start": 162.794,
+          "end": 163.275,
+          "text": "menyandang"
         },
         {
-          "start": 176.609,
-          "end": 176.91,
-          "text": "nota"
+          "start": 163.375,
+          "end": 163.535,
+          "text": "tas"
         },
         {
-          "start": 177.01,
-          "end": 177.271,
-          "text": "jatuh"
+          "start": 163.615,
+          "end": 164.076,
+          "text": "ransel,"
         },
         {
-          "start": 177.371,
-          "end": 177.752,
-          "text": "tempo"
+          "start": 164.316,
+          "end": 164.436,
+          "text": "dan"
         },
         {
-          "start": 177.832,
-          "end": 178.293,
-          "text": "pasokan"
+          "start": 164.516,
+          "end": 165.177,
+          "text": "berpamitan"
         }
       ]
     },
     {
-      "start": 178.393,
-      "end": 180.377,
-      "text": "telur dari saku celananya, merapikan",
+      "start": 165.237,
+      "end": 166.98,
+      "text": "kepada istrimu dengan senyum paling",
       "words": [
         {
-          "start": 178.393,
-          "end": 178.674,
-          "text": "telur"
+          "start": 165.237,
+          "end": 165.538,
+          "text": "kepada"
         },
         {
-          "start": 178.754,
-          "end": 178.934,
-          "text": "dari"
+          "start": 165.578,
+          "end": 166.038,
+          "text": "istrimu"
         },
         {
-          "start": 179.035,
-          "end": 179.275,
-          "text": "saku"
+          "start": 166.098,
+          "end": 166.319,
+          "text": "dengan"
         },
         {
-          "start": 179.335,
-          "end": 179.836,
-          "text": "celananya,"
+          "start": 166.419,
+          "end": 166.699,
+          "text": "senyum"
         },
         {
-          "start": 179.876,
-          "end": 180.377,
+          "start": 166.779,
+          "end": 166.98,
+          "text": "paling"
+        }
+      ]
+    },
+    {
+      "start": 167.04,
+      "end": 170.152,
+      "text": "meyakinkan. 'Berangkat dulu ya, Bu,'",
+      "words": [
+        {
+          "start": 167.04,
+          "end": 167.66,
+          "text": "meyakinkan."
+        },
+        {
+          "start": 169.332,
+          "end": 169.852,
+          "text": "'Berangkat"
+        },
+        {
+          "start": 169.912,
+          "end": 170.032,
+          "text": "dulu"
+        },
+        {
+          "start": 170.052,
+          "end": 170.092,
+          "text": "ya,"
+        },
+        {
+          "start": 170.112,
+          "end": 170.152,
+          "text": "Bu,'"
+        }
+      ]
+    },
+    {
+      "start": 170.172,
+      "end": 183.698,
+      "text": "ucapmu setiap jam tujuh pagi,",
+      "words": [
+        {
+          "start": 170.172,
+          "end": 170.352,
+          "text": "ucapmu"
+        },
+        {
+          "start": 170.432,
+          "end": 170.693,
+          "text": "setiap"
+        },
+        {
+          "start": 170.753,
+          "end": 170.853,
+          "text": "jam"
+        },
+        {
+          "start": 170.953,
+          "end": 171.073,
+          "text": "tujuh"
+        },
+        {
+          "start": 171.093,
+          "end": 183.698,
+          "text": "pagi,"
+        }
+      ]
+    },
+    {
+      "start": 183.779,
+      "end": 185.459,
+      "text": "persis seperti kebiasaan lima tahun",
+      "words": [
+        {
+          "start": 183.779,
+          "end": 184.039,
+          "text": "persis"
+        },
+        {
+          "start": 184.099,
+          "end": 184.439,
+          "text": "seperti"
+        },
+        {
+          "start": 184.499,
+          "end": 184.999,
+          "text": "kebiasaan"
+        },
+        {
+          "start": 185.039,
+          "end": 185.219,
+          "text": "lima"
+        },
+        {
+          "start": 185.299,
+          "end": 185.459,
+          "text": "tahun"
+        }
+      ]
+    },
+    {
+      "start": 185.519,
+      "end": 190.734,
+      "text": "terakhir. Siti mencium tanganmu, merapikan",
+      "words": [
+        {
+          "start": 185.519,
+          "end": 185.94,
+          "text": "terakhir."
+        },
+        {
+          "start": 187.47,
+          "end": 188.071,
+          "text": "Siti"
+        },
+        {
+          "start": 188.131,
+          "end": 188.511,
+          "text": "mencium"
+        },
+        {
+          "start": 188.592,
+          "end": 189.132,
+          "text": "tanganmu,"
+        },
+        {
+          "start": 190.154,
+          "end": 190.734,
           "text": "merapikan"
         }
       ]
     },
     {
-      "start": 180.478,
-      "end": 182.041,
-      "text": "sudut kertasnya yang kusut di",
+      "start": 190.835,
+      "end": 194.019,
+      "text": "kerah kemejamu, dan mendoakan keselamatan",
       "words": [
         {
-          "start": 180.478,
-          "end": 180.718,
-          "text": "sudut"
+          "start": 190.835,
+          "end": 191.035,
+          "text": "kerah"
         },
         {
-          "start": 180.798,
-          "end": 181.319,
-          "text": "kertasnya"
+          "start": 191.115,
+          "end": 191.756,
+          "text": "kemejamu,"
         },
         {
-          "start": 181.36,
-          "end": 181.5,
-          "text": "yang"
+          "start": 192.537,
+          "end": 192.677,
+          "text": "dan"
         },
         {
-          "start": 181.52,
-          "end": 181.901,
-          "text": "kusut"
+          "start": 192.737,
+          "end": 193.338,
+          "text": "mendoakan"
         },
         {
-          "start": 181.961,
-          "end": 182.041,
-          "text": "di"
+          "start": 193.398,
+          "end": 194.019,
+          "text": "keselamatan"
         }
       ]
     },
     {
-      "start": 182.101,
-      "end": 185.738,
-      "text": "atas etalase kaca. Kamu melihat",
+      "start": 194.099,
+      "end": 197.693,
+      "text": "kerjamu hari itu. Setelah pintu",
       "words": [
         {
-          "start": 182.101,
-          "end": 182.342,
-          "text": "atas"
+          "start": 194.099,
+          "end": 194.539,
+          "text": "kerjamu"
         },
         {
-          "start": 182.402,
-          "end": 182.883,
-          "text": "etalase"
+          "start": 194.6,
+          "end": 194.8,
+          "text": "hari"
         },
         {
-          "start": 182.903,
-          "end": 183.123,
-          "text": "kaca."
-        },
-        {
-          "start": 184.776,
-          "end": 185.257,
-          "text": "Kamu"
-        },
-        {
-          "start": 185.317,
-          "end": 185.738,
-          "text": "melihat"
-        }
-      ]
-    },
-    {
-      "start": 185.938,
-      "end": 187.722,
-      "text": "gurat kelelahan yang dalam di",
-      "words": [
-        {
-          "start": 185.938,
-          "end": 186.239,
-          "text": "gurat"
-        },
-        {
-          "start": 186.359,
-          "end": 187.021,
-          "text": "kelelahan"
-        },
-        {
-          "start": 187.081,
-          "end": 187.221,
-          "text": "yang"
-        },
-        {
-          "start": 187.301,
-          "end": 187.602,
-          "text": "dalam"
-        },
-        {
-          "start": 187.662,
-          "end": 187.722,
-          "text": "di"
-        }
-      ]
-    },
-    {
-      "start": 187.822,
-      "end": 190.007,
-      "text": "pelipisnya, bayangan beban keluarga yang",
-      "words": [
-        {
-          "start": 187.822,
-          "end": 188.444,
-          "text": "pelipisnya,"
-        },
-        {
-          "start": 188.544,
-          "end": 188.905,
-          "text": "bayangan"
-        },
-        {
-          "start": 188.985,
-          "end": 189.265,
-          "text": "beban"
-        },
-        {
-          "start": 189.366,
-          "end": 189.827,
-          "text": "keluarga"
-        },
-        {
-          "start": 189.887,
-          "end": 190.007,
-          "text": "yang"
-        }
-      ]
-    },
-    {
-      "start": 190.107,
-      "end": 191.69,
-      "text": "tidak pernah ia suarakan dengan",
-      "words": [
-        {
-          "start": 190.107,
-          "end": 190.328,
-          "text": "tidak"
-        },
-        {
-          "start": 190.408,
-          "end": 190.648,
-          "text": "pernah"
-        },
-        {
-          "start": 190.728,
-          "end": 190.869,
-          "text": "ia"
-        },
-        {
-          "start": 190.969,
-          "end": 191.43,
-          "text": "suarakan"
-        },
-        {
-          "start": 191.49,
-          "end": 191.69,
-          "text": "dengan"
-        }
-      ]
-    },
-    {
-      "start": 191.791,
-      "end": 195.206,
-      "text": "keluhan atau kemarahan. Kamu memberanikan",
-      "words": [
-        {
-          "start": 191.791,
-          "end": 192.191,
-          "text": "keluhan"
-        },
-        {
-          "start": 192.252,
-          "end": 192.432,
-          "text": "atau"
-        },
-        {
-          "start": 192.472,
-          "end": 192.873,
-          "text": "kemarahan."
-        },
-        {
-          "start": 194.826,
-          "end": 194.906,
-          "text": "Kamu"
-        },
-        {
-          "start": 194.926,
-          "end": 195.206,
-          "text": "memberanikan"
-        }
-      ]
-    },
-    {
-      "start": 195.226,
-      "end": 199.049,
-      "text": "diri menanyakan opsi realistis untuk",
-      "words": [
-        {
-          "start": 195.226,
-          "end": 195.667,
-          "text": "diri"
-        },
-        {
-          "start": 196.327,
-          "end": 196.968,
-          "text": "menanyakan"
-        },
-        {
-          "start": 197.128,
-          "end": 197.608,
-          "text": "opsi"
-        },
-        {
-          "start": 197.648,
-          "end": 198.649,
-          "text": "realistis"
-        },
-        {
-          "start": 198.829,
-          "end": 199.049,
-          "text": "untuk"
-        }
-      ]
-    },
-    {
-      "start": 199.149,
-      "end": 203.673,
-      "text": "mencari pekerjaan sampingan atau mulai",
-      "words": [
-        {
-          "start": 199.149,
-          "end": 199.69,
-          "text": "mencari"
-        },
-        {
-          "start": 199.79,
-          "end": 200.47,
-          "text": "pekerjaan"
-        },
-        {
-          "start": 200.59,
-          "end": 202.432,
-          "text": "sampingan"
-        },
-        {
-          "start": 202.452,
-          "end": 203.012,
-          "text": "atau"
-        },
-        {
-          "start": 203.172,
-          "end": 203.673,
-          "text": "mulai"
-        }
-      ]
-    },
-    {
-      "start": 204.013,
-      "end": 207.255,
-      "text": "menjual sisa stok sebelum kerugian",
-      "words": [
-        {
-          "start": 204.013,
-          "end": 204.533,
-          "text": "menjual"
-        },
-        {
-          "start": 204.653,
-          "end": 204.954,
-          "text": "sisa"
-        },
-        {
-          "start": 205.034,
-          "end": 205.474,
-          "text": "stok"
-        },
-        {
-          "start": 206.175,
-          "end": 206.475,
-          "text": "sebelum"
-        },
-        {
-          "start": 206.555,
-          "end": 207.255,
-          "text": "kerugian"
-        }
-      ]
-    },
-    {
-      "start": 207.616,
-      "end": 211.448,
-      "text": "membengkak semakin besar. Hendra terdiam",
-      "words": [
-        {
-          "start": 207.616,
-          "end": 208.376,
-          "text": "membengkak"
-        },
-        {
-          "start": 208.476,
-          "end": 208.917,
-          "text": "semakin"
-        },
-        {
-          "start": 208.977,
-          "end": 209.217,
-          "text": "besar."
-        },
-        {
-          "start": 211.068,
-          "end": 211.208,
-          "text": "Hendra"
-        },
-        {
-          "start": 211.288,
-          "end": 211.448,
-          "text": "terdiam"
-        }
-      ]
-    },
-    {
-      "start": 211.468,
-      "end": 214.812,
-      "text": "sejenak, memandang jemarinya yang kapalan,",
-      "words": [
-        {
-          "start": 211.468,
-          "end": 211.849,
-          "text": "sejenak,"
-        },
-        {
-          "start": 212.49,
-          "end": 213.11,
-          "text": "memandang"
-        },
-        {
-          "start": 213.21,
-          "end": 213.871,
-          "text": "jemarinya"
-        },
-        {
-          "start": 213.951,
-          "end": 214.111,
-          "text": "yang"
-        },
-        {
-          "start": 214.211,
-          "end": 214.812,
-          "text": "kapalan,"
-        }
-      ]
-    },
-    {
-      "start": 215.773,
-      "end": 218.316,
-      "text": "lalu berbisik bahwa pada usia",
-      "words": [
-        {
-          "start": 215.773,
-          "end": 216.013,
-          "text": "lalu"
-        },
-        {
-          "start": 216.074,
-          "end": 216.674,
-          "text": "berbisik"
-        },
-        {
-          "start": 216.774,
-          "end": 217.295,
-          "text": "bahwa"
-        },
-        {
-          "start": 217.435,
-          "end": 217.695,
-          "text": "pada"
-        },
-        {
-          "start": 217.795,
-          "end": 218.316,
-          "text": "usia"
-        }
-      ]
-    },
-    {
-      "start": 218.416,
-      "end": 221.179,
-      "text": "tiga puluh enam tahun, gerbang",
-      "words": [
-        {
-          "start": 218.416,
-          "end": 218.656,
-          "text": "tiga"
-        },
-        {
-          "start": 218.756,
-          "end": 218.957,
-          "text": "puluh"
-        },
-        {
-          "start": 219.017,
-          "end": 219.257,
-          "text": "enam"
-        },
-        {
-          "start": 219.357,
-          "end": 219.818,
-          "text": "tahun,"
-        },
-        {
-          "start": 220.639,
-          "end": 221.179,
-          "text": "gerbang"
-        }
-      ]
-    },
-    {
-      "start": 221.279,
-      "end": 224.263,
-      "text": "pabrik sudah menutup pintu lamaran.",
-      "words": [
-        {
-          "start": 221.279,
-          "end": 221.9,
-          "text": "pabrik"
-        },
-        {
-          "start": 222.04,
-          "end": 222.32,
-          "text": "sudah"
-        },
-        {
-          "start": 222.441,
-          "end": 223.041,
-          "text": "menutup"
-        },
-        {
-          "start": 223.261,
-          "end": 223.602,
-          "text": "pintu"
-        },
-        {
-          "start": 223.682,
-          "end": 224.263,
-          "text": "lamaran."
-        }
-      ]
-    },
-    {
-      "start": 226.014,
-      "end": 228.556,
-      "text": "Dia tidak sedang mempertahankan gengsi",
-      "words": [
-        {
-          "start": 226.014,
-          "end": 226.074,
-          "text": "Dia"
-        },
-        {
-          "start": 226.114,
-          "end": 226.294,
-          "text": "tidak"
-        },
-        {
-          "start": 226.414,
-          "end": 226.795,
-          "text": "sedang"
-        },
-        {
-          "start": 226.835,
-          "end": 227.776,
-          "text": "mempertahankan"
-        },
-        {
-          "start": 227.916,
-          "end": 228.556,
-          "text": "gengsi"
-        }
-      ]
-    },
-    {
-      "start": 228.656,
-      "end": 232.62,
-      "text": "sebagai pemilik toko kecil, melainkan",
-      "words": [
-        {
-          "start": 228.656,
-          "end": 229.057,
-          "text": "sebagai"
-        },
-        {
-          "start": 229.137,
-          "end": 229.537,
-          "text": "pemilik"
-        },
-        {
-          "start": 229.597,
-          "end": 229.837,
-          "text": "toko"
-        },
-        {
-          "start": 229.897,
-          "end": 230.318,
-          "text": "kecil,"
-        },
-        {
-          "start": 231.799,
-          "end": 232.62,
-          "text": "melainkan"
-        }
-      ]
-    },
-    {
-      "start": 233.481,
-      "end": 237.845,
-      "text": "sedang memperjuangkan harga diri agar",
-      "words": [
-        {
-          "start": 233.481,
-          "end": 233.821,
-          "text": "sedang"
-        },
-        {
-          "start": 233.861,
-          "end": 234.962,
-          "text": "memperjuangkan"
-        },
-        {
-          "start": 235.202,
-          "end": 235.803,
-          "text": "harga"
-        },
-        {
-          "start": 235.943,
-          "end": 237.504,
-          "text": "diri"
-        },
-        {
-          "start": 237.524,
-          "end": 237.845,
-          "text": "agar"
-        }
-      ]
-    },
-    {
-      "start": 237.985,
-      "end": 241.908,
-      "text": "dapur keluargamu tetap mengepul secara",
-      "words": [
-        {
-          "start": 237.985,
-          "end": 238.545,
-          "text": "dapur"
-        },
-        {
-          "start": 238.665,
-          "end": 239.446,
-          "text": "keluargamu"
-        },
-        {
-          "start": 239.686,
-          "end": 240.307,
-          "text": "tetap"
-        },
-        {
-          "start": 240.407,
-          "end": 241.147,
-          "text": "mengepul"
-        },
-        {
-          "start": 241.248,
-          "end": 241.908,
-          "text": "secara"
-        }
-      ]
-    },
-    {
-      "start": 241.968,
-      "end": 245.521,
-      "text": "mandiri. Suara deru knalpot sepeda",
-      "words": [
-        {
-          "start": 241.968,
-          "end": 242.469,
-          "text": "mandiri."
-        },
-        {
-          "start": 244.44,
-          "end": 244.6,
-          "text": "Suara"
-        },
-        {
-          "start": 244.62,
-          "end": 244.7,
-          "text": "deru"
-        },
-        {
-          "start": 244.72,
-          "end": 245.001,
-          "text": "knalpot"
-        },
-        {
-          "start": 245.121,
-          "end": 245.521,
-          "text": "sepeda"
-        }
-      ]
-    },
-    {
-      "start": 245.601,
-      "end": 248.904,
-      "text": "motor tua terdengar mendekat dari",
-      "words": [
-        {
-          "start": 245.601,
-          "end": 246.021,
-          "text": "motor"
-        },
-        {
-          "start": 246.162,
-          "end": 246.542,
-          "text": "tua"
-        },
-        {
-          "start": 247.163,
-          "end": 247.863,
-          "text": "terdengar"
-        },
-        {
-          "start": 247.983,
-          "end": 248.604,
-          "text": "mendekat"
-        },
-        {
-          "start": 248.704,
-          "end": 248.904,
-          "text": "dari"
-        }
-      ]
-    },
-    {
-      "start": 249.004,
-      "end": 252.407,
-      "text": "ujung tikungan, membuat kalian berdua",
-      "words": [
-        {
-          "start": 249.004,
-          "end": 249.405,
-          "text": "ujung"
-        },
-        {
-          "start": 249.465,
-          "end": 251.106,
-          "text": "tikungan,"
-        },
-        {
-          "start": 251.126,
-          "end": 251.487,
-          "text": "membuat"
-        },
-        {
-          "start": 251.587,
-          "end": 251.887,
-          "text": "kalian"
-        },
-        {
-          "start": 251.967,
-          "end": 252.407,
-          "text": "berdua"
-        }
-      ]
-    },
-    {
-      "start": 252.528,
-      "end": 255.891,
-      "text": "serentak mendongakkan kepala penuh harap.",
-      "words": [
-        {
-          "start": 252.528,
-          "end": 253.168,
-          "text": "serentak"
-        },
-        {
-          "start": 253.268,
-          "end": 253.829,
-          "text": "mendongakkan"
-        },
-        {
-          "start": 253.909,
-          "end": 254.509,
-          "text": "kepala"
-        },
-        {
-          "start": 255.09,
-          "end": 255.49,
-          "text": "penuh"
-        },
-        {
-          "start": 255.51,
-          "end": 255.891,
-          "text": "harap."
-        }
-      ]
-    },
-    {
-      "start": 257.802,
-      "end": 259.185,
-      "text": "Namun sorot lampu motor itu",
-      "words": [
-        {
-          "start": 257.802,
-          "end": 257.902,
-          "text": "Namun"
-        },
-        {
-          "start": 257.922,
-          "end": 258.203,
-          "text": "sorot"
-        },
-        {
-          "start": 258.243,
-          "end": 258.524,
-          "text": "lampu"
-        },
-        {
-          "start": 258.564,
-          "end": 258.884,
-          "text": "motor"
-        },
-        {
-          "start": 258.965,
-          "end": 259.185,
-          "text": "itu"
-        }
-      ]
-    },
-    {
-      "start": 259.265,
-      "end": 261.59,
-      "text": "hanya melintas cepat membelah kegelapan",
-      "words": [
-        {
-          "start": 259.265,
-          "end": 259.506,
-          "text": "hanya"
-        },
-        {
-          "start": 259.546,
-          "end": 259.987,
-          "text": "melintas"
-        },
-        {
-          "start": 260.087,
-          "end": 260.408,
-          "text": "cepat"
-        },
-        {
-          "start": 260.488,
-          "end": 260.889,
-          "text": "membelah"
-        },
-        {
-          "start": 260.989,
-          "end": 261.59,
-          "text": "kegelapan"
-        }
-      ]
-    },
-    {
-      "start": 261.751,
-      "end": 264.416,
-      "text": "gang tanpa melambatkan laju rodanya",
-      "words": [
-        {
-          "start": 261.751,
-          "end": 261.931,
-          "text": "gang"
-        },
-        {
-          "start": 262.652,
-          "end": 262.993,
-          "text": "tanpa"
-        },
-        {
-          "start": 263.053,
-          "end": 263.675,
-          "text": "melambatkan"
-        },
-        {
-          "start": 263.755,
-          "end": 264.015,
-          "text": "laju"
-        },
-        {
-          "start": 264.035,
-          "end": 264.416,
-          "text": "rodanya"
-        }
-      ]
-    },
-    {
-      "start": 264.476,
-      "end": 268.053,
-      "text": "barang sedikit pun. Kamu menarik",
-      "words": [
-        {
-          "start": 264.476,
-          "end": 264.697,
-          "text": "barang"
-        },
-        {
-          "start": 264.757,
-          "end": 265.078,
-          "text": "sedikit"
-        },
-        {
-          "start": 265.178,
-          "end": 265.298,
-          "text": "pun."
-        },
-        {
-          "start": 267.492,
-          "end": 267.592,
-          "text": "Kamu"
-        },
-        {
-          "start": 267.652,
-          "end": 268.053,
-          "text": "menarik"
-        }
-      ]
-    },
-    {
-      "start": 268.174,
-      "end": 270.139,
-      "text": "kursi plastik hijau di sampingnya,",
-      "words": [
-        {
-          "start": 268.174,
-          "end": 268.474,
-          "text": "kursi"
-        },
-        {
-          "start": 268.575,
-          "end": 268.956,
-          "text": "plastik"
-        },
-        {
-          "start": 268.976,
-          "end": 269.377,
-          "text": "hijau"
-        },
-        {
-          "start": 269.437,
-          "end": 269.497,
-          "text": "di"
-        },
-        {
-          "start": 269.577,
-          "end": 270.139,
-          "text": "sampingnya,"
-        }
-      ]
-    },
-    {
-      "start": 270.199,
-      "end": 273.066,
-      "text": "memilih duduk berdampingan tanpa memperdebatkan",
-      "words": [
-        {
-          "start": 270.199,
-          "end": 270.6,
-          "text": "memilih"
-        },
-        {
-          "start": 270.66,
-          "end": 270.901,
-          "text": "duduk"
-        },
-        {
-          "start": 270.961,
-          "end": 271.683,
-          "text": "berdampingan"
-        },
-        {
-          "start": 271.803,
-          "end": 272.204,
-          "text": "tanpa"
-        },
-        {
-          "start": 272.264,
-          "end": 273.066,
-          "text": "memperdebatkan"
-        }
-      ]
-    },
-    {
-      "start": 273.146,
-      "end": 274.991,
-      "text": "lagi keputusan menutup toko malam",
-      "words": [
-        {
-          "start": 273.146,
-          "end": 273.387,
-          "text": "lagi"
-        },
-        {
-          "start": 273.467,
-          "end": 274.008,
-          "text": "keputusan"
-        },
-        {
-          "start": 274.029,
-          "end": 274.389,
-          "text": "menutup"
-        },
-        {
-          "start": 274.47,
-          "end": 274.67,
-          "text": "toko"
-        },
-        {
-          "start": 274.73,
-          "end": 274.991,
-          "text": "malam"
-        }
-      ]
-    },
-    {
-      "start": 275.031,
-      "end": 279.368,
-      "text": "itu. Keheningan malam justru merekatkan",
-      "words": [
-        {
-          "start": 275.031,
-          "end": 275.232,
+          "start": 194.86,
+          "end": 195.06,
           "text": "itu."
         },
         {
-          "start": 277.446,
-          "end": 277.706,
-          "text": "Keheningan"
+          "start": 196.872,
+          "end": 197.312,
+          "text": "Setelah"
         },
         {
-          "start": 277.726,
-          "end": 277.886,
-          "text": "malam"
-        },
-        {
-          "start": 278.327,
-          "end": 278.787,
-          "text": "justru"
-        },
-        {
-          "start": 278.807,
-          "end": 279.368,
-          "text": "merekatkan"
-        }
-      ]
-    },
-    {
-      "start": 279.448,
-      "end": 281.369,
-      "text": "kembali genggaman tangan kalian yang",
-      "words": [
-        {
-          "start": 279.448,
-          "end": 279.868,
-          "text": "kembali"
-        },
-        {
-          "start": 279.928,
-          "end": 280.368,
-          "text": "genggaman"
-        },
-        {
-          "start": 280.449,
-          "end": 280.689,
-          "text": "tangan"
-        },
-        {
-          "start": 280.789,
-          "end": 281.169,
-          "text": "kalian"
-        },
-        {
-          "start": 281.229,
-          "end": 281.369,
-          "text": "yang"
-        }
-      ]
-    },
-    {
-      "start": 281.449,
-      "end": 283.371,
-      "text": "seharian sibuk menata barang dan",
-      "words": [
-        {
-          "start": 281.449,
-          "end": 281.91,
-          "text": "seharian"
-        },
-        {
-          "start": 282.03,
-          "end": 282.35,
-          "text": "sibuk"
-        },
-        {
-          "start": 282.41,
-          "end": 282.751,
-          "text": "menata"
-        },
-        {
-          "start": 282.851,
-          "end": 283.151,
-          "text": "barang"
-        },
-        {
-          "start": 283.231,
-          "end": 283.371,
-          "text": "dan"
-        }
-      ]
-    },
-    {
-      "start": 283.411,
-      "end": 287.544,
-      "text": "menyapu remah-remah lantai warung. Tepat",
-      "words": [
-        {
-          "start": 283.411,
-          "end": 283.851,
-          "text": "menyapu"
-        },
-        {
-          "start": 283.891,
-          "end": 284.472,
-          "text": "remah-remah"
-        },
-        {
-          "start": 284.532,
-          "end": 284.832,
-          "text": "lantai"
-        },
-        {
-          "start": 284.872,
-          "end": 285.213,
-          "text": "warung."
-        },
-        {
-          "start": 287.304,
-          "end": 287.544,
-          "text": "Tepat"
-        }
-      ]
-    },
-    {
-      "start": 287.564,
-      "end": 288.606,
-      "text": "pukul dua belas lewat sepuluh",
-      "words": [
-        {
-          "start": 287.564,
-          "end": 287.705,
-          "text": "pukul"
-        },
-        {
-          "start": 287.725,
-          "end": 287.845,
-          "text": "dua"
-        },
-        {
-          "start": 287.865,
-          "end": 288.045,
-          "text": "belas"
-        },
-        {
-          "start": 288.065,
-          "end": 288.205,
-          "text": "lewat"
-        },
-        {
-          "start": 288.285,
-          "end": 288.606,
-          "text": "sepuluh"
-        }
-      ]
-    },
-    {
-      "start": 288.686,
-      "end": 291.49,
-      "text": "menit, seorang lelaki paruh baya",
-      "words": [
-        {
-          "start": 288.686,
-          "end": 289.127,
-          "text": "menit,"
-        },
-        {
-          "start": 289.808,
-          "end": 290.168,
-          "text": "seorang"
-        },
-        {
-          "start": 290.208,
-          "end": 290.609,
-          "text": "lelaki"
-        },
-        {
-          "start": 290.709,
-          "end": 290.949,
-          "text": "paruh"
-        },
-        {
-          "start": 291.069,
-          "end": 291.49,
-          "text": "baya"
-        }
-      ]
-    },
-    {
-      "start": 291.57,
-      "end": 294.995,
-      "text": "dengan jaket ojek kehujanan menepikan",
-      "words": [
-        {
-          "start": 291.57,
-          "end": 291.811,
-          "text": "dengan"
-        },
-        {
-          "start": 291.971,
-          "end": 292.331,
-          "text": "jaket"
-        },
-        {
-          "start": 292.451,
-          "end": 292.772,
-          "text": "ojek"
-        },
-        {
-          "start": 292.852,
-          "end": 293.653,
-          "text": "kehujanan"
-        },
-        {
-          "start": 294.354,
-          "end": 294.995,
-          "text": "menepikan"
-        }
-      ]
-    },
-    {
-      "start": 295.095,
-      "end": 298.921,
-      "text": "motornya tepat di depan undakan",
-      "words": [
-        {
-          "start": 295.095,
-          "end": 295.856,
-          "text": "motornya"
-        },
-        {
-          "start": 296.457,
-          "end": 297.058,
-          "text": "tepat"
-        },
-        {
-          "start": 297.399,
-          "end": 297.499,
-          "text": "di"
-        },
-        {
-          "start": 297.579,
-          "end": 298.04,
-          "text": "depan"
-        },
-        {
-          "start": 298.2,
-          "end": 298.921,
-          "text": "undakan"
-        }
-      ]
-    },
-    {
-      "start": 298.941,
-      "end": 302.675,
-      "text": "warung. Lelaki itu memesan satu",
-      "words": [
-        {
-          "start": 298.941,
-          "end": 299.442,
-          "text": "warung."
-        },
-        {
-          "start": 301.554,
-          "end": 301.674,
-          "text": "Lelaki"
-        },
-        {
-          "start": 301.774,
-          "end": 301.894,
-          "text": "itu"
-        },
-        {
-          "start": 301.934,
-          "end": 302.074,
-          "text": "memesan"
-        },
-        {
-          "start": 302.355,
-          "end": 302.675,
-          "text": "satu"
-        }
-      ]
-    },
-    {
-      "start": 302.695,
-      "end": 305.417,
-      "text": "seduhan kopi hitam panas sasetan",
-      "words": [
-        {
-          "start": 302.695,
-          "end": 303.215,
-          "text": "seduhan"
-        },
-        {
-          "start": 303.356,
-          "end": 303.636,
-          "text": "kopi"
-        },
-        {
-          "start": 303.696,
-          "end": 304.036,
-          "text": "hitam"
-        },
-        {
-          "start": 304.196,
-          "end": 304.537,
-          "text": "panas"
-        },
-        {
-          "start": 304.697,
-          "end": 305.417,
-          "text": "sasetan"
-        }
-      ]
-    },
-    {
-      "start": 306.318,
-      "end": 308.76,
-      "text": "dan menanyakan apakah ia boleh",
-      "words": [
-        {
-          "start": 306.318,
-          "end": 306.458,
-          "text": "dan"
-        },
-        {
-          "start": 306.498,
-          "end": 307.319,
-          "text": "menanyakan"
-        },
-        {
-          "start": 307.599,
-          "end": 308.02,
-          "text": "apakah"
-        },
-        {
-          "start": 308.1,
-          "end": 308.3,
-          "text": "ia"
-        },
-        {
-          "start": 308.4,
-          "end": 308.76,
-          "text": "boleh"
-        }
-      ]
-    },
-    {
-      "start": 308.88,
-      "end": 312.203,
-      "text": "menumpang duduk sejenak untuk meluruskan",
-      "words": [
-        {
-          "start": 308.88,
-          "end": 309.461,
-          "text": "menumpang"
-        },
-        {
-          "start": 309.581,
-          "end": 309.941,
-          "text": "duduk"
-        },
-        {
-          "start": 310.041,
-          "end": 310.582,
-          "text": "sejenak"
-        },
-        {
-          "start": 311.202,
-          "end": 311.443,
-          "text": "untuk"
-        },
-        {
-          "start": 311.483,
-          "end": 312.203,
-          "text": "meluruskan"
-        }
-      ]
-    },
-    {
-      "start": 312.323,
-      "end": 316.037,
-      "text": "kakinya yang pegal. Hendra bangkit",
-      "words": [
-        {
-          "start": 312.323,
-          "end": 312.884,
-          "text": "kakinya"
-        },
-        {
-          "start": 312.924,
-          "end": 313.064,
-          "text": "yang"
-        },
-        {
-          "start": 313.144,
-          "end": 313.605,
-          "text": "pegal."
-        },
-        {
-          "start": 315.756,
-          "end": 315.876,
-          "text": "Hendra"
-        },
-        {
-          "start": 315.896,
-          "end": 316.037,
-          "text": "bangkit"
-        }
-      ]
-    },
-    {
-      "start": 316.057,
-      "end": 318.261,
-      "text": "dengan sigap, menuangkan air mendidih",
-      "words": [
-        {
-          "start": 316.057,
-          "end": 316.217,
-          "text": "dengan"
-        },
-        {
-          "start": 316.337,
-          "end": 316.698,
-          "text": "sigap,"
-        },
-        {
-          "start": 316.858,
-          "end": 317.379,
-          "text": "menuangkan"
-        },
-        {
-          "start": 317.499,
-          "end": 317.72,
-          "text": "air"
-        },
-        {
-          "start": 317.78,
-          "end": 318.261,
-          "text": "mendidih"
-        }
-      ]
-    },
-    {
-      "start": 318.361,
-      "end": 321.346,
-      "text": "dari termos merah, lalu menyajikan",
-      "words": [
-        {
-          "start": 318.361,
-          "end": 318.541,
-          "text": "dari"
-        },
-        {
-          "start": 318.641,
-          "end": 319.002,
-          "text": "termos"
-        },
-        {
-          "start": 319.082,
-          "end": 319.363,
-          "text": "merah,"
-        },
-        {
-          "start": 320.505,
-          "end": 320.745,
-          "text": "lalu"
-        },
-        {
-          "start": 320.785,
-          "end": 321.346,
-          "text": "menyajikan"
-        }
-      ]
-    },
-    {
-      "start": 321.446,
-      "end": 323.109,
-      "text": "kopi itu dengan keramahan yang",
-      "words": [
-        {
-          "start": 321.446,
-          "end": 321.707,
-          "text": "kopi"
-        },
-        {
-          "start": 321.767,
-          "end": 322.007,
-          "text": "itu"
-        },
-        {
-          "start": 322.087,
-          "end": 322.348,
-          "text": "dengan"
-        },
-        {
-          "start": 322.428,
-          "end": 322.929,
-          "text": "keramahan"
-        },
-        {
-          "start": 322.989,
-          "end": 323.109,
-          "text": "yang"
-        }
-      ]
-    },
-    {
-      "start": 323.21,
-      "end": 327.807,
-      "text": "tulus tanpa kepura-puraan. Keuntungan dari",
-      "words": [
-        {
-          "start": 323.21,
-          "end": 323.53,
-          "text": "tulus"
-        },
-        {
-          "start": 323.61,
-          "end": 323.911,
-          "text": "tanpa"
-        },
-        {
-          "start": 323.971,
-          "end": 324.572,
-          "text": "kepura-puraan."
-        },
-        {
-          "start": 327.246,
-          "end": 327.546,
-          "text": "Keuntungan"
-        },
-        {
-          "start": 327.566,
-          "end": 327.807,
-          "text": "dari"
-        }
-      ]
-    },
-    {
-      "start": 327.827,
-      "end": 329.309,
-      "text": "secangkir kopi itu memang tidak",
-      "words": [
-        {
-          "start": 327.827,
-          "end": 328.327,
-          "text": "secangkir"
-        },
-        {
-          "start": 328.347,
-          "end": 328.428,
-          "text": "kopi"
-        },
-        {
-          "start": 328.488,
-          "end": 328.668,
-          "text": "itu"
-        },
-        {
-          "start": 328.688,
-          "end": 329.008,
-          "text": "memang"
-        },
-        {
-          "start": 329.088,
-          "end": 329.309,
-          "text": "tidak"
-        }
-      ]
-    },
-    {
-      "start": 329.409,
-      "end": 332.893,
-      "text": "seberapa, hanya seribu lima ratus",
-      "words": [
-        {
-          "start": 329.409,
-          "end": 330.03,
-          "text": "seberapa,"
-        },
-        {
-          "start": 330.831,
-          "end": 331.251,
-          "text": "hanya"
-        },
-        {
-          "start": 331.852,
-          "end": 332.252,
-          "text": "seribu"
-        },
-        {
-          "start": 332.292,
-          "end": 332.553,
-          "text": "lima"
-        },
-        {
-          "start": 332.573,
-          "end": 332.893,
-          "text": "ratus"
-        }
-      ]
-    },
-    {
-      "start": 332.953,
-      "end": 336.338,
-      "text": "rupiah bersih setelah dipotong biaya",
-      "words": [
-        {
-          "start": 332.953,
-          "end": 333.334,
-          "text": "rupiah"
-        },
-        {
-          "start": 333.454,
-          "end": 333.995,
-          "text": "bersih"
-        },
-        {
-          "start": 334.655,
-          "end": 335.016,
-          "text": "setelah"
-        },
-        {
-          "start": 335.076,
-          "end": 335.837,
-          "text": "dipotong"
-        },
-        {
-          "start": 335.997,
-          "end": 336.338,
-          "text": "biaya"
-        }
-      ]
-    },
-    {
-      "start": 336.478,
-      "end": 340.673,
-      "text": "air dan gula. Namun melihat",
-      "words": [
-        {
-          "start": 336.478,
-          "end": 336.938,
-          "text": "air"
-        },
-        {
-          "start": 337.359,
-          "end": 337.499,
-          "text": "dan"
-        },
-        {
-          "start": 337.619,
-          "end": 337.839,
-          "text": "gula."
-        },
-        {
-          "start": 340.272,
-          "end": 340.472,
-          "text": "Namun"
-        },
-        {
-          "start": 340.492,
-          "end": 340.673,
-          "text": "melihat"
-        }
-      ]
-    },
-    {
-      "start": 340.693,
-      "end": 342.116,
-      "text": "senyum lega pembeli malam itu,",
-      "words": [
-        {
-          "start": 340.693,
-          "end": 340.813,
-          "text": "senyum"
-        },
-        {
-          "start": 340.833,
-          "end": 341.034,
-          "text": "lega"
-        },
-        {
-          "start": 341.094,
-          "end": 341.435,
-          "text": "pembeli"
-        },
-        {
-          "start": 341.515,
-          "end": 341.775,
-          "text": "malam"
-        },
-        {
-          "start": 341.835,
-          "end": 342.116,
-          "text": "itu,"
-        }
-      ]
-    },
-    {
-      "start": 343.018,
-      "end": 345.203,
-      "text": "kamu tersadar bahwa warung kelontong",
-      "words": [
-        {
-          "start": 343.018,
-          "end": 343.279,
-          "text": "kamu"
-        },
-        {
-          "start": 343.339,
-          "end": 343.88,
-          "text": "tersadar"
-        },
-        {
-          "start": 343.96,
-          "end": 344.261,
-          "text": "bahwa"
-        },
-        {
-          "start": 344.361,
-          "end": 344.641,
-          "text": "warung"
-        },
-        {
-          "start": 344.722,
-          "end": 345.203,
-          "text": "kelontong"
-        }
-      ]
-    },
-    {
-      "start": 345.283,
-      "end": 347.287,
-      "text": "bukan sekadar tempat transaksi uang,",
-      "words": [
-        {
-          "start": 345.283,
-          "end": 345.584,
-          "text": "bukan"
-        },
-        {
-          "start": 345.644,
-          "end": 346.045,
-          "text": "sekadar"
-        },
-        {
-          "start": 346.125,
-          "end": 346.405,
-          "text": "tempat"
-        },
-        {
-          "start": 346.465,
-          "end": 346.967,
-          "text": "transaksi"
-        },
-        {
-          "start": 347.047,
-          "end": 347.287,
-          "text": "uang,"
-        }
-      ]
-    },
-    {
-      "start": 347.347,
-      "end": 351.906,
-      "text": "melainkan ruang singgah kemanusiaan. Kamu",
-      "words": [
-        {
-          "start": 347.347,
-          "end": 347.788,
-          "text": "melainkan"
-        },
-        {
-          "start": 347.848,
-          "end": 348.029,
-          "text": "ruang"
-        },
-        {
-          "start": 348.109,
-          "end": 348.35,
-          "text": "singgah"
-        },
-        {
-          "start": 348.39,
-          "end": 348.931,
-          "text": "kemanusiaan."
-        },
-        {
-          "start": 351.786,
-          "end": 351.906,
-          "text": "Kamu"
-        }
-      ]
-    },
-    {
-      "start": 351.926,
-      "end": 353.667,
-      "text": "mengambil buku catatan bersampul batik",
-      "words": [
-        {
-          "start": 351.926,
-          "end": 352.166,
-          "text": "mengambil"
-        },
-        {
-          "start": 352.226,
-          "end": 352.326,
-          "text": "buku"
-        },
-        {
-          "start": 352.406,
-          "end": 352.827,
-          "text": "catatan"
-        },
-        {
-          "start": 352.887,
-          "end": 353.347,
-          "text": "bersampul"
-        },
-        {
-          "start": 353.407,
-          "end": 353.667,
-          "text": "batik"
-        }
-      ]
-    },
-    {
-      "start": 353.728,
-      "end": 356.83,
-      "text": "lusuh, mulai mencatat pola kebutuhan",
-      "words": [
-        {
-          "start": 353.728,
-          "end": 354.088,
-          "text": "lusuh,"
-        },
-        {
-          "start": 355.189,
-          "end": 355.449,
-          "text": "mulai"
-        },
-        {
-          "start": 355.509,
-          "end": 355.929,
-          "text": "mencatat"
-        },
-        {
-          "start": 356.089,
-          "end": 356.33,
-          "text": "pola"
-        },
-        {
-          "start": 356.39,
-          "end": 356.83,
-          "text": "kebutuhan"
-        }
-      ]
-    },
-    {
-      "start": 356.89,
-      "end": 358.251,
-      "text": "warga malam hari yang tidak",
-      "words": [
-        {
-          "start": 356.89,
-          "end": 357.19,
-          "text": "warga"
-        },
-        {
-          "start": 357.25,
-          "end": 357.47,
-          "text": "malam"
-        },
-        {
-          "start": 357.551,
-          "end": 357.791,
-          "text": "hari"
-        },
-        {
-          "start": 357.831,
-          "end": 357.951,
-          "text": "yang"
-        },
-        {
-          "start": 358.031,
-          "end": 358.251,
-          "text": "tidak"
-        }
-      ]
-    },
-    {
-      "start": 358.311,
-      "end": 359.972,
-      "text": "bisa dilayani oleh toko modern.",
-      "words": [
-        {
-          "start": 358.311,
-          "end": 358.511,
-          "text": "bisa"
-        },
-        {
-          "start": 358.571,
-          "end": 359.052,
-          "text": "dilayani"
-        },
-        {
-          "start": 359.092,
-          "end": 359.252,
-          "text": "oleh"
-        },
-        {
-          "start": 359.312,
-          "end": 359.532,
-          "text": "toko"
-        },
-        {
-          "start": 359.572,
-          "end": 359.972,
-          "text": "modern."
-        }
-      ]
-    },
-    {
-      "start": 362.364,
-      "end": 364.046,
-      "text": "Kalian mulai merancang rencana baru",
-      "words": [
-        {
-          "start": 362.364,
-          "end": 362.504,
-          "text": "Kalian"
-        },
-        {
-          "start": 362.544,
-          "end": 362.644,
-          "text": "mulai"
-        },
-        {
-          "start": 362.664,
-          "end": 363.065,
-          "text": "merancang"
-        },
-        {
-          "start": 363.125,
-          "end": 363.565,
-          "text": "rencana"
-        },
-        {
-          "start": 363.645,
-          "end": 364.046,
-          "text": "baru"
-        }
-      ]
-    },
-    {
-      "start": 364.627,
-      "end": 367.169,
-      "text": "untuk menyediakan paket sarapan praktis",
-      "words": [
-        {
-          "start": 364.627,
-          "end": 364.947,
-          "text": "untuk"
-        },
-        {
-          "start": 365.007,
-          "end": 365.688,
-          "text": "menyediakan"
-        },
-        {
-          "start": 365.808,
-          "end": 366.108,
-          "text": "paket"
-        },
-        {
-          "start": 366.208,
-          "end": 366.589,
-          "text": "sarapan"
-        },
-        {
-          "start": 366.709,
-          "end": 367.169,
-          "text": "praktis"
-        }
-      ]
-    },
-    {
-      "start": 367.27,
-      "end": 369.092,
-      "text": "sejak subuh dan jasa antar",
-      "words": [
-        {
-          "start": 367.27,
-          "end": 367.57,
-          "text": "sejak"
-        },
-        {
-          "start": 367.71,
-          "end": 368.071,
-          "text": "subuh"
-        },
-        {
-          "start": 368.231,
-          "end": 368.351,
-          "text": "dan"
-        },
-        {
-          "start": 368.451,
-          "end": 368.731,
-          "text": "jasa"
-        },
-        {
-          "start": 368.851,
-          "end": 369.092,
-          "text": "antar"
-        }
-      ]
-    },
-    {
-      "start": 369.192,
-      "end": 370.553,
-      "text": "galon air ke rumah lansia.",
-      "words": [
-        {
-          "start": 369.192,
-          "end": 369.432,
-          "text": "galon"
-        },
-        {
-          "start": 369.532,
-          "end": 369.732,
-          "text": "air"
-        },
-        {
-          "start": 369.813,
-          "end": 369.873,
-          "text": "ke"
-        },
-        {
-          "start": 369.893,
-          "end": 370.133,
-          "text": "rumah"
-        },
-        {
-          "start": 370.153,
-          "end": 370.553,
-          "text": "lansia."
-        }
-      ]
-    },
-    {
-      "start": 373.326,
-      "end": 374.567,
-      "text": "Hendra melipat nota utang dengan",
-      "words": [
-        {
-          "start": 373.326,
-          "end": 373.446,
-          "text": "Hendra"
-        },
-        {
-          "start": 373.466,
-          "end": 373.807,
-          "text": "melipat"
-        },
-        {
-          "start": 373.827,
-          "end": 373.907,
-          "text": "nota"
-        },
-        {
-          "start": 373.927,
-          "end": 374.287,
-          "text": "utang"
-        },
-        {
-          "start": 374.307,
-          "end": 374.567,
-          "text": "dengan"
-        }
-      ]
-    },
-    {
-      "start": 374.647,
-      "end": 376.71,
-      "text": "mantap, menaruhnya kembali ke laci,",
-      "words": [
-        {
-          "start": 374.647,
-          "end": 375.048,
-          "text": "mantap,"
-        },
-        {
-          "start": 375.148,
-          "end": 375.669,
-          "text": "menaruhnya"
-        },
-        {
-          "start": 375.729,
-          "end": 376.129,
-          "text": "kembali"
-        },
-        {
-          "start": 376.189,
-          "end": 376.249,
-          "text": "ke"
-        },
-        {
-          "start": 376.289,
-          "end": 376.71,
-          "text": "laci,"
-        }
-      ]
-    },
-    {
-      "start": 377.551,
-      "end": 379.733,
-      "text": "menandakan bahwa harapan esok hari",
-      "words": [
-        {
-          "start": 377.551,
-          "end": 378.151,
-          "text": "menandakan"
-        },
-        {
-          "start": 378.231,
-          "end": 378.532,
-          "text": "bahwa"
-        },
-        {
-          "start": 378.612,
-          "end": 379.032,
-          "text": "harapan"
-        },
-        {
-          "start": 379.132,
-          "end": 379.393,
-          "text": "esok"
-        },
-        {
-          "start": 379.493,
-          "end": 379.733,
-          "text": "hari"
-        }
-      ]
-    },
-    {
-      "start": 379.813,
-      "end": 381.835,
-      "text": "masih sangat layak untuk diperjuangkan.",
-      "words": [
-        {
-          "start": 379.813,
-          "end": 380.053,
-          "text": "masih"
-        },
-        {
-          "start": 380.134,
-          "end": 380.414,
-          "text": "sangat"
-        },
-        {
-          "start": 380.474,
-          "end": 380.774,
-          "text": "layak"
-        },
-        {
-          "start": 380.854,
-          "end": 381.075,
-          "text": "untuk"
-        },
-        {
-          "start": 381.115,
-          "end": 381.835,
-          "text": "diperjuangkan."
-        }
-      ]
-    },
-    {
-      "start": 384.648,
-      "end": 385.79,
-      "text": "Udara semakin dingin ketika jam",
-      "words": [
-        {
-          "start": 384.648,
-          "end": 384.748,
-          "text": "Udara"
-        },
-        {
-          "start": 384.768,
-          "end": 384.908,
-          "text": "semakin"
-        },
-        {
-          "start": 384.929,
-          "end": 385.089,
-          "text": "dingin"
-        },
-        {
-          "start": 385.149,
-          "end": 385.51,
-          "text": "ketika"
-        },
-        {
-          "start": 385.63,
-          "end": 385.79,
-          "text": "jam"
-        }
-      ]
-    },
-    {
-      "start": 385.85,
-      "end": 387.934,
-      "text": "dinding berdentang satu kali, menandakan",
-      "words": [
-        {
-          "start": 385.85,
-          "end": 386.191,
-          "text": "dinding"
-        },
-        {
-          "start": 386.251,
-          "end": 386.732,
-          "text": "berdentang"
-        },
-        {
-          "start": 386.812,
-          "end": 387.032,
-          "text": "satu"
-        },
-        {
-          "start": 387.092,
-          "end": 387.373,
-          "text": "kali,"
-        },
-        {
-          "start": 387.453,
-          "end": 387.934,
-          "text": "menandakan"
-        }
-      ]
-    },
-    {
-      "start": 388.014,
-      "end": 389.897,
-      "text": "waktu telah berganti menjadi pukul",
-      "words": [
-        {
-          "start": 388.014,
-          "end": 388.355,
-          "text": "waktu"
-        },
-        {
-          "start": 388.435,
-          "end": 388.595,
-          "text": "telah"
-        },
-        {
-          "start": 388.675,
-          "end": 389.216,
-          "text": "berganti"
-        },
-        {
-          "start": 389.236,
-          "end": 389.517,
-          "text": "menjadi"
-        },
-        {
-          "start": 389.617,
-          "end": 389.897,
-          "text": "pukul"
-        }
-      ]
-    },
-    {
-      "start": 389.978,
-      "end": 394.074,
-      "text": "setengah satu dini hari. Hendra",
-      "words": [
-        {
-          "start": 389.978,
-          "end": 390.258,
-          "text": "setengah"
-        },
-        {
-          "start": 390.338,
-          "end": 390.599,
-          "text": "satu"
-        },
-        {
-          "start": 390.639,
-          "end": 390.839,
-          "text": "dini"
-        },
-        {
-          "start": 390.899,
-          "end": 391.1,
-          "text": "hari."
-        },
-        {
-          "start": 393.954,
-          "end": 394.074,
-          "text": "Hendra"
-        }
-      ]
-    },
-    {
-      "start": 394.094,
-      "end": 396.098,
-      "text": "akhirnya mengambil tongkat besi penarik,",
-      "words": [
-        {
-          "start": 394.094,
-          "end": 394.275,
-          "text": "akhirnya"
-        },
-        {
-          "start": 394.295,
-          "end": 394.475,
-          "text": "mengambil"
-        },
-        {
-          "start": 394.495,
-          "end": 394.815,
-          "text": "tongkat"
-        },
-        {
-          "start": 394.916,
-          "end": 395.196,
-          "text": "besi"
-        },
-        {
-          "start": 395.316,
-          "end": 396.098,
-          "text": "penarik,"
-        }
-      ]
-    },
-    {
-      "start": 396.659,
-      "end": 399.303,
-      "text": "mengaitkannya pada lubang bawah pintu",
-      "words": [
-        {
-          "start": 396.659,
-          "end": 397.66,
-          "text": "mengaitkannya"
-        },
-        {
-          "start": 397.74,
-          "end": 397.941,
-          "text": "pada"
-        },
-        {
-          "start": 398.001,
-          "end": 398.402,
-          "text": "lubang"
-        },
-        {
-          "start": 398.522,
-          "end": 398.902,
-          "text": "bawah"
-        },
-        {
-          "start": 399.023,
-          "end": 399.303,
+          "start": 197.413,
+          "end": 197.693,
           "text": "pintu"
         }
       ]
     },
     {
-      "start": 399.524,
-      "end": 403.19,
-      "text": "seng, lalu menariknya turun dengan",
+      "start": 197.713,
+      "end": 200.876,
+      "text": "rumah tertutup, kamu melangkah pergi",
       "words": [
         {
-          "start": 399.524,
-          "end": 399.764,
-          "text": "seng,"
+          "start": 197.713,
+          "end": 197.933,
+          "text": "rumah"
         },
         {
-          "start": 400.505,
-          "end": 400.746,
-          "text": "lalu"
+          "start": 198.013,
+          "end": 198.554,
+          "text": "tertutup,"
         },
         {
-          "start": 400.806,
-          "end": 401.747,
-          "text": "menariknya"
+          "start": 199.675,
+          "end": 199.935,
+          "text": "kamu"
         },
         {
-          "start": 401.888,
-          "end": 402.368,
-          "text": "turun"
-        },
-        {
-          "start": 402.889,
-          "end": 403.19,
-          "text": "dengan"
-        }
-      ]
-    },
-    {
-      "start": 403.41,
-      "end": 408.728,
-      "text": "suara berderit mantap. Suara gembok",
-      "words": [
-        {
-          "start": 403.41,
-          "end": 403.891,
-          "text": "suara"
-        },
-        {
-          "start": 404.031,
-          "end": 404.772,
-          "text": "berderit"
-        },
-        {
-          "start": 404.953,
-          "end": 405.834,
-          "text": "mantap."
-        },
-        {
-          "start": 408.468,
-          "end": 408.568,
-          "text": "Suara"
-        },
-        {
-          "start": 408.588,
-          "end": 408.728,
-          "text": "gembok"
-        }
-      ]
-    },
-    {
-      "start": 408.828,
-      "end": 411.071,
-      "text": "besi yang terkunci rapat menutup",
-      "words": [
-        {
-          "start": 408.828,
-          "end": 408.929,
-          "text": "besi"
-        },
-        {
-          "start": 408.949,
-          "end": 409.029,
-          "text": "yang"
-        },
-        {
-          "start": 409.049,
-          "end": 409.289,
-          "text": "terkunci"
-        },
-        {
-          "start": 409.449,
-          "end": 410.411,
-          "text": "rapat"
-        },
-        {
-          "start": 410.431,
-          "end": 411.071,
-          "text": "menutup"
-        }
-      ]
-    },
-    {
-      "start": 411.212,
-      "end": 414.436,
-      "text": "perjuangan hari ini, bukan sebagai",
-      "words": [
-        {
-          "start": 411.212,
-          "end": 411.873,
-          "text": "perjuangan"
-        },
-        {
-          "start": 411.953,
-          "end": 412.173,
-          "text": "hari"
-        },
-        {
-          "start": 412.253,
-          "end": 412.433,
-          "text": "ini,"
-        },
-        {
-          "start": 413.675,
-          "end": 414.015,
-          "text": "bukan"
-        },
-        {
-          "start": 414.115,
-          "end": 414.436,
-          "text": "sebagai"
-        }
-      ]
-    },
-    {
-      "start": 414.516,
-      "end": 418.882,
-      "text": "tanda menyerah, melainkan jeda untuk",
-      "words": [
-        {
-          "start": 414.516,
-          "end": 414.756,
-          "text": "tanda"
-        },
-        {
-          "start": 414.836,
-          "end": 415.397,
-          "text": "menyerah,"
-        },
-        {
-          "start": 416.439,
-          "end": 417.079,
-          "text": "melainkan"
-        },
-        {
-          "start": 417.22,
-          "end": 417.66,
-          "text": "jeda"
-        },
-        {
-          "start": 418.421,
-          "end": 418.882,
-          "text": "untuk"
-        }
-      ]
-    },
-    {
-      "start": 419.062,
-      "end": 425.079,
-      "text": "mengumpulkan tenaga baru. Kamu mematikan",
-      "words": [
-        {
-          "start": 419.062,
-          "end": 419.983,
-          "text": "mengumpulkan"
-        },
-        {
-          "start": 420.123,
-          "end": 420.804,
-          "text": "tenaga"
-        },
-        {
-          "start": 420.945,
-          "end": 421.205,
-          "text": "baru."
-        },
-        {
-          "start": 424.038,
-          "end": 424.158,
-          "text": "Kamu"
-        },
-        {
-          "start": 424.218,
-          "end": 425.079,
-          "text": "mematikan"
-        }
-      ]
-    },
-    {
-      "start": 425.099,
-      "end": 426.58,
-      "text": "lampu neon luar, melangkah masuk",
-      "words": [
-        {
-          "start": 425.099,
-          "end": 425.279,
-          "text": "lampu"
-        },
-        {
-          "start": 425.299,
-          "end": 425.419,
-          "text": "neon"
-        },
-        {
-          "start": 425.439,
-          "end": 425.519,
-          "text": "luar,"
-        },
-        {
-          "start": 425.539,
-          "end": 425.959,
+          "start": 199.995,
+          "end": 200.416,
           "text": "melangkah"
         },
         {
-          "start": 426.079,
-          "end": 426.58,
-          "text": "masuk"
+          "start": 200.516,
+          "end": 200.876,
+          "text": "pergi"
         }
       ]
     },
     {
-      "start": 426.76,
-      "end": 428.481,
-      "text": "ke dalam rumah kecil di",
+      "start": 200.996,
+      "end": 203.098,
+      "text": "bukan menuju stasiun kereta komuter",
       "words": [
         {
-          "start": 426.76,
-          "end": 426.82,
+          "start": 200.996,
+          "end": 201.317,
+          "text": "bukan"
+        },
+        {
+          "start": 201.357,
+          "end": 201.737,
+          "text": "menuju"
+        },
+        {
+          "start": 201.777,
+          "end": 202.218,
+          "text": "stasiun"
+        },
+        {
+          "start": 202.298,
+          "end": 202.578,
+          "text": "kereta"
+        },
+        {
+          "start": 202.658,
+          "end": 203.098,
+          "text": "komuter"
+        }
+      ]
+    },
+    {
+      "start": 203.138,
+      "end": 204.9,
+      "text": "yang mengarah ke kawasan perkantoran",
+      "words": [
+        {
+          "start": 203.138,
+          "end": 203.259,
+          "text": "yang"
+        },
+        {
+          "start": 203.299,
+          "end": 203.639,
+          "text": "mengarah"
+        },
+        {
+          "start": 203.719,
+          "end": 203.779,
           "text": "ke"
         },
         {
-          "start": 426.92,
-          "end": 427.24,
-          "text": "dalam"
+          "start": 203.859,
+          "end": 204.24,
+          "text": "kawasan"
         },
         {
-          "start": 427.36,
-          "end": 427.701,
-          "text": "rumah"
+          "start": 204.32,
+          "end": 204.9,
+          "text": "perkantoran"
+        }
+      ]
+    },
+    {
+      "start": 204.96,
+      "end": 206.562,
+      "text": "elit, melainkan ke stasiun yang",
+      "words": [
+        {
+          "start": 204.96,
+          "end": 205.241,
+          "text": "elit,"
         },
         {
-          "start": 427.841,
-          "end": 428.361,
-          "text": "kecil"
+          "start": 205.341,
+          "end": 205.801,
+          "text": "melainkan"
         },
         {
-          "start": 428.441,
-          "end": 428.481,
+          "start": 205.861,
+          "end": 205.941,
+          "text": "ke"
+        },
+        {
+          "start": 205.981,
+          "end": 206.422,
+          "text": "stasiun"
+        },
+        {
+          "start": 206.442,
+          "end": 206.562,
+          "text": "yang"
+        }
+      ]
+    },
+    {
+      "start": 206.602,
+      "end": 209.815,
+      "text": "berlawanan arah. Kamu menghabiskan waktu",
+      "words": [
+        {
+          "start": 206.602,
+          "end": 207.083,
+          "text": "berlawanan"
+        },
+        {
+          "start": 207.143,
+          "end": 207.403,
+          "text": "arah."
+        },
+        {
+          "start": 208.914,
+          "end": 209.074,
+          "text": "Kamu"
+        },
+        {
+          "start": 209.094,
+          "end": 209.394,
+          "text": "menghabiskan"
+        },
+        {
+          "start": 209.414,
+          "end": 209.815,
+          "text": "waktu"
+        }
+      ]
+    },
+    {
+      "start": 209.895,
+      "end": 213.078,
+      "text": "berjam-jam di sudut perpustakaan umum",
+      "words": [
+        {
+          "start": 209.895,
+          "end": 210.896,
+          "text": "berjam-jam"
+        },
+        {
+          "start": 211.536,
+          "end": 211.616,
+          "text": "di"
+        },
+        {
+          "start": 211.717,
+          "end": 211.957,
+          "text": "sudut"
+        },
+        {
+          "start": 212.037,
+          "end": 212.757,
+          "text": "perpustakaan"
+        },
+        {
+          "start": 212.838,
+          "end": 213.078,
+          "text": "umum"
+        }
+      ]
+    },
+    {
+      "start": 213.178,
+      "end": 216.341,
+      "text": "kota, warung kopi murah ber-AC",
+      "words": [
+        {
+          "start": 213.178,
+          "end": 213.658,
+          "text": "kota,"
+        },
+        {
+          "start": 214.579,
+          "end": 214.859,
+          "text": "warung"
+        },
+        {
+          "start": 214.939,
+          "end": 215.18,
+          "text": "kopi"
+        },
+        {
+          "start": 215.28,
+          "end": 215.72,
+          "text": "murah"
+        },
+        {
+          "start": 215.9,
+          "end": 216.341,
+          "text": "ber-AC"
+        }
+      ]
+    },
+    {
+      "start": 216.441,
+      "end": 219.604,
+      "text": "tipis, atau sekadar duduk di",
+      "words": [
+        {
+          "start": 216.441,
+          "end": 217.041,
+          "text": "tipis,"
+        },
+        {
+          "start": 218.102,
+          "end": 218.302,
+          "text": "atau"
+        },
+        {
+          "start": 218.383,
+          "end": 218.903,
+          "text": "sekadar"
+        },
+        {
+          "start": 219.043,
+          "end": 219.443,
+          "text": "duduk"
+        },
+        {
+          "start": 219.524,
+          "end": 219.604,
           "text": "di"
         }
       ]
     },
     {
-      "start": 428.641,
-      "end": 431.323,
-      "text": "balik sekat warung dengan hati",
+      "start": 219.724,
+      "end": 222.947,
+      "text": "emperan masjid agung sambil membaca",
       "words": [
         {
-          "start": 428.641,
-          "end": 428.881,
-          "text": "balik"
+          "start": 219.724,
+          "end": 220.264,
+          "text": "emperan"
         },
         {
-          "start": 428.961,
-          "end": 429.342,
-          "text": "sekat"
+          "start": 220.344,
+          "end": 220.745,
+          "text": "masjid"
         },
         {
-          "start": 429.402,
-          "end": 429.822,
-          "text": "warung"
+          "start": 220.845,
+          "end": 221.285,
+          "text": "agung"
         },
         {
-          "start": 430.703,
-          "end": 430.943,
-          "text": "dengan"
+          "start": 221.986,
+          "end": 222.286,
+          "text": "sambil"
         },
         {
-          "start": 431.023,
-          "end": 431.323,
-          "text": "hati"
+          "start": 222.326,
+          "end": 222.947,
+          "text": "membaca"
         }
       ]
     },
     {
-      "start": 431.363,
-      "end": 435.936,
-      "text": "yang jauh lebih tenang. Selama",
+      "start": 222.967,
+      "end": 225.489,
+      "text": "lowongan pekerjaan di layar ponsel.",
       "words": [
         {
-          "start": 431.363,
-          "end": 431.503,
-          "text": "yang"
+          "start": 222.967,
+          "end": 223.487,
+          "text": "lowongan"
         },
         {
-          "start": 431.743,
-          "end": 432.184,
-          "text": "jauh"
+          "start": 223.607,
+          "end": 224.348,
+          "text": "pekerjaan"
         },
         {
-          "start": 432.284,
-          "end": 432.564,
-          "text": "lebih"
+          "start": 224.448,
+          "end": 224.508,
+          "text": "di"
         },
         {
-          "start": 432.664,
-          "end": 432.984,
-          "text": "tenang."
+          "start": 224.568,
+          "end": 224.848,
+          "text": "layar"
         },
         {
-          "start": 435.816,
-          "end": 435.936,
-          "text": "Selama"
+          "start": 224.968,
+          "end": 225.489,
+          "text": "ponsel."
         }
       ]
     },
     {
-      "start": 435.956,
-      "end": 437.821,
-      "text": "kalian berdua masih berdiri berdampingan",
+      "start": 227.1,
+      "end": 229.525,
+      "text": "Setiap ada orang berlalu-lalang mengenakan",
       "words": [
         {
-          "start": 435.956,
-          "end": 436.077,
-          "text": "kalian"
+          "start": 227.1,
+          "end": 227.32,
+          "text": "Setiap"
         },
         {
-          "start": 436.097,
-          "end": 436.277,
-          "text": "berdua"
+          "start": 227.34,
+          "end": 227.401,
+          "text": "ada"
         },
         {
-          "start": 436.357,
-          "end": 436.478,
-          "text": "masih"
+          "start": 227.421,
+          "end": 227.521,
+          "text": "orang"
         },
         {
-          "start": 436.558,
-          "end": 436.979,
-          "text": "berdiri"
+          "start": 227.601,
+          "end": 228.863,
+          "text": "berlalu-lalang"
         },
         {
-          "start": 437.059,
-          "end": 437.821,
-          "text": "berdampingan"
+          "start": 228.963,
+          "end": 229.525,
+          "text": "mengenakan"
         }
       ]
     },
     {
-      "start": 437.921,
-      "end": 439.906,
-      "text": "dan tidak saling menyalahkan, pintu",
+      "start": 229.645,
+      "end": 234.213,
+      "text": "pakaian kantoran seragam lanyard perusahaan,",
       "words": [
         {
-          "start": 437.921,
-          "end": 438.061,
+          "start": 229.645,
+          "end": 230.186,
+          "text": "pakaian"
+        },
+        {
+          "start": 230.266,
+          "end": 232.009,
+          "text": "kantoran"
+        },
+        {
+          "start": 232.029,
+          "end": 232.53,
+          "text": "seragam"
+        },
+        {
+          "start": 232.61,
+          "end": 233.191,
+          "text": "lanyard"
+        },
+        {
+          "start": 233.352,
+          "end": 234.213,
+          "text": "perusahaan,"
+        }
+      ]
+    },
+    {
+      "start": 235.556,
+      "end": 238.662,
+      "text": "dadamu seperti tertusuk duri kecil.",
+      "words": [
+        {
+          "start": 235.556,
+          "end": 236.117,
+          "text": "dadamu"
+        },
+        {
+          "start": 236.237,
+          "end": 236.678,
+          "text": "seperti"
+        },
+        {
+          "start": 236.838,
+          "end": 237.66,
+          "text": "tertusuk"
+        },
+        {
+          "start": 237.86,
+          "end": 238.08,
+          "text": "duri"
+        },
+        {
+          "start": 238.221,
+          "end": 238.662,
+          "text": "kecil."
+        }
+      ]
+    },
+    {
+      "start": 240.414,
+      "end": 243.278,
+      "text": "Rasa minder dan takut berpapasan",
+      "words": [
+        {
+          "start": 240.414,
+          "end": 240.554,
+          "text": "Rasa"
+        },
+        {
+          "start": 240.574,
+          "end": 241.255,
+          "text": "minder"
+        },
+        {
+          "start": 241.275,
+          "end": 241.335,
           "text": "dan"
         },
         {
-          "start": 438.182,
-          "end": 438.442,
-          "text": "tidak"
+          "start": 241.516,
+          "end": 242.056,
+          "text": "takut"
         },
         {
-          "start": 438.543,
-          "end": 438.803,
-          "text": "saling"
-        },
-        {
-          "start": 438.843,
-          "end": 439.485,
-          "text": "menyalahkan,"
-        },
-        {
-          "start": 439.605,
-          "end": 439.906,
-          "text": "pintu"
+          "start": 242.237,
+          "end": 243.278,
+          "text": "berpapasan"
         }
       ]
     },
     {
-      "start": 439.946,
-      "end": 442.111,
-      "text": "rezeki selalu memiliki jalan untuk",
+      "start": 243.358,
+      "end": 247.505,
+      "text": "dengan mantan rekan kerja membuatmu",
       "words": [
         {
-          "start": 439.946,
-          "end": 440.407,
-          "text": "rezeki"
+          "start": 243.358,
+          "end": 243.679,
+          "text": "dengan"
         },
         {
-          "start": 440.527,
-          "end": 440.888,
+          "start": 243.879,
+          "end": 244.42,
+          "text": "mantan"
+        },
+        {
+          "start": 244.48,
+          "end": 244.901,
+          "text": "rekan"
+        },
+        {
+          "start": 245.041,
+          "end": 245.442,
+          "text": "kerja"
+        },
+        {
+          "start": 246.844,
+          "end": 247.505,
+          "text": "membuatmu"
+        }
+      ]
+    },
+    {
+      "start": 247.605,
+      "end": 251.15,
+      "text": "selalu memilih sudut paling sepi",
+      "words": [
+        {
+          "start": 247.605,
+          "end": 248.326,
           "text": "selalu"
         },
         {
-          "start": 440.928,
-          "end": 441.349,
-          "text": "memiliki"
-        },
-        {
-          "start": 441.45,
-          "end": 441.77,
-          "text": "jalan"
-        },
-        {
-          "start": 441.871,
-          "end": 442.111,
-          "text": "untuk"
-        }
-      ]
-    },
-    {
-      "start": 442.192,
-      "end": 446.786,
-      "text": "terbuka kembali. Jika omzet usahamu",
-      "words": [
-        {
-          "start": 442.192,
-          "end": 442.572,
-          "text": "terbuka"
-        },
-        {
-          "start": 442.653,
-          "end": 442.993,
-          "text": "kembali."
-        },
-        {
-          "start": 446.13,
-          "end": 446.3,
-          "text": "Jika"
-        },
-        {
-          "start": 446.324,
-          "end": 446.568,
-          "text": "omzet"
-        },
-        {
-          "start": 446.592,
-          "end": 446.786,
-          "text": "usahamu"
-        }
-      ]
-    },
-    {
-      "start": 446.811,
-      "end": 450.19,
-      "text": "sedang turun drastis, apakah kamu",
-      "words": [
-        {
-          "start": 446.811,
-          "end": 446.957,
-          "text": "sedang"
-        },
-        {
-          "start": 447.102,
-          "end": 447.394,
-          "text": "turun"
-        },
-        {
-          "start": 447.467,
-          "end": 448.269,
-          "text": "drastis,"
-        },
-        {
-          "start": 449.266,
-          "end": 449.777,
-          "text": "apakah"
-        },
-        {
-          "start": 449.898,
-          "end": 450.19,
-          "text": "kamu"
-        }
-      ]
-    },
-    {
-      "start": 450.263,
-      "end": 452.305,
-      "text": "akan memilih bertahan lebih lama",
-      "words": [
-        {
-          "start": 450.263,
-          "end": 450.53,
-          "text": "akan"
-        },
-        {
-          "start": 450.579,
-          "end": 450.992,
+          "start": 248.426,
+          "end": 249.107,
           "text": "memilih"
         },
         {
-          "start": 451.065,
-          "end": 451.576,
-          "text": "bertahan"
+          "start": 249.348,
+          "end": 249.808,
+          "text": "sudut"
         },
         {
-          "start": 451.624,
-          "end": 451.892,
+          "start": 249.989,
+          "end": 250.429,
+          "text": "paling"
+        },
+        {
+          "start": 250.629,
+          "end": 251.15,
+          "text": "sepi"
+        }
+      ]
+    },
+    {
+      "start": 251.23,
+      "end": 255.165,
+      "text": "untuk duduk. Kamu mengirimkan puluhan",
+      "words": [
+        {
+          "start": 251.23,
+          "end": 251.551,
+          "text": "untuk"
+        },
+        {
+          "start": 251.691,
+          "end": 252.112,
+          "text": "duduk."
+        },
+        {
+          "start": 254.064,
+          "end": 254.184,
+          "text": "Kamu"
+        },
+        {
+          "start": 254.244,
+          "end": 254.545,
+          "text": "mengirimkan"
+        },
+        {
+          "start": 254.565,
+          "end": 255.165,
+          "text": "puluhan"
+        }
+      ]
+    },
+    {
+      "start": 255.285,
+      "end": 258.789,
+      "text": "lamaran kerja setiap hari melalui",
+      "words": [
+        {
+          "start": 255.285,
+          "end": 255.746,
+          "text": "lamaran"
+        },
+        {
+          "start": 255.886,
+          "end": 256.366,
+          "text": "kerja"
+        },
+        {
+          "start": 256.467,
+          "end": 256.847,
+          "text": "setiap"
+        },
+        {
+          "start": 256.967,
+          "end": 257.388,
+          "text": "hari"
+        },
+        {
+          "start": 258.148,
+          "end": 258.789,
+          "text": "melalui"
+        }
+      ]
+    },
+    {
+      "start": 258.969,
+      "end": 263.054,
+      "text": "situs pencari kerja daring, namun",
+      "words": [
+        {
+          "start": 258.969,
+          "end": 259.47,
+          "text": "situs"
+        },
+        {
+          "start": 259.59,
+          "end": 260.151,
+          "text": "pencari"
+        },
+        {
+          "start": 260.271,
+          "end": 260.571,
+          "text": "kerja"
+        },
+        {
+          "start": 260.751,
+          "end": 262.553,
+          "text": "daring,"
+        },
+        {
+          "start": 262.573,
+          "end": 263.054,
+          "text": "namun"
+        }
+      ]
+    },
+    {
+      "start": 263.494,
+      "end": 267.158,
+      "text": "hingga sore menjelang, tidak satupun",
+      "words": [
+        {
+          "start": 263.494,
+          "end": 263.734,
+          "text": "hingga"
+        },
+        {
+          "start": 264.015,
+          "end": 264.395,
+          "text": "sore"
+        },
+        {
+          "start": 264.475,
+          "end": 265.036,
+          "text": "menjelang,"
+        },
+        {
+          "start": 266.277,
+          "end": 266.537,
+          "text": "tidak"
+        },
+        {
+          "start": 266.637,
+          "end": 267.158,
+          "text": "satupun"
+        }
+      ]
+    },
+    {
+      "start": 267.258,
+      "end": 270.562,
+      "text": "balasan masuk kecuali pesan otomatis",
+      "words": [
+        {
+          "start": 267.258,
+          "end": 267.779,
+          "text": "balasan"
+        },
+        {
+          "start": 267.879,
+          "end": 268.299,
+          "text": "masuk"
+        },
+        {
+          "start": 268.6,
+          "end": 269.1,
+          "text": "kecuali"
+        },
+        {
+          "start": 269.22,
+          "end": 269.641,
+          "text": "pesan"
+        },
+        {
+          "start": 269.781,
+          "end": 270.562,
+          "text": "otomatis"
+        }
+      ]
+    },
+    {
+      "start": 270.722,
+      "end": 274.878,
+      "text": "penolakan. Dompetmu semakin tipis, uang",
+      "words": [
+        {
+          "start": 270.722,
+          "end": 271.403,
+          "text": "penolakan."
+        },
+        {
+          "start": 273.234,
+          "end": 273.535,
+          "text": "Dompetmu"
+        },
+        {
+          "start": 273.595,
+          "end": 273.996,
+          "text": "semakin"
+        },
+        {
+          "start": 274.116,
+          "end": 274.497,
+          "text": "tipis,"
+        },
+        {
+          "start": 274.617,
+          "end": 274.878,
+          "text": "uang"
+        }
+      ]
+    },
+    {
+      "start": 274.938,
+      "end": 277.164,
+      "text": "di rekening tabungan menyusut drastis",
+      "words": [
+        {
+          "start": 274.938,
+          "end": 274.978,
+          "text": "di"
+        },
+        {
+          "start": 275.059,
+          "end": 275.44,
+          "text": "rekening"
+        },
+        {
+          "start": 275.54,
+          "end": 276.021,
+          "text": "tabungan"
+        },
+        {
+          "start": 276.081,
+          "end": 276.522,
+          "text": "menyusut"
+        },
+        {
+          "start": 276.623,
+          "end": 277.164,
+          "text": "drastis"
+        }
+      ]
+    },
+    {
+      "start": 277.264,
+      "end": 279.43,
+      "text": "untuk ongkos perjalanan dan segelas",
+      "words": [
+        {
+          "start": 277.264,
+          "end": 277.505,
+          "text": "untuk"
+        },
+        {
+          "start": 277.605,
+          "end": 277.986,
+          "text": "ongkos"
+        },
+        {
+          "start": 278.086,
+          "end": 278.728,
+          "text": "perjalanan"
+        },
+        {
+          "start": 278.808,
+          "end": 278.948,
+          "text": "dan"
+        },
+        {
+          "start": 279.069,
+          "end": 279.43,
+          "text": "segelas"
+        }
+      ]
+    },
+    {
+      "start": 279.51,
+      "end": 281.274,
+      "text": "kopi hitam penghuni meja warung.",
+      "words": [
+        {
+          "start": 279.51,
+          "end": 279.73,
+          "text": "kopi"
+        },
+        {
+          "start": 279.771,
+          "end": 280.051,
+          "text": "hitam"
+        },
+        {
+          "start": 280.151,
+          "end": 280.492,
+          "text": "penghuni"
+        },
+        {
+          "start": 280.552,
+          "end": 280.893,
+          "text": "meja"
+        },
+        {
+          "start": 280.913,
+          "end": 281.274,
+          "text": "warung."
+        }
+      ]
+    },
+    {
+      "start": 283.188,
+      "end": 284.931,
+      "text": "Beban mental pura-pura bekerja ini",
+      "words": [
+        {
+          "start": 283.188,
+          "end": 283.288,
+          "text": "Beban"
+        },
+        {
+          "start": 283.308,
+          "end": 283.488,
+          "text": "mental"
+        },
+        {
+          "start": 283.589,
+          "end": 283.869,
+          "text": "pura-pura"
+        },
+        {
+          "start": 283.949,
+          "end": 284.47,
+          "text": "bekerja"
+        },
+        {
+          "start": 284.55,
+          "end": 284.931,
+          "text": "ini"
+        }
+      ]
+    },
+    {
+      "start": 285.772,
+      "end": 289.337,
+      "text": "ternyata jauh lebih melelahkan daripada",
+      "words": [
+        {
+          "start": 285.772,
+          "end": 286.353,
+          "text": "ternyata"
+        },
+        {
+          "start": 286.593,
+          "end": 287.134,
+          "text": "jauh"
+        },
+        {
+          "start": 287.274,
+          "end": 287.534,
           "text": "lebih"
         },
         {
-          "start": 451.965,
-          "end": 452.305,
+          "start": 287.634,
+          "end": 288.616,
+          "text": "melelahkan"
+        },
+        {
+          "start": 288.736,
+          "end": 289.337,
+          "text": "daripada"
+        }
+      ]
+    },
+    {
+      "start": 289.477,
+      "end": 294.954,
+      "text": "pekerjaan fisik terberat sekalipun. Suatu",
+      "words": [
+        {
+          "start": 289.477,
+          "end": 290.238,
+          "text": "pekerjaan"
+        },
+        {
+          "start": 290.458,
+          "end": 290.859,
+          "text": "fisik"
+        },
+        {
+          "start": 290.979,
+          "end": 291.8,
+          "text": "terberat"
+        },
+        {
+          "start": 291.961,
+          "end": 292.662,
+          "text": "sekalipun."
+        },
+        {
+          "start": 294.774,
+          "end": 294.954,
+          "text": "Suatu"
+        }
+      ]
+    },
+    {
+      "start": 295.055,
+      "end": 297.12,
+      "text": "sore gerimis turun dengan deras,",
+      "words": [
+        {
+          "start": 295.055,
+          "end": 295.295,
+          "text": "sore"
+        },
+        {
+          "start": 295.396,
+          "end": 295.777,
+          "text": "gerimis"
+        },
+        {
+          "start": 295.897,
+          "end": 296.198,
+          "text": "turun"
+        },
+        {
+          "start": 296.258,
+          "end": 296.499,
+          "text": "dengan"
+        },
+        {
+          "start": 296.559,
+          "end": 297.12,
+          "text": "deras,"
+        }
+      ]
+    },
+    {
+      "start": 297.943,
+      "end": 300.75,
+      "text": "memaksa ribuan pekerja berlarian mencari",
+      "words": [
+        {
+          "start": 297.943,
+          "end": 298.464,
+          "text": "memaksa"
+        },
+        {
+          "start": 298.504,
+          "end": 298.945,
+          "text": "ribuan"
+        },
+        {
+          "start": 299.066,
+          "end": 299.567,
+          "text": "pekerja"
+        },
+        {
+          "start": 299.687,
+          "end": 300.289,
+          "text": "berlarian"
+        },
+        {
+          "start": 300.349,
+          "end": 300.75,
+          "text": "mencari"
+        }
+      ]
+    },
+    {
+      "start": 300.851,
+      "end": 304.448,
+      "text": "tempat berteduh. Kamu berdiri di",
+      "words": [
+        {
+          "start": 300.851,
+          "end": 301.151,
+          "text": "tempat"
+        },
+        {
+          "start": 301.252,
+          "end": 301.713,
+          "text": "berteduh."
+        },
+        {
+          "start": 304.008,
+          "end": 304.108,
+          "text": "Kamu"
+        },
+        {
+          "start": 304.188,
+          "end": 304.328,
+          "text": "berdiri"
+        },
+        {
+          "start": 304.368,
+          "end": 304.448,
+          "text": "di"
+        }
+      ]
+    },
+    {
+      "start": 304.529,
+      "end": 306.21,
+      "text": "bawah halte bus yang sempit,",
+      "words": [
+        {
+          "start": 304.529,
+          "end": 304.809,
+          "text": "bawah"
+        },
+        {
+          "start": 304.829,
+          "end": 305.089,
+          "text": "halte"
+        },
+        {
+          "start": 305.269,
+          "end": 305.529,
+          "text": "bus"
+        },
+        {
+          "start": 305.59,
+          "end": 305.73,
+          "text": "yang"
+        },
+        {
+          "start": 305.83,
+          "end": 306.21,
+          "text": "sempit,"
+        }
+      ]
+    },
+    {
+      "start": 307.391,
+      "end": 309.513,
+      "text": "mengenakan kemeja yang mulai lembap,",
+      "words": [
+        {
+          "start": 307.391,
+          "end": 307.932,
+          "text": "mengenakan"
+        },
+        {
+          "start": 308.012,
+          "end": 308.472,
+          "text": "kemeja"
+        },
+        {
+          "start": 308.532,
+          "end": 308.693,
+          "text": "yang"
+        },
+        {
+          "start": 308.753,
+          "end": 309.053,
+          "text": "mulai"
+        },
+        {
+          "start": 309.113,
+          "end": 309.513,
+          "text": "lembap,"
+        }
+      ]
+    },
+    {
+      "start": 309.694,
+      "end": 311.856,
+      "text": "sementara tas ranselmu mendekap erat",
+      "words": [
+        {
+          "start": 309.694,
+          "end": 310.114,
+          "text": "sementara"
+        },
+        {
+          "start": 310.214,
+          "end": 310.394,
+          "text": "tas"
+        },
+        {
+          "start": 310.494,
+          "end": 311.035,
+          "text": "ranselmu"
+        },
+        {
+          "start": 311.115,
+          "end": 311.515,
+          "text": "mendekap"
+        },
+        {
+          "start": 311.635,
+          "end": 311.856,
+          "text": "erat"
+        }
+      ]
+    },
+    {
+      "start": 311.956,
+      "end": 313.758,
+      "text": "di dada agar dokumen lamaran",
+      "words": [
+        {
+          "start": 311.956,
+          "end": 311.996,
+          "text": "di"
+        },
+        {
+          "start": 312.076,
+          "end": 312.436,
+          "text": "dada"
+        },
+        {
+          "start": 312.576,
+          "end": 312.837,
+          "text": "agar"
+        },
+        {
+          "start": 312.917,
+          "end": 313.317,
+          "text": "dokumen"
+        },
+        {
+          "start": 313.337,
+          "end": 313.758,
+          "text": "lamaran"
+        }
+      ]
+    },
+    {
+      "start": 313.838,
+      "end": 318.092,
+      "text": "tidak basah. Di sebelahmu, seorang",
+      "words": [
+        {
+          "start": 313.838,
+          "end": 314.038,
+          "text": "tidak"
+        },
+        {
+          "start": 314.098,
+          "end": 314.418,
+          "text": "basah."
+        },
+        {
+          "start": 316.77,
+          "end": 316.81,
+          "text": "Di"
+        },
+        {
+          "start": 316.83,
+          "end": 317.171,
+          "text": "sebelahmu,"
+        },
+        {
+          "start": 317.731,
+          "end": 318.092,
+          "text": "seorang"
+        }
+      ]
+    },
+    {
+      "start": 318.152,
+      "end": 320.015,
+      "text": "bapak paruh baya penjual koran",
+      "words": [
+        {
+          "start": 318.152,
+          "end": 318.412,
+          "text": "bapak"
+        },
+        {
+          "start": 318.513,
+          "end": 318.753,
+          "text": "paruh"
+        },
+        {
+          "start": 318.873,
+          "end": 319.153,
+          "text": "baya"
+        },
+        {
+          "start": 319.234,
+          "end": 319.654,
+          "text": "penjual"
+        },
+        {
+          "start": 319.754,
+          "end": 320.015,
+          "text": "koran"
+        }
+      ]
+    },
+    {
+      "start": 320.095,
+      "end": 322.338,
+      "text": "basah kuyup sedang merapikan dagangannya",
+      "words": [
+        {
+          "start": 320.095,
+          "end": 320.395,
+          "text": "basah"
+        },
+        {
+          "start": 320.576,
+          "end": 320.896,
+          "text": "kuyup"
+        },
+        {
+          "start": 320.996,
+          "end": 321.216,
+          "text": "sedang"
+        },
+        {
+          "start": 321.257,
+          "end": 321.757,
+          "text": "merapikan"
+        },
+        {
+          "start": 321.817,
+          "end": 322.338,
+          "text": "dagangannya"
+        }
+      ]
+    },
+    {
+      "start": 322.378,
+      "end": 326.213,
+      "text": "dengan sabar. Ia menoleh, tersenyum",
+      "words": [
+        {
+          "start": 322.378,
+          "end": 322.578,
+          "text": "dengan"
+        },
+        {
+          "start": 322.679,
+          "end": 323.019,
+          "text": "sabar."
+        },
+        {
+          "start": 325.452,
+          "end": 325.492,
+          "text": "Ia"
+        },
+        {
+          "start": 325.512,
+          "end": 325.652,
+          "text": "menoleh,"
+        },
+        {
+          "start": 325.672,
+          "end": 326.213,
+          "text": "tersenyum"
+        }
+      ]
+    },
+    {
+      "start": 326.293,
+      "end": 330.456,
+      "text": "ramah kepadamu, lalu berkata singkat,",
+      "words": [
+        {
+          "start": 326.293,
+          "end": 326.753,
+          "text": "ramah"
+        },
+        {
+          "start": 326.833,
+          "end": 327.514,
+          "text": "kepadamu,"
+        },
+        {
+          "start": 328.214,
+          "end": 328.415,
+          "text": "lalu"
+        },
+        {
+          "start": 328.475,
+          "end": 328.955,
+          "text": "berkata"
+        },
+        {
+          "start": 329.035,
+          "end": 330.456,
+          "text": "singkat,"
+        }
+      ]
+    },
+    {
+      "start": 330.616,
+      "end": 333.979,
+      "text": "'Sabar, Mas, rezeki anak istri",
+      "words": [
+        {
+          "start": 330.616,
+          "end": 331.117,
+          "text": "'Sabar,"
+        },
+        {
+          "start": 331.277,
+          "end": 331.737,
+          "text": "Mas,"
+        },
+        {
+          "start": 332.378,
+          "end": 332.838,
+          "text": "rezeki"
+        },
+        {
+          "start": 332.958,
+          "end": 333.279,
+          "text": "anak"
+        },
+        {
+          "start": 333.419,
+          "end": 333.979,
+          "text": "istri"
+        }
+      ]
+    },
+    {
+      "start": 334.3,
+      "end": 338.503,
+      "text": "nggak bakal tertukar.' Kalimat sederhana",
+      "words": [
+        {
+          "start": 334.3,
+          "end": 334.54,
+          "text": "nggak"
+        },
+        {
+          "start": 334.68,
+          "end": 335.16,
+          "text": "bakal"
+        },
+        {
+          "start": 335.26,
+          "end": 335.861,
+          "text": "tertukar.'"
+        },
+        {
+          "start": 337.422,
+          "end": 337.903,
+          "text": "Kalimat"
+        },
+        {
+          "start": 338.003,
+          "end": 338.503,
+          "text": "sederhana"
+        }
+      ]
+    },
+    {
+      "start": 338.563,
+      "end": 341.025,
+      "text": "itu mendesak hatimu yang paling",
+      "words": [
+        {
+          "start": 338.563,
+          "end": 338.984,
+          "text": "itu"
+        },
+        {
+          "start": 339.324,
+          "end": 339.884,
+          "text": "mendesak"
+        },
+        {
+          "start": 339.924,
+          "end": 340.545,
+          "text": "hatimu"
+        },
+        {
+          "start": 340.585,
+          "end": 340.705,
+          "text": "yang"
+        },
+        {
+          "start": 340.785,
+          "end": 341.025,
+          "text": "paling"
+        }
+      ]
+    },
+    {
+      "start": 341.085,
+      "end": 344.769,
+      "text": "dalam, membuat matamu mendadak panas",
+      "words": [
+        {
+          "start": 341.085,
+          "end": 341.406,
+          "text": "dalam,"
+        },
+        {
+          "start": 342.607,
+          "end": 342.967,
+          "text": "membuat"
+        },
+        {
+          "start": 343.047,
+          "end": 343.628,
+          "text": "matamu"
+        },
+        {
+          "start": 343.708,
+          "end": 344.148,
+          "text": "mendadak"
+        },
+        {
+          "start": 344.288,
+          "end": 344.769,
+          "text": "panas"
+        }
+      ]
+    },
+    {
+      "start": 344.909,
+      "end": 346.55,
+      "text": "menahan air mata yang hampir",
+      "words": [
+        {
+          "start": 344.909,
+          "end": 345.229,
+          "text": "menahan"
+        },
+        {
+          "start": 345.329,
+          "end": 345.589,
+          "text": "air"
+        },
+        {
+          "start": 345.609,
+          "end": 345.93,
+          "text": "mata"
+        },
+        {
+          "start": 345.95,
+          "end": 346.07,
+          "text": "yang"
+        },
+        {
+          "start": 346.17,
+          "end": 346.55,
+          "text": "hampir"
+        }
+      ]
+    },
+    {
+      "start": 346.65,
+      "end": 350.644,
+      "text": "tumpah. Kamu menyadari bahwa kepalsuan",
+      "words": [
+        {
+          "start": 346.65,
+          "end": 347.051,
+          "text": "tumpah."
+        },
+        {
+          "start": 349.182,
+          "end": 349.262,
+          "text": "Kamu"
+        },
+        {
+          "start": 349.282,
+          "end": 349.563,
+          "text": "menyadari"
+        },
+        {
+          "start": 349.663,
+          "end": 349.943,
+          "text": "bahwa"
+        },
+        {
+          "start": 350.023,
+          "end": 350.644,
+          "text": "kepalsuan"
+        }
+      ]
+    },
+    {
+      "start": 350.684,
+      "end": 352.106,
+      "text": "yang kamu rawat selama dua",
+      "words": [
+        {
+          "start": 350.684,
+          "end": 350.804,
+          "text": "yang"
+        },
+        {
+          "start": 350.885,
+          "end": 351.125,
+          "text": "kamu"
+        },
+        {
+          "start": 351.165,
+          "end": 351.485,
+          "text": "rawat"
+        },
+        {
+          "start": 351.586,
+          "end": 351.886,
+          "text": "selama"
+        },
+        {
+          "start": 351.966,
+          "end": 352.106,
+          "text": "dua"
+        }
+      ]
+    },
+    {
+      "start": 352.166,
+      "end": 353.789,
+      "text": "minggu ini tidak hanya melelahkan",
+      "words": [
+        {
+          "start": 352.166,
+          "end": 352.427,
+          "text": "minggu"
+        },
+        {
+          "start": 352.467,
+          "end": 352.667,
+          "text": "ini"
+        },
+        {
+          "start": 352.747,
+          "end": 352.968,
+          "text": "tidak"
+        },
+        {
+          "start": 353.008,
+          "end": 353.208,
+          "text": "hanya"
+        },
+        {
+          "start": 353.248,
+          "end": 353.789,
+          "text": "melelahkan"
+        }
+      ]
+    },
+    {
+      "start": 353.929,
+      "end": 357.034,
+      "text": "fisik, tapi juga menggerus kejujuran",
+      "words": [
+        {
+          "start": 353.929,
+          "end": 355.391,
+          "text": "fisik,"
+        },
+        {
+          "start": 355.571,
+          "end": 355.772,
+          "text": "tapi"
+        },
+        {
+          "start": 355.852,
+          "end": 356.072,
+          "text": "juga"
+        },
+        {
+          "start": 356.152,
+          "end": 356.493,
+          "text": "menggerus"
+        },
+        {
+          "start": 356.553,
+          "end": 357.034,
+          "text": "kejujuran"
+        }
+      ]
+    },
+    {
+      "start": 357.114,
+      "end": 360.929,
+      "text": "batinmu sendiri. Setibanya di rumah",
+      "words": [
+        {
+          "start": 357.114,
+          "end": 357.474,
+          "text": "batinmu"
+        },
+        {
+          "start": 357.534,
+          "end": 357.735,
+          "text": "sendiri."
+        },
+        {
+          "start": 360.408,
+          "end": 360.608,
+          "text": "Setibanya"
+        },
+        {
+          "start": 360.628,
+          "end": 360.668,
+          "text": "di"
+        },
+        {
+          "start": 360.688,
+          "end": 360.929,
+          "text": "rumah"
+        }
+      ]
+    },
+    {
+      "start": 361.009,
+      "end": 363.553,
+      "text": "malam itu, Siti menyambutmu dengan",
+      "words": [
+        {
+          "start": 361.009,
+          "end": 361.249,
+          "text": "malam"
+        },
+        {
+          "start": 361.309,
+          "end": 361.61,
+          "text": "itu,"
+        },
+        {
+          "start": 362.251,
+          "end": 362.511,
+          "text": "Siti"
+        },
+        {
+          "start": 362.591,
+          "end": 363.232,
+          "text": "menyambutmu"
+        },
+        {
+          "start": 363.312,
+          "end": 363.553,
+          "text": "dengan"
+        }
+      ]
+    },
+    {
+      "start": 363.633,
+      "end": 365.115,
+      "text": "handuk kering dan segelas teh",
+      "words": [
+        {
+          "start": 363.633,
+          "end": 363.893,
+          "text": "handuk"
+        },
+        {
+          "start": 363.973,
+          "end": 364.234,
+          "text": "kering"
+        },
+        {
+          "start": 364.314,
+          "end": 364.454,
+          "text": "dan"
+        },
+        {
+          "start": 364.554,
+          "end": 364.915,
+          "text": "segelas"
+        },
+        {
+          "start": 364.975,
+          "end": 365.115,
+          "text": "teh"
+        }
+      ]
+    },
+    {
+      "start": 365.135,
+      "end": 369.271,
+      "text": "hangat seperti biasa. Namun malam",
+      "words": [
+        {
+          "start": 365.135,
+          "end": 365.376,
+          "text": "hangat"
+        },
+        {
+          "start": 365.436,
+          "end": 365.756,
+          "text": "seperti"
+        },
+        {
+          "start": 365.836,
+          "end": 365.976,
+          "text": "biasa."
+        },
+        {
+          "start": 368.73,
+          "end": 369.091,
+          "text": "Namun"
+        },
+        {
+          "start": 369.151,
+          "end": 369.271,
+          "text": "malam"
+        }
+      ]
+    },
+    {
+      "start": 369.311,
+      "end": 370.613,
+      "text": "ini ada yang berbeda; tatapan",
+      "words": [
+        {
+          "start": 369.311,
+          "end": 369.371,
+          "text": "ini"
+        },
+        {
+          "start": 369.391,
+          "end": 369.551,
+          "text": "ada"
+        },
+        {
+          "start": 369.671,
+          "end": 369.792,
+          "text": "yang"
+        },
+        {
+          "start": 369.872,
+          "end": 370.052,
+          "text": "berbeda;"
+        },
+        {
+          "start": 370.172,
+          "end": 370.613,
+          "text": "tatapan"
+        }
+      ]
+    },
+    {
+      "start": 370.693,
+      "end": 372.736,
+      "text": "mata istrimu menyusur lebih lama",
+      "words": [
+        {
+          "start": 370.693,
+          "end": 370.953,
+          "text": "mata"
+        },
+        {
+          "start": 371.013,
+          "end": 371.554,
+          "text": "istrimu"
+        },
+        {
+          "start": 371.574,
+          "end": 372.115,
+          "text": "menyusur"
+        },
+        {
+          "start": 372.175,
+          "end": 372.415,
+          "text": "lebih"
+        },
+        {
+          "start": 372.476,
+          "end": 372.736,
           "text": "lama"
         }
       ]
     },
     {
-      "start": 452.354,
-      "end": 456.389,
-      "text": "atau beralih mencari hal baru?",
+      "start": 372.816,
+      "end": 374.398,
+      "text": "ke arah wajahmu yang pucat",
       "words": [
         {
-          "start": 452.354,
-          "end": 452.572,
-          "text": "atau"
+          "start": 372.816,
+          "end": 372.876,
+          "text": "ke"
         },
         {
-          "start": 452.645,
-          "end": 453.132,
-          "text": "beralih"
+          "start": 372.956,
+          "end": 373.157,
+          "text": "arah"
         },
         {
-          "start": 453.18,
-          "end": 453.594,
-          "text": "mencari"
+          "start": 373.217,
+          "end": 373.777,
+          "text": "wajahmu"
         },
         {
-          "start": 453.642,
-          "end": 453.812,
-          "text": "hal"
+          "start": 373.818,
+          "end": 373.958,
+          "text": "yang"
         },
         {
-          "start": 453.885,
-          "end": 456.389,
-          "text": "baru?"
+          "start": 374.058,
+          "end": 374.398,
+          "text": "pucat"
         }
       ]
     },
     {
-      "start": 456.414,
-      "end": 458.747,
-      "text": "Tulis ceritamu di kolom komentar.",
+      "start": 374.499,
+      "end": 376.301,
+      "text": "dan sepatu pantofelmu yang dipenuhi",
       "words": [
         {
-          "start": 456.414,
-          "end": 456.754,
-          "text": "Tulis"
+          "start": 374.499,
+          "end": 374.619,
+          "text": "dan"
         },
         {
-          "start": 456.851,
-          "end": 457.508,
-          "text": "ceritamu"
+          "start": 374.659,
+          "end": 374.999,
+          "text": "sepatu"
         },
         {
-          "start": 457.581,
-          "end": 457.629,
+          "start": 375.059,
+          "end": 375.7,
+          "text": "pantofelmu"
+        },
+        {
+          "start": 375.74,
+          "end": 375.841,
+          "text": "yang"
+        },
+        {
+          "start": 375.881,
+          "end": 376.301,
+          "text": "dipenuhi"
+        }
+      ]
+    },
+    {
+      "start": 376.361,
+      "end": 380.157,
+      "text": "lumpur pinggir jalan. Siti tidak",
+      "words": [
+        {
+          "start": 376.361,
+          "end": 376.662,
+          "text": "lumpur"
+        },
+        {
+          "start": 376.762,
+          "end": 377.022,
+          "text": "pinggir"
+        },
+        {
+          "start": 377.122,
+          "end": 377.303,
+          "text": "jalan."
+        },
+        {
+          "start": 379.956,
+          "end": 380.036,
+          "text": "Siti"
+        },
+        {
+          "start": 380.056,
+          "end": 380.157,
+          "text": "tidak"
+        }
+      ]
+    },
+    {
+      "start": 380.177,
+      "end": 383.185,
+      "text": "langsung bertanya, ia meletakkan segelas",
+      "words": [
+        {
+          "start": 380.177,
+          "end": 380.357,
+          "text": "langsung"
+        },
+        {
+          "start": 380.417,
+          "end": 380.979,
+          "text": "bertanya,"
+        },
+        {
+          "start": 381.922,
+          "end": 382.122,
+          "text": "ia"
+        },
+        {
+          "start": 382.182,
+          "end": 382.724,
+          "text": "meletakkan"
+        },
+        {
+          "start": 382.824,
+          "end": 383.185,
+          "text": "segelas"
+        }
+      ]
+    },
+    {
+      "start": 383.285,
+      "end": 384.529,
+      "text": "teh hangat di atas meja",
+      "words": [
+        {
+          "start": 383.285,
+          "end": 383.446,
+          "text": "teh"
+        },
+        {
+          "start": 383.466,
+          "end": 383.747,
+          "text": "hangat"
+        },
+        {
+          "start": 383.827,
+          "end": 383.907,
           "text": "di"
         },
         {
-          "start": 457.751,
-          "end": 458.042,
-          "text": "kolom"
+          "start": 383.967,
+          "end": 384.228,
+          "text": "atas"
         },
         {
-          "start": 458.164,
-          "end": 458.747,
+          "start": 384.308,
+          "end": 384.529,
+          "text": "meja"
+        }
+      ]
+    },
+    {
+      "start": 384.669,
+      "end": 386.093,
+      "text": "kayu ruang tamu yang sederhana.",
+      "words": [
+        {
+          "start": 384.669,
+          "end": 384.91,
+          "text": "kayu"
+        },
+        {
+          "start": 384.95,
+          "end": 385.131,
+          "text": "ruang"
+        },
+        {
+          "start": 385.191,
+          "end": 385.452,
+          "text": "tamu"
+        },
+        {
+          "start": 385.492,
+          "end": 385.592,
+          "text": "yang"
+        },
+        {
+          "start": 385.652,
+          "end": 386.093,
+          "text": "sederhana."
+        }
+      ]
+    },
+    {
+      "start": 388.83,
+      "end": 391.354,
+      "text": "'Sepatu Mas kotor sekali, padahal",
+      "words": [
+        {
+          "start": 388.83,
+          "end": 388.99,
+          "text": "'Sepatu"
+        },
+        {
+          "start": 389.01,
+          "end": 389.07,
+          "text": "Mas"
+        },
+        {
+          "start": 389.09,
+          "end": 389.191,
+          "text": "kotor"
+        },
+        {
+          "start": 389.271,
+          "end": 389.571,
+          "text": "sekali,"
+        },
+        {
+          "start": 390.973,
+          "end": 391.354,
+          "text": "padahal"
+        }
+      ]
+    },
+    {
+      "start": 391.434,
+      "end": 392.956,
+      "text": "biasanya naik kereta kan tidak",
+      "words": [
+        {
+          "start": 391.434,
+          "end": 391.915,
+          "text": "biasanya"
+        },
+        {
+          "start": 391.955,
+          "end": 392.095,
+          "text": "naik"
+        },
+        {
+          "start": 392.175,
+          "end": 392.435,
+          "text": "kereta"
+        },
+        {
+          "start": 392.535,
+          "end": 392.656,
+          "text": "kan"
+        },
+        {
+          "start": 392.716,
+          "end": 392.956,
+          "text": "tidak"
+        }
+      ]
+    },
+    {
+      "start": 393.016,
+      "end": 397.022,
+      "text": "sampai kena lumpur,' ucap Siti",
+      "words": [
+        {
+          "start": 393.016,
+          "end": 393.277,
+          "text": "sampai"
+        },
+        {
+          "start": 393.337,
+          "end": 393.537,
+          "text": "kena"
+        },
+        {
+          "start": 393.597,
+          "end": 395.4,
+          "text": "lumpur,'"
+        },
+        {
+          "start": 396.401,
+          "end": 396.661,
+          "text": "ucap"
+        },
+        {
+          "start": 396.722,
+          "end": 397.022,
+          "text": "Siti"
+        }
+      ]
+    },
+    {
+      "start": 397.082,
+      "end": 399.225,
+      "text": "dengan suara lembut namun tajam",
+      "words": [
+        {
+          "start": 397.082,
+          "end": 397.302,
+          "text": "dengan"
+        },
+        {
+          "start": 397.383,
+          "end": 397.663,
+          "text": "suara"
+        },
+        {
+          "start": 397.703,
+          "end": 398.043,
+          "text": "lembut"
+        },
+        {
+          "start": 398.564,
+          "end": 398.825,
+          "text": "namun"
+        },
+        {
+          "start": 398.905,
+          "end": 399.225,
+          "text": "tajam"
+        }
+      ]
+    },
+    {
+      "start": 399.265,
+      "end": 403.741,
+      "text": "menembus pertahananmu. Kamu tertegun, lidahmu",
+      "words": [
+        {
+          "start": 399.265,
+          "end": 399.686,
+          "text": "menembus"
+        },
+        {
+          "start": 399.746,
+          "end": 400.347,
+          "text": "pertahananmu."
+        },
+        {
+          "start": 402.96,
+          "end": 403.04,
+          "text": "Kamu"
+        },
+        {
+          "start": 403.06,
+          "end": 403.22,
+          "text": "tertegun,"
+        },
+        {
+          "start": 403.24,
+          "end": 403.741,
+          "text": "lidahmu"
+        }
+      ]
+    },
+    {
+      "start": 403.801,
+      "end": 405.963,
+      "text": "mendadak kelu, keringat dingin mengalir",
+      "words": [
+        {
+          "start": 403.801,
+          "end": 404.221,
+          "text": "mendadak"
+        },
+        {
+          "start": 404.382,
+          "end": 404.582,
+          "text": "kelu,"
+        },
+        {
+          "start": 404.682,
+          "end": 405.042,
+          "text": "keringat"
+        },
+        {
+          "start": 405.162,
+          "end": 405.463,
+          "text": "dingin"
+        },
+        {
+          "start": 405.523,
+          "end": 405.963,
+          "text": "mengalir"
+        }
+      ]
+    },
+    {
+      "start": 406.043,
+      "end": 407.965,
+      "text": "di pelipis meskipun ruangan terasa",
+      "words": [
+        {
+          "start": 406.043,
+          "end": 406.103,
+          "text": "di"
+        },
+        {
+          "start": 406.183,
+          "end": 406.704,
+          "text": "pelipis"
+        },
+        {
+          "start": 406.804,
+          "end": 407.245,
+          "text": "meskipun"
+        },
+        {
+          "start": 407.285,
+          "end": 407.605,
+          "text": "ruangan"
+        },
+        {
+          "start": 407.685,
+          "end": 407.965,
+          "text": "terasa"
+        }
+      ]
+    },
+    {
+      "start": 408.045,
+      "end": 411.459,
+      "text": "sejuk. Siti duduk di kursi",
+      "words": [
+        {
+          "start": 408.045,
+          "end": 408.346,
+          "text": "sejuk."
+        },
+        {
+          "start": 410.898,
+          "end": 410.998,
+          "text": "Siti"
+        },
+        {
+          "start": 411.078,
+          "end": 411.238,
+          "text": "duduk"
+        },
+        {
+          "start": 411.259,
+          "end": 411.299,
+          "text": "di"
+        },
+        {
+          "start": 411.319,
+          "end": 411.459,
+          "text": "kursi"
+        }
+      ]
+    },
+    {
+      "start": 412.38,
+      "end": 414.343,
+      "text": "sebelah, membuka tas ranselmu yang",
+      "words": [
+        {
+          "start": 412.38,
+          "end": 412.641,
+          "text": "sebelah,"
+        },
+        {
+          "start": 412.661,
+          "end": 412.981,
+          "text": "membuka"
+        },
+        {
+          "start": 413.081,
+          "end": 413.321,
+          "text": "tas"
+        },
+        {
+          "start": 413.382,
+          "end": 414.143,
+          "text": "ranselmu"
+        },
+        {
+          "start": 414.203,
+          "end": 414.343,
+          "text": "yang"
+        }
+      ]
+    },
+    {
+      "start": 414.423,
+      "end": 417.848,
+      "text": "tergeletak di lantai, dan menemukan",
+      "words": [
+        {
+          "start": 414.423,
+          "end": 415.244,
+          "text": "tergeletak"
+        },
+        {
+          "start": 415.304,
+          "end": 415.384,
+          "text": "di"
+        },
+        {
+          "start": 415.445,
+          "end": 415.985,
+          "text": "lantai,"
+        },
+        {
+          "start": 417.187,
+          "end": 417.307,
+          "text": "dan"
+        },
+        {
+          "start": 417.367,
+          "end": 417.848,
+          "text": "menemukan"
+        }
+      ]
+    },
+    {
+      "start": 417.968,
+      "end": 420.332,
+      "text": "tumpukan surat lamaran kerja baru",
+      "words": [
+        {
+          "start": 417.968,
+          "end": 418.469,
+          "text": "tumpukan"
+        },
+        {
+          "start": 418.629,
+          "end": 419.03,
+          "text": "surat"
+        },
+        {
+          "start": 419.05,
+          "end": 419.41,
+          "text": "lamaran"
+        },
+        {
+          "start": 419.51,
+          "end": 419.831,
+          "text": "kerja"
+        },
+        {
+          "start": 419.931,
+          "end": 420.332,
+          "text": "baru"
+        }
+      ]
+    },
+    {
+      "start": 420.952,
+      "end": 423.536,
+      "text": "serta amplop peringatan PHK yang",
+      "words": [
+        {
+          "start": 420.952,
+          "end": 421.293,
+          "text": "serta"
+        },
+        {
+          "start": 421.433,
+          "end": 421.954,
+          "text": "amplop"
+        },
+        {
+          "start": 422.114,
+          "end": 422.695,
+          "text": "peringatan"
+        },
+        {
+          "start": 422.775,
+          "end": 423.336,
+          "text": "PHK"
+        },
+        {
+          "start": 423.396,
+          "end": 423.536,
+          "text": "yang"
+        }
+      ]
+    },
+    {
+      "start": 423.636,
+      "end": 428.493,
+      "text": "terselip di bagian dalam. Tidak",
+      "words": [
+        {
+          "start": 423.636,
+          "end": 424.437,
+          "text": "terselip"
+        },
+        {
+          "start": 424.538,
+          "end": 424.598,
+          "text": "di"
+        },
+        {
+          "start": 424.658,
+          "end": 425.038,
+          "text": "bagian"
+        },
+        {
+          "start": 425.098,
+          "end": 425.279,
+          "text": "dalam."
+        },
+        {
+          "start": 428.052,
+          "end": 428.493,
+          "text": "Tidak"
+        }
+      ]
+    },
+    {
+      "start": 428.753,
+      "end": 429.794,
+      "text": "ada teriakan marah, tidak ada",
+      "words": [
+        {
+          "start": 428.753,
+          "end": 428.813,
+          "text": "ada"
+        },
+        {
+          "start": 428.913,
+          "end": 429.213,
+          "text": "teriakan"
+        },
+        {
+          "start": 429.233,
+          "end": 429.454,
+          "text": "marah,"
+        },
+        {
+          "start": 429.514,
+          "end": 429.654,
+          "text": "tidak"
+        },
+        {
+          "start": 429.674,
+          "end": 429.794,
+          "text": "ada"
+        }
+      ]
+    },
+    {
+      "start": 429.854,
+      "end": 432.577,
+      "text": "tangisan histeris yang kau takutkan",
+      "words": [
+        {
+          "start": 429.854,
+          "end": 430.295,
+          "text": "tangisan"
+        },
+        {
+          "start": 430.375,
+          "end": 431.276,
+          "text": "histeris"
+        },
+        {
+          "start": 431.316,
+          "end": 431.456,
+          "text": "yang"
+        },
+        {
+          "start": 431.556,
+          "end": 431.696,
+          "text": "kau"
+        },
+        {
+          "start": 431.816,
+          "end": 432.577,
+          "text": "takutkan"
+        }
+      ]
+    },
+    {
+      "start": 433.478,
+      "end": 436.241,
+      "text": "selama dua minggu belakangan ini.",
+      "words": [
+        {
+          "start": 433.478,
+          "end": 434.019,
+          "text": "selama"
+        },
+        {
+          "start": 434.179,
+          "end": 434.62,
+          "text": "dua"
+        },
+        {
+          "start": 434.76,
+          "end": 435.2,
+          "text": "minggu"
+        },
+        {
+          "start": 435.34,
+          "end": 435.941,
+          "text": "belakangan"
+        },
+        {
+          "start": 436.041,
+          "end": 436.241,
+          "text": "ini."
+        }
+      ]
+    },
+    {
+      "start": 438.894,
+      "end": 440.276,
+      "text": "Siti hanya menarik napas panjang,",
+      "words": [
+        {
+          "start": 438.894,
+          "end": 438.974,
+          "text": "Siti"
+        },
+        {
+          "start": 438.994,
+          "end": 439.174,
+          "text": "hanya"
+        },
+        {
+          "start": 439.315,
+          "end": 439.735,
+          "text": "menarik"
+        },
+        {
+          "start": 439.835,
+          "end": 440.076,
+          "text": "napas"
+        },
+        {
+          "start": 440.096,
+          "end": 440.276,
+          "text": "panjang,"
+        }
+      ]
+    },
+    {
+      "start": 440.296,
+      "end": 442.058,
+      "text": "lalu memegang tanganmu yang gemetar",
+      "words": [
+        {
+          "start": 440.296,
+          "end": 440.396,
+          "text": "lalu"
+        },
+        {
+          "start": 440.436,
+          "end": 440.837,
+          "text": "memegang"
+        },
+        {
+          "start": 440.937,
+          "end": 441.397,
+          "text": "tanganmu"
+        },
+        {
+          "start": 441.417,
+          "end": 441.557,
+          "text": "yang"
+        },
+        {
+          "start": 441.618,
+          "end": 442.058,
+          "text": "gemetar"
+        }
+      ]
+    },
+    {
+      "start": 442.118,
+      "end": 443.8,
+      "text": "dengan erat dan penuh kehangatan.",
+      "words": [
+        {
+          "start": 442.118,
+          "end": 442.338,
+          "text": "dengan"
+        },
+        {
+          "start": 442.459,
+          "end": 442.699,
+          "text": "erat"
+        },
+        {
+          "start": 442.799,
+          "end": 442.919,
+          "text": "dan"
+        },
+        {
+          "start": 443.019,
+          "end": 443.24,
+          "text": "penuh"
+        },
+        {
+          "start": 443.28,
+          "end": 443.8,
+          "text": "kehangatan."
+        }
+      ]
+    },
+    {
+      "start": 444.041,
+      "end": 445.923,
+      "text": "'Kenapa harus disembunyikan sendiri, Mas?",
+      "words": [
+        {
+          "start": 444.041,
+          "end": 444.341,
+          "text": "'Kenapa"
+        },
+        {
+          "start": 444.381,
+          "end": 444.561,
+          "text": "harus"
+        },
+        {
+          "start": 444.601,
+          "end": 445.202,
+          "text": "disembunyikan"
+        },
+        {
+          "start": 445.282,
+          "end": 445.583,
+          "text": "sendiri,"
+        },
+        {
+          "start": 445.663,
+          "end": 445.923,
+          "text": "Mas?"
+        }
+      ]
+    },
+    {
+      "start": 448.656,
+      "end": 449.637,
+      "text": "Kita menikah bukan cuma buat",
+      "words": [
+        {
+          "start": 448.656,
+          "end": 448.736,
+          "text": "Kita"
+        },
+        {
+          "start": 448.756,
+          "end": 449.016,
+          "text": "menikah"
+        },
+        {
+          "start": 449.116,
+          "end": 449.337,
+          "text": "bukan"
+        },
+        {
+          "start": 449.357,
+          "end": 449.457,
+          "text": "cuma"
+        },
+        {
+          "start": 449.477,
+          "end": 449.637,
+          "text": "buat"
+        }
+      ]
+    },
+    {
+      "start": 449.737,
+      "end": 453.1,
+      "text": "senang-senang waktu kantong tebal,' bisik",
+      "words": [
+        {
+          "start": 449.737,
+          "end": 450.317,
+          "text": "senang-senang"
+        },
+        {
+          "start": 450.398,
+          "end": 450.658,
+          "text": "waktu"
+        },
+        {
+          "start": 450.718,
+          "end": 451.078,
+          "text": "kantong"
+        },
+        {
+          "start": 451.138,
+          "end": 452.72,
+          "text": "tebal,'"
+        },
+        {
+          "start": 452.82,
+          "end": 453.1,
+          "text": "bisik"
+        }
+      ]
+    },
+    {
+      "start": 453.18,
+      "end": 455.062,
+      "text": "Siti dengan suara bergetar menahan",
+      "words": [
+        {
+          "start": 453.18,
+          "end": 453.52,
+          "text": "Siti"
+        },
+        {
+          "start": 453.58,
+          "end": 453.821,
+          "text": "dengan"
+        },
+        {
+          "start": 453.901,
+          "end": 454.141,
+          "text": "suara"
+        },
+        {
+          "start": 454.221,
+          "end": 454.661,
+          "text": "bergetar"
+        },
+        {
+          "start": 454.741,
+          "end": 455.062,
+          "text": "menahan"
+        }
+      ]
+    },
+    {
+      "start": 455.142,
+      "end": 459.815,
+      "text": "haru. Seketika pertahanan dirimu runtuh,",
+      "words": [
+        {
+          "start": 455.142,
+          "end": 455.362,
+          "text": "haru."
+        },
+        {
+          "start": 458.154,
+          "end": 458.374,
+          "text": "Seketika"
+        },
+        {
+          "start": 458.454,
+          "end": 458.935,
+          "text": "pertahanan"
+        },
+        {
+          "start": 458.955,
+          "end": 459.075,
+          "text": "dirimu"
+        },
+        {
+          "start": 459.155,
+          "end": 459.815,
+          "text": "runtuh,"
+        }
+      ]
+    },
+    {
+      "start": 460.956,
+      "end": 462.717,
+      "text": "air mata yang kau tahan",
+      "words": [
+        {
+          "start": 460.956,
+          "end": 461.296,
+          "text": "air"
+        },
+        {
+          "start": 461.316,
+          "end": 461.717,
+          "text": "mata"
+        },
+        {
+          "start": 461.777,
+          "end": 461.917,
+          "text": "yang"
+        },
+        {
+          "start": 461.977,
+          "end": 462.097,
+          "text": "kau"
+        },
+        {
+          "start": 462.237,
+          "end": 462.717,
+          "text": "tahan"
+        }
+      ]
+    },
+    {
+      "start": 462.817,
+      "end": 466.82,
+      "text": "berhari-hari akhirnya tumpah juga di",
+      "words": [
+        {
+          "start": 462.817,
+          "end": 464.118,
+          "text": "berhari-hari"
+        },
+        {
+          "start": 465.079,
+          "end": 465.679,
+          "text": "akhirnya"
+        },
+        {
+          "start": 465.82,
+          "end": 466.24,
+          "text": "tumpah"
+        },
+        {
+          "start": 466.4,
+          "end": 466.68,
+          "text": "juga"
+        },
+        {
+          "start": 466.74,
+          "end": 466.82,
+          "text": "di"
+        }
+      ]
+    },
+    {
+      "start": 466.96,
+      "end": 470.403,
+      "text": "bahu istrimu di bawah temaram",
+      "words": [
+        {
+          "start": 466.96,
+          "end": 467.261,
+          "text": "bahu"
+        },
+        {
+          "start": 467.321,
+          "end": 468.001,
+          "text": "istrimu"
+        },
+        {
+          "start": 469.002,
+          "end": 469.102,
+          "text": "di"
+        },
+        {
+          "start": 469.222,
+          "end": 469.582,
+          "text": "bawah"
+        },
+        {
+          "start": 469.782,
+          "end": 470.403,
+          "text": "temaram"
+        }
+      ]
+    },
+    {
+      "start": 470.543,
+      "end": 475.416,
+      "text": "lampu ruang tamu. Di saat",
+      "words": [
+        {
+          "start": 470.543,
+          "end": 471.143,
+          "text": "lampu"
+        },
+        {
+          "start": 471.484,
+          "end": 471.824,
+          "text": "ruang"
+        },
+        {
+          "start": 471.964,
+          "end": 472.144,
+          "text": "tamu."
+        },
+        {
+          "start": 475.236,
+          "end": 475.296,
+          "text": "Di"
+        },
+        {
+          "start": 475.336,
+          "end": 475.416,
+          "text": "saat"
+        }
+      ]
+    },
+    {
+      "start": 475.476,
+      "end": 476.657,
+      "text": "itulah kamu menyadari bahwa beban",
+      "words": [
+        {
+          "start": 475.476,
+          "end": 475.696,
+          "text": "itulah"
+        },
+        {
+          "start": 475.716,
+          "end": 475.816,
+          "text": "kamu"
+        },
+        {
+          "start": 475.836,
+          "end": 476.077,
+          "text": "menyadari"
+        },
+        {
+          "start": 476.097,
+          "end": 476.257,
+          "text": "bahwa"
+        },
+        {
+          "start": 476.337,
+          "end": 476.657,
+          "text": "beban"
+        }
+      ]
+    },
+    {
+      "start": 476.737,
+      "end": 480.16,
+      "text": "terberat bukanlah kehilangan pekerjaan, melainkan",
+      "words": [
+        {
+          "start": 476.737,
+          "end": 477.197,
+          "text": "terberat"
+        },
+        {
+          "start": 477.838,
+          "end": 478.378,
+          "text": "bukanlah"
+        },
+        {
+          "start": 478.458,
+          "end": 478.939,
+          "text": "kehilangan"
+        },
+        {
+          "start": 479.019,
+          "end": 479.579,
+          "text": "pekerjaan,"
+        },
+        {
+          "start": 479.659,
+          "end": 480.16,
+          "text": "melainkan"
+        }
+      ]
+    },
+    {
+      "start": 480.2,
+      "end": 482.081,
+      "text": "menanggungnya seorang diri tanpa mau",
+      "words": [
+        {
+          "start": 480.2,
+          "end": 480.8,
+          "text": "menanggungnya"
+        },
+        {
+          "start": 480.88,
+          "end": 481.2,
+          "text": "seorang"
+        },
+        {
+          "start": 481.28,
+          "end": 481.501,
+          "text": "diri"
+        },
+        {
+          "start": 481.601,
+          "end": 481.941,
+          "text": "tanpa"
+        },
+        {
+          "start": 481.981,
+          "end": 482.081,
+          "text": "mau"
+        }
+      ]
+    },
+    {
+      "start": 482.141,
+      "end": 486.895,
+      "text": "percaya pada orang terdekat. Hari-hari",
+      "words": [
+        {
+          "start": 482.141,
+          "end": 482.581,
+          "text": "percaya"
+        },
+        {
+          "start": 482.661,
+          "end": 482.842,
+          "text": "pada"
+        },
+        {
+          "start": 482.902,
+          "end": 483.082,
+          "text": "orang"
+        },
+        {
+          "start": 483.142,
+          "end": 483.622,
+          "text": "terdekat."
+        },
+        {
+          "start": 486.534,
+          "end": 486.895,
+          "text": "Hari-hari"
+        }
+      ]
+    },
+    {
+      "start": 487.115,
+      "end": 488.738,
+      "text": "berikutnya, beban hidup memang belum",
+      "words": [
+        {
+          "start": 487.115,
+          "end": 487.436,
+          "text": "berikutnya,"
+        },
+        {
+          "start": 487.456,
+          "end": 487.736,
+          "text": "beban"
+        },
+        {
+          "start": 487.816,
+          "end": 488.097,
+          "text": "hidup"
+        },
+        {
+          "start": 488.157,
+          "end": 488.458,
+          "text": "memang"
+        },
+        {
+          "start": 488.538,
+          "end": 488.738,
+          "text": "belum"
+        }
+      ]
+    },
+    {
+      "start": 488.879,
+      "end": 491.564,
+      "text": "surut secara ajaib, namun ritme",
+      "words": [
+        {
+          "start": 488.879,
+          "end": 489.159,
+          "text": "surut"
+        },
+        {
+          "start": 489.239,
+          "end": 489.58,
+          "text": "secara"
+        },
+        {
+          "start": 489.64,
+          "end": 490.081,
+          "text": "ajaib,"
+        },
+        {
+          "start": 490.963,
+          "end": 491.263,
+          "text": "namun"
+        },
+        {
+          "start": 491.323,
+          "end": 491.564,
+          "text": "ritme"
+        }
+      ]
+    },
+    {
+      "start": 491.684,
+      "end": 493.988,
+      "text": "perjuanganmu berubah total tanpa kebohongan.",
+      "words": [
+        {
+          "start": 491.684,
+          "end": 492.385,
+          "text": "perjuanganmu"
+        },
+        {
+          "start": 492.445,
+          "end": 492.766,
+          "text": "berubah"
+        },
+        {
+          "start": 492.846,
+          "end": 493.187,
+          "text": "total"
+        },
+        {
+          "start": 493.287,
+          "end": 493.548,
+          "text": "tanpa"
+        },
+        {
+          "start": 493.608,
+          "end": 493.988,
+          "text": "kebohongan."
+        }
+      ]
+    },
+    {
+      "start": 497.304,
+      "end": 498.286,
+      "text": "Bersama Siti, kamu mulai merintis",
+      "words": [
+        {
+          "start": 497.304,
+          "end": 497.565,
+          "text": "Bersama"
+        },
+        {
+          "start": 497.605,
+          "end": 497.685,
+          "text": "Siti,"
+        },
+        {
+          "start": 497.705,
+          "end": 497.785,
+          "text": "kamu"
+        },
+        {
+          "start": 497.805,
+          "end": 497.926,
+          "text": "mulai"
+        },
+        {
+          "start": 497.946,
+          "end": 498.286,
+          "text": "merintis"
+        }
+      ]
+    },
+    {
+      "start": 498.347,
+      "end": 500.652,
+      "text": "usaha kecil-kecilan menerima jasa titip",
+      "words": [
+        {
+          "start": 498.347,
+          "end": 498.687,
+          "text": "usaha"
+        },
+        {
+          "start": 498.768,
+          "end": 499.369,
+          "text": "kecil-kecilan"
+        },
+        {
+          "start": 499.469,
+          "end": 499.91,
+          "text": "menerima"
+        },
+        {
+          "start": 500.011,
+          "end": 500.271,
+          "text": "jasa"
+        },
+        {
+          "start": 500.351,
+          "end": 500.652,
+          "text": "titip"
+        }
+      ]
+    },
+    {
+      "start": 500.833,
+      "end": 502.597,
+      "text": "antar barang dan pesanan makanan",
+      "words": [
+        {
+          "start": 500.833,
+          "end": 501.093,
+          "text": "antar"
+        },
+        {
+          "start": 501.214,
+          "end": 501.554,
+          "text": "barang"
+        },
+        {
+          "start": 501.614,
+          "end": 501.755,
+          "text": "dan"
+        },
+        {
+          "start": 501.815,
+          "end": 502.156,
+          "text": "pesanan"
+        },
+        {
+          "start": 502.216,
+          "end": 502.597,
+          "text": "makanan"
+        }
+      ]
+    },
+    {
+      "start": 502.657,
+      "end": 504.281,
+      "text": "rumahan yang dikelola dari dapur",
+      "words": [
+        {
+          "start": 502.657,
+          "end": 503.098,
+          "text": "rumahan"
+        },
+        {
+          "start": 503.138,
+          "end": 503.258,
+          "text": "yang"
+        },
+        {
+          "start": 503.279,
+          "end": 503.72,
+          "text": "dikelola"
+        },
+        {
+          "start": 503.78,
+          "end": 503.94,
+          "text": "dari"
+        },
+        {
+          "start": 504,
+          "end": 504.281,
+          "text": "dapur"
+        }
+      ]
+    },
+    {
+      "start": 504.341,
+      "end": 508.28,
+      "text": "kecil. Tidak mudah memulai dari",
+      "words": [
+        {
+          "start": 504.341,
+          "end": 504.682,
+          "text": "kecil."
+        },
+        {
+          "start": 507.618,
+          "end": 507.738,
+          "text": "Tidak"
+        },
+        {
+          "start": 507.758,
+          "end": 507.859,
+          "text": "mudah"
+        },
+        {
+          "start": 507.899,
+          "end": 508.059,
+          "text": "memulai"
+        },
+        {
+          "start": 508.16,
+          "end": 508.28,
+          "text": "dari"
+        }
+      ]
+    },
+    {
+      "start": 508.3,
+      "end": 509.704,
+      "text": "nol di saat usiamu tidak",
+      "words": [
+        {
+          "start": 508.3,
+          "end": 508.36,
+          "text": "nol"
+        },
+        {
+          "start": 508.42,
+          "end": 508.48,
+          "text": "di"
+        },
+        {
+          "start": 508.561,
+          "end": 508.761,
+          "text": "saat"
+        },
+        {
+          "start": 508.862,
+          "end": 509.383,
+          "text": "usiamu"
+        },
+        {
+          "start": 509.463,
+          "end": 509.704,
+          "text": "tidak"
+        }
+      ]
+    },
+    {
+      "start": 509.744,
+      "end": 511.549,
+      "text": "lagi muda dan tanggungan keluarga",
+      "words": [
+        {
+          "start": 509.744,
+          "end": 509.945,
+          "text": "lagi"
+        },
+        {
+          "start": 510.045,
+          "end": 510.286,
+          "text": "muda"
+        },
+        {
+          "start": 510.346,
+          "end": 510.466,
+          "text": "dan"
+        },
+        {
+          "start": 510.546,
+          "end": 510.968,
+          "text": "tanggungan"
+        },
+        {
+          "start": 511.048,
+          "end": 511.549,
+          "text": "keluarga"
+        }
+      ]
+    },
+    {
+      "start": 511.67,
+      "end": 516.552,
+      "text": "terus berjalan setiap bulan. Ada",
+      "words": [
+        {
+          "start": 511.67,
+          "end": 511.93,
+          "text": "terus"
+        },
+        {
+          "start": 512.031,
+          "end": 512.492,
+          "text": "berjalan"
+        },
+        {
+          "start": 512.552,
+          "end": 512.813,
+          "text": "setiap"
+        },
+        {
+          "start": 512.913,
+          "end": 513.174,
+          "text": "bulan."
+        },
+        {
+          "start": 516.492,
+          "end": 516.552,
+          "text": "Ada"
+        }
+      ]
+    },
+    {
+      "start": 516.572,
+      "end": 518.274,
+      "text": "kalanya pesanan sepi, ada kalanya",
+      "words": [
+        {
+          "start": 516.572,
+          "end": 516.712,
+          "text": "kalanya"
+        },
+        {
+          "start": 516.732,
+          "end": 517.794,
+          "text": "pesanan"
+        },
+        {
+          "start": 517.814,
+          "end": 517.894,
+          "text": "sepi,"
+        },
+        {
+          "start": 517.914,
+          "end": 518.014,
+          "text": "ada"
+        },
+        {
+          "start": 518.034,
+          "end": 518.274,
+          "text": "kalanya"
+        }
+      ]
+    },
+    {
+      "start": 518.334,
+      "end": 520.497,
+      "text": "modal menipis, tapi dukungan nyata",
+      "words": [
+        {
+          "start": 518.334,
+          "end": 518.655,
+          "text": "modal"
+        },
+        {
+          "start": 518.735,
+          "end": 519.275,
+          "text": "menipis,"
+        },
+        {
+          "start": 519.375,
+          "end": 519.616,
+          "text": "tapi"
+        },
+        {
+          "start": 519.676,
+          "end": 520.116,
+          "text": "dukungan"
+        },
+        {
+          "start": 520.136,
+          "end": 520.497,
+          "text": "nyata"
+        }
+      ]
+    },
+    {
+      "start": 520.557,
+      "end": 522.359,
+      "text": "dari keluarga membuat langkah kakimu",
+      "words": [
+        {
+          "start": 520.557,
+          "end": 520.717,
+          "text": "dari"
+        },
+        {
+          "start": 520.837,
+          "end": 521.258,
+          "text": "keluarga"
+        },
+        {
+          "start": 521.318,
+          "end": 521.658,
+          "text": "membuat"
+        },
+        {
+          "start": 521.758,
+          "end": 522.059,
+          "text": "langkah"
+        },
+        {
+          "start": 522.119,
+          "end": 522.359,
+          "text": "kakimu"
+        }
+      ]
+    },
+    {
+      "start": 522.439,
+      "end": 527.215,
+      "text": "terasa jauh lebih ringan. Kamu",
+      "words": [
+        {
+          "start": 522.439,
+          "end": 522.719,
+          "text": "terasa"
+        },
+        {
+          "start": 522.84,
+          "end": 523,
+          "text": "jauh"
+        },
+        {
+          "start": 523.04,
+          "end": 523.26,
+          "text": "lebih"
+        },
+        {
+          "start": 523.28,
+          "end": 523.58,
+          "text": "ringan."
+        },
+        {
+          "start": 526.974,
+          "end": 527.215,
+          "text": "Kamu"
+        }
+      ]
+    },
+    {
+      "start": 527.235,
+      "end": 528.178,
+      "text": "tidak lagi perlu berpura-pura berangkat",
+      "words": [
+        {
+          "start": 527.235,
+          "end": 527.335,
+          "text": "tidak"
+        },
+        {
+          "start": 527.355,
+          "end": 527.435,
+          "text": "lagi"
+        },
+        {
+          "start": 527.456,
+          "end": 527.556,
+          "text": "perlu"
+        },
+        {
+          "start": 527.576,
+          "end": 527.817,
+          "text": "berpura-pura"
+        },
+        {
+          "start": 527.837,
+          "end": 528.178,
+          "text": "berangkat"
+        }
+      ]
+    },
+    {
+      "start": 528.278,
+      "end": 529.803,
+      "text": "kerja dengan senyum palsu di",
+      "words": [
+        {
+          "start": 528.278,
+          "end": 528.619,
+          "text": "kerja"
+        },
+        {
+          "start": 528.679,
+          "end": 528.9,
+          "text": "dengan"
+        },
+        {
+          "start": 528.98,
+          "end": 529.221,
+          "text": "senyum"
+        },
+        {
+          "start": 529.301,
+          "end": 529.703,
+          "text": "palsu"
+        },
+        {
+          "start": 529.743,
+          "end": 529.803,
+          "text": "di"
+        }
+      ]
+    },
+    {
+      "start": 529.883,
+      "end": 531.268,
+      "text": "bawah pohon taman kota yang",
+      "words": [
+        {
+          "start": 529.883,
+          "end": 530.044,
+          "text": "bawah"
+        },
+        {
+          "start": 530.144,
+          "end": 530.385,
+          "text": "pohon"
+        },
+        {
+          "start": 530.465,
+          "end": 530.726,
+          "text": "taman"
+        },
+        {
+          "start": 530.806,
+          "end": 531.107,
+          "text": "kota"
+        },
+        {
+          "start": 531.147,
+          "end": 531.268,
+          "text": "yang"
+        }
+      ]
+    },
+    {
+      "start": 531.348,
+      "end": 537.229,
+      "text": "sepi. Kejujuran menyelamatkan kewarasanmu dan",
+      "words": [
+        {
+          "start": 531.348,
+          "end": 531.569,
+          "text": "sepi."
+        },
+        {
+          "start": 535.008,
+          "end": 535.328,
+          "text": "Kejujuran"
+        },
+        {
+          "start": 535.348,
+          "end": 535.708,
+          "text": "menyelamatkan"
+        },
+        {
+          "start": 535.768,
+          "end": 536.009,
+          "text": "kewarasanmu"
+        },
+        {
+          "start": 537.069,
+          "end": 537.229,
+          "text": "dan"
+        }
+      ]
+    },
+    {
+      "start": 537.269,
+      "end": 539.551,
+      "text": "mengembalikan kehangatan yang sempat hilang",
+      "words": [
+        {
+          "start": 537.269,
+          "end": 537.99,
+          "text": "mengembalikan"
+        },
+        {
+          "start": 538.07,
+          "end": 538.61,
+          "text": "kehangatan"
+        },
+        {
+          "start": 538.67,
+          "end": 538.77,
+          "text": "yang"
+        },
+        {
+          "start": 538.87,
+          "end": 539.17,
+          "text": "sempat"
+        },
+        {
+          "start": 539.29,
+          "end": 539.551,
+          "text": "hilang"
+        }
+      ]
+    },
+    {
+      "start": 539.611,
+      "end": 543.273,
+      "text": "dari meja makan keluargamu. Kalau",
+      "words": [
+        {
+          "start": 539.611,
+          "end": 539.771,
+          "text": "dari"
+        },
+        {
+          "start": 539.831,
+          "end": 540.091,
+          "text": "meja"
+        },
+        {
+          "start": 540.151,
+          "end": 540.431,
+          "text": "makan"
+        },
+        {
+          "start": 540.511,
+          "end": 541.031,
+          "text": "keluargamu."
+        },
+        {
+          "start": 543.053,
+          "end": 543.273,
+          "text": "Kalau"
+        }
+      ]
+    },
+    {
+      "start": 543.353,
+      "end": 544.854,
+      "text": "kamu di posisi itu, apa",
+      "words": [
+        {
+          "start": 543.353,
+          "end": 543.573,
+          "text": "kamu"
+        },
+        {
+          "start": 543.613,
+          "end": 543.673,
+          "text": "di"
+        },
+        {
+          "start": 543.773,
+          "end": 544.213,
+          "text": "posisi"
+        },
+        {
+          "start": 544.253,
+          "end": 544.513,
+          "text": "itu,"
+        },
+        {
+          "start": 544.614,
+          "end": 544.854,
+          "text": "apa"
+        }
+      ]
+    },
+    {
+      "start": 544.874,
+      "end": 549.725,
+      "text": "yang akan kamu pilih? Tulis",
+      "words": [
+        {
+          "start": 544.874,
+          "end": 544.974,
+          "text": "yang"
+        },
+        {
+          "start": 545.014,
+          "end": 545.234,
+          "text": "akan"
+        },
+        {
+          "start": 545.294,
+          "end": 545.494,
+          "text": "kamu"
+        },
+        {
+          "start": 545.554,
+          "end": 545.814,
+          "text": "pilih?"
+        },
+        {
+          "start": 549.306,
+          "end": 549.725,
+          "text": "Tulis"
+        }
+      ]
+    },
+    {
+      "start": 549.794,
+      "end": 553.074,
+      "text": "alasanmu di komentar.",
+      "words": [
+        {
+          "start": 549.794,
+          "end": 551.12,
+          "text": "alasanmu"
+        },
+        {
+          "start": 551.26,
+          "end": 551.469,
+          "text": "di"
+        },
+        {
+          "start": 551.818,
+          "end": 553.074,
           "text": "komentar."
         }
       ]
     }
   ],
-  "sfxPrefix": "long-video/long-3n04-52127893410-1/audio/sfx",
+  "sfxPrefix": "long-video/long-3n04-52785153778-1/audio/sfx",
   "musicBed": {
-    "asset": "long-video/long-3n04-52127893410-1/audio/music-bed.wav",
+    "asset": "long-video/long-3n04-52785153778-1/audio/music-bed.wav",
     "volume": 0.19,
     "style": "emotional-piano-pad"
   },
   "soundEffects": [
     {
-      "asset": "footsteps-wood.wav",
-      "startFrame": 2587,
-      "volume": 0.055
+      "asset": "phone-vibration.wav",
+      "startFrame": 6,
+      "volume": 0.13
     },
     {
       "asset": "footsteps.wav",
-      "startFrame": 2720,
+      "startFrame": 1745,
       "volume": 0.09
     },
     {
-      "asset": "switch.wav",
-      "startFrame": 3039,
+      "asset": "breathing.wav",
+      "startFrame": 3748,
       "volume": 0.08
-    },
-    {
-      "asset": "door-close.wav",
-      "startFrame": 6556,
-      "volume": 0.14
-    },
-    {
-      "asset": "motorcycle.wav",
-      "startFrame": 7534,
-      "volume": 0.12
-    },
-    {
-      "asset": "footsteps-gravel.wav",
-      "startFrame": 9062,
-      "volume": 0.055
-    },
-    {
-      "asset": "water.wav",
-      "startFrame": 9645,
-      "volume": 0.1
     },
     {
       "asset": "footsteps.wav",
-      "startFrame": 12898,
+      "startFrame": 6087,
       "volume": 0.09
     },
     {
-      "asset": "switch.wav",
-      "startFrame": 12898,
+      "asset": "running.wav",
+      "startFrame": 8982,
+      "volume": 0.13
+    },
+    {
+      "asset": "paper-rustle.wav",
+      "startFrame": 9150,
+      "volume": 0.055
+    },
+    {
+      "asset": "paper-rustle.wav",
+      "startFrame": 9533,
+      "volume": 0.055
+    },
+    {
+      "asset": "creak.wav",
+      "startFrame": 10842,
+      "volume": 0.11
+    },
+    {
+      "asset": "creak.wav",
+      "startFrame": 11092,
+      "volume": 0.11
+    },
+    {
+      "asset": "paper-rustle.wav",
+      "startFrame": 12447,
+      "volume": 0.11
+    },
+    {
+      "asset": "breathing.wav",
+      "startFrame": 13314,
       "volume": 0.08
+    },
+    {
+      "asset": "footsteps.wav",
+      "startFrame": 15362,
+      "volume": 0.09
+    },
+    {
+      "asset": "footsteps.wav",
+      "startFrame": 15652,
+      "volume": 0.09
     }
   ],
-  "soundBeds": []
+  "soundBeds": [
+    {
+      "asset": "rain.wav",
+      "startFrame": 8843,
+      "durationInFrames": 277,
+      "volume": 0.2
+    }
+  ]
 };

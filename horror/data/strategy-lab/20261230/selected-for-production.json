@@ -1,0 +1,47 @@
+{
+  "selectedAt": "2026-12-30T16:01:38.424Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 50,
+  "selectionRule": "Gemini mengurutkan lima ide dari prioritas tertinggi; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "workingTitle": "Pura-Pura Berangkat Kerja: Tangis Suami PHK di Bawah Pohon Taman",
+    "premise": "Kusno (34 tahun), seorang buruh pabrik tekstil yang baru saja di-PHK massal tanpa pesangon utuh, tidak berani jujur kepada istrinya yang sedang hamil tua. Setiap pagi ia tetap memakai seragam dan membawa bekal, lalu duduk bersimpuh di taman kota mencari pekerjaan serabutan hingga sore hari.",
+    "uniqueAngle": "Fokus pada pergulatan batin tentang rasa gengsi dan beban kebanggaan seorang suami, yang akhirnya luluh ketika sang istri menyadari keadaan tanpa memarahi melainkan menyambutnya dengan secangkir teh hangat.",
+    "openingHook": "Kusno mengikat tali sepatunya rapat-rahat di depan pintu rumah. Suara istrinya dari dapur terdengar riang mengulurkan bekal nasi goreng, tanpa tahu bahwa sejak dua minggu lalu, pabrik tempat Kusno bekerja sudah digembok rantai besi.",
+    "storyBeats": [
+      "Kusno berpura-pura pamit kerja setiap jam 6 pagi untuk menjaga senyum istrinya.",
+      "Masa-masa menyusuri jalanan kota, membagikan lamaran kertas ke toko-toko kecil sambil menahan lapar demi menghemat uang bekal.",
+      "Kejadian tak terduga saat sang istri tak sengaja melihat Kusno sedang memanggul beras di pasar saat ia pergi ke puskesmas.",
+      "Malam hari di meja makan: konfrontasi haru di mana istri memegang tangan Kusno yang kasar dan menegaskan bahwa mereka adalah tim yang harus memikul beban bersama.",
+      "Resolusi realistis: Kusno membuka usaha sol sepatu dan servis barang bekas bersama tetangganya dengan rasa bangga atas rezeki halal."
+    ],
+    "titleOptions": [
+      "Setiap Pagi Pakai Seragam, Suamiku Ternyata Sudah 2 Minggu Di-PHK",
+      "Tangis di Bawah Pohon Taman: Rahasia Bekal Nasi Goreng Suami",
+      "Pura-Pura Berangkat Kerja Demi Menjaga Senyum Istri yang Hamil",
+      "Saat Suami Tak Berani Jujur Kalau Pabriknya Sudah Tutup",
+      "Bukan Malas Bekerja, Ini Alasan Suamiku Duduk Seharian di Taman"
+    ],
+    "thumbnailConcept": "Visual seorang pria berseragam lusuh duduk menunduk memegang helm di taman kota, background pudar suasana jalanan riuh.",
+    "thumbnailText": "MAAFKAN AKU BUNDA",
+    "emotionalTrigger": "Empati mendalam, rasa haru atas pengorbanan kepala keluarga, dan kehangatan pengertian pasangan.",
+    "whyItFits": "Sangat cocok untuk faceless storytelling dengan kekuatan narasi voice-over dan atmosfer visual emosional. Belum pernah diproduksi di riwayat internal.",
+    "sourceVideoIds": [
+      "N4D_KI-BDhQ",
+      "P1DvAuNtAy4"
+    ]
+  },
+  "outputId": "long-3n04-52785153778-1",
+  "topic": "Pura-Pura Berangkat Kerja: Tangis Suami PHK di Bawah Pohon Taman",
+  "targetChannel": "3N",
+  "targetHandle": "@3n04",
+  "durationMinutes": 10,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "life",
+  "status": "production_success",
+  "videoId": "seT-6pI8myA",
+  "videoUrl": "https://www.youtube.com/watch?v=seT-6pI8myA",
+  "publishAt": "2026-12-31T12:00:00Z"
+}
