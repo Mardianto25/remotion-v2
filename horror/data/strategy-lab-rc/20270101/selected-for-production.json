@@ -1,0 +1,59 @@
+{
+  "selectedAt": "2026-12-31T17:54:13.972Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 30,
+  "selectionRule": "Gemini mengurutkan lima ide kehidupan dari prioritas tertinggi sesuai editorial; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "editorialType": "comparison",
+    "workingTitle": "Renovasi Rumah Orang Tua di Kampung vs Nabung DP Rumah Sendiri: Mana Prioritas Utama?",
+    "premise": "Membandingkan dua dilema berat anak rantau: menyalurkan tabungan puluhan juta untuk merenovasi rumah orang tua yang mulai rapuh di kampung demi kenyamanan orang tua vs menahannya secara disiplin sebagai uang muka (DP) hunian pribadi di kota perantauan.",
+    "uniqueAngle": "Tidak memosisikan renovasi rumah ortu sebagai pemborosan atau sebaliknya; membedah hak kepemilikan waris, kejelasan hukum antar-saudara kandung, serta stabilitas hunian keluarga inti anak.",
+    "openingHook": "Setiap kali pulang kampung, dinding retak dan atap bocor di rumah orang tua membuat hatimu teriris. Tapi di rekeningmu, saldo Rp50 juta itu adalah satu-satunya tiketmu untuk berhenti ngontrak di perantauan.",
+    "storyBeats": [
+      "Dilema batin anak rantau saat melihat kondisi fisik rumah masa kecil yang menua.",
+      "Beban emosional: renovasi rumah orang tua sering kali menjadi 'sengketa tak tertulis' antar-ahli waris di kemudian hari.",
+      "Simulasi biaya: mengucurkan Rp50-100 juta tanpa hak legal vs mengunci DP rumah pertama tipe 36.",
+      "Kriteria perbandingan: legalitas aset, ketahanan dana darurat, kenyamanan lansia, dan privasi masa depan.",
+      "Solusi titik tengah: perbaikan fungsional esensial (safety/sanitasi) tanpa renovasi estetika besar, sembari mempertahankan porsi tabungan mandiri."
+    ],
+    "comparisonCriteria": [
+      "Kepastian hukum kepemilikan aset jangka panjang",
+      "Dampak langsung terhadap likuiditas dan dana darurat anak",
+      "Kualitas hidup dan keamanan orang tua lansia",
+      "Potensi gesekan sosial/warisan dengan saudara kandung"
+    ],
+    "analysisFramework": [],
+    "povScenario": "",
+    "sourceBasis": "Terinspirasi dari pola video K1n1SHSIHGQ dan HIbDQsnBydQ tentang alokasi modal hunian dan sengketa masa depan aset keluarga.",
+    "factCheckNotes": [
+      "UU Hukum Perdata/Waris Indonesia: renovasi di atas tanah orang tua tidak otomatis mengalihkan kepemilikan bangunan kepada anak yang membiayai tanpa akta hibah/jual beli resmi.",
+      "Biaya renovasi ringan atap/sanitasi diasumsikan Rp15-25 juta sebagai batas fungsional."
+    ],
+    "titleOptions": [
+      "Renovasi Rumah Orang Tua vs DP Rumah Sendiri: Dilema Berat Anak Rantau",
+      "Bantu Renovasi Rumah Ortu atau Beli Rumah Sendiri? Ini Realitas Pahitnya",
+      "Uang Tabungan Pas-pasan: Bedah Rumah Kampung vs DP Rumah Pertama",
+      "Renovasi Rumah Masa Kecil vs Mandiri Punya Aset: Mana yang Harus Didahulukan?",
+      "Sebelum Renovasi Rumah Orang Tua Pakai Tabungan Sendiri, Tonton Video Ini"
+    ],
+    "thumbnailConcept": "Visual split screen: Sebelah kiri tampak rumah kampung sederhana beratap bocor dengan teks pengeluaran; sebelah kanan brosur perumahan baru dan kunci rumah. Ekspresi pria/wanita muda menatap dompet dengan bimbang.",
+    "thumbnailText": "RENOVASI ORTU VS DP?",
+    "emotionalTrigger": "Beban moral anak berbakti vs ketakutan masa depan anak rantau menjadi tunawisma di hari tua.",
+    "whyItFits": "Sangat dekat dengan jutaan pekerja rantau Indonesia dan belum pernah diangkat secara spesifik dalam riwayat channel.",
+    "sourceVideoIds": [
+      "HIbDQsnBydQ",
+      "K1n1SHSIHGQ"
+    ]
+  },
+  "outputId": "long-rc-53011172950-1",
+  "topic": "Renovasi Rumah Orang Tua di Kampung vs Nabung DP Rumah Sendiri: Mana Prioritas Utama?",
+  "targetChannel": "RC",
+  "targetHandle": "@ruangcerita3n",
+  "durationMinutes": 10,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "comparison",
+  "status": "production_failed",
+  "error": "Generate narasi dan subtitle gagal dengan exit code 1"
+}
