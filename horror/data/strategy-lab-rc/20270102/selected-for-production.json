@@ -1,0 +1,54 @@
+{
+  "selectedAt": "2027-01-01T18:08:31.113Z",
+  "selectionMode": "automatic",
+  "productionHistoryChecked": true,
+  "productionHistoryCount": 32,
+  "selectionRule": "Gemini mengurutkan lima ide kehidupan dari prioritas tertinggi sesuai editorial; ide pertama diproduksi otomatis.",
+  "idea": {
+    "id": "idea-01",
+    "editorialType": "life_pov",
+    "workingTitle": "POV: Kamu Menolak Jadi Penjamin Pinjaman Saudara Kandung Sendiri",
+    "premise": "Kakak kandungmu mendesak meminta tanda tangan dan KTP-mu sebagai penjamin (guarantor) pinjaman modal usaha sebesar Rp75 juta ke bank. Kamu tahu bahwa menolak permintaan ini akan membuatmu dicap adik durhaka dan dipojokkan dalam kumpul keluarga besar, tetapi menyetujuinya berarti mempertaruhkan tabungan masa depan keluargamu sendiri.",
+    "uniqueAngle": "Membongkar batas abu-abu antara solidaritas keluarga sedarah dan kepemimpinan finansial keluarga inti, menempatkan 'ketegasan menolak' bukan sebagai kebencian melainkan perlindungan jangka panjang.",
+    "openingHook": "Meja makan malam itu mendadak hening ketika berkas formulir pinjaman bank disodorkan tepat di hadapanmu oleh kakak kandungmu sendiri. Pena sudah disediakan, tatapan ibu penuh harap, dan kamu hanya punya dua pilihan: menandatangani kehancuran finansialmu perlahan, atau dicap anak pembangkang malam ini juga.",
+    "storyBeats": [
+      "Momen konfrontasi: Pertemuan keluarga di mana kamu diminta menjadi penjamin kredit usaha kakak yang sedang terdesak.",
+      "Perang batin dan kalkulasi: Mengingat kembali bagaimana kamu berdarah-darah mengumpulkan dana darurat dan cicilan hidupmu sendiri, serta risiko hukum bila kredit macet.",
+      "Keputusan dingin: Menyampaikan penolakan dengan tenang namun menawarkan bantuan alternatif non-kredit (seperti bantuan tunai sekali beri sesuai kemampuan).",
+      "Badai penolakan sosial: Mengalami sindiran di grup WhatsApp keluarga besar dan tuduhan bahwa kesuksesan kotamu membuatmu sombong.",
+      "Hasil setelah 18 bulan: Bisnis kakak mengalami kendala arus kas; kamu tetap menjadi pelindung terakhir saat krisis terjadi karena asetmu tidak disita bank."
+    ],
+    "comparisonCriteria": [],
+    "analysisFramework": [],
+    "povScenario": "Kamu adalah anak kedua yang merantau dan baru menata kestabilan finansial. Menolak menjadi guarantor bank untuk saudara adalah pilihan menyakitkan secara emosional, namun menyelamatkan kedua belah pihak dari kebangkrutan sistemik.",
+    "sourceBasis": "Terinspirasi dari dinamika sosial penjaminan utang keluarga dan tingginya kasus kredit macet akibat pinjaman atas nama kerabat dalam perbankan rakyat Indonesia.",
+    "factCheckNotes": [
+      "Status penjamin (guarantor) dalam hukum perdata dan perbankan Indonesia memiliki kewajiban hukum yang dapat ditagih hingga sita aset pribadi jika debitur utama wanprestasi.",
+      "Simulasi pinjaman Rp75 juta merupakan ilustrasi kredit produktif skala mikro/kecil pada lembaga keuangan legal."
+    ],
+    "titleOptions": [
+      "POV: Kamu Menolak Jadi Penjamin Utang Saudara Kandung Sendiri",
+      "Ketika Saudara Minta Kamu Jadi Penjamin Bank: Menolak atau Pasrah?",
+      "POV: Dicap Adik Durhaka Karena Menolak Tanda Tangan Kredit Saudara",
+      "Menolak Utang Atas Nama Saudara: Harga Sebuah Ketenangan Finansial",
+      "POV: Menyelamatkan Tabungan Keluarga dari Jeratan Pinjaman Kerabat"
+    ],
+    "thumbnailConcept": "Visual split: satu sisi tangan memegang pena di atas map formulir perbankan dengan ekspresi bimbang, sisi lain bayangan keluarga yang menatap tajam dari kejauhan.",
+    "thumbnailText": "TOLAK PINJAMAN SAUDARA?",
+    "emotionalTrigger": "Dilema antara rasa bersalah kepada keluarga sedarah versus tanggung jawab melindungi masa depan keluarga sendiri.",
+    "whyItFits": "Relevan dengan konflik relasional-finansial keluarga Indonesia yang sering tabu dibicarakan, tanpa mengulang topik warisan, mobil, atau mertua terdahulu.",
+    "sourceVideoIds": [
+      "lJPFoGjfGm0",
+      "ap_siD0Ms6k"
+    ]
+  },
+  "outputId": "long-rc-53177462144-1",
+  "topic": "POV: Kamu Menolak Jadi Penjamin Pinjaman Saudara Kandung Sendiri",
+  "targetChannel": "RC",
+  "targetHandle": "@ruangcerita3n",
+  "durationMinutes": 10,
+  "visualStyle": "3d-cinematic-animation",
+  "genre": "drama",
+  "status": "production_failed",
+  "error": "Generate narasi dan subtitle gagal dengan exit code 1"
+}
