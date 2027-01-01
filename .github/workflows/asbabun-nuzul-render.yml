@@ -1,0 +1,59 @@
+name: Asbabun Nuzul — Produce Final Short
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: asbabun-nuzul-one-off-production
+  cancel-in-progress: false
+
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxrandr2 libgbm1 libpango-1.0-0 libcairo2 libasound2t64
+      - name: Install dependencies
+        run: npm ci
+      - name: Validate one-off episode
+        run: node --input-type=module -e "import {episode001} from './src/asbabun-nuzul/episode-001.js'; if(episode001.scenes.length!==8) throw new Error('Expected exactly 8 scenes'); if(episode001.scenes.at(-1).end!==episode001.durationSeconds) throw new Error('Duration mismatch'); if(episode001.sourceReview.status!=='needs-human-review') throw new Error('Source review status missing'); console.log('Validated one-off video:',episode001.title);"
+      - name: Generate cinematic images and male narration
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_TTS_MODEL: ${{ vars.GEMINI_TTS_MODEL }}
+          GEMINI_TTS_VOICE: Charon
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: node scripts/generate-asbabun-nuzul.js
+      - name: Render 1080x1920 MP4
+        run: npx remotion render src/index.js AsbabunNuzulShort out/asbabun-nuzul-3n04.mp4 --codec h264 --crf 18
+      - name: Validate final artifacts
+        run: |
+          test -s out/asbabun-nuzul-3n04.mp4
+          test -s public/asbabun-nuzul/ep001/narration.mp3
+          test -s public/asbabun-nuzul/ep001/thumbnail.jpg
+          ffprobe -v error -show_entries stream=width,height -of csv=s=x:p=0 out/asbabun-nuzul-3n04.mp4 | grep -q '1080x1920'
+      - name: Upload finished production package
+        uses: actions/upload-artifact@v4
+        with:
+          name: asbabun-nuzul-3n04-final-preview
+          path: |
+            out/asbabun-nuzul-3n04.mp4
+            public/asbabun-nuzul/ep001/thumbnail.jpg
+            public/asbabun-nuzul/ep001/production-manifest.json
+            public/asbabun-nuzul/ep001/subtitles.json
+          if-no-files-found: error
+          retention-days: 30
