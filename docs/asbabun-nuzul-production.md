@@ -1,36 +1,41 @@
-# Asbabun Nuzul Shorts — Production Design
+# Asbabun Nuzul — One-off Short Production
 
-## Product decision
-- Repository: Mardianto25/remotion-v2
-- Channel: 3N04
-- Format: YouTube Shorts, 1080x1920, 30fps
-- Target duration: 60–90 seconds, story-dependent
-- Visual direction: cinematic historical illustration; warm restrained palette; no depiction of Allah or prophets
-- Narrator: adult male Indonesian voice, calm, clear, reflective
+This branch builds exactly one finished video for channel 3N04. It is not an episode series and does not create an Episode 002.
 
-## Pipeline
-1. Research record: store ayat, sabab narration, exact source edition/number, source grade/status, and reviewer notes.
-2. Editorial draft: generate a concise Indonesian script from approved research only. No invented dialogue, thoughts, or unsupported details.
-3. Human review gate: reviewer confirms source and script before audio/image generation or publication.
-4. Scene planning: produce 6–10 timed scenes with one visual prompt and subtitle per scene. Keep sacred figures off-screen / represented only through neutral environmental shots.
-5. Visual generation: generate cinematic 9:16 stills using the configured image provider; validate file presence and dimensions.
-6. Narration: male Indonesian TTS. Save narration track and derive subtitle timings from final audio, not estimated script timing.
-7. Remotion render: render AsbabunNuzulShort at 30fps, 1080x1920.
-8. Quality checks: verify audio duration, subtitle bounds, image availability, no blank frames, source card, and final MP4.
-9. YouTube packaging: create title, description with citations, tags, thumbnail, and upload to existing 3N04 OAuth target only after approval.
+## Deliverable
+- One 72-second YouTube Short
+- 1080x1920, 30fps, H.264 MP4
+- Eight cinematic historical scenes generated with Cloudflare FLUX
+- Indonesian adult male narration generated with Gemini TTS (voice Charon by default)
+- Scene-aligned subtitle overlays
+- Thumbnail and YouTube metadata JSON
+- Render package uploaded as a GitHub Actions artifact
 
-## Episode data contract
-Each episode stores id, title, surah, ayat, narrationText, references[], sourceReview.status, and scenes[] with start, end, text, visual, and optional image.
+## One-click workflow
+Run **GitHub Actions → Asbabun Nuzul — Produce Final Short → Run workflow** on branch `feature/asbabun-nuzul-shorts`.
 
-## Pilot
-Episode 001: Ketika Seorang Buta Datang Mencari Ilmu — Surah 'Abasa 80:1–10. The source record links Qur'an 80:1–10 and Al-Muwatta' Imam Malik, Book 15, Hadith 9 on Sunnah.com. This Muwatta route reports from 'Urwah ibn al-Zubayr and is mursal; supporting connected narrations and scholarly grading must be checked. The episode remains needs-human-review and is not approved for upload.
+Required GitHub Actions secrets:
+- `GEMINI_API_KEY`
+- `CF_ACCOUNT_ID`
+- `CF_API_TOKEN`
 
-## Implementation phases
-- Phase 1 (this branch): episode data and standalone Remotion composition scaffold.
-- Phase 2: research/editorial generator with citation metadata and human approval status.
-- Phase 3: scene image generation and male TTS integration; align subtitles to final audio.
-- Phase 4: manual render workflow and artifact review.
-- Phase 5: gated upload workflow to 3N04; never auto-publish an unreviewed religious-historical claim.
+Optional repository variable:
+- `GEMINI_TTS_MODEL` (default `gemini-2.5-flash-preview-tts`)
 
-## Environment / secrets (future pipeline)
-Reuse existing GEMINI_API_KEY, configured image-provider credentials, and existing 3N04 YouTube OAuth secrets YOUTUBE_CLIENT_ID_3N, YOUTUBE_CLIENT_SECRET_3N, YOUTUBE_REFRESH_TOKEN_3N. Never commit secrets.
+The workflow generates the eight scene images and voice clips, normalizes each scene to nine seconds, concatenates narration, renders the Remotion composition, checks the MP4 dimensions, and uploads the video, thumbnail, subtitles, and manifest as an artifact.
+
+## Files
+- `src/asbabun-nuzul/episode-001.js`: single fixed story and eight scene definitions
+- `src/asbabun-nuzul/AsbabunNuzulShort.jsx`: cinematic Remotion composition
+- `scripts/generate-asbabun-nuzul.js`: FLUX image generation, male TTS, audio assembly, thumbnail and metadata generation
+- `.github/workflows/asbabun-nuzul-render.yml`: end-to-end production workflow
+
+## Editorial and publication safeguard
+The pilot covers Surah 'Abasa 80:1–10. The source record includes Al-Muwatta' Imam Malik, Book 15, Hadith 9, a route reported from 'Urwah ibn al-Zubayr that is mursal. A qualified reviewer must verify the wording, corroborating connected narrations, and scholarly grading before public upload. The workflow therefore renders and packages a preview only; it does not automatically publish religious-historical content to YouTube.
+
+## Output
+- `out/asbabun-nuzul-3n04.mp4`
+- `public/asbabun-nuzul/ep001/thumbnail.jpg`
+- `public/asbabun-nuzul/ep001/youtube-metadata.json`
+- `public/asbabun-nuzul/ep001/subtitles.json`
+- `public/asbabun-nuzul/ep001/production-manifest.json`
