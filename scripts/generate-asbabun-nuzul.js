@@ -34,7 +34,7 @@ async function generateVoice(ai,text,file,index){
 }
 async function generateImage(prompt,file,index){
   const url='https://api.cloudflare.com/client/v4/accounts/'+required('CF_ACCOUNT_ID')+'/ai/run/@cf/black-forest-labs/flux-1-schnell';
-  const response=await fetch(url,{method:'POST',headers:{Authorization:'Bearer '+required('CF_API_TOKEN'),'Content-Type':'application/json'},body:JSON.stringify({prompt:'Cinematic historical film still set in 7th-century western Arabia, highly detailed production design, realistic materials, warm natural golden-hour lighting, subtle film grain, atmospheric depth, vertical portrait composition 9:16. '+prompt+' Respectful Islamic historical storytelling. Do not depict Prophet Muhammad or any prophet, do not depict Allah, do not show identifiable sacred figures, no readable text, no Arabic calligraphy, no logo, no watermark.',width:768,height:1360,steps:4})});
+  const response=await fetch(url,{method:'POST',headers:{Authorization:'Bearer '+required('CF_API_TOKEN'),'Content-Type':'application/json'},body:JSON.stringify({prompt:'Cinematic historical film still set in 7th-century western Arabia, highly detailed production design, realistic materials, warm natural golden-hour lighting, subtle film grain, atmospheric depth, vertical portrait composition 9:16. '+prompt+' Respectful Islamic historical storytelling. Do not depict Prophet Muhammad or any prophet, do not depict Allah, do not show identifiable sacred figures, no readable text, no Arabic calligraphy, no logo, no watermark.',steps:4})});
   if(!response.ok)throw new Error('Cloudflare FLUX scene '+(index+1)+' gagal '+response.status+': '+(await response.text()).slice(0,500));
   const type=response.headers.get('content-type')||'';
   let bytes;
