@@ -1,0 +1,41 @@
+name: Asbabun Nuzul — Render Pilot Short
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: asbabun-nuzul-render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Install Linux dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxrandr2 libgbm1 libpango-1.0-0 libcairo2 libasound2t64
+      - name: Install npm dependencies
+        run: npm ci
+      - name: Validate episode data
+        run: node --input-type=module -e "import {episode001} from './src/asbabun-nuzul/episode-001.js'; if (!episode001.scenes?.length || episode001.scenes[0].start !== 0) throw new Error('Invalid episode'); let end=0; for (const s of episode001.scenes) { if (!(s.end > s.start) || s.start < end) throw new Error('Invalid scene timeline'); end=s.end; } if (end !== episode001.durationSeconds) throw new Error('Duration mismatch'); console.log('Validated', episode001.id, episode001.scenes.length, 'scenes');"
+      - name: Render pilot MP4
+        run: npx remotion render src/index.js AsbabunNuzulShort out/asbabun-nuzul-ep001.mp4 --codec h264 --crf 18
+      - name: Upload render artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: asbabun-nuzul-ep001-preview
+          path: out/asbabun-nuzul-ep001.mp4
+          if-no-files-found: error
+          retention-days: 14
