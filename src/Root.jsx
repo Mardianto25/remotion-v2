@@ -17,14 +17,13 @@ export const RemotionRoot = () => {
   const longDurationInFrames = Math.max(Math.ceil(lastEnd * fps), 60);
   const animatedDurationInFrames = Math.ceil(defaultAnimatedSegments[defaultAnimatedSegments.length - 1].end * fps);
   const asbabunNuzulDurationInFrames = Math.ceil(episode001.durationSeconds * fps);
-
   return (
     <>
       <Composition id="ShortsVideo" component={ShortsVideo} durationInFrames={durationInFrames} fps={fps} width={1080} height={1920} defaultProps={{ subtitles }} />
       <Composition id="LongVideo" component={LongVideo} durationInFrames={longDurationInFrames} fps={fps} width={1920} height={1080} defaultProps={{ subtitles }} />
       <Composition id="Storytelling2D" component={Storytelling2D} durationInFrames={Math.ceil(storytelling2DSegments[storytelling2DSegments.length - 1].end * fps)} fps={fps} width={1080} height={1920} />
       <Composition id="AnimatedStoryShort" component={AnimatedShort} durationInFrames={animatedDurationInFrames} fps={fps} width={1080} height={1920} defaultProps={{ segments: defaultAnimatedSegments, audioSrc: null }} />
-      <Composition id="AsbabunNuzulShort" component={AsbabunNuzulShort} durationInFrames={asbabunNuzulDurationInFrames} fps={fps} width={1080} height={1920} defaultProps={{ episode: episode001, audioSrc: null }} />
+      <Composition id="AsbabunNuzulShort" component={AsbabunNuzulShort} durationInFrames={asbabunNuzulDurationInFrames} fps={fps} width={1080} height={1920} defaultProps={{ episode: episode001, audioSrc: 'asbabun-nuzul/ep001/narration.mp3' }} />
     </>
   );
 };
