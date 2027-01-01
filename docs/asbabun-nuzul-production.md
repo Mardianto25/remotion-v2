@@ -23,7 +23,7 @@
 Each episode stores id, title, surah, ayat, narrationText, references[], sourceReview.status, and scenes[] with start, end, text, visual, and optional image.
 
 ## Pilot
-Episode 001: Ketika Seorang Buta Datang Mencari Ilmu — Surah 'Abasa 80:1–10. The draft references Qur'an 80:1–10 and Sahih al-Bukhari 4952 (edition numbering should be checked). It is marked needs-human-review and is not approved for upload.
+Episode 001: Ketika Seorang Buta Datang Mencari Ilmu — Surah 'Abasa 80:1–10. The source record links Qur'an 80:1–10 and Al-Muwatta' Imam Malik, Book 15, Hadith 9 on Sunnah.com. This Muwatta route reports from 'Urwah ibn al-Zubayr and is mursal; supporting connected narrations and scholarly grading must be checked. The episode remains needs-human-review and is not approved for upload.
 
 ## Implementation phases
 - Phase 1 (this branch): episode data and standalone Remotion composition scaffold.
