@@ -19,7 +19,7 @@ async function duration(file){const {stdout}=await run('ffprobe',['-v','error','
 async function writePcmAsMp3(base64,file){
   const bytes=Buffer.from(base64,'base64');
   if(!bytes.length)throw new Error('Gemini TTS mengembalikan audio kosong.');
-  const wav=file.replace(/\\.mp3$/i,'.wav');
+  const wav=file.replace(/\.mp3$/i,'.wav');
   await fs.writeFile(wav,bytes);
   await run('ffmpeg',['-y','-f','s16le','-ar','24000','-ac','1','-i',wav,'-codec:a','libmp3lame','-q:a','3',file]);
   await fs.rm(wav,{force:true});
@@ -70,7 +70,7 @@ for(let i=0;i<episode001.scenes.length;i++){
   sceneManifest.push({start:i*secondsPerScene,end:(i+1)*secondsPerScene,text:scene.text,image:'asbabun-nuzul/ep001/'+imageName});
 }
 const concatFile=path.join(workDir,'concat.txt');
-await fs.writeFile(concatFile,narrationParts.map(file=>"file '"+file.replaceAll("'","'\\''")+"'").join('\\n'));
+await fs.writeFile(concatFile,narrationParts.map(file=>"file '"+file.replaceAll("'","'\\''")+"'").join('\n'));
 const audioOutput=path.join(outDir,'narration.mp3');
 await run('ffmpeg',['-y','-f','concat','-safe','0','-i',concatFile,'-c','copy',audioOutput]);
 const actualDuration=await duration(audioOutput);
