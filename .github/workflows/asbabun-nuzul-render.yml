@@ -37,6 +37,14 @@ jobs:
           GEMINI_TTS_VOICE: Charon
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID_v1: ${{ secrets.CF_ACCOUNT_ID_v1 }}
+          CF_API_TOKEN_v1: ${{ secrets.CF_API_TOKEN_v1 }}
+          CF_ACCOUNT_ID_v2: ${{ secrets.CF_ACCOUNT_ID_v2 }}
+          CF_API_TOKEN_v2: ${{ secrets.CF_API_TOKEN_v2 }}
+          CF_ACCOUNT_ID_v3: ${{ secrets.CF_ACCOUNT_ID_v3 }}
+          CF_API_TOKEN_v3: ${{ secrets.CF_API_TOKEN_v3 }}
+          CF_ACCOUNT_ID_v4: ${{ secrets.CF_ACCOUNT_ID_v4 }}
+          CF_API_TOKEN_v4: ${{ secrets.CF_API_TOKEN_v4 }}
         run: node scripts/generate-asbabun-nuzul.js
       - name: Render 1080x1920 MP4
         run: npx remotion render src/index.js AsbabunNuzulShort out/asbabun-nuzul-3n04.mp4 --codec h264 --crf 18
