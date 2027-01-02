@@ -32,16 +32,44 @@ async function generateVoice(ai,text,file,index){
   if(!part)throw new Error('Gemini TTS tidak menghasilkan audio scene '+(index+1));
   await writePcmAsMp3(part.inlineData.data,file);
 }
+function cloudflareCredentials(){
+  const credentials=[];
+  for(const suffix of ['', '_v1', '_v2', '_v3', '_v4']){
+    const accountId=process.env['CF_ACCOUNT_ID'+suffix];
+    const apiToken=process.env['CF_API_TOKEN'+suffix];
+    if(accountId&&apiToken)credentials.push({label:suffix||'default',accountId,apiToken});
+    else if(accountId||apiToken)console.warn('[Asbabun Nuzul] Cloudflare credential '+(suffix||'default')+' tidak lengkap; dilewati.');
+  }
+  if(!credentials.length)throw new Error('Set minimal satu pasangan GitHub Secrets: CF_ACCOUNT_ID dan CF_API_TOKEN (opsional _v1 sampai _v4).');
+  return credentials;
+}
 async function generateImage(prompt,file,index){
-  const url='https://api.cloudflare.com/client/v4/accounts/'+required('CF_ACCOUNT_ID')+'/ai/run/@cf/black-forest-labs/flux-1-schnell';
-  const response=await fetch(url,{method:'POST',headers:{Authorization:'Bearer '+required('CF_API_TOKEN'),'Content-Type':'application/json'},body:JSON.stringify({prompt:'Cinematic historical film still set in 7th-century western Arabia, highly detailed production design, realistic materials, warm natural golden-hour lighting, subtle film grain, atmospheric depth, vertical portrait composition 9:16. '+prompt+' Respectful Islamic historical storytelling. Do not depict Prophet Muhammad or any prophet, do not depict Allah, do not show identifiable sacred figures, no readable text, no Arabic calligraphy, no logo, no watermark.',steps:4})});
-  if(!response.ok)throw new Error('Cloudflare FLUX scene '+(index+1)+' gagal '+response.status+': '+(await response.text()).slice(0,500));
-  const type=response.headers.get('content-type')||'';
-  let bytes;
-  if(type.includes('application/json')){const data=await response.json();if(data.success===false)throw new Error(JSON.stringify(data.errors||data));const image=data.result?.image||data.result?.data?.[0];if(!image)throw new Error('FLUX response tidak memiliki image untuk scene '+(index+1));bytes=Buffer.from(image,'base64');}
-  else bytes=Buffer.from(await response.arrayBuffer());
-  if(!bytes.length)throw new Error('Image scene '+(index+1)+' kosong.');
-  await sharp(bytes).resize(1080,1920,{fit:'cover'}).jpeg({quality:90}).toFile(file);
+  const credentials=cloudflareCredentials();
+  let lastLimitError;
+  for(let attempt=0;attempt<credentials.length;attempt++){
+    const credential=credentials[attempt];
+    const url='https://api.cloudflare.com/client/v4/accounts/'+credential.accountId+'/ai/run/@cf/black-forest-labs/flux-1-schnell';
+    console.log('[Asbabun Nuzul] Cloudflare FLUX scene '+(index+1)+' memakai credential '+credential.label);
+    const response=await fetch(url,{method:'POST',headers:{Authorization:'Bearer '+credential.apiToken,'Content-Type':'application/json'},body:JSON.stringify({prompt:'Cinematic historical film still set in 7th-century western Arabia, highly detailed production design, realistic materials, warm natural golden-hour lighting, subtle film grain, atmospheric depth, vertical portrait composition 9:16. '+prompt+' Respectful Islamic historical storytelling. Do not depict Prophet Muhammad or any prophet, do not depict Allah, do not show identifiable sacred figures, no readable text, no Arabic calligraphy, no logo, no watermark.',steps:4})});
+    if(!response.ok){
+      const detail=(await response.text()).slice(0,700);
+      const isRateLimit=response.status===429||/rate.?limit|too many requests|quota exceeded|capacity limit|resource exhausted/i.test(detail);
+      if(isRateLimit&&attempt<credentials.length-1){
+        lastLimitError='HTTP '+response.status+': '+detail;
+        console.warn('[Asbabun Nuzul] Cloudflare '+credential.label+' kena limit. Fallback ke credential berikutnya.');
+        continue;
+      }
+      if(isRateLimit)throw new Error('Semua credential Cloudflare FLUX terkena limit. Credential terakhir '+credential.label+' ('+response.status+'): '+detail+'; limit sebelumnya: '+(lastLimitError||'tidak ada'));
+      throw new Error('Cloudflare FLUX scene '+(index+1)+' gagal '+response.status+' pada credential '+credential.label+': '+detail);
+    }
+    const type=response.headers.get('content-type')||'';
+    let bytes;
+    if(type.includes('application/json')){const data=await response.json();if(data.success===false){const detail=JSON.stringify(data.errors||data);const isRateLimit=/rate.?limit|too many requests|quota exceeded|capacity limit|resource exhausted/i.test(detail);if(isRateLimit&&attempt<credentials.length-1){lastLimitError=detail;console.warn('[Asbabun Nuzul] Cloudflare '+credential.label+' kena limit. Fallback ke credential berikutnya.');continue;}throw new Error('Cloudflare FLUX scene '+(index+1)+' gagal pada credential '+credential.label+': '+detail);}const image=data.result?.image||data.result?.data?.[0];if(!image)throw new Error('FLUX response tidak memiliki image untuk scene '+(index+1));bytes=Buffer.from(image,'base64');}
+    else bytes=Buffer.from(await response.arrayBuffer());
+    if(!bytes.length)throw new Error('Image scene '+(index+1)+' kosong.');
+    await sharp(bytes).resize(1080,1920,{fit:'cover'}).jpeg({quality:90}).toFile(file);
+    return;
+  }
 }
 
 await fs.mkdir(outDir,{recursive:true});
